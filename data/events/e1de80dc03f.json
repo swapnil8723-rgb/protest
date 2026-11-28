@@ -13,10 +13,10 @@
   "citySlug": "paris",
   "regionSlug": "ile-de-france"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "gender",
-  "justice"
+  "labour"
  ],
  "kind": "one-day",
  "startedOn": "2026-11-28",
@@ -30,11 +30,11 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters marched following the International Day for the Elimination of Violence Against Women to denounce sexual and gender-based violence.",
-  "want": "Demonstrators demanded stronger victim protections, an end to impunity, and the adoption of a comprehensive law against violence.",
-  "changed": "Nov 28: Two separate feminist marches took place in Paris drawing thousands of participants."
+  "why": "To protest against gender-based, sexual, social, and state violence following the International Day for the Elimination of Violence Against Women.",
+  "want": "Demanding a comprehensive law against violence towards women and children, equal pay, and greater resources to support victims.",
+  "changed": "Nov 28: Two separate marches took place in Paris, drawing thousands of participants and concluding by late afternoon."
  },
- "summary": "On November 28, 2026, feminist groups, charities, and trade unions held two separate marches in Paris against gender-based and sexual violence. The demonstrations followed the International Day for the Elimination of Violence Against Women. One cortège, organised by the NousToutes collective, marched from Place de la République to Place de la Nation to denounce gender, social, and state violence. The second cortège, organised by the Grève féministe collective along with associations and unions such as the CGT and FSU, marched from the Panthéon to Place d'Italie to demand an end to violence against women and the passage of an integral legislative bill. According to the prefecture, 12,500 people participated in Paris, with 9,000 joining the République-Nation march and 3,500 taking the Panthéon-Italie route.",
+ "summary": "On November 28, 2026, feminist collectives, trade unions, and associations organized two separate marches in Paris against gender-based and sexual violence. The demonstrations followed the International Day for the Elimination of Violence Against Women and formed part of ongoing social protests across France. One procession, initiated by the NousToutes collective, marched from Place de la République to Place de la Nation to denounce gender, social, and state violence. The second procession, organized by the Grève féministe collective along with various trade unions and political parties, set off from the Panthéon toward Place d'Italie to demand an end to violence against women and the adoption of a comprehensive legislative framework. According to interior ministry figures, 12,500 people demonstrated in Paris.",
  "organizers": [
   "NousToutes",
   "Grève féministe",
@@ -44,11 +44,11 @@
   "FSU"
  ],
  "demands": [
-  "Elimination of violence against women and children",
-  "Adoption of a comprehensive integral law against gender violence",
-  "Greater resources and better protection for victims"
+  "Elimination of gender-based and sexual violence",
+  "A comprehensive law against violence towards women and children",
+  "Equal pay and an end to economic violence"
  ],
- "response": "According to the Ministry of the Interior, 12,500 people demonstrated in Paris. The prefecture reported that 9,000 participated in the République to Nation march and 3,500 in the Panthéon to Place d'Italie march. Traffic was restored at Place d'Italie after 5 pm.",
+ "response": "According to interior ministry figures reported by the media, 12,500 people participated in Paris, while police and prefecture sources monitored the gatherings and reported the conclusion of the marches by late afternoon.",
  "numbers": {
   "crowd": {
    "value": 12500,
@@ -62,16 +62,15 @@
  "updates": [
   {
    "at": "2026-11-28",
-   "text": "Two separate feminist marches began around 14:00 in Paris, following distinct routes across the capital.",
+   "text": "Two separate feminist marches were scheduled to begin in Paris at 14:00.",
    "sources": [
     1,
-    5,
-    6
+    4
    ]
   },
   {
    "at": "2026-11-28",
-   "text": "The Ministry of the Interior reported 12,500 protesters in Paris out of 44,500 nationwide.",
+   "text": "The Ministry of the Interior reported 12,500 participants in Paris out of 44,500 nationwide.",
    "sources": [
     6,
     8
@@ -79,14 +78,7 @@
   },
   {
    "at": "2026-11-28",
-   "text": "Police prefecture stated that 9,000 joined the République-Nation march and 3,500 joined the Panthéon-Italie march.",
-   "sources": [
-    8
-   ]
-  },
-  {
-   "at": "2026-11-28",
-   "text": "Authorities announced normal traffic resumed at Place d'Italie by 17:00.",
+   "text": "Parisian processions reached their final destinations, with circulation resuming near Place d'Italie by late afternoon.",
    "sources": [
     8
    ]
@@ -160,21 +152,21 @@
  "conflicts": [],
  "confidence": 0.95,
  "publishers": 9,
- "reports24h": 10,
+ "reports24h": 12,
  "reportsPrev24h": 0,
- "reports48h": 10,
+ "reports48h": 12,
  "firstSeenAt": "2026-11-24T02:53:40.573Z",
- "lastReportAt": "2026-11-28T17:00:25.333Z",
- "lastCheckedAt": "2026-11-28T17:00:25.333Z",
- "updatedAt": "2026-11-28T16:58:54.451Z",
+ "lastReportAt": "2026-11-28T17:23:42.000Z",
+ "lastCheckedAt": "2026-11-28T20:54:27.503Z",
+ "updatedAt": "2026-11-28T20:52:43.399Z",
  "responseSources": [
   6,
   8
  ],
  "seriousInjuries": false,
  "sensitive": true,
- "summarizedAt": "2026-11-28T16:58:54.451Z",
- "summaryOf": "a9616aa56aeb",
+ "summarizedAt": "2026-11-28T20:52:43.399Z",
+ "summaryOf": "420f121220b3",
  "distinctFrom": [
   "e938c5b6c0c",
   "e5f2d697da6",
@@ -183,55 +175,53 @@
  ],
  "publishedAt": "2026-11-26T02:57:18.315Z",
  "i18n": {
-  "of": "5a88c96af9206e0f",
-  "at": "2026-11-28T17:01:05.065Z",
+  "of": "9cb7d5062388f3e7",
+  "at": "2026-11-28T20:55:51.279Z",
   "tries": 1,
   "es": {
    "title": "Grupos feministas marchan en París contra la violencia de género",
-   "seoTitle": "Marcha feminista en París contra la violencia",
+   "seoTitle": "Marcha feminista en París contra la violencia de género",
    "tea": {
-    "why": "Los manifestantes marcharon tras el Día Internacional de la Eliminación de la Violencia contra la Mujer para denunciar la violencia sexual y de género.",
-    "want": "Los manifestantes exigieron mayores protecciones para las víctimas, el fin de la impunidad y la adopción de una ley integral contra la violencia.",
-    "changed": "28 de nov: Dos marchas feministas separadas tuvieron lugar en París atrayendo a miles de participantes."
+    "why": "Para protestar contra la violencia de género, sexual, social y estatal tras el Día Internacional de la Eliminación de la Violencia contra la Mujer.",
+    "want": "Exigir una ley integral contra la violencia hacia las mujeres y los niños, igualdad salarial y mayores recursos para apoyar a las víctimas.",
+    "changed": "28 de noviembre: Se celebraron dos marchas separadas en París, que atrajeron a miles de participantes y concluyeron al final de la tarde."
    },
-   "summary": "El 28 de noviembre de 2026, grupos feministas, organizaciones benéficas y sindicatos celebraron dos marchas separadas en París contra la violencia de género y sexual. Las manifestaciones siguieron al Día Internacional de la Eliminación de la Violencia contra la Mujer. Un cortejo, organizado por el colectivo NousToutes, marchó desde la Plaza de la República hasta la Plaza de la Nación para denunciar la violencia de género, social y estatal. El segundo cortejo, organizado por el colectivo Grève féministe junto con asociaciones y sindicatos como la CGT y la FSU, marchó desde el Panteón hasta la Plaza de Italia para exigir el fin de la violencia contra las mujeres y la aprobación de un proyecto de ley integral. Según la prefectura, 12.500 personas participaron en París, con 9.000 uniéndose a la marcha de República a Nación y 3.500 tomando la ruta de Panteón a Italia.",
+   "summary": "El 28 de noviembre de 2026, colectivos feministas, sindicatos y asociaciones organizaron dos marchas separadas en París contra la violencia de género y sexual. Las manifestaciones siguieron al Día Internacional de la Eliminación de la Violencia contra la Mujer y formaron parte de las protestas sociales en curso en toda Francia. Una procesión, iniciada por el colectivo NousToutes, marchó desde la Plaza de la República hasta la Plaza de la Nación para denunciar la violencia de género, social y estatal. La segunda procesión, organizada por el colectivo Grève féministe junto con varios sindicatos y partidos políticos, partió del Panteón hacia la Plaza de Italia para exigir el fin de la violencia contra las mujeres y la adopción de un marco legislativo integral. Según cifras del Ministerio del Interior, 12 500 personas se manifestaron en París.",
    "demands": [
-    "Eliminación de la violencia contra las mujeres y los niños",
-    "Adoptación de una ley integral completa contra la violencia de género",
-    "Mayores recursos y mejor protección para las víctimas"
+    "Eliminación de la violencia de género y sexual",
+    "Una ley integral contra la violencia hacia las mujeres y los niños",
+    "Igualdad salarial y fin de la violencia económica"
    ],
-   "response": "Según el Ministerio del Interior, 12.500 personas se manifestaron en París. La prefectura informó que 9.000 participaron en la marcha de la República a la Nación y 3.500 en la marcha del Panteón a la Plaza de Italia. El tráfico se restableció en la Plaza de Italia después de las 17:00.",
+   "response": "Según las cifras del Ministerio del Interior difundidas por los medios, 12 500 personas participaron en París, mientras que fuentes policiales y de la prefectura vigilaron las concentraciones e informaron de la conclusión de las marchas al atardecer.",
    "updates": [
-    "Dos marchas feministas separadas comenzaron alrededor de las 14:00 en París, siguiendo rutas distintas por la capital.",
-    "El Ministerio del Interior informó de 12.500 manifestantes en París de un total de 44.500 a nivel nacional.",
-    "La prefectura de policía declaró que 9.000 se unieron a la marcha de República a Nación y 3.500 a la marcha de Panteón a Italia.",
-    "Las autoridades anunciaron que el tráfico normal se reanudó en la Plaza de Italia a las 17:00."
+    "Estaba previsto que dos marchas feministas separadas comenzaran en París a las 14:00.",
+    "El Ministerio del Interior informó de 12 500 participantes en París de un total de 44 500 en todo el país.",
+    "Las procesiones parisinas llegaron a sus destinos finales y la circulación se restableció cerca de la Plaza de Italia al caer la tarde."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "12.500 en París, según las cifras comunicadas por el Ministerio del Interior"
+    "crowd": "12 500 en París, según las cifras del Ministerio del Interior"
    }
   },
   "fr": {
-   "title": "Des groupes féministes défilent à Paris contre les violences sexistes",
-   "seoTitle": "Marche féministe à Paris contre les violences",
+   "title": "Des groupes féministes manifestent à Paris contre les violences sexistes",
+   "seoTitle": "Marche féministe à Paris contre les violences sexistes",
    "tea": {
-    "why": "Des manifestants ont défilé à la suite de la Journée internationale pour l'élimination de la violence à l'égard des femmes pour dénoncer les violences sexuelles et sexistes.",
-    "want": "Les manifestants ont exigé une meilleure protection des victimes, la fin de l'impunité et l'adoption d'une loi globale contre les violences.",
-    "changed": "28 nov. : Deux marches féministes distinctes ont eu lieu à Paris, rassemblant des milliers de participants."
+    "why": "Pour protester contre les violences sexistes, sexuelles, sociales et d'État à la suite de la Journée internationale pour l'élimination de la violence à l'égard des femmes.",
+    "want": "Exiger une loi globale contre les violences faites aux femmes et aux enfants, l'égalité salariale et davantage de moyens pour soutenir les victimes.",
+    "changed": "28 nov. : Deux manifestations distinctes ont eu lieu à Paris, rassemblant des milliers de participants et se terminant en fin d'après-midi."
    },
-   "summary": "Le 28 novembre 2026, des groupes féministes, des associations et des syndicats ont tenu deux marches distinctes à Paris contre les violences sexistes et sexuelles. Les manifestations ont fait suite à la Journée internationale pour l'élimination de la violence à l'égard des femmes. Un premier cortège, organisé par le collectif NousToutes, a défilé de la place de la République à la place de la Nation pour dénoncer les violences sexistes, sociales et d'État. Le second cortège, organisé par le collectif Grève féministe ainsi que des associations et des syndicats tels que la CGT et la FSU, a défilé du Panthéon à la place d'Italie pour exiger la fin des violences faites aux femmes et le vote d'une proposition de loi intégrale. Selon la préfecture, 12 500 personnes ont participé à Paris, dont 9 000 ont rejoint la marche République-Nation et 3 500 ont emprunté l'itinéraire Panthéon-Italie.",
+   "summary": "Le 28 novembre 2026, des collectifs féministes, des syndicats et des associations ont organisé deux cortèges distincts à Paris contre les violences sexistes et sexuelles. Ces mobilisations ont succédé à la Journée internationale pour l'élimination de la violence à l'égard des femmes et s'inscrivent dans le cadre des mouvements sociaux en cours en France. Un premier défilé, initié par le collectif NousToutes, est parti de la place de la République vers la place de la Nation pour dénoncer les violences de genre, sociales et étatiques. Le second cortège, organisé par le collectif Grève féministe ainsi que par divers syndicats et partis politiques, s'est élancé du Panthéon en direction de la place d'Italie pour réclamer la fin des violences faites aux femmes et l'adoption d'un cadre législatif global. Selon les chiffres du ministère de l'Intérieur, 12 500 personnes ont manifesté à Paris.",
    "demands": [
-    "Élimination de la violence contre les femmes et les enfants",
-    "Adoption d'une loi intégrale globale contre les violences de genre",
-    "Plus de ressources et une meilleure protection pour les victimes"
+    "Élimination des violences sexistes et sexuelles",
+    "Une loi globale contre les violences faites aux femmes et aux enfants",
+    "L'égalité salariale et la fin des violences économiques"
    ],
-   "response": "Selon le ministère de l'Intérieur, 12 500 personnes ont manifesté à Paris. La préfecture a indiqué que 9 000 ont participé à la marche de République à Nation et 3 500 à celle du Panthéon vers la place d'Italie. La circulation a été rétablie sur la place d'Italie après 17h00.",
+   "response": "Selon les chiffres du ministère de l'Intérieur relayés par les médias, 12 500 personnes ont participé à Paris, tandis que les services de police et de la préfecture ont encadré les rassemblements et signalé la fin des marches en fin d'après-midi.",
    "updates": [
-    "Deux marches féministes distinctes ont débuté vers 14h00 à Paris, empruntant des itinéraires différents à travers la capitale.",
-    "Le ministère de l'Intérieur a fait état de 12 500 manifestants à Paris sur un total de 44 500 à l'échelle nationale.",
-    "La préfecture de police a déclaré que 9 000 personnes se sont jointes à la marche République-Nation et 3 500 à la marche Panthéon-Italie.",
-    "Les autorités ont annoncé le retour à la normale de la circulation sur la place d'Italie à 17h00."
+    "Deux cortèges féministes distincts devaient s'élancer à Paris à 14:00.",
+    "Le ministère de l'Intérieur a fait état de 12 500 participants à Paris sur un total de 44 500 à l'échelle nationale.",
+    "Les cortèges parisiens ont atteint leurs points d'arrivée, la circulation reprenant près de la place d'Italie en fin d'après-midi."
    ],
    "conflicts": [],
    "numbers": {
@@ -239,107 +229,103 @@
    }
   },
   "de": {
-   "title": "Feministische Gruppen marschieren in Paris gegen geschlechtsspezifische Gewalt",
-   "seoTitle": "Pariser Frauenmarsch gegen geschlechtsspezifische Gewalt",
+   "title": "Feministische Gruppen demonstrieren in Paris gegen geschlechtsspezifische Gewalt",
+   "seoTitle": "Feministischer Marsch in Paris gegen Gewalt",
    "tea": {
-    "why": "Demonstranten marschierten im Anschluss an den Internationalen Tag zur Beseitigung von Gewalt gegen Frauen, um sexuelle und geschlechtsspezifische Gewalt zu verurteilen.",
-    "want": "Demonstranten forderten einen besseren Schutz für Opfer, ein Ende der Straflosigkeit und die Verabschiedung eines umfassenden Gesetzes gegen Gewalt.",
-    "changed": "28. Nov.: Zwei getrennte feministische Märsche fanden in Paris statt und zogen Tausende Teilnehmer an."
+    "why": "Aus Protest gegen geschlechtsspezifische, sexuelle, soziale und staatliche Gewalt im Anschluss an den Internationalen Tag zur Beseitigung von Gewalt gegen Frauen.",
+    "want": "Forderung nach einem umfassenden Gesetz gegen Gewalt an Frauen und Kindern, gleichen Löhnen und mehr Mitteln zur Unterstützung von Opfern.",
+    "changed": "28. Nov.: Zwei getrennte Märsche fanden in Paris statt, zogen Tausende Teilnehmer an und endeten am späten Nachmittag."
    },
-   "summary": "Am 28. November 2026 hielten feministische Gruppen, Wohltätigkeitsorganisationen und Gewerkschaften zwei getrennte Märsche in Paris gegen geschlechtsspezifische und sexuelle Gewalt ab. Die Kundgebungen folgten auf den Internationalen Tag zur Beseitigung von Gewalt gegen Frauen. Ein von dem Kollektiv NousToutes organisierter Zug marschierte vom Platz der Republik zum Platz der Nation, um geschlechtsspezifische, soziale und staatliche Gewalt zu verurteilen. Der zweite Zug, organisiert vom Kollektiv Grève féministe zusammen mit Verbänden und Gewerkschaften wie der CGT und der FSU, marschierte vom Pantheon zum Platz d'Italie, um ein Ende der Gewalt gegen Frauen und die Verabschiedung eines umfassenden Gesetzentwurfs zu fordern. Nach Angaben der Präfektur nahmen 12.500 Personen in Paris teil, wobei sich 9.000 dem Marsch von Republik zur Nation und 3.500 der Route Pantheon-Italien anschlossen.",
+   "summary": "Am 28. November 2026 organisierten feministische Kollektive, Gewerkschaften und Verbände zwei getrennte Märsche in Paris gegen geschlechtsspezifische und sexuelle Gewalt. Die Kundgebungen schlossen sich an den Internationalen Tag zur Beseitigung von Gewalt gegen Frauen an und waren Teil anhaltender sozialer Proteste in ganz Frankreich. Ein Zug, initiiert vom Kollektiv NousToutes, zog vom Place de la République zum Place de la Nation, um geschlechtsspezifische, soziale und staatliche Gewalt anzuprangern. Der zweite Zug, organisiert vom Kollektiv Grève féministe zusammen mit verschiedenen Gewerkschaften und politischen Parteien, brach vom Panthéon zum Place d'Italie auf, um ein Ende der Gewalt gegen Frauen und die Verabschiedung eines umfassenden Gesetzgebungsrahmens zu fordern. Nach Angaben des Innenministeriums demonstrierten 12 500 Menschen in Paris.",
    "demands": [
-    "Beseitigung von Gewalt gegen Frauen und Kinder",
-    "Verabschiedung eines umfassenden integralen Gesetzes gegen geschlechtsspezifische Gewalt",
-    "Größere Ressourcen und besserer Schutz für Opfer"
+    "Beseitigung geschlechtsspezifischer und sexueller Gewalt",
+    "Ein umfassendes Gesetz gegen Gewalt an Frauen und Kindern",
+    "Gleicher Lohn und ein Ende der wirtschaftlichen Gewalt"
    ],
-   "response": "Nach Angaben des Innenministeriums demonstrierten 12.500 Menschen in Paris. Die Präfektur teilte mit, dass 9.000 an dem Marsch von Republik zur Nation und 3.500 am Marsch vom Pantheon zum Platz d'Italie teilnahmen. Der Verkehr am Platz d'Italie wurde nach 17:00 Uhr wieder freigegeben.",
+   "response": "Nach Angaben des Innenministeriums, über die die Medien berichteten, nahmen 12 500 Menschen in Paris teil, während Polizei- und Präfekturkräfte die Versammlungen überwachten und das Ende der Märsche am späten Nachmittag meldeten.",
    "updates": [
-    "Zwei getrennte feministische Märsche begannen gegen 14:00 Uhr in Paris und folgten verschiedenen Routen durch die Hauptstadt.",
-    "Das Innenministerium meldete 12.500 Demonstranten in Paris von insgesamt 44.500 im ganzen Land.",
-    "Die Polizeipräfektur erklärte, dass sich 9.000 dem Marsch Republik-Nation und 3.500 dem Marsch Pantheon-Italien anschlossen.",
-    "Die Behörden gaben bekannt, dass der normale Verkehr am Platz d'Italie um 17:00 Uhr wieder aufgenommen wurde."
+    "Zwei getrennte feministische Märsche sollten um 14:00 in Paris beginnen.",
+    "Das Innenministerium meldete 12 500 Teilnehmer in Paris von insgesamt 44 500 bundesweit.",
+    "Die Pariser Umzüge erreichten ihre Endziele, wobei der Verkehr am späten Nachmittag in der Nähe des Place d'Italie wieder aufgenommen wurde."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "12.500 in Paris, nach Angaben des Innenministeriums"
+    "crowd": "12 500 in Paris, nach Angaben des Innenministeriums"
    }
   },
   "it": {
    "title": "Gruppi femministi sfilano a Parigi contro la violenza di genere",
    "seoTitle": "Marcia femminista a Parigi contro la violenza",
    "tea": {
-    "why": "I manifestanti hanno sfilato in seguito alla Giornata internazionale per l'eliminazione della violenza contro le donne per denunciare la violenza sessuale e di genere.",
-    "want": "I manifestanti hanno chiesto maggiori tutele per le vittime, la fine dell'impunità e l'adozione di una legge globale contro la violenza.",
-    "changed": "28 nov: Due distinte marce femministe hanno avuto luogo a Parigi attirando migliaia di partecipanti."
+    "why": "Per protestare contro la violenza di genere, sessuale, sociale e di Stato in seguito alla Giornata internazionale per l'eliminazione della violenza contro le donne.",
+    "want": "Richiesta di una legge organica contro la violenza verso le donne e i minori, della parità salariale e di maggiori risorse a sostegno delle vittime.",
+    "changed": "28 nov.: Due distinte manifestazioni si sono svolte a Parigi, attirando migliaia di partecipanti e concludendosi nel tardo pomeriggio."
    },
-   "summary": "Il 28 novembre 2026, gruppi femministi, enti di beneficenza e sindacati hanno tenuto due distinte marce a Parigi contro la violenza di genere e sessuale. Le manifestazioni sono seguite alla Giornata internazionale per l'eliminazione della violenza contro le donne. Un corteo, organizzato dal collettivo NousToutes, ha sfilato da Piazza della Repubblica a Piazza della Nazione per denunciare la violenza di genere, sociale e di Stato. Il secondo corteo, organizzato dal collettivo Grève féministe insieme ad associazioni e sindacati come la CGT e la FSU, ha sfilato dal Pantheon a Piazza d'Italia per chiedere la fine della violenza contro le donne e l'approvazione di un disegno di legge integrale. Secondo la prefettura, 12.500 persone hanno partecipato a Parigi, con 9.000 che si sono unite alla marcia Repubblica-Nazione e 3.500 che hanno percorso l'itinerario Pantheon-Italia.",
+   "summary": "Il 28 novembre 2026, collettivi femministi, sindacati e associazioni hanno organizzato due cortei separati a Parigi contro la violenza di genere e sessuale. Le manifestazioni sono seguite alla Giornata internazionale per l'eliminazione della violenza contro le donne e si sono inserite nelle proteste sociali in corso in tutta la Francia. Un corteo, promosso dal collettivo NousToutes, ha sfilato da Place de la République a Place de la Nation per denunciare la violenza di genere, sociale e di Stato. Il secondo corteo, organizzato dal collettivo Grève féministe insieme a vari sindacati e partiti politici, è partito dal Panthéon verso Place d'Italie per chiedere la fine della violenza contro le donne e l'adozione di un quadro legislativo organico. Secondo i dati del ministero dell'Interno, 12 500 persone hanno manifestato a Parigi.",
    "demands": [
-    "Eliminazione della violenza contro le donne e i bambini",
-    "Adozione di una legge integrale complessiva contro la violenza di genere",
-    "Maggiori risorse e migliore protezione per le vittime"
+    "Eliminazione della violenza di genere e sessuale",
+    "Una legge organica contro la violenza verso le donne e i minori",
+    "Parità salariale e fine della violenza economica"
    ],
-   "response": "Secondo il Ministero dell'Interno, 12.500 persone hanno manifestato a Parigi. La prefettura ha riferito che 9.000 hanno partecipato alla marcia da Repubblica a Nazione e 3.500 a quella dal Pantheon a Piazza d'Italia. Il traffico è stato ripristinato a Piazza d'Italia dopo le 17:00.",
+   "response": "Secondo i dati del ministero dell'Interno riportati dai media, 12 500 persone hanno partecipato a Parigi, mentre le forze di polizia e della prefettura hanno monitorato i raduni e segnalato la conclusione delle marce nel tardo pomeriggio.",
    "updates": [
-    "Due distinte marce femministe sono iniziate intorno alle 14:00 a Parigi, seguendo percorsi differenti attraverso la capitale.",
-    "Il Ministero dell'Interno ha riportato 12.500 manifestanti a Parigi su un totale di 44.500 a livello nazionale.",
-    "La prefettura di polizia ha dichiarato che 9.000 si sono uniti alla marcia Repubblica-Nazione e 3.500 alla marcia Pantheon-Italia.",
-    "Le autorità hanno annunciato che la normale circolazione è ripresa a Piazza d'Italia entro le 17:00."
+    "Due distinti cortei femministi avrebbero dovuto iniziare a Parigi alle 14:00.",
+    "Il Ministero dell'Interno ha registrato 12 500 partecipanti a Parigi su un totale di 44 500 a livello nazionale.",
+    "I cortei parigini hanno raggiunto le loro destinazioni finali e la circolazione è ripresa vicino a Place d'Italie nel tardo pomeriggio."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "12.500 a Parigi, secondo i dati comunicati dal Ministero dell'Interno"
+    "crowd": "12 500 a Parigi, secondo i dati del ministero dell'Interno"
    }
   },
   "pt": {
-   "title": "Grupos feministas desfilam em Paris contra a violência de género",
+   "title": "Grupos feministas marcham em Paris contra a violência de género",
    "seoTitle": "Marcha feminista em Paris contra a violência",
    "tea": {
-    "why": "Os manifestantes marcharam na sequência do Dia Internacional para a Eliminação da Violência contra as Mulheres para denunciar a violência sexual e baseada no género.",
-    "want": "Os manifestantes exigiram maiores proteções para as vítimas, o fim da impunidade e a adoção de uma lei abrangente contra a violência.",
-    "changed": "28 nov: Duas marchas feministas separadas tiveram lugar em Paris, atraindo milhares de participantes."
+    "why": "Para protestar contra a violência baseada no género, sexual, social e estatal na sequência do Dia Internacional para a Eliminação da Violência contra as Mulheres.",
+    "want": "Exigir uma lei abrangente contra a violência dirigida às mulheres e às crianças, igualdade salarial e mais recursos para apoiar as vítimas.",
+    "changed": "28 nov.: Duas marchas separadas realizaram-se em Paris, atraindo milhares de participantes e terminando ao final da tarde."
    },
-   "summary": "Em 28 de novembro de 2026, grupos feministas, instituições de solidariedade e sindicatos realizaram duas marchas separadas em Paris contra a violência baseada no género e sexual. As manifestações seguiram-se ao Dia Internacional para a Eliminação da Violência contra as Mulheres. Um cortejo, organizado pelo coletivo NousToutes, marchou da Praça da República até à Praça da Nação para denunciar a violência de género, social e estatal. O segundo cortejo, organizado pelo coletivo Grève féministe juntamente com associações e sindicatos como a CGT e a FSU, marchou do Panteão até à Praça de Itália para exigir o fim da violência contra as mulheres e a aprovação de um projeto de lei integral. Segundo a prefeitura, 12.500 pessoas participaram em Paris, com 9.000 a juntarem-se à marcha República-Nação e 3.500 a fazerem o percurso Panteão-Itália.",
+   "summary": "Em 28 de novembro de 2026, coletivos feministas, sindicatos e associações organizaram duas marchas separadas em Paris contra a violência baseada no género e sexual. As manifestações seguiram-se ao Dia Internacional para a Eliminação da Violência contra as Mulheres e integraram os protestos sociais em curso em toda a França. Um dos desfiles, iniciado pelo coletivo NousToutes, marchou da Place de la République até à Place de la Nation para denunciar a violência de género, social e estatal. O segundo desfile, organizado pelo coletivo Grève féministe juntamente com vários sindicatos e partidos políticos, partiu do Panteão em direção à Place d'Italie para exigir o fim da violência contra as mulheres e a adoção de um enquadramento legislativo abrangente. Segundo dados do ministério do Interior, 12 500 pessoas manifestaram-se em Paris.",
    "demands": [
-    "Eliminação da violência contra as mulheres e as crianças",
-    "Adoção de uma lei integral abrangente contra a violência de género",
-    "Maiores recursos e melhor proteção para as vítimas"
+    "Eliminação da violência baseada no género e sexual",
+    "Uma lei abrangente contra a violência dirigida às mulheres e às crianças",
+    "Igualdade salarial e fim da violência económica"
    ],
-   "response": "Segundo o Ministério do Interior, 12.500 pessoas manifestaram-se em Paris. A prefeitura informou que 9.000 participaram na marcha da República para a Nação e 3.500 na marcha do Panteão para a Praça de Itália. O tráfego foi restabelecido na Praça de Itália após as 17:00.",
+   "response": "Segundo dados do ministério do Interior veiculados pelos meios de comunicação, 12 500 pessoas participaram em Paris, enquanto fontes policiais e da prefeitura monitorizaram as concentrações e relataram o fim das marchas ao final da tarde.",
    "updates": [
-    "Duas marchas feministas separadas começaram por volta das 14:00 em Paris, seguindo rotas distintas pela capital.",
-    "O Ministério do Interior relatou 12.500 manifestantes em Paris de um total de 44.500 a nível nacional.",
-    "A prefeitura de polícia declarou que 9.000 se juntaram à marcha República-Nação e 3.500 juntaram-se à marcha Panteão-Itália.",
-    "As autoridades anunciaram que o tráfego normal foi retomado na Praça de Itália até às 17:00."
+    "Duas marchas feministas separadas tinham início previsto em Paris às 14:00.",
+    "O Ministério do Interior registou 12 500 participantes em Paris, num total de 44 500 a nível nacional.",
+    "Os desfiles parisienses alcançaram os respetivos destinos finais, com a circulação a ser retomada perto da Place d'Italie ao final da tarde."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "12.500 em Paris, de acordo com os números comunicados pelo Ministério do Interior"
+    "crowd": "12 500 em Paris, segundo os dados do ministério do Interior"
    }
   },
   "nl": {
    "title": "Feministische groepen marcheren in Parijs tegen gendergerelateerd geweld",
-   "seoTitle": "Parijse feministische mars tegen gendergeweld",
+   "seoTitle": "Parijse feministische mars tegen geweld",
    "tea": {
-    "why": "Demonstranten marcheerden naar aanleiding van de Internationale Dag voor de Uitbanning van Geweld tegen Vrouwen om seksueel en gendergerelateerd geweld te veroordelen.",
-    "want": "Demonstranten eisten sterkere bescherming voor slachtoffers, een einde aan straffeloosheid en de aanneming van een alomvattende wet tegen geweld.",
-    "changed": "28 nov: Twee afzonderlijke feministische marsen vonden plaats in Parijs en trokken duizenden deelnemers."
+    "why": "Uit protest tegen gendergerelateerd, seksueel, sociaal en staatsgeweld naar aanleiding van de Internationale Dag voor de Uitbanning van Geweld tegen Vrouwen.",
+    "want": "De eis voor een alomvattende wet tegen geweld tegen vrouwen en kinderen, gelijke beloning en meer middelen om slachtoffers te steunen.",
+    "changed": "28 nov.: Twee afzonderlijke marsen vonden plaats in Parijs, trokken duizenden deelnemers en eindigden in de late namiddag."
    },
-   "summary": "Op 28 november 2026 hielden feministische groepen, goede doelen en vakbonden twee afzonderlijke marsen in Parijs tegen gendergerelateerd en seksueel geweld. De demonstraties volgden op de Internationale Dag voor de Uitbanning van Geweld tegen Vrouwen. Het ene stoet, georganiseerd door het collectief NousToutes, marcheerde van het Place de la République naar het Place de la Nation om gender-, sociale en staatsgeweld te veroordelen. De tweede stoet, georganiseerd door het collectief Grève féministe samen met verenigingen en vakbonden zoals de CGT en de FSU, marcheerde van het Panthéon naar Place d'Italie om een ​​einde aan geweld tegen vrouwen en de goedkeuring van een integraal wetsvoorstel te eisen. Volgens de prefectuur namen 12.500 mensen deel in Parijs, waarbij 9.000 zich aansloten bij de République-Nation-mars en 3.500 de route Panthéon-Italie namen.",
+   "summary": "Op 28 november 2026 organiseerden feministische collectieven, vakbonden en verenigingen twee afzonderlijke marsen in Parijs tegen gendergerelateerd en seksueel geweld. De demonstraties volgden op de Internationale Dag voor de Uitbanning van Geweld tegen Vrouwen en maakten deel uit van aanhoudende sociale protesten in heel Frankrijk. Een optocht, geïnitieerd door het collectief NousToutes, marcheerde van Place de la République naar Place de la Nation om gender-, sociaal en staatsgeweld te veroordelen. De tweede optocht, georganiseerd door het collectief Grève féministe samen met diverse vakbonden en politieke partijen, vertrok vanaf het Panthéon richting Place d'Italie om een einde te eisen aan geweld tegen vrouwen en de goedkeuring van een alomvattend wetgevend kader. Volgens cijfers van het ministerie van Binnenlandse Zaken demonstreerden 12 500 mensen in Parijs.",
    "demands": [
-    "Uitbanning van geweld tegen vrouwen en kinderen",
-    "Aanneming van een alomvattende integrale wet tegen gendergeweld",
-    "Grotere middelen en betere bescherming voor slachtoffers"
+    "Uitbanning van gendergerelateerd en seksueel geweld",
+    "Een alomvattende wet tegen geweld tegen vrouwen en kinderen",
+    "Gelijke beloning en een einde aan economisch geweld"
    ],
-   "response": "Volgens het Ministerie van Binnenlandse Zaken demonstreerden 12.500 mensen in Parijs. De prefectuur meldde dat 9.000 deelnamen aan de mars van République naar Nation en 3.500 aan de mars van het Panthéon naar Place d'Italie. Het verkeer werd na 17:00 uur hersteld op Place d'Italie.",
+   "response": "Volgens cijfers van het ministerie van Binnenlandse Zaken die door de media werden gemeld, namen 12 500 mensen deel in Parijs, terwijl politie- en prefectuurbronnen de bijeenkomsten bewaakten en meldden dat de marsen in de late namiddag ten einde waren.",
    "updates": [
-    "Twee afzonderlijke feministische marsen begonnen rond 14:00 uur in Parijs en volgden verschillende routes door de hoofdstad.",
-    "Het Ministerie van Binnenlandse Zaken meldde 12.500 demonstranten in Parijs op een totaal van 44.500 landelijk.",
-    "De politieprefectuur verklaarde dat 9.000 zich aansloten bij de République-Nation-mars en 3.500 bij de Panthéon-Italie-mars.",
-    "De autoriteiten kondigden aan dat het normale verkeer om 17:00 uur werd hervat op Place d'Italie."
+    "Twee afzonderlijke feministische marsen zouden om 14:00 in Parijs beginnen.",
+    "Het ministerie van Binnenlandse Zaken meldde 12 500 deelnemers in Parijs op een totaal van 44 500 landelijk.",
+    "De Parijse optochten bereikten hun eindbestemming, waarbij het verkeer nabij Place d'Italie in de late namiddag weer op gang kwam."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "12.500 in Parijs, volgens cijfers verstrekt door het Ministerie van Binnenlandse Zaken"
+    "crowd": "12 500 in Parijs, volgens cijfers van het ministerie van Binnenlandse Zaken"
    }
   }
  },
