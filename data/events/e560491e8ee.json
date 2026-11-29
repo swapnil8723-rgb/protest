@@ -3,7 +3,7 @@
  "slug": "montreal-student-protest-nov-2026",
  "stage": "live",
  "title": "Montreal students march against education austerity and high living costs",
- "seoTitle": "Montreal student protest against austerity",
+ "seoTitle": "Montreal student march against austerity",
  "place": {
   "city": "Montréal",
   "region": "Quebec",
@@ -13,7 +13,7 @@
   "citySlug": "montreal",
   "regionSlug": "quebec"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "students",
   "education",
@@ -23,77 +23,90 @@
  "startedOn": "2026-11-09",
  "status": "ended",
  "vibe": "wrapped-up",
- "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "severity": "serious",
+ "review": "pending",
+ "reviewReasons": [
+  "serious",
+  "low-confidence",
+  "sources-disagree"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Students are protesting against government austerity measures, school underfunding, crumbling campus infrastructure, and soaring living costs.",
-  "want": "Demonstrators demand increased funding for universities and CEGEPs, reform of student financial aid rules, and compensation for mandatory internships.",
-  "changed": "Nov 13: Police deployed tear gas and flash-bang devices after clashes during a student march in downtown Montreal, resulting in three arrests."
+  "why": "Protesters opposed government austerity measures, education underfunding, and soaring housing and food costs.",
+  "want": "They demanded student financial aid reform, increased post-secondary funding, and pay for mandatory internships.",
+  "changed": "Nov 27: Police used chemical irritants and arrested two people during a follow-up anti-austerity demonstration in Montreal."
  },
- "summary": "Thousands of students took to the streets of Montreal as part of a week-long student mobilization running from November 9 to November 13, 2026. Organised by the Coalition de résistance pour l'unité étudiante syndicale (CRUES), the demonstrations targeted government austerity measures, campus underfunding, and escalating tuition, housing, and food costs. Protesters called for increased educational funding, a revision of student financial aid eligibility, and compensation for mandatory internships. The protests culminated in clashes with police on November 13 near Square Victoria and downtown intersections, with authorities deploying tear gas and flash-bang devices after projectiles were thrown. Police reported multiple incidents of property damage and three arrests for assaults on officers. Government officials condemned the violence while acknowledging students' right to peaceful protest.",
+ "summary": "Students across Quebec engaged in a week-long strike from November 9 to November 13, 2026, capped by a large demonstration in downtown Montreal on November 13. Organized by the Coalition de resistance pour l'unite etudiante syndicale, the protest targeted government austerity measures, post-secondary education underfunding, campus infrastructure decay, and rising living costs. Protesters demanded reforms to the student financial assistance system, increased funding for universities and CEGEPs, and compensation for mandatory internships. The November 13 rally began near Square Victoria and escalated into clashes at Viger and St-Alexandre streets, where police deployed tear gas and flash-bang devices after objects were thrown at officers. Quebec Higher Education Minister Elsie Lefebvre affirmed the right to protest while condemning property damage and violence.",
  "organizers": [
-  "Coalition de résistance pour l'unité étudiante syndicale (CRUES)"
+  "Coalition de résistance pour l'unité étudiante syndicale",
+  "Collectif 27 November"
  ],
  "demands": [
-  "Increase funding for universities and CEGEPs",
-  "Reform the student financial assistance program",
-  "Compensate mandatory internships in health and education",
-  "Stop staff cuts and reduce swelling class sizes"
+  "Reform the Student Financial Assistance program",
+  "Increase government funding for universities and CEGEPs",
+  "Provide financial compensation for mandatory internships",
+  "Halt staff cuts to reduce class sizes"
  ],
- "response": "Quebec Higher Education Minister Elsie Lefebvre and Internal Security Minister Guy Lapointe Jr. condemned acts of violence and vandalism during the demonstration while affirming that students have a right to peaceful assembly and deserve to be heard.",
+ "response": "Quebec Higher Education Minister Elsie Lefebvre and Public Security Minister Guy Lapointe Jr. recognized students' right to demonstrate peacefully, but condemned acts of violence and vandalism during the protests.",
  "numbers": {
   "crowd": {
-   "value": 8000,
-   "text": "at its peak, about 8,000 demonstrators",
+   "value": 100000,
+   "text": "organisers estimated that up to 100,000 students participated in the strike across Quebec",
    "sources": [
-    5
+    3
    ]
   },
   "arrests": {
-   "value": 3,
-   "text": "three people were arrested",
+   "value": 5,
+   "text": "police arrested three people during the November 13 demonstration and two people during a follow-up rally on November 27",
    "sources": [
     2,
-    5
+    3,
+    5,
+    8
    ]
   },
   "injuries": {
-   "value": 0,
-   "text": "no citizen injuries",
+   "value": 1,
+   "text": "organisers reported one protester suffered a hand injury during a police intervention on November 27",
    "sources": [
-    2,
-    4
+    8
    ]
   }
  },
  "updates": [
   {
    "at": "2026-11-09",
-   "text": "Student strikes began across the province of Quebec, organised by CRUES.",
+   "text": "Students across Quebec began a week-long strike organized by CRUES to protest education underfunding and living costs.",
    "sources": [
     3,
+    5,
     7
    ]
   },
   {
    "at": "2026-11-10",
-   "text": "Students held a sit-in at Concordia University’s Henry F. Hall Building.",
+   "text": "Students held a sit-in at Concordia University's Henry F. Hall Building as part of the strike action.",
    "sources": [
     7
    ]
   },
   {
    "at": "2026-11-13",
-   "text": "Thousands marched in downtown Montreal, leading to clashes with police, tear gas deployment, and three arrests.",
+   "text": "Thousands marched in Montreal; police deployed tear gas after clashes broke out and arrested three people.",
    "sources": [
     1,
     2,
     3,
-    4,
     5
+   ]
+  },
+  {
+   "at": "2026-11-27",
+   "text": "Police used chemical irritants to disperse a follow-up anti-austerity rally in Montreal and arrested two protesters.",
+   "sources": [
+    8
    ]
   }
  ],
@@ -145,198 +158,226 @@
    "url": "https://thelinknewspaper.ca/article/the-strike-is-student-led-the-struggle-is-popular",
    "publisher": "thelinknewspaper.ca",
    "title": "Editorial: The strike is student-led; the struggle is popular | Opinions"
+  },
+  {
+   "n": 8,
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/11/28/two-arrested-released-after-montreal-anti-austerity-protest",
+   "publisher": "winnipegfreepress.com",
+   "title": "Two arrested, released after Montreal anti-austerity protest",
+   "publishedAt": "2026-11-28T16:55:50.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
- "publishers": 7,
+ "conflicts": [
+  "Organisers alleged a demonstrator was seriously injured during the 27 November intervention, while police reported no civilian or officer injuries."
+ ],
+ "confidence": 0.75,
+ "publishers": 8,
  "reports24h": 1,
  "reportsPrev24h": 0,
  "reports48h": 1,
  "firstSeenAt": "2026-11-13T00:53:11.831Z",
  "lastReportAt": "2026-11-28T16:55:50.000Z",
- "lastCheckedAt": "2026-11-28T20:54:27.503Z",
- "updatedAt": "2026-11-28T20:52:56.535Z",
+ "lastCheckedAt": "2026-11-29T00:53:44.547Z",
+ "updatedAt": "2026-11-29T00:51:38.049Z",
  "searchedAt": "2026-11-14T08:50:41.453Z",
  "responseSources": [
   2,
+  3,
   5
  ],
- "seriousInjuries": false,
+ "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-11-28T20:52:56.535Z",
- "summaryOf": "3f04b2040656",
+ "summarizedAt": "2026-11-29T00:51:38.049Z",
+ "summaryOf": "d8d4326aafde",
  "publishedAt": "2026-11-14T09:02:09.109Z",
  "i18n": {
-  "of": "98128674ecd5ae23",
-  "at": "2026-11-28T20:56:06.287Z",
+  "of": "4ef41015eb224f5e",
+  "at": "2026-11-29T00:54:57.082Z",
   "tries": 1,
   "es": {
-   "title": "Estudiantes de Montreal marchan contra la austeridad educativa y el alto costo de la vida",
-   "seoTitle": "Protesta estudiantil en Montreal contra la austeridad",
+   "title": "Estudiantes de Montreal marchan contra la austeridad educativa y el alto costo de vida",
+   "seoTitle": "Marcha estudiantil en Montreal contra la austeridad",
    "tea": {
-    "why": "Los estudiantes protestan contra las medidas de austeridad del gobierno, la subfinanciación escolar, el deterioro de la infraestructura de los campus y el encarecimiento del costo de vida.",
-    "want": "Los manifestantes exigen un mayor financiamiento para las universidades y los CEGEP, una reforma en las normas de ayuda financiera para estudiantes y una compensación por las prácticas obligatorias.",
-    "changed": "13 de noviembre: La policía desplegó gas lacrimógeno y dispositivos de estallido tras enfrentamientos durante una marcha estudiantil en el centro de Montreal, lo que resultó en tres detenciones."
+    "why": "Los manifestantes se opusieron a las medidas de austeridad del gobierno, la infrafinanciación de la educación y el aumento de los costos de vivienda y alimentación.",
+    "want": "Exigieron una reforma de la ayuda financiera para estudiantes, un aumento de la financiación postsecundaria y remuneración para las prácticas obligatorias.",
+    "changed": "27 de noviembre: La policía utilizó irritantes químicos y detuvo a dos personas durante una manifestación anti austeridad posterior en Montreal."
    },
-   "summary": "Miles de estudiantes salieron a las calles de Montreal como parte de una movilización estudiantil de una semana de duración, llevada a cabo del 9 al 13 de noviembre de 2026. Organizadas por la Coalición de Resistencia por la Unidad Estudiantil Sindical (CRUES), las manifestaciones apuntaron contra las medidas de austeridad del gobierno, la subfinanciación de los campus y el aumento de los costos de matrícula, vivienda y alimentación. Los manifestantes exigieron un mayor financiamiento educativo, una revisión de los criterios de elegibilidad para la ayuda financiera estudiantil y una compensación para las prácticas obligatorias. Las protestas culminaron en enfrentamientos con la policía el 13 de noviembre cerca de Square Victoria y de cruces del centro, y las autoridades desplegaron gas lacrimógeno y dispositivos de estallido tras el lanzamiento de proyectiles. La policía informó múltiples incidentes de daños a la propiedad y tres detenciones por agresiones a agentes. Las autoridades gubernamentales condenaron la violencia y a la vez reconocieron el derecho de los estudiantes a la protesta pacífica.",
+   "summary": "Estudiantes de todo Quebec participaron en una huelga de una semana del 9 de noviembre al 13 de noviembre de 2026, coronada por una gran manifestación en el centro de Montreal el 13 de noviembre. Organizada por la Coalición de resistencia por la unidad estudiantil sindical, la protesta apuntó contra las medidas de austeridad del gobierno, la infrafinanciación de la educación postsecundaria, el deterioro de la infraestructura universitaria y el aumento del costo de vida. Los manifestantes exigieron reformas al sistema de asistencia financiera estudiantil, un aumento de la financiación para universidades y CEGEPs, y compensación para las prácticas obligatorias. La marcha del 13 de noviembre comenzó cerca de la plaza Victoria y se intensificó en enfrentamientos en las calles Viger y St-Alexandre, donde la policía desplegó gases lacrimógenos y dispositivos de estallido después de que se lanzaran objetos contra los agentes. La ministra de Educación Superior de Quebec, Elsie Lefebvre, afirmó el derecho a protestar a la vez que condenó los daños a la propiedad y la violencia.",
    "demands": [
-    "Aumentar el financiamiento para universidades y CEGEP",
-    "Reformar el programa de asistencia financiera estudiantil",
-    "Compensar las prácticas obligatorias en salud y educación",
-    "Detener los recortes de personal y reducir el tamaño excesivo de las clases"
+    "Reformar el programa de asistencia financiera para estudiantes",
+    "Aumentar la financiación gubernamental para universidades y CEGEPs",
+    "Proporcionar compensación financiera para las prácticas obligatorias",
+    "Detener los recortes de personal para reducir el tamaño de las clases"
    ],
-   "response": "La ministra de Educación Superior de Quebec, Elsie Lefebvre, y el ministro de Seguridad Interna, Guy Lapointe Jr., condenaron los actos de violencia y vandalismo durante la manifestación, a la vez que afirmaron que los estudiantes tienen derecho a la asamblea pacífica y merecen ser escuchados.",
+   "response": "La ministra de Educación Superior de Quebec, Elsie Lefebvre, y el ministro de Seguridad Pública, Guy Lapointe Jr., reconocieron el derecho de los estudiantes a manifestarse pacíficamente, pero condenaron los actos de violencia y vandalismo durante las protestas.",
    "updates": [
-    "Las huelgas estudiantiles comenzaron en toda la provincia de Quebec, organizadas por la CRUES.",
-    "Los estudiantes realizaron una sentada en el edificio Henry F. Hall de la Universidad Concordia.",
-    "Miles marcharon por el centro de Montreal, lo que provocó enfrentamientos con la policía, despliegue de gas lacrimógeno y tres detenciones."
+    "Estudiantes de todo Quebec iniciaron una huelga de una semana organizada por CRUES para protestar contra la infrafinanciación de la educación y el costo de vida.",
+    "Los estudiantes realizaron una sentada en el edificio Henry F. Hall de la Universidad Concordia como parte de la acción de huelga.",
+    "Miles marcharon en Montreal; la policía desplegó gases lacrimógenos tras el estallido de enfrentamientos y detuvo a tres personas.",
+    "La policía utilizó irritantes químicos para dispersar una concentración anti austeridad posterior en Montreal y detuvo a dos manifestantes."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Los organizadores afirmaron que un manifestante resultó gravemente herido durante la intervención del 27 de noviembre, mientras que la policía informó que no hubo lesiones civiles ni de agentes."
+   ],
    "numbers": {
-    "crowd": "en su punto máximo, unos 8.000 manifestantes",
-    "arrests": "tres personas fueron detenidas",
-    "injuries": "ninguna lesión a ciudadanos"
+    "crowd": "los organizadores estimaron que hasta 100.000 estudiantes participaron en la huelga en todo Quebec",
+    "arrests": "la policía detuvo a tres personas durante la manifestación del 13 de noviembre y a dos personas durante una concentración posterior el 27 de noviembre",
+    "injuries": "los organizadores informaron que un manifestante sufrió una lesión en la mano durante una intervención policial el 27 de noviembre"
    }
   },
   "fr": {
-   "title": "Des étudiants de Montréal manifestent contre l'austérité dans l'éducation et la hausse du coût de la vie",
+   "title": "Des étudiants de Montréal manifestent contre l'austérité dans l'éducation et la vie chère",
    "seoTitle": "Manifestation étudiante à Montréal contre l'austérité",
    "tea": {
-    "why": "Les étudiants protestent contre les mesures d'austérité du gouvernement, le sous-financement des écoles, la dégradation des infrastructures des campus et la flambée du coût de la vie.",
-    "want": "Les manifestants exigent une augmentation du financement des universités et des cégeps, une réforme des règles d'aide financière aux étudiants et une rémunération pour les stages obligatoires.",
-    "changed": "13 nov. : La police a fait usage de gaz lacrymogène et de grenades assourdissantes à la suite d'affrontements lors d'une marche étudiante dans le centre-ville de Montréal, entraînant trois arrestations."
+    "why": "Les manifestants se sont opposés aux mesures d'austérité du gouvernement, au sous-financement de l'éducation et à la flambée des coûts du logement et de l'alimentation.",
+    "want": "Ils ont réclamé une réforme de l'aide financière aux étudiants, une hausse du financement postsecondaire et la rémunération des stages obligatoires.",
+    "changed": "27 nov. : La police a employé des irritants chimiques et arrêté deux personnes lors d'une manifestation anti-austérité de suivi à Montréal."
    },
-   "summary": "Des milliers d'étudiants sont descendus dans les rues de Montréal dans le cadre d'une mobilisation étudiante d'une semaine qui s'est déroulée du 9 au 13 novembre 2026. Organisées par la Coalition de résistance pour l'unité étudiante syndicale (CRUES), les manifestations ont ciblé les mesures d'austérité du gouvernement, le sous-financement des campus et l'augmentation des coûts de scolarité, de logement et d'alimentation. Les manifestants ont réclamé une hausse du financement de l'éducation, une révision de l'admissibilité à l'aide financière aux étudiants et une rémunération pour les stages obligatoires. Les manifestations ont culminé par des affrontements avec la police le 13 novembre près du square Victoria et d'intersections du centre-ville, les autorités déployant du gaz lacrymogène et des grenades assourdissantes après des jets de projectiles. La police a fait état de multiples incidents de dommages matériels et de trois arrestations pour agressions envers des agents. Des représentants du gouvernement ont condamné la violence tout en reconnaissant le droit des étudiants à manifester pacifiquement.",
+   "summary": "Des étudiants de tout le Québec ont entamé une grève d'une semaine du 9 novembre au 13 novembre 2026, couronnée par une vaste manifestation dans le centre-ville de Montréal le 13 novembre. Organisée par la Coalition de résistance pour l'unité étudiante syndicale, la protesta a visé les mesures d'austérité gouvernementales, le sous-financement de l'enseignement postsecondaire, la dégradation des infrastructures des campus et la hausse du coût de la vie. Les manifestants ont exigé des réformes du système d'aide financière aux étudiants, un financement accru pour les universités et les cégeps, ainsi qu'une rémunération pour les stages obligatoires. Le rassemblement du 13 novembre a débuté près du Square Victoria et a dégénéré en affrontements aux rues Viger et St-Alexandre, où la police a déployé du gaz lacrymogène et des dispositifs assourdissants après que des objets ont été lancés sur les agents. La ministre de l'Enseignement supérieur du Québec, Elsie Lefebvre, a affirmé le droit de manifester tout en condamnant les dommages matériels et la violence.",
    "demands": [
-    "Augmenter le financement des universités et des cégeps",
     "Réformer le programme d'aide financière aux étudiants",
-    "Rémunérer les stages obligatoires en santé et en éducation",
-    "Arrêter les coupes de personnel et réduire la taille grandissante des classes"
+    "Augmenter le financement gouvernemental pour les universités et les cégeps",
+    "Fournir une compensation financière pour les stages obligatoires",
+    "Arrêter les coupes de personnel pour réduire la taille des classes"
    ],
-   "response": "La ministre de l'Enseignement supérieur du Québec, Elsie Lefebvre, et le ministre de la Sécurité intérieure, Guy Lapointe Jr., ont condamné les actes de violence et de vandalisme survenus pendant la manifestation tout en affirmant que les étudiants ont le droit de se rassembler pacifiquement et méritent d'être entendus.",
+   "response": "La ministre de l'Enseignement supérieur du Québec, Elsie Lefebvre, et le ministre de la Sécurité publique, Guy Lapointe Jr., ont reconnu le droit des étudiants de manifester pacifiquement, mais ont condamné les actes de violence et de vandalisme survenus pendant les protestations.",
    "updates": [
-    "Des grèves étudiantes ont débuté à travers la province de Québec, organisées par la CRUES.",
-    "Des étudiants ont tenu un sit-in dans l'édifice Henry F. Hall de l'Université Concordia.",
-    "Des milliers de personnes ont défilé dans le centre-ville de Montréal, ce qui a mené à des affrontements avec la police, au déploiement de gaz lacrymogène et à trois arrestations."
+    "Des étudiants de tout le Québec ont entamé une grève d'une semaine organisée par la CRUES pour protester contre le sous-financement de l'éducation et le coût de la vie.",
+    "Des étudiants ont tenu un sit-in au pavillon Henry F. Hall de l'Université Concordia dans le cadre de l'action de grève.",
+    "Des milliers de personnes ont défilé à Montréal ; la police a déployé du gaz lacrymogène après le déclenchement d'affrontements et a arrêté trois personnes.",
+    "La police a utilisé des irritants chimiques pour disperser un rassemblement anti-austérité de suivi à Montréal et a arrêté deux manifestants."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Les organisateurs ont allégué qu'un manifestant a été grièvement blessé lors de l'intervention du 27 novembre, tandis que la police a signalé aucun blessé civil ou policier."
+   ],
    "numbers": {
-    "crowd": "à son apogée, environ 8 000 manifestants",
-    "arrests": "trois personnes ont été arrêtées",
-    "injuries": "aucune blessure chez les citoyens"
+    "crowd": "les organisateurs ont estimé qu'jusqu'à 100 000 étudiants ont participé à la grève à travers le Québec",
+    "arrests": "la police a arrêté trois personnes lors de la manifestation du 13 novembre et deux personnes lors d'un rassemblement de suivi le 27 novembre",
+    "injuries": "les organisateurs ont signalé qu'un manifestant a subi une blessure à la main lors d'une intervention policière le 27 novembre"
    }
   },
   "de": {
-   "title": "Montrealer Studierende demonstrieren gegen Sparmaßnahmen im Bildungswesen und hohe Lebenshaltungskosten",
-   "seoTitle": "Studierendenprotest in Montreal gegen Sparpolitik",
+   "title": "Montrealer Studierende demonstrieren gegen Bildungssparpolitik und hohe Lebenshaltungskosten",
+   "seoTitle": "Studentenmarsch in Montreal gegen Sparpolitik",
    "tea": {
-    "why": "Studierende protestieren gegen staatliche Sparmaßnahmen, die Unterfinanzierung von Schulen, marode Campus-Infrastruktur und stark steigende Lebenshaltungskosten.",
-    "want": "Die Demonstrierenden fordern eine Aufstockung der Finanzierung für Universitäten und CEGEPs, eine Reform der Regeln für die studentische Finanzhilfe sowie eine Vergütung für Pflichtpraktika.",
-    "changed": "13. Nov.: Die Polizei setzte nach Ausschreitungen während eines Studierendenmarschs in der Innenstadt von Montreal Tränengas und Blendgranaten ein, was zu drei Festnahmen führte."
+    "why": "Demonstranten wandten sich gegen staatliche Sparmaßnahmen, die Unterfinanzierung des Bildungswesens sowie stark gestiegene Wohn- und Lebensmittelkosten.",
+    "want": "Sie forderten eine Reform der studentischen Finanzhilfen, eine Aufstockung der Mittel für das Postsekundärwesen und eine Bezahlung für Pflichtpraktika.",
+    "changed": "27. Nov.: Die Polizei setzte bei einer anti-Sparpolitik-Folgekundgebung in Montreal chemische Reizstoffe ein und nahm zwei Personen fest."
    },
-   "summary": "Tausende Studierende gingen im Rahmen einer einwöchigen Studierendenmobilisierung vom 9. bis zum 13. November 2026 auf die Straßen von Montreal. Die von der Coalition de résistance pour l'unité étudiante syndicale (CRUES) organisierten Demonstrationen richteten sich gegen staatliche Sparmaßnahmen, die Unterfinanzierung von Campusgeländen sowie steigende Studien-, Wohn- und Lebensmittelkosten. Die Protestierenden forderten eine erhöhte Bildungsfinanzierung, eine Überarbeitung der Voraussetzungen für studentische Finanzhilfen und eine Vergütung für Pflichtpraktika. Die Proteste gipfelten am 13. November in Zusammenstößen mit der Polizei in der Nähe des Square Victoria und Kreuzungen in der Innenstadt, wobei die Behörden nach dem Werfen von Projektilen Tränengas und Blendgranaten einsetzten. Die Polizei meldete zahlreiche Vorfälle von Sachbeschädigung und drei Festnahmen wegen Angriffen auf Einsatzkräfte. Regierungsvertreter verurteilten die Gewalt und räumten gleichzeitig das Recht der Studierenden auf friedlichen Protest ein.",
+   "summary": "Studierende in ganz Québec beteiligten sich vom 9. November bis zum 13. November 2026 an einem wochenlangen Streik, der am 13. November in einer Großdemonstration in der Innenstadt von Montreal gipfelte. Organisiert von der Coalition de resistance pour l'unite etudiante syndicale richtete sich der Protest gegen staatliche Sparmaßnahmen, die Unterfinanzierung der postsekundären Bildung, den Verfall der Campusinfrastruktur und steigende Lebenshaltungskosten. Die Demonstranten forderten Reformen des Studierenden-Finanzhilfesystems, erhöhte Finanzmittel für Universitäten und CEGEPs sowie eine Entlohnung für Pflichtpraktika. Die Kundgebung vom 13. November begann in der Nähe des Square Victoria und eskalierte zu Zusammenstößen an den Straßen Viger und St-Alexandre, wo die Polizei Tränengas und Blendgranaten einsetzte, nachdem Gegenstände auf Beamte geworfen worden waren. Die Hochschulministerin von Québec, Elsie Lefebvre, bekräftigte das Recht auf Protest und verurteilte gleichzeitig Sachbeschädigung und Gewalt.",
    "demands": [
-    "Finanzierung für Universitäten und CEGEPs erhöhen",
-    "Das Programm zur studentischen Finanzhilfe reformieren",
-    "Pflichtpraktika im Gesundheits- und Bildungswesen vergüten",
-    "Personalabbau stoppen und anwachsende Klassengrößen verringern"
+    "Das Programm für studentische Finanzhilfe reformieren",
+    "Die staatliche Finanzierung für Universitäten und CEGEPs erhöhen",
+    "Finanzielle Entschädigung für Pflichtpraktika bereitstellen",
+    "Personalabbau stoppen, um Klassengrößen zu verringern"
    ],
-   "response": "Die Ministerin für Hochschulbildung von Quebec, Elsie Lefebvre, und der Minister für innere Sicherheit, Guy Lapointe Jr., verurteilten Gewalttaten und Vandalismus während der Demonstration und bekräftigten gleichzeitig, dass Studierende das Recht auf friedliche Versammlung haben und es verdienen, gehört zu werden.",
+   "response": "Die Hochschulministerin von Québec, Elsie Lefebvre, und der Minister für öffentliche Sicherheit, Guy Lapointe Jr., erkannten das Recht der Studierenden auf friedliche Demonstration an, verurteilten jedoch Akte von Gewalt und Vandalismus während der Proteste.",
    "updates": [
-    "Studierendenstreiks begannen in der gesamten Provinz Quebec, organisiert von der CRUES.",
-    "Studierende hielten im Henry F. Hall Building der Concordia University eine Sit-in-Aktion ab.",
-    "Tausende marschierten durch die Innenstadt von Montreal, was zu Zusammenstößen mit der Polizei, dem Einsatz von Tränengas und drei Festnahmen führte."
+    "Studierende in ganz Québec begannen einen von der CRUES organisierten wochenlangen Streik, um gegen die Unterfinanzierung des Bildungswesens und die Lebenshaltungskosten zu protestieren.",
+    "Studierende hielten im Henry F. Hall Building der Concordia University im Rahmen der Streikaktion ein Sit-in ab.",
+    "Tausende marschierten in Montreal; die Polizei setzte nach dem Ausbruch von Zusammenstößen Tränengas ein und nahm drei Personen fest.",
+    "Die Polizei setzte chemische Reizstoffe ein, um eine anti-Sparpolitik-Folgekundgebung in Montreal aufzulösen, und nahm zwei Demonstranten fest."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Organisatoren behaupteten, ein Demonstrant sei bei dem Einsatz am 27. November schwer verletzt worden, während die Polizei keine verletzten Zivilisten oder Beamten meldete."
+   ],
    "numbers": {
-    "crowd": "auf dem Höhepunkt etwa 8.000 Demonstrierende",
-    "arrests": "drei Personen wurden festgenommen",
-    "injuries": "keine Verletzungen bei Bürgern"
+    "crowd": "Organisatoren schätzten, dass sich bis zu 100.000 Studierende an dem Streik in ganz Québec beteiligten",
+    "arrests": "die Polizei nahm bei der Demonstration am 13. November drei Personen und bei einer Folgekundgebung am 27. November zwei Personen fest",
+    "injuries": "Organisatoren berichteten, ein Demonstrant habe bei einem Polizeieinsatz am 27. November eine Handverletzung erlitten"
    }
   },
   "it": {
    "title": "Studenti di Montréal marciano contro l'austerità nell'istruzione e il caro vita",
-   "seoTitle": "Protesta studentesca a Montréal contro l'austerità",
+   "seoTitle": "Marcia studentesca a Montréal contro l'austerità",
    "tea": {
-    "why": "Gli studenti protestano contro le misure di austerità del governo, il sottofinanziamento delle scuole, il degrado delle infrastrutture dei campus e l'aumento vertiginoso del costo della vita.",
-    "want": "I manifestanti chiedono un aumento dei fondi per le università e i CEGEP, una riforma delle regole di assistenza finanziaria per gli studenti e un compenso per i tirocini obbligatori.",
-    "changed": "13 nov: La polizia ha impiegato gas lacrimogeni e dispositivi stordenti in seguito a scontri durante un corteo studentesco nel centro di Montréal, con tre arresti."
+    "why": "I manifestanti si sono opposti alle misure di austerità del governo, al sottofinanziamento dell'istruzione e all'aumento dei costi degli alloggi e dei generi alimentari.",
+    "want": "Hanno chiesto una riforma degli aiuti finanziari per gli studenti, un incremento dei fondi per l'istruzione post-secondaria e la retribuzione dei tirocini obbligatori.",
+    "changed": "27 nov.: La polizia ha impiegato irritanti chimici e arrestato due persone durante una successiva manifestazione contro l'austerità a Montréal."
    },
-   "summary": "Migliaia di studenti sono scesi in strada a Montréal nell'ambito di una mobilitazione studentesca durata una settimana, dal 9 al 13 novembre 2026. Organizzate dalla Coalition de résistance pour l'unité étudiante syndicale (CRUES), le manifestazioni hanno preso di mira le misure di austerità del governo, il sottofinanziamento dei campus e l'aumento dei costi di tasse scolastiche, alloggio e generi alimentari. I manifestanti hanno chiesto maggiori finanziamenti per l'istruzione, una revisione dell'idoneità all'assistenza finanziaria per gli studenti e un compenso per i tirocini obbligatori. Le proteste sono culminate in scontri con la polizia il 13 novembre vicino a Square Victoria e a incroci del centro, con le autorità che hanno dispiegato gas lacrimogeni e dispositivi stordenti dopo il lancio di proiettili. La polizia ha segnalato molteplici episodi di danni materiali e tre arresti per aggressioni agli agenti. I rappresentanti del governo hanno condannato la violenza pur riconoscendo il diritto degli studenti alla protesta pacifica.",
+   "summary": "Gli studenti di tutto il Québec hanno preso parte a uno sciopero di una settimana dal 9 novembre al 13 novembre 2026, culminato in una grande manifestazione nel centro di Montréal il 13 novembre. Organizzata dalla Coalition de resistance pour l'unite etudiante syndicale, la protesta ha preso di mira le misure di austerità del governo, il sottofinanziamento dell'istruzione post-secondaria, il degrado delle infrastrutture dei campus e l'aumento del costo della vita. I manifestanti hanno chiesto riforme del sistema di assistenza finanziaria per gli studenti, maggiori finanziamenti per università e CEGEP e compensi per i tirocini obbligatori. Il corteo del 13 novembre è iniziato vicino a Square Victoria ed è sfociato in scontri tra le vie Viger e St-Alexandre, dove la polizia ha impiegato gas lacrimogeni e dispositivi stordenti dopo che sono stati lanciati oggetti contro gli agenti. La ministra dell'Istruzione superiore del Québec, Elsie Lefebvre, ha affermato il diritto di protestare pur condannando i danni alla proprietà e la violenza.",
    "demands": [
-    "Aumentare i fondi per le università e i CEGEP",
     "Riformare il programma di assistenza finanziaria per gli studenti",
-    "Compensare i tirocini obbligatori nella sanità e nell'istruzione",
-    "Fermare i tagli al personale e ridurre le classi sempre più affollate"
+    "Aumentare i finanziamenti governativi per università e CEGEP",
+    "Fornire compensi finanziari per i tirocini obbligatori",
+    "Fermare i tagli del personale per ridurre le dimensioni delle classi"
    ],
-   "response": "La ministra dell'Istruzione superiore del Québec, Elsie Lefebvre, e il ministro della Sicurezza interna, Guy Lapointe Jr., hanno condannato gli atti di violenza e vandalismo durante la manifestazione, affermando al contempo che gli studenti hanno il diritto di riunirsi pacificamente e meritano di essere ascoltati.",
+   "response": "La ministra dell'Istruzione superiore del Québec, Elsie Lefebvre, e il ministro della Sicurezza pubblica, Guy Lapointe Jr., hanno riconosciuto il diritto degli studenti a manifestare pacificamente, ma hanno condannato gli atti di violenza e vandalismo durante le protestas.",
    "updates": [
-    "Gli scioperi studenteschi sono iniziati in tutta la provincia del Québec, organizzati dalla CRUES.",
-    "Gli studenti hanno tenuto un sit-in nell'edificio Henry F. Hall della Concordia University.",
-    "Migliaia di persone hanno sfilato nel centro di Montréal, dando luogo a scontri con la polizia, all'impiego di gas lacrimogeni e a tre arresti."
+    "Gli studenti di tutto il Québec hanno iniziato uno sciopero di una settimana organizzato dalla CRUES per protestare contro il sottofinanziamento dell'istruzione e il costo della vita.",
+    "Gli studenti hanno tenuto un sit-in presso l'edificio Henry F. Hall della Concordia University come parte dell'azione di sciopero.",
+    "In migliaia hanno marciato a Montréal; la polizia ha impiegato gas lacrimogeni dopo lo scoppio di scontri e ha arrestato tre persone.",
+    "La polizia ha usato irritanti chimici per disperdere un raduno successivo contro l'austerità a Montréal e ha arrestato due manifestanti."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Gli organizzatori hanno sostenuto che un manifestante è rimasto gravemente ferito durante l'intervento del 27 novembre, mentre la polizia non ha segnalato alcun ferito tra i civili o gli agenti."
+   ],
    "numbers": {
-    "crowd": "al suo apice, circa 8.000 manifestantes",
-    "arrests": "tre persone sono state arrestate",
-    "injuries": "nessun ferito tra i cittadini"
+    "crowd": "gli organizzatori hanno stimato che fino a 100.000 studenti hanno partecipato allo sciopero in tutto il Québec",
+    "arrests": "la polizia ha arrestato tre persone durante la manifestazione del 13 novembre e due persone durante un raduno successivo il 27 novembre",
+    "injuries": "gli organizzatori hanno riferito che un manifestante ha subito una lesione alla mano durante un intervento della polizia il 27 novembre"
    }
   },
   "pt": {
-   "title": "Estudantes de Montreal marcham contra a austeridade na educação e o elevado custo de vida",
-   "seoTitle": "Protesto estudantil em Montreal contra a austeridade",
+   "title": "Estudantes de Montreal marcham contra a austeridade na educação e o alto custo de vida",
+   "seoTitle": "Marcha estudantil em Montreal contra a austeridade",
    "tea": {
-    "why": "Os estudantes estão a protestar contra as medidas de austeridade do governo, o subfinanciamento das escolas, a degradação das infraestruturas dos campi e o disparo do custo de vida.",
-    "want": "Os manifestantes exigem um aumento do financiamento para as universidades e os CEGEP, uma reforma das regras de apoio financeiro aos estudantes e compensação para os estágios obrigatórios.",
-    "changed": "13 nov.: A polícia utilizou gás lacrimogéneo e dispositivos de atordoamento após confrontos durante uma marcha estudantil no centro de Montreal, resultando em três detenções."
+    "why": "Os manifestantes opuseram-se às medidas de austeridade do governo, ao subfinanciamento da educação e ao aumento dos custos da habitação e da alimentação.",
+    "want": "Exigiram uma reforma da ajuda financeira aos estudantes, o aumento do financiamento pós-secundário e remuneração para os estágios obrigatórios.",
+    "changed": "27 nov.: A polícia utilizou irritantes químicos e deteve duas pessoas durante uma manifestação anti-austeridade subsequente em Montreal."
    },
-   "summary": "Milhares de estudantes saíram às ruas de Montreal como parte de uma mobilização estudantil de uma semana que decorreu de 9 a 13 de novembro de 2026. Organizadas pela Coalition de résistance pour l'unité étudiante syndicale (CRUES), as manifestações visaram as medidas de austeridade do governo, o subfinanciamento dos campi e a subida dos custos das propinas, da habitação e da alimentação. Os manifestantes apelaram a um maior financiamento da educação, a uma revisão da elegibilidade para apoios financeiros aos estudantes e a uma compensação para os estágios obrigatórios. Os protestos culminaram em confrontos com a polícia a 13 de novembro perto da Square Victoria e de cruzamentos do centro, tendo as autoridades mobilizado gás lacrimogéneo e dispositivos de atordoamento após o lançamento de projéteis. A polícia relatou vários incidentes de danos materiais e três detenções por agressões a agentes. Representantes do governo condenaram a violência, reconhecendo simultaneamente o direito dos estudantes ao protesto pacífico.",
+   "summary": "Estudantes de todo o Quebeque participaram numa greve de uma semana de 9 de novembro a 13 de novembro de 2026, culminando numa grande manifestação no centro de Montreal a 13 de novembro. Organizada pela Coalition de resistance pour l'unite etudiante syndicale, o protesto visou as medidas de austeridade do governo, o subfinanciamento do ensino pós-secundário, a degradação das infraestruturas dos campi e o aumento do custo de vida. Os manifestantes exigiram reformas no sistema de assistência financeira aos estudantes, o aumento do financiamento para universidades e CEGEPs, e compensação para os estágios obrigatórios. O comício de 13 de novembro começou perto da Square Victoria e escalou para confrontos nas ruas Viger e St-Alexandre, onde a polícia despregou gás lacrimogéneo e dispositivos de atordoamento depois de terem sido lançados objetos contra os agentes. A ministra do Ensino Superior do Quebeque, Elsie Lefebvre, afirmou o direito de protestar ao mesmo tempo que condenou os danos materiais e a violência.",
    "demands": [
-    "Aumentar o financiamento para universidades e CEGEP",
-    "Reformar o programa de assistência financeira aos estudantes",
-    "Compensar os estágios obrigatórios na saúde e na educação",
-    "Parar os cortes de pessoal e reduzir a dimensão crescente das turmas"
+    "Reformar o programa de Assistência Financeira aos Estudantes",
+    "Aumentar o financiamento governamental para universidades e CEGEPs",
+    "Fornecer compensação financeira para estágios obrigatórios",
+    "Parar os cortes de pessoal para reduzir o tamanho das turmas"
    ],
-   "response": "A ministra do Ensino Superior do Quebeque, Elsie Lefebvre, e o ministro da Segurança Interna, Guy Lapointe Jr., condenaram os atos de violência e vandalismo durante a manifestação, afirmando que os estudantes têm o direito à reunião pacífica e merecem ser ouvidos.",
+   "response": "A ministra do Ensino Superior do Quebeque, Elsie Lefebvre, e o ministro da Segurança Pública, Guy Lapointe Jr., reconheceram o direito dos estudantes a manifestarem-se pacificamente, mas condenaram atos de violência e vandalismo durante os protestos.",
    "updates": [
-    "As greves estudantis começaram em toda a província do Quebeque, organizadas pela CRUES.",
-    "Os estudantes realizaram um protesto sentado no edifício Henry F. Hall da Universidade Concordia.",
-    "Milhares marcharam no centro de Montreal, levando a confrontos com a polícia, ao uso de gás lacrimogéneo e a três detenções."
+    "Estudantes de todo o Quebeque iniciaram uma greve de uma semana organizada pela CRUES para protestar contra o subfinanciamento da educação e o custo de vida.",
+    "Os estudantes realizaram um 'sit-in' no Edifício Henry F. Hall da Universidade Concordia como parte da ação de greve.",
+    "Milhares marcharam em Montreal; a polícia despregou gás lacrimogéneo após o deflagrar de confrontos e deteve três pessoas.",
+    "A polícia utilizou irritantes químicos para dispersar um comício anti-austeridade subsequente em Montreal e deteve dois manifestantes."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Os organizadores alegaram que um manifestante ficou gravemente ferido durante a intervenção de 27 de novembro, enquanto a polícia relatou zero feridos civis ou policiais."
+   ],
    "numbers": {
-    "crowd": "no seu pico, cerca de 8000 manifestantes",
-    "arrests": "três pessoas foram detidas",
-    "injuries": "nenhum ferido entre os cidadãos"
+    "crowd": "os organizadores estimaram que até 100.000 estudantes participaram na greve em todo o Quebeque",
+    "arrests": "a polícia deteve três pessoas durante a manifestação de 13 de novembro e duas pessoas durante um comício subsequente a 27 de novembro",
+    "injuries": "os organizadores relataram que um manifestante sofreu uma lesão na mão durante uma intervenção policial a 27 de novembro"
    }
   },
   "nl": {
-   "title": "Studenten in Montreal marcheren tegen bezuinigingen in het onderwijs en hoge kosten van levensonderhoud",
-   "seoTitle": "Studentenprotest in Montreal tegen bezuinigingen",
+   "title": "Studenten in Montreal marcheren tegen bezuinigingen op onderwijs en hoge kosten van levensonderhoud",
+   "seoTitle": "Studentenmars in Montreal tegen bezuinigingen",
    "tea": {
-    "why": "Studenten protesteren tegen overheidsbezuinigingen, de onderfinanciering van scholen, afbrokkelende campusinfrastructuur en de stijgende kosten van levensonderhoud.",
-    "want": "Demonstranten eisen meer financiering voor universiteiten en CEGEP's, een hervorming van de regels voor studiefinanciering en een vergoeding voor verplichte stages.",
-    "changed": "13 nov.: De politie zette tranagas enflashbang-granaten in na confrontaties tijdens een studentenmars in het centrum van Montreal, wat leidde tot drie arrestaties."
+    "why": "Demonstranten verzetten zich tegen de bezuinigingsmaatregelen van de overheid, de onderfinanciering van het onderwijs en de stijgende kosten voor huisvesting en voeding.",
+    "want": "Zij eisten een hervorming van de studiefinanciering, meer financiering voor het hoger onderwijs en betaling voor verplichte stages.",
+    "changed": "27 nov.: De politie zette chemische irriterende stoffen in en arresteerde twee personen tijdens een vervolgdemonstratie tegen bezuinigingen in Montreal."
    },
-   "summary": "Duizenden studenten gingen de straat op in Montreal als onderdeel van een week durende studentenmobilisatie van 9 tot en met 13 november 2026. De demonstraties, georganiseerd door de Coalition de résistance pour l'unité étudiante syndicale (CRUES), richtten zich tegen overheidsbezuinigingen, onderfinanciering van campussen en oplopende kosten voor collegegeld, huisvesting en voeding. Demonstranten riepen op tot meer onderwijsfinanciering, een herziening van de criteria voor studiefinanciering en een vergoeding voor verplichte stages. De protesten liepen op 13 november uit op confrontaties met de politie in de buurt van Square Victoria en kruispunten in het centrum, waarbij de autoriteiten traangas en flashbang-granaten inzetten nadat er met projectielen was gegooid. De politie meldde meerdere incidenten van vernieling en drie arrestaties wegens mishandeling van agenten. Regeringsvertegenwoordigers veroordeelden het geweld en erkenden tegelijkertijd het recht van studenten op vreedzaam protest.",
+   "summary": "Studenten in heel Quebec namen deel aan een weekdurende staking van 9 november tot 13 november 2026, afgesloten met een grote demonstratie in het centrum van Montreal op 13 november. Het protest, georganiseerd door de Coalition de resistance pour l'unite etudiante syndicale, richtte zich tegen bezuinigingsmaatregelen van de overheid, de onderfinanciering van het postsecundair onderwijs, de verslechtering van de campusinfrastructuur en de stijgende kosten van levensonderhoud. Demonstranten eisten hervormingen van het studiefinancieringssysteem, meer financiering voor universiteiten en CEGEP's, en vergoeding voor verplichte stages. De bijeenkomst van 13 november begon vlakbij Square Victoria en mondde uit in confrontaties op de straten Viger en St-Alexandre, waar de politie tranengas en flashbangs inzette nadat er objecten naar agenten waren gegooid. De minister van Hoger Onderwijs van Quebec, Elsie Lefebvre, bevestigde het recht om te protesteren en veroordeelde tegelijkertijd vernielingen en geweld.",
    "demands": [
-    "Verhoog de financiering voor universiteiten en CEGEP's",
-    "Hervorm het programma voor financiële studentenbijstand",
-    "Vergoed verplichte stages in de zorg en het onderwijs",
-    "Stop personeelsbezuinigingen en verklein groter wordende klassen"
+    "Het studiefinancieringsprogramma hervormen",
+    "De overheidsfinanciering voor universiteiten en CEGEP's verhogen",
+    "Financiële compensatie bieden voor verplichte stages",
+    "Het snijden in personeel stoppen om de klassengroottes te verkleinen"
    ],
-   "response": "De minister van Hoger Onderwijs van Quebec, Elsie Lefebvre, en de minister van Binnenlandse Veiligheid, Guy Lapointe Jr., veroordeelden daden van geweld en vandalisme tijdens de demonstratie, terwijl ze bevestigden dat studenten het recht hebben om vreedzaam te vergaderen en het verdienen om gehoord te worden.",
+   "response": "De minister van Hoger Onderwijs van Quebec, Elsie Lefebvre, en de minister van Openbare Veiligheid, Guy Lapointe Jr., erkenden het recht van studenten om vreedzaam te demonstreren, maar veroordeelden daden van geweld en vandalisme tijdens de protesten.",
    "updates": [
-    "Studentenstakingen begonnen in de hele provincie Quebec, georganiseerd door de CRUES.",
-    "Studenten hielden een sit-in in het Henry F. Hall-gebouw van de Concordia-universiteit.",
-    "Duizenden marcheerden door het centrum van Montreal, wat leidde tot confrontaties met de politie, de inzet van traangas en drie arrestaties."
+    "Studenten in heel Quebec begonnen aan een weekdurende staking georganiseerd door CRUES om te protesteren tegen de onderfinanciering van het onderwijs en de kosten van levensonderhoud.",
+    "Studenten hielden een sit-in in het Henry F. Hall Building van de Concordia University als onderdeel van de stakingsactie.",
+    "Duizenden marcheerden in Montreal; de politie zette tranengas in nadat er confrontaties waren uitgebroken en arresteerde drie personen.",
+    "De politie gebruikte chemische irriterende stoffen om een vervolgbijeenkomst tegen bezuinigingen in Montreal uiteen te drijven en arresteerde twee demonstranten."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Organisatoren beweerden dat een demonstrant ernstig gewond raakte tijdens de interventie van 27 november, terwijl de politie meldde dat er geen burgers of agenten gewond raakten."
+   ],
    "numbers": {
-    "crowd": "op het hoogtepunt ongeveer 8.000 demonstranten",
-    "arrests": "drie personen werden gearresteerd",
-    "injuries": "geen verwondingen bij burgers"
+    "crowd": "organisatoren schatten dat tot 100.000 studenten deelnamen aan de staking in heel Quebec",
+    "arrests": "de politie arresteerde drie personen tijdens de demonstratie van 13 november en twee personen tijdens een vervolgbijeenkomst op 27 november",
+    "injuries": "organisatoren meldden dat één demonstrant handletsel opliep tijdens een politie-interventie op 27 november"
    }
   }
  },
