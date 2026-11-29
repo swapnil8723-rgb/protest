@@ -16,6 +16,7 @@
  "scope": "local",
  "causes": [
   "health",
+  "jobs",
   "local-civic"
  ],
  "kind": "one-day",
@@ -23,25 +24,28 @@
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "tone-words"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters are concerned about proposed budget cuts and the elimination of hundreds of jobs at Stavanger University Hospital.",
-  "want": "Participants want to protect the future and funding of Stavanger University Hospital, opposing cuts that threaten patient care.",
-  "changed": "Nov 28: Around 400 to 500 people gathered at Torget in Stavanger for the demonstration."
+  "why": "Protesters rallied against budget cuts and staff reductions at Stavanger University Hospital, which faces a massive deficit.",
+  "want": "Demonstrators demanded adequate hospital staffing, secured funding, and protection for patient care services.",
+  "changed": "Nov 28: Between 400 and 500 people gathered at Torget in Stavanger to support the crisis-hit hospital."
  },
- "summary": "Residents and politicians gathered at Torget in Stavanger to protest against severe budget cuts and proposed staff reductions at Stavanger University Hospital (SUS). Organised by the action group \"Redningsaksjon for SUS\", the demonstration was called because organizers fear for patient safety as the hospital looks to remove several hundred full-time equivalent positions. According to reports, hundreds of people attended the rally to show support for the crisis-hit hospital, featuring presence from politicians such as Geir Pollestad and Morten Sandanger.",
+ "summary": "Residents and supporters gathered at Torget in Stavanger to protest against proposed budget cuts at Stavanger University Hospital (SUS). Organised by the action group \"Redningsaksjon for SUS\", the demonstration aimed to address a projected budget deficit nearing half a billion kroner by the end of 2026. Hospital management proposed cutting at least 250 full-time equivalents, including around 150 nursing positions on ward units. Organisers and representatives, such as Marcela Molina and Aud Hølland Riise from the Norwegian Nurses Organisation in Rogaland, argued that the savings would compromise patient safety and staff working conditions. Politicians including Geir Pollestad and Morten Sandanger attended the rally.",
  "organizers": [
-  "Redningsaksjon for SUS"
+  "Redningsaksjon for SUS",
+  "Norsk Sykepleierforbund Rogaland"
  ],
  "demands": [
-  "Stop budget cuts at Stavanger University Hospital",
-  "Prevent the removal of hundreds of hospital positions",
-  "Secure adequate funding for patient care"
+  "Secure the future of Stavanger University Hospital",
+  "Halt proposed staff and nursing cuts",
+  "Ensure sufficient staffing and quality patient care"
  ],
- "response": "No official response reported in the sources.",
+ "response": "No official counter-response from management was reported in the sources, though politicians Geir Pollestad and Morten Sandanger attended the demonstration.",
  "numbers": {
   "crowd": {
    "value": 500,
@@ -53,16 +57,8 @@
  },
  "updates": [
   {
-   "at": "2026-11-24",
-   "text": "The action group Redningsaksjon for SUS announced a demonstration would take place on the upcoming Saturday.",
-   "sources": [
-    1,
-    2
-   ]
-  },
-  {
    "at": "2026-11-28",
-   "text": "Between 400 and 500 people gathered at Torget in Stavanger to support the crisis-hit hospital.",
+   "text": "Between 400 and 500 people gathered at Torget in Stavanger to support the crisis-affected hospital.",
    "sources": [
     3
    ]
@@ -89,47 +85,55 @@
    "publisher": "sandnesposten.no",
    "title": "Geir Pollestad etter SUS-demonstrasjon: – Nå er det så mye pekelek, den ene peker på den andre",
    "publishedAt": "2026-11-28T13:26:34.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.rastavanger.no/se-den-store-demonstrasjonen-direkte-na-er-det-nok/s/80-165-95318",
+   "publisher": "rastavanger.no",
+   "title": "Se den store demonstrasjonen direkte: – Nå er det nok",
+   "publishedAt": "2026-11-28T14:01:14.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 1,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 2,
  "reportsPrev24h": 0,
- "reports48h": 1,
+ "reports48h": 2,
  "firstSeenAt": "2026-11-24T02:54:38.779Z",
- "lastReportAt": "2026-11-28T13:26:34.000Z",
- "lastCheckedAt": "2026-11-29T00:53:44.547Z",
- "updatedAt": "2026-11-28T13:54:24.254Z",
+ "lastReportAt": "2026-11-28T14:01:14.000Z",
+ "lastCheckedAt": "2026-11-29T04:56:10.045Z",
+ "updatedAt": "2026-11-29T04:55:22.648Z",
  "searchedAt": "2026-11-24T22:50:41.740Z",
- "responseSources": [],
+ "responseSources": [
+  3
+ ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-11-28T13:54:24.254Z",
- "summaryOf": "b61853665b7c",
+ "summarizedAt": "2026-11-29T04:55:22.648Z",
+ "summaryOf": "b1396287c3cf",
  "publishedAt": "2026-11-24T23:02:49.060Z",
  "i18n": {
-  "of": "ff6e3613d40ebea0",
-  "at": "2026-11-28T13:56:00.001Z",
+  "of": "279ed090baf86260",
+  "at": "2026-11-29T04:58:04.153Z",
   "tries": 1,
   "es": {
    "title": "Residentes de Stavanger se manifiestan contra los recortes presupuestarios en el hospital universitario",
-   "seoTitle": "Protesta por recortes en el hospital de Stavanger",
+   "seoTitle": "Protesta por recortes en hospital de Stavanger",
    "tea": {
-    "why": "Los manifestantes están preocupados por los recortes presupuestarios propuestos y la eliminación de cientos de empleos en el Hospital Universitario de Stavanger.",
-    "want": "Los participantes quieren proteger el futuro y la financiación del Hospital Universitario de Stavanger, oponiéndose a los recortes que amenazan la atención al paciente.",
-    "changed": "28 de noviembre: Alrededor de 400 a 500 personas se reunieron en Torget, en Stavanger, para la manifestación."
+    "why": "Los manifestantes se concentraron en contra de los recortes presupuestarios y la reducción de personal en el Hospital Universitario de Stavanger, que enfrenta un gran déficit.",
+    "want": "Los manifestantes exigieron una dotación adecuada de personal hospitalario, financiación garantizada y protección para los servicios de atención al paciente.",
+    "changed": "28 de nov.: Entre 400 y 500 personas se reunieron en Torget, en Stavanger, para apoyar al hospital afectado por la crisis."
    },
-   "summary": "Residentes y políticos se reunieron en Torget, en Stavanger, para protestar contra los graves recortes presupuestarios y las reducciones de personal propuestas en el Hospital Universitario de Stavanger (SUS). Organizada por el grupo de acción \"Redningsaksjon for SUS\", la manifestación fue convocada porque los organizadores temen por la seguridad de los pacientes mientras el hospital busca eliminar varios cientos de puestos de trabajo a tiempo completo. Según los informes, cientos de personas asistieron a la concentración para mostrar apoyo al hospital afectado por la crisis, contando con la presencia de políticos como Geir Pollestad y Morten Sandanger.",
+   "summary": "Residentes y simpatizantes se reunieron en Torget en Stavanger para protestar contra los recortes presupuestarios propuestos en el Hospital Universitario de Stavanger (SUS). Organizada por el grupo de acción \"Redningsaksjon for SUS\", la manifestación tuvo como objetivo abordar un déficit presupuestario proyectado que se acercaដល់ medio billón de coronas para finales de 2026. La dirección del hospital propuso recortar al menos 250 puestos de tiempo completo, incluidos unos 150 puestos de enfermería en las salas. Organizadores y representantes, como Marcela Molina y Aud Hølland Riise de la Organización Noruega de Enfermería en Rogaland, argumentaron que los ahorros comprometerían la seguridad del paciente y las condiciones de trabajo del personal. Políticos como Geir Pollestad y Morten Sandanger asistieron a la concentración.",
    "demands": [
-    "Detener los recortes presupuestarios en el Hospital Universitario de Stavanger",
-    "Evitar la eliminación de cientos de puestos en el hospital",
-    "Garantizar financiación adecuada para la atención al paciente"
+    "Garantizar el futuro del Hospital Universitario de Stavanger",
+    "Detener los recortes propuestos de personal y enfermería",
+    "Asegurar personal suficiente y atención de calidad al paciente"
    ],
-   "response": "No se informó de ninguna respuesta oficial en las fuentes.",
+   "response": "No se informó de ninguna respuesta oficial por parte de la dirección en las fuentes, aunque los políticos Geir Pollestad y Morten Sandanger asistieron a la manifestación.",
    "updates": [
-    "El grupo de acción Redningsaksjon for SUS anunció que se celebraría una manifestación el próximo sábado.",
-    "Entre 400 y 500 personas se reunieron en Torget, en Stavanger, para apoyar al hospital afectado por la crisis."
+    "Entre 400 y 500 personas se reunieron en Torget en Stavanger para apoyar al hospital afectado por la crisis."
    ],
    "conflicts": [],
    "numbers": {
@@ -138,22 +142,21 @@
   },
   "fr": {
    "title": "Des habitants de Stavanger manifestent contre les coupes budgétaires à l'hôpital universitaire",
-   "seoTitle": "Protestation contre les coupes à l'hôpital de Stavanger",
+   "seoTitle": "Manifestation contre les coupes à l'hôpital de Stavanger",
    "tea": {
-    "why": "Les manifestants s'inquiètent des projets de coupes budgétaires et de la suppression de centaines d'emplois à l'hôpital universitaire de Stavanger.",
-    "want": "Les participants veulent protéger l'avenir et le financement de l'hôpital universitaire de Stavanger, en s'opposant aux coupes qui menacent les soins aux patients.",
-    "changed": "28 nov. : Environ 400 à 500 personnes se sont rassemblées à Torget à Stavanger pour la manifestation."
+    "why": "Des manifestants se sont rassemblés contre les coupes budgétaires et la réduction du personnel à l'hôpital universitaire de Stavanger, qui fait face à un important déficit.",
+    "want": "Les manifestants ont réclamé un personnel hospitalier adéquat, un financement garanti et la protection des services de soins aux patients.",
+    "changed": "28 nov. : Entre 400 et 500 personnes se sont réunies à Torget à Stavanger pour soutenir l'hôpital touché par la crise."
    },
-   "summary": "Des habitants et des personnalités politiques se sont rassemblés à Torget à Stavanger pour protester contre de sévères coupes budgétaires et des réductions d'effectifs proposées à l'hôpital universitaire de Stavanger (SUS). Organisée par le groupe d'action « Redningsaksjon for SUS », la manifestation a été convoquée parce que les organisateurs craignent pour la sécurité des patients alors que l'hôpital cherche à supprimer plusieurs centaines de postes à temps plein. Selon les rapports, des centaines de personnes ont assisté au rassemblement pour témoigner leur soutien à l'hôpital touché par la crise, avec la présence de politiciens tels que Geir Pollestad et Morten Sandanger.",
+   "summary": "Des résidents et des soutiens se sont rassemblés à Torget à Stavanger pour protester contre les projets de coupes budgétaires à l'hôpital universitaire de Stavanger (SUS). Organisée par le groupe d'action « Redningsaksjon for SUS », la manifestation visait à répondre à un déficit budgétaire prévisionnel proche d'un demi-milliard de couronnes d'ici fin 2026. La direction de l'hôpital a proposé de supprimer au moins 250 équivalents temps plein, dont environ 150 postes d'infirmiers dans les services. Des organisateurs et représentants, tels que Marcela Molina et Aud Hølland Riise de l'Organisation norvégienne des infirmières et infirmiers du Rogaland, ont affirmé que ces économies compromettraient la sécurité des patients et les conditions de travail du personnel. Des personnalités politiques, dont Geir Pollestad et Morten Sandanger, ont assisté au rassemblement.",
    "demands": [
-    "Arrêter les coupes budgétaires à l'hôpital universitaire de Stavanger",
-    "Empêcher la suppression de centaines de postes hospitaliers",
-    "Garantir un financement adéquat pour les soins aux patients"
+    "Garantir l'avenir de l'hôpital universitaire de Stavanger",
+    "Arrêter les propositions de coupes dans le personnel et les soins infirmiers",
+    "Assurer un personnel suffisant et des soins de qualité aux patients"
    ],
-   "response": "Aucune réponse officielle signalée dans les sources.",
+   "response": "Aucune réponse officielle de la direction n'a été signalée dans les sources, bien que les politiciens Geir Pollestad et Morten Sandanger aient assisté à la manifestation.",
    "updates": [
-    "Le groupe d'action Redningsaksjon for SUS a annoncé qu'une manifestation aurait lieu le samedi suivant.",
-    "Entre 400 et 500 personnes se sont rassemblées à Torget à Stavanger pour soutenir l'hôpital frappé par la crise."
+    "Entre 400 et 500 personnes se sont réunies à Torget à Stavanger pour soutenir l'hôpital touché par la crise."
    ],
    "conflicts": [],
    "numbers": {
@@ -164,20 +167,19 @@
    "title": "Stavanger Einwohner demonstrieren gegen Budgetkürzungen am Universitätskrankenhaus",
    "seoTitle": "Protest gegen Budgetkürzungen im Krankenhaus Stavanger",
    "tea": {
-    "why": "Demonstranten sind besorgt über geplante Budgetkürzungen und den Abbau von Hunderten Arbeitsplätzen am Universitätskrankenhaus Stavanger.",
-    "want": "Teilnehmer wollen die Zukunft und Finanzierung des Universitätskrankenhauses Stavanger schützen und lehnen Kürzungen ab, die die Patientenversorgung gefährden.",
-    "changed": "28. Nov.: Etwa 400 bis 500 Menschen versammelten sich am Torget in Stavanger zu der Demonstration."
+    "why": "Demonstranten versammelten sich gegen Budgetkürzungen und Personalabbau am Universitätskrankenhaus Stavanger, das mit einem massiven Defizit konfrontiert ist.",
+    "want": "Die Demonstranten forderten eine angemessene Krankenhausbesetzung, gesicherte Finanzierung und Schutz für die Patientenversorgung.",
+    "changed": "28. Nov.: Zwischen 400 und 500 Menschen versammelten sich am Torget in Stavanger, um das krisengeschüttelte Krankenhaus zu unterstützen."
    },
-   "summary": "Einwohner und Politiker versammelten sich am Torget in Stavanger, um gegen drastische Budgetkürzungen und geplante Personalabbaumaßnahmen am Universitätskrankenhaus Stavanger (SUS) zu protestieren. Die von der Aktionsgruppe „Redningsaksjon for SUS“ organisierte Demonstration wurde einberufen, weil Organisatoren um die Patientensicherheit fürchten, während das Krankenhaus mehrere Hundert Vollzeitstellen streichen will. Berichten zufolge nahmen Hunderte Menschen an der Kundgebung teil, um ihre Unterstützung für das krisengeschüttelte Krankenhaus zu zeigen, wobei auch Politiker wie Geir Pollestad und Morten Sandanger anwesend waren.",
+   "summary": "Anwohner und Unterstützer versammelten sich am Torget in Stavanger, um gegen geplante Budgetkürzungen am Universitätskrankenhaus Stavanger (SUS) zu protestieren. Die von der Aktionsgruppe „Redningsaksjon for SUS“ organisierte Demonstration zielte darauf ab, ein prognostiziertes Haushaltsdefizit von fast einer halben Milliarden Kronen bis Ende 2026 anzusprechen. Die Krankenhausleitung schlug vor, mindestens 250 Vollzeitäquivalente zu streichen, darunter etwa 150 Pflegepositionen auf Stationen. Organisatoren und Vertreter wie Marcela Molina und Aud Hølland Riise von der Norwegischen Pflegeorganisation in Rogaland argumentierten, dass die Einsparungen die Patientensicherheit und die Arbeitsbedingungen des Personals gefährden würden. Politiker wie Geir Pollestad und Morten Sandanger nahmen an der Kundgebung teil.",
    "demands": [
-    "Stopp der Budgetkürzungen am Universitätskrankenhaus Stavanger",
-    "Verhinderung des Abbaus von Hunderten Krankenhausstellen",
-    "Sicherung einer angemessenen Finanzierung für die Patientenversorgung"
+    "Die Zukunft des Universitätskrankenhauses Stavanger sichern",
+    "Geplante Personal- und Pflegekürzungen stoppen",
+    "Ausreichendes Personal und hochwertige Patientenversorgung sicherstellen"
    ],
-   "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
+   "response": "In den Quellen wurde keine offizielle Gegenreaktion der Leitung gemeldet, obwohl die Politiker Geir Pollestad und Morten Sandanger an der Demonstration teilnahmen.",
    "updates": [
-    "Die Aktionsgruppe Redningsaksjon for SUS kündigte an, dass am kommenden Samstag eine Demonstration stattfinden würde.",
-    "Zwischen 400 und 500 Menschen versammelten sich am Torget in Stavanger, um das krisengeschüttelte Krankenhaus zu unterstützen."
+    "Zwischen 400 und 500 Menschen versammelten sich am Torget in Stavanger, um das krisenbetroffene Krankenhaus zu unterstützen."
    ],
    "conflicts": [],
    "numbers": {
@@ -185,23 +187,22 @@
    }
   },
   "it": {
-   "title": "I residenti di Stavanger manifestano contro i tagli al bilancio dell'ospedale universitario",
-   "seoTitle": "Protesta per i tagli al bilancio dell'ospedale di Stavanger",
+   "title": "Residenti di Stavanger manifestano contro i tagli al bilancio dell'ospedale universitario",
+   "seoTitle": "Protesta tagli bilancio ospedale Stavanger",
    "tea": {
-    "why": "I manifestanti sono preoccupati per i tagli di bilancio proposti e l'eliminazione di centinaia di posti di lavoro presso l'ospedale universitario di Stavanger.",
-    "want": "I partecipanti vogliono proteggere il futuro e il finanziamento dell'ospedale universitario di Stavanger, opponendosi ai tagli che minacciano l'assistenza ai pazienti.",
-    "changed": "28 nov: Circa 400-500 persone si sono radunate a Torget a Stavanger per la manifestazione."
+    "why": "I manifestanti si sono radunati contro i tagli al bilancio e la riduzione del personale all'Ospedale Universitario di Stavanger, che affronta un ingente disavanzo.",
+    "want": "I manifestanti hanno chiesto un adeguato organico ospedaliero, finanziamenti garantiti e la protezione dei servizi di cura dei pazienti.",
+    "changed": "28 nov: Tra 400 e 500 persone si sono riunite a Torget a Stavanger per sostenere l'ospedale colpito dalla crisi."
    },
-   "summary": "Residenti e politici si sono radunati a Torget a Stavanger per protestare contro i severi tagli di bilancio e le riduzioni di personale proposte presso l'ospedale universitario di Stavanger (SUS). Organizzata dal gruppo d'azione \"Redningsaksjon for SUS\", la manifestazione è stata indetta perché gli organizzatori temono per la sicurezza dei pazienti mentre l'ospedale si appresta a eliminare diverse centinaia di posizioni a tempo pieno. Secondo quanto riferito, centinaia di persone hanno partecipato al raduno per mostrare sostegno all'ospedale colpito dalla crisi, con la presenza di politici come Geir Pollestad e Morten Sandanger.",
+   "summary": "Residenti e sostenitori si sono riuniti a Torget a Stavanger per protestare contro i tagli di bilancio proposti all'Ospedale Universitario di Stavanger (SUS). Organizzata dal gruppo di azione \"Redningsaksjon for SUS\", la manifestazione mirava ad affrontare un disavanzo di bilancio previsto che si avvicina a mezzo miliardo di corone entro la fine del 2026. La direzione dell'ospedale ha proposto di tagliare almeno 250 equivalenti a tempo pieno, inclusi circa 150 posti di infermiere nei reparti. Organizzatori e rappresentanti, come Marcela Molina e Aud Hølland Riise dell'Organizzazione norvegese degli infermieri nel Rogaland, hanno sostenuto che i risparmi comprometterebbero la sicurezza dei pazienti e le condizioni di lavoro del personale. Politici tra cui Geir Pollestad e Morten Sandanger hanno partecipato al raduno.",
    "demands": [
-    "Fermare i tagli di bilancio all'ospedale universitario di Stavanger",
-    "Impedire la rimozione di centinaia di posizioni ospedaliere",
-    "Garantire finanziamenti adeguati per l'assistenza ai pazienti"
+    "Garantire il futuro dell'Ospedale Universitario di Stavanger",
+    "Fermare i tagli proposti al personale e agli infermieri",
+    "Assicurare personale sufficiente e cure di qualità ai pazienti"
    ],
-   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
+   "response": "Nessuna risposta ufficiale da parte della direzione è stata riportata nelle fonti, sebbene i politici Geir Pollestad e Morten Sandanger abbiano partecipato alla manifestazione.",
    "updates": [
-    "Il gruppo d'azione Redningsaksjon for SUS ha annunciato che si sarebbe tenuta una manifestazione il sabato successivo.",
-    "Tra le 400 e le 500 persone si sono radunate a Torget a Stavanger per sostenere l'ospedale colpito dalla crisi."
+    "Tra 400 e 500 persone si sono riunite a Torget a Stavanger per sostenere l'ospedale colpito dalla crisi."
    ],
    "conflicts": [],
    "numbers": {
@@ -210,22 +211,21 @@
   },
   "pt": {
    "title": "Residentes de Stavanger manifestam-se contra cortes orçamentais no hospital universitário",
-   "seoTitle": "Protesto contra cortes no orçamento do hospital de Stavanger",
+   "seoTitle": "Protesto contra cortes no hospital de Stavanger",
    "tea": {
-    "why": "Os manifestantes estão preocupados com os cortes orçamentais propostos e a eliminação de centenas de postos de trabalho no Hospital Universitário de Stavanger.",
-    "want": "Os participantes querem proteger o futuro e o financiamento do Hospital Universitário de Stavanger, opondo-se a cortes que ameaçam os cuidados aos doentes.",
-    "changed": "28 de nov.: Cerca de 400 a 500 pessoas reuniram-se no Torget em Stavanger para a manifestação."
+    "why": "Os manifestantes concentraram-se contra os cortes orçamentais e a redução de pessoal no Hospital Universitário de Stavanger, que enfrenta um défice acentuado.",
+    "want": "Os manifestantes exigiram pessoal hospitalar adequado, financiamento garantido e proteção para os serviços de cuidados aos doentes.",
+    "changed": "28 de nov.: Entre 400 e 500 pessoas reuniram-se no Torget em Stavanger para apoiar o hospital afetado pela crise."
    },
-   "summary": "Residentes e políticos reuniram-se no Torget em Stavanger para protestar contra graves cortes orçamentais e reduções de pessoal propostas no Hospital Universitário de Stavanger (SUS). Organizada pelo grupo de ação \"Redningsaksjon for SUS\", a manifestação foi convocada porque os organizadores temem pela segurança dos doentes enquanto o hospital planeia eliminar várias centenas de posições a tempo inteiro. Segundo relatos, centenas de pessoas assistiram à concentração para mostrar apoio ao hospital afetado pela crise, contando com a presença de políticos como Geir Pollestad e Morten Sandanger.",
+   "summary": "Residentes e apoiantes reuniram-se no Torget em Stavanger para protestar contra os cortes orçamentais propostos no Hospital Universitário de Stavanger (SUS). Organizada pelo grupo de ação \"Redningsaksjon for SUS\", a manifestação teve como objetivo abordar um défice orçamental projetado que se aproxima de meio bilião de coroas até ao final de 2026. A administração do hospital propôs cortar pelo menos 250 equivalentes a tempo inteiro, incluindo cerca de 150 posições de enfermagem em enfermarias. Organizadores e representantes, tais como Marcela Molina e Aud Hølland Riise da Organização de Enfermeiros da Noruega em Rogaland, argumentaram que as poupanças comprometeriam a segurança dos doentes e as condições de trabalho do pessoal. Políticos incluindo Geir Pollestad e Morten Sandanger participaram na concentração.",
    "demands": [
-    "Parar os cortes orçamentais no Hospital Universitário de Stavanger",
-    "Evitar a remoção de centenas de posições hospitalares",
-    "Garantir financiamento adequado para os cuidados aos doentes"
+    "Garantir o futuro do Hospital Universitário de Stavanger",
+    "Parar os cortes propostos de pessoal e enfermagem",
+    "Assegurar pessoal suficiente e cuidados de qualidade aos doentes"
    ],
-   "response": "Nenhuma resposta oficial relatada nas fontes.",
+   "response": "Nenhuma resposta oficial da administração foi relatada nas fontes, embora os políticos Geir Pollestad e Morten Sandanger tenham estado presentes na manifestação.",
    "updates": [
-    "O grupo de ação Redningsaksjon for SUS anunciou que uma manifestação ocorreria no sábado seguinte.",
-    "Entre 400 e 500 pessoas reuniram-se no Torget em Stavanger para apoiar o hospital atingido pela crise."
+    "Entre 400 e 500 pessoas reuniram-se no Torget em Stavanger para apoiar o hospital afetado pela crise."
    ],
    "conflicts": [],
    "numbers": {
@@ -234,22 +234,21 @@
   },
   "nl": {
    "title": "Inwoners van Stavanger demonstreren tegen bezuinigingen in universitair ziekenhuis",
-   "seoTitle": "Protest tegen ziekenhuisbezuinigingen Stavanger",
+   "seoTitle": "Protest tegen bezuinigingen ziekenhuis Stavanger",
    "tea": {
-    "why": "Demonstranten maken zich zorgen over voorgestelde bezuinigingen en het schrappen van honderden banen in het Universitair Ziekenhuis van Stavanger.",
-    "want": "Deelnemers willen de toekomst en financiering van het Universitair Ziekenhuis van Stavanger beschermen en verzetten zich tegen bezuinigingen die de patiëntenzorg bedreigen.",
-    "changed": "28 nov.: Ongeveer 400 tot 500 mensen verzamelden zich op Torget in Stavanger voor de demonstratie."
+    "why": "Demonstranten kwamen bijeen tegen bezuinigingen en personeelsreducties in het universitair ziekenhuis van Stavanger, dat kampt met een groot tekort.",
+    "want": "Demonstranten eisten voldoende ziekenhuispersoneel, gegarandeerde financiering en bescherming van de patiëntenzorg.",
+    "changed": "28 nov.: Tussen 400 en 500 mensen verzamelden zich op het Torget in Stavanger om het door crisis getroffen ziekenhuis te steunen."
    },
-   "summary": "Inwoners en politici verzamelden zich op Torget in Stavanger om te protesteren tegen zware bezuinigingen en voorgestelde personeelsreducties in het Universitair Ziekenhuis van Stavanger (SUS). De demonstratie, georganiseerd door de actiegroep \"Redningsaksjon for SUS\", werd bijeengeroepen omdat organisatoren vrezen voor de patiëntveiligheid nu het ziekenhuis enkele honderden fulltime functies wil schrappen. Volgens berichten woonden honderden mensen de bijeenkomst bij om steun te betuigen aan het door een crisis getroffen ziekenhuis, met de aanwezigheid van politici zoals Geir Pollestad en Morten Sandanger.",
+   "summary": "Omwonenden en sympathisanten verzamelden zich op het Torget in Stavanger om te protesteren tegen voorgestelde bezuinigingen in het Universitair Ziekenhuis van Stavanger (SUS). De demonstratie, georganiseerd door de actiegroep \"Redningsaksjon for SUS\", was bedoeld om een geprojecteerd begrotingstekort van bijna een halve miljard kroon tegen het einde van 2026 aan te pakken. Het ziekenhuisbestuur stelde voor om minstens 250 voltijdsbanen te schrappen, waaronder zo'n 150 verpleegfuncties op afdelingen. Organisators en vertegenwoordigers, zoals Marcela Molina en Aud Hølland Riise van de Noorse Verpleegkundigenorganisatie in Rogaland, voerden aan dat de besparingen de patiëntveiligheid en de arbeidsomstandigheden van het personeel zouden schaden. Politici onder wie Geir Pollestad en Morten Sandanger waren aanwezig bij de bijeenkomst.",
    "demands": [
-    "Stop de bezuinigingen in het Universitair Ziekenhuis van Stavanger",
-    "Voorkom het schrappen van honderden ziekenhuisbanen",
-    "Zorg voor adequate financiering van de patiëntenzorg"
+    "De toekomst van het Universitair Ziekenhuis van Stavanger veiligstellen",
+    "Voorgestelde personeels- en verpleegbezuinigingen stopzetten",
+    "Voldoende personeel en kwalitatieve patiëntenzorg waarborgen"
    ],
-   "response": "Geen officiële reactie gemeld in de bronnen.",
+   "response": "Er werd geen officiële reactie van het management gemeld in de bronnen, hoewel politici Geir Pollestad en Morten Sandanger aanwezig waren bij de demonstratie.",
    "updates": [
-    "Actiegroep Redningsaksjon for SUS kondigde aan dat er de komende zaterdag een demonstratie zou plaatsvinden.",
-    "Tussen de 400 en 500 mensen verzamelden zich op Torget in Stavanger om het door de crisis getroffen ziekenhuis te steunen."
+    "Tussen 400 en 500 mensen verzamelden zich op het Torget in Stavanger om het door crisis getroffen ziekenhuis te steunen."
    ],
    "conflicts": [],
    "numbers": {
