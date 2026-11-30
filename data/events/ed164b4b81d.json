@@ -16,10 +16,11 @@
  "scope": "multi-city",
  "causes": [
   "labour",
-  "jobs"
+  "jobs",
+  "prices"
  ],
  "kind": "one-day",
- "startedOn": "2026-11-23",
+ "startedOn": "2026-11-22",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
@@ -28,31 +29,30 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Workers are protesting over a stalled pay dispute and seeking job security guarantees amid economic uncertainty in the industrial sector.",
-  "want": "A 5% wage increase and binding commitments regarding investments, product development, site locations, and employment security.",
-  "changed": "Nov 23: Approximately 23,000 workers across 19 companies in northern Germany participated in a 24-hour warning strike."
+  "why": "Workers protested stalled wage negotiations and employer proposals after three rounds of talks ended without an agreement.",
+  "want": "IG Metall demanded a 5% pay raise over 12 months, job security, and investment commitments for industrial sites.",
+  "changed": "Nov 23: Around 23,000 workers across 19 companies in northern Germany joined a 24-hour warning strike."
  },
- "summary": "On November 23, 2026, the IG Metall union organised a 24-hour warning strike across northern Germany, involving approximately 23,000 employees from 19 companies. The action affected major industrial sites, including Mercedes-Benz, Meyer Werft, and Siemens Gamesa. The strike, which began for some workers on the night of November 22, is part of an escalating pay dispute. The union is demanding a 5% wage increase and guarantees for job and site security. Employers have proposed a 1.3% wage increase starting in July 2028, with no permanent raises for the first 20 months. Employer representatives have criticised the strikes as irresponsible and disproportionate. Negotiations have remained deadlocked after three rounds, with no date set for further talks.",
+ "summary": "On November 22 and 23, 2026, the IG Metall trade union organized a 24-hour warning strike across northern Germany, affecting industrial sites in Hamburg, Bremen, Lower Saxony, Schleswig-Holstein, and Mecklenburg-Vorpommern. The walkout involved around 23,000 workers from 19 companies, including Mercedes-Benz, Meyer Werft, and Siemens Gamesa. At the Mercedes-Benz plant in Hamburg, assembly lines stopped late on November 22. The union called the action following three unsuccessful negotiation rounds for a collective agreement covering 3.7 million metalworking and electrical sector workers nationwide. IG Metall demanded a 5% wage increase for a 12-month period alongside binding commitments on investments, site locations, and job retention. Employers offered a single payment followed by a 1.3% wage increase beginning in July 2028 under a 26-month contract, describing the strikes as irresponsible.",
  "organizers": [
-  "IG Metall"
+  "IG Metall",
+  "IG Metall Küste"
  ],
  "demands": [
-  "5% wage increase",
-  "Commitments on job security",
-  "Commitments on site locations",
-  "Commitments on investments"
+  "A 5% wage increase over 12 months",
+  "Guarantees for job security and site protection",
+  "Binding investment and production commitments"
  ],
- "response": "Employer representatives have described the strikes as \"irresponsible and disproportionate,\" according to reports citing Deutsche Welle and Tagesschau.",
+ "response": "Employers called the strikes irresponsible and disproportionate, offering a 1.3% wage increase starting in July 2028 alongside one-off payments, citing economic weakness and high costs.",
  "numbers": {
   "crowd": {
    "value": 23000,
-   "text": "Approximately 23,000 workers across 19 companies in northern Germany, according to IG Metall.",
+   "text": "around 23,000 workers according to IG Metall",
    "sources": [
     1,
     2,
     3,
     4,
-    5,
     6,
     7,
     8,
@@ -62,23 +62,33 @@
  },
  "updates": [
   {
+   "at": "2026-11-20",
+   "text": "Over 150,000 workers nationwide participated in earlier strike actions called by IG Metall across approximately 100 companies.",
+   "sources": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
    "at": "2026-11-22",
-   "text": "IG Metall announced a 24-hour warning strike for November 23 involving 23,000 workers in northern Germany.",
+   "text": "IG Metall announced a 24-hour warning strike across 19 companies in northern Germany starting with Sunday night shifts.",
    "sources": [
     1,
     2,
     3,
-    4,
-    5,
-    6
+    7,
+    9
    ]
   },
   {
    "at": "2026-11-23",
-   "text": "The 24-hour strike took place across northern Germany, including Hamburg, Bremen, and Lower Saxony.",
+   "text": "Production halted at the Mercedes-Benz plant in Hamburg and other industrial facilities as 23,000 workers walked off the job.",
    "sources": [
     7,
-    9
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -145,185 +155,193 @@
    "publisher": "dw.com",
    "title": "Профсоюз IG Metall объявил забастовку на автомобилных и машиностроительных заводах на севере ФРГ",
    "publishedAt": "2026-11-23T14:06:02.415Z"
+  },
+  {
+   "n": 10,
+   "url": "https://es.tradingview.com/news/tradingview:08d41c5a40122:0/",
+   "publisher": "es.tradingview.com",
+   "title": "Resumen semanal: JPMorgan reduce su precio objetivo y una huelga en Hamburgo paraliza la producción",
+   "publishedAt": "2026-11-30T05:00:00.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.95,
- "publishers": 9,
- "reports24h": 0,
+ "publishers": 10,
+ "reports24h": 1,
  "reportsPrev24h": 0,
- "reports48h": 0,
+ "reports48h": 1,
  "firstSeenAt": "2026-11-22T02:51:57.351Z",
- "lastReportAt": "2026-11-23T14:06:02.415Z",
- "lastCheckedAt": "2026-11-30T04:54:54.065Z",
- "updatedAt": "2026-11-24T02:57:19.465Z",
+ "lastReportAt": "2026-11-30T05:00:00.000Z",
+ "lastCheckedAt": "2026-11-30T08:47:25.017Z",
+ "updatedAt": "2026-11-30T08:45:58.776Z",
  "searchedAt": "2026-11-22T10:50:41.274Z",
  "responseSources": [
+  3,
   7,
   9
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-11-24T02:57:19.465Z",
+ "summarizedAt": "2026-11-30T08:45:58.776Z",
  "publishedAt": "2026-11-22T11:02:47.183Z",
  "distinctFrom": [
   "e92fe5d2f26"
  ],
  "i18n": {
-  "of": "86cfb4ba4e076823",
-  "at": "2026-11-24T03:02:04.669Z",
+  "of": "3e0f0a9012428f61",
+  "at": "2026-11-30T08:48:37.363Z",
   "tries": 1,
   "es": {
-   "title": "El sindicato IG Metall realiza una huelga de advertencia de 24 horas en el norte de Alemania",
-   "seoTitle": "Huelga de advertencia de 24 horas de IG Metall en Hamburgo",
+   "title": "El sindicato IG Metall realiza huelga de advertencia de 24 horas en el norte de Alemania",
+   "seoTitle": "Huelga de advertencia de IG Metall en Hamburgo",
    "tea": {
-    "why": "Los trabajadores protestan por una disputa salarial estancada y buscan garantías de seguridad laboral en medio de la incertidumbre económica en el sector industrial.",
-    "want": "Un aumento salarial del 5% y compromisos vinculantes sobre inversiones, desarrollo de productos, ubicaciones de plantas y seguridad en el empleo.",
-    "changed": "23 de noviembre: Aproximadamente 23.000 trabajadores de 19 empresas en el norte de Alemania participaron en una huelga de advertencia de 24 horas."
+    "why": "Los trabajadores protestaron contra las estancadas negociaciones salariales y las propuestas de la patronal tras tres rondas de conversaciones que terminaron sin acuerdo.",
+    "want": "IG Metall exigió un aumento salarial del 5 % en 12 meses, seguridad laboral y compromisos de inversión para los centros industriales.",
+    "changed": "23 de nov.: Alrededor de 23.000 trabajadores de 19 empresas en el norte de Alemania se sumaron a una huelga de advertencia de 24 horas."
    },
-   "summary": "El 23 de noviembre de 2026, el sindicato IG Metall organizó una huelga de advertencia de 24 horas en el norte de Alemania, en la que participaron aproximadamente 23.000 empleados de 19 empresas. La acción afectó a importantes centros industriales, incluidos Mercedes-Benz, Meyer Werft y Siemens Gamesa. La huelga, que comenzó para algunos trabajadores la noche del 22 de noviembre, es parte de una disputa salarial creciente. El sindicato exige un aumento salarial del 5% y garantías de seguridad laboral y de las plantas. Los empleadores han propuesto un aumento salarial del 1,3% a partir de julio de 2028, sin aumentos permanentes durante los primeros 20 meses. Los representantes de los empleadores han calificado las huelgas de irresponsables y desproporcionadas. Las negociaciones siguen estancadas tras tres rondas, sin fecha fijada para nuevas conversaciones.",
+   "summary": "Los días 22 y 23 de noviembre de 2026, el sindicato IG Metall organizó una huelga de advertencia de 24 horas en el norte de Alemania, afectando a centros industriales en Hamburgo, Bremen, Baja Sajonia, Schleswig-Holstein y Mecklemburgo-Pomerania Occidental. El paro contó con la participación de unos 23.000 trabajadores de 19 empresas, entre ellas Mercedes-Benz, Meyer Werft y Siemens Gamesa. En la planta de Mercedes-Benz en Hamburgo, las cadenas de montaje se detuvieron a última hora del 22 de noviembre. El sindicato convocó la movilización tras tres rondas de negociación infructuosas para un convenio colectivo que abarca a 3,7 millones de trabajadores del sector metalúrgico y eléctrico en todo el país. IG Metall exigió un aumento salarial del 5 % para un periodo de 12 meses, junto con compromisos vinculantes sobre inversiones, ubicaciones de plantas y retención de empleo. Los empresarios ofrecieron un pago único seguido de un aumento salarial del 1,3 % a partir de julio de 2028 en el marco de un contrato de 26 meses, y calificaron las huelgas de irresponsables.",
    "demands": [
-    "Aumento salarial del 5%",
-    "Compromisos sobre seguridad laboral",
-    "Compromisos sobre ubicaciones de plantas",
-    "Compromisos sobre inversiones"
+    "Un aumento salarial del 5 % en 12 meses",
+    "Garantías de seguridad laboral y protección de centros de trabajo",
+    "Compromisos vinculantes de inversión y producción"
    ],
-   "response": "Los representantes de los empleadores han descrito las huelgas como \"irresponsables y desproporcionadas\", según informes que citan a Deutsche Welle y Tagesschau.",
+   "response": "Los empresarios calificaron las huelgas de irresponsables y desproporcionadas, ofreciendo un aumento salarial del 1,3 % a partir de julio de 2028 junto con pagos únicos, aludiendo a la debilidad económica y a los elevados costes.",
    "updates": [
-    "IG Metall anunció una huelga de advertencia de 24 horas para el 23 de noviembre con la participación de 23.000 trabajadores en el norte de Alemania.",
-    "La huelga de 24 horas tuvo lugar en todo el norte de Alemania, incluyendo Hamburgo, Bremen y Baja Sajonia."
+    "Más de 150.000 trabajadores en todo el país participaron en anteriores acciones de huelga convocadas por IG Metall en aproximadamente 100 empresas.",
+    "IG Metall anunció una huelga de advertencia de 24 horas en 19 empresas del norte de Alemania a partir de los turnos de noche del domingo.",
+    "La producción se detuvo en la planta de Mercedes-Benz en Hamburgo y en otras instalaciones industriales cuando 23.000 trabajadores abandonaron sus puestos."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Aproximadamente 23.000 trabajadores de 19 empresas en el norte de Alemania, según IG Metall."
+    "crowd": "alrededor de 23.000 trabajadores según IG Metall"
    }
   },
   "fr": {
-   "title": "Le syndicat IG Metall organise une grève d'avertissement de 24 heures dans le nord de l'Allemagne",
+   "title": "Le syndicat IG Metall mène une grève d'avertissement de 24 heures dans le nord de l'Allemagne",
    "seoTitle": "Grève d'avertissement de 24 heures d'IG Metall à Hambourg",
    "tea": {
-    "why": "Les travailleurs manifestent en raison d'un conflit salarial bloqué et cherchent à obtenir des garanties de sécurité de l'emploi dans un contexte d'incertitude économique dans le secteur industriel.",
-    "want": "Une augmentation de salaire de 5 % et des engagements contraignants concernant les investissements, le développement de produits, les sites de production et la sécurité de l'emploi.",
-    "changed": "23 novembre : Environ 23 000 travailleurs répartis dans 19 entreprises du nord de l'Allemagne ont participé à une grève d'avertissement de 24 heures."
+    "why": "Les travailleurs ont protesté contre l'enlisement des négociations salariales et les propositions patronales après trois rounds de discussions s'étant achevés sans accord.",
+    "want": "IG Metall a exigé une augmentation salariale de 5 % sur 12 mois, la sécurité de l'emploi et des engagements d'investissement pour les sites industriels.",
+    "changed": "23 nov. : Environ 23 000 travailleurs répartis dans 19 entreprises du nord de l'Allemagne ont pris part à une grève d'avertissement de 24 heures."
    },
-   "summary": "Le 23 novembre 2026, le syndicat IG Metall a organisé une grève d'avertissement de 24 heures dans le nord de l'Allemagne, impliquant environ 23 000 employés de 19 entreprises. L'action a touché des sites industriels majeurs, notamment Mercedes-Benz, Meyer Werft et Siemens Gamesa. La grève, qui a débuté pour certains travailleurs dans la nuit du 22 novembre, s'inscrit dans le cadre d'un conflit salarial qui s'intensifie. Le syndicat exige une augmentation de salaire de 5 % ainsi que des garanties pour la sécurité de l'emploi et des sites. Les employeurs ont proposé une augmentation de salaire de 1,3 % à partir de juillet 2028, sans augmentation permanente pour les 20 premiers mois. Les représentants des employeurs ont qualifié les grèves d'irresponsables et disproportionnées. Les négociations sont restées dans l'impasse après trois cycles, sans date fixée pour de nouveaux pourparlers.",
+   "summary": "Les 22 et 23 novembre 2026, le syndicat IG Metall a organisé une grève d'avertissement de 24 heures dans le nord de l'Allemagne, affectant des sites industriels à Hambourg, Brême, en Basse-Saxe, dans le Schleswig-Holstein et en Mecklembourg-Poméranie-Occidentale. Le débrayage a mobilisé environ 23 000 salariés de 19 entreprises, dont Mercedes-Benz, Meyer Werft et Siemens Gamesa. À l'usine Mercedes-Benz de Hambourg, les chaînes de montage se sont arrêtées tard dans la soirée du 22 novembre. Le syndicat a lancé cette action à la suite de trois cycles de négociations infructueuses en vue d'une convention collective couvrant 3,7 millions de salariés des secteurs de la métallurgie et de l'électricité à l'échelle nationale. IG Metall a réclamé une hausse des salaires de 5 % sur une période de 12 mois ainsi que des engagements contraignants concernant les investissements, l'implantation des sites et le maintien de l'emploi. Le patronat a proposé un versement unique suivi d'une augmentation de salaire de 1,3 % à compter de juillet 2028 dans le cadre d'un contrat de 26 mois, qualifiant les grèves d'irresponsables.",
    "demands": [
-    "Augmentation de salaire de 5 %",
-    "Engagements sur la sécurité de l'emploi",
-    "Engagements sur les sites de production",
-    "Engagements sur les investissements"
+    "Une augmentation de salaire de 5 % sur 12 mois",
+    "Des garanties pour la sécurité de l'emploi et la protection des sites",
+    "Des engagements contraignants en matière d'investissement et de production"
    ],
-   "response": "Les représentants des employeurs ont décrit les grèves comme « irresponsables et disproportionnées », selon des rapports citant Deutsche Welle et Tagesschau.",
+   "response": "Le patronat a qualifié les grèves d'irresponsables et de disproportionnées, proposant une augmentation de salaire de 1,3 % à compter de juillet 2028 ainsi que des paiements uniques, invoquant la faiblesse économique et des coûts élevés.",
    "updates": [
-    "IG Metall a annoncé une grève d'avertissement de 24 heures pour le 23 novembre impliquant 23 000 travailleurs dans le nord de l'Allemagne.",
-    "La grève de 24 heures a eu lieu dans tout le nord de l'Allemagne, notamment à Hambourg, Brême et en Basse-Saxe."
+    "Plus de 150 000 travailleurs à l'échelle nationale ont participé à des actions de grève antérieures appelées par IG Metall dans environ 100 entreprises.",
+    "IG Metall a annoncé une grève d'avertissement de 24 heures dans 19 entreprises du nord de l'Allemagne, débutant avec les équipes de nuit du dimanche.",
+    "La production a été interrompue à l'usine Mercedes-Benz de Hambourg et dans d'autres installations industrielles alors que 23 000 travailleurs ont cessé le travail."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Environ 23 000 travailleurs répartis dans 19 entreprises du nord de l'Allemagne, selon IG Metall."
+    "crowd": "environ 23 000 travailleurs selon IG Metall"
    }
   },
   "de": {
-   "title": "Gewerkschaft IG Metall führt 24-stündigen Warnstreik in Norddeutschland durch",
-   "seoTitle": "Hamburg IG Metall 24-Stunden-Warnstreik",
+   "title": "IG Metall führt 24-stündigen Warnstreik in Norddeutschland durch",
+   "seoTitle": "24-Stunden-Warnstreik der IG Metall in Hamburg",
    "tea": {
-    "why": "Die Beschäftigten protestieren aufgrund eines festgefahrenen Tarifstreits und fordern Garantien für die Arbeitsplatzsicherheit angesichts wirtschaftlicher Unsicherheit im Industriesektor.",
-    "want": "Eine Lohnerhöhung von 5 % sowie verbindliche Zusagen zu Investitionen, Produktentwicklung, Standorten und Beschäftigungssicherung.",
-    "changed": "23. November: Etwa 23.000 Beschäftigte in 19 Unternehmen in Norddeutschland beteiligten sich an einem 24-stündigen Warnstreik."
+    "why": "Beschäftigte protestierten gegen festgefahrene Lohnverhandlungen und Arbeitgebervorschläge, nachdem drei Verhandlungsrunden ohne Einigung geblieben waren.",
+    "want": "Die IG Metall forderte 5 % mehr Lohn bei einer Laufzeit von 12 Monaten, Arbeitsplatzsicherung und Investitionszusagen für Industriestandorte.",
+    "changed": "23. Nov.: Rund 23.000 Beschäftigte in 19 Unternehmen in Norddeutschland beteiligten sich an einem 24-stündigen Warnstreik."
    },
-   "summary": "Am 23. November 2026 organisierte die Gewerkschaft IG Metall einen 24-stündigen Warnstreik in Norddeutschland, an dem etwa 23.000 Beschäftigte aus 19 Unternehmen teilnahmen. Die Aktion betraf bedeutende Industriestandorte, darunter Mercedes-Benz, Meyer Werft und Siemens Gamesa. Der Streik, der für einige Beschäftigte in der Nacht zum 22. November begann, ist Teil eines eskalierenden Tarifstreits. Die Gewerkschaft fordert eine Lohnerhöhung von 5 % sowie Garantien für Arbeitsplatz- und Standortsicherheit. Die Arbeitgeber haben eine Lohnerhöhung von 1,3 % ab Juli 2028 vorgeschlagen, ohne dauerhafte Erhöhungen für die ersten 20 Monate. Arbeitgebervertreter kritisierten die Streiks als unverantwortlich und unverhältnismäßig. Die Verhandlungen sind nach drei Runden festgefahren, ein Termin für weitere Gespräche steht nicht fest.",
+   "summary": "Am 22. und 23. November 2026 organisierte die Gewerkschaft IG Metall einen 24-stündigen Warnstreik in Norddeutschland, der Industriestandorte in Hamburg, Bremen, Niedersachsen, Schleswig-Holstein und Mecklenburg-Vorpommern betraf. An dem Ausstand beteiligten sich rund 23.000 Beschäftigte aus 19 Unternehmen, darunter Mercedes-Benz, Meyer Werft und Siemens Gamesa. Im Mercedes-Benz-Werk in Hamburg standen die Montagebänder am späten Abend des 22. November still. Die Gewerkschaft rief zu der Aktion auf, nachdem drei erfolglose Verhandlungsrunden für einen Flächentarifvertrag für 3,7 Millionen Beschäftigte der Metall- und Elektroindustrie stattgefunden hatten. Die IG Metall forderte eine Entgelterhöhung von 5 % für einen Zeitraum von 12 Monaten sowie verbindliche Zusagen zu Investitionen, Standorten und Beschäftigungssicherung. Arbeitgeber boten eine Einmalzahlung gefolgt von einer Lohnerhöhung um 1,3 % ab Juli 2028 im Rahmen eines 26-Monats-Vertrags an und bezeichneten die Streiks als unverantwortlich.",
    "demands": [
-    "5 % Lohnerhöhung",
-    "Zusagen zur Arbeitsplatzsicherheit",
-    "Zusagen zu Standorten",
-    "Zusagen zu Investitionen"
+    "Eine Lohnerhöhung von 5 % über 12 Monate",
+    "Garantien für Beschäftigungssicherung und Standortsicherung",
+    "Verbindliche Investitions- und Produktionszusagen"
    ],
-   "response": "Arbeitgebervertreter haben die Streiks als „unverantwortlich und unverhältnismäßig“ bezeichnet, laut Berichten unter Berufung auf Deutsche Welle und Tagesschau.",
+   "response": "Arbeitgeber bezeichneten die Streiks als unverantwortlich und unverhältnismäßig und boten unter Verweis auf wirtschaftliche Schwäche und hohe Kosten eine Lohnerhöhung von 1,3 % ab Juli 2028 nebst Einmalzahlungen an.",
    "updates": [
-    "Die IG Metall kündigte einen 24-stündigen Warnstreik für den 23. November mit 23.000 Beschäftigten in Norddeutschland an.",
-    "Der 24-stündige Streik fand in ganz Norddeutschland statt, einschließlich Hamburg, Bremen und Niedersachsen."
+    "Über 150.000 Beschäftigte bundesweit beteiligten sich an früheren Streikaktionen der IG Metall in etwa 100 Unternehmen.",
+    "Die IG Metall kündigte einen 24-stündigen Warnstreik in 19 Unternehmen in Norddeutschland beginnend mit den Schichten am Sonntagabend an.",
+    "Die Produktion im Mercedes-Benz-Werk in Hamburg und anderen Industrieanlagen wurde eingestellt, als 23.000 Beschäftigte die Arbeit niederlegten."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Etwa 23.000 Beschäftigte in 19 Unternehmen in Norddeutschland, laut IG Metall."
+    "crowd": "rund 23.000 Beschäftigte laut IG Metall"
    }
   },
   "it": {
-   "title": "Il sindacato IG Metall tiene uno sciopero di avvertimento di 24 ore nel nord della Germania",
-   "seoTitle": "Sciopero di avvertimento di 24 ore IG Metall ad Amburgo",
+   "title": "Il sindacato IG Metall proclama uno sciopero di avvertimento di 24 ore nella Germania settentrionale",
+   "seoTitle": "Sciopero di avvertimento IG Metall a Amburgo",
    "tea": {
-    "why": "I lavoratori stanno protestando per una disputa salariale in stallo e cercano garanzie sulla sicurezza del lavoro in mezzo all'incertezza economica nel settore industriale.",
-    "want": "Un aumento salariale del 5% e impegni vincolanti riguardanti investimenti, sviluppo del prodotto, sedi degli stabilimenti e sicurezza dell'impiego.",
-    "changed": "23 novembre: Circa 23.000 lavoratori in 19 aziende nel nord della Germania hanno partecipato a uno sciopero di avvertimento di 24 ore."
+    "why": "I lavoratori hanno protestato contro le trattative salariali in stallo e le proposte dei datori di lavoro dopo che tre round di colloqui si erano conclusi senza un accordo.",
+    "want": "IG Metall ha richiesto un aumento salariale del 5 % in 12 mesi, la sicurezza del posto di lavoro e impegni di investimento per i siti industriali.",
+    "changed": "23 nov.: Circa 23.000 lavoratori in 19 aziende della Germania settentrionale hanno preso parte a uno sciopero di avvertimento di 24 ore."
    },
-   "summary": "Il 23 novembre 2026, il sindacato IG Metall ha organizzato uno sciopero di avvertimento di 24 ore in tutto il nord della Germania, coinvolgendo circa 23.000 dipendenti di 19 aziende. L'azione ha interessato importanti siti industriali, tra cui Mercedes-Benz, Meyer Werft e Siemens Gamesa. Lo sciopero, iniziato per alcuni lavoratori nella notte del 22 novembre, fa parte di una disputa salariale in escalation. Il sindacato chiede un aumento salariale del 5% e garanzie per la sicurezza del lavoro e dei siti. I datori di lavoro hanno proposto un aumento salariale dell'1,3% a partire da luglio 2028, senza aumenti permanenti per i primi 20 mesi. I rappresentanti dei datori di lavoro hanno criticato gli scioperi definendoli irresponsabili e sproporzionati. Le negoziazioni sono rimaste in stallo dopo tre round, senza una data fissata per ulteriori colloqui.",
+   "summary": "Il 22 e il 23 novembre 2026, il sindacato IG Metall ha organizzato uno sciopero di avvertimento di 24 ore nella Germania settentrionale, interessando siti industriali ad Amburgo, Brema, Bassa Sassonia, Schleswig-Holstein e Meclemburgo-Pomerania Anteriore. La protesta ha coinvolto circa 23.000 lavoratori di 19 aziende, tra cui Mercedes-Benz, Meyer Werft e Siemens Gamesa. Nello stabilimento Mercedes-Benz di Amburgo, le linee di montaggio si sono fermate la sera tardi del 22 novembre. Il sindacato ha indetto l'azione a seguito di tre round negoziali infruttuosi per un contratto collettivo che copre 3,7 milioni di lavoratori del settore metalmeccanico ed elettrico a livello nazionale. IG Metall ha chiesto un aumento salariale del 5 % per un periodo di 12 mesi, insieme a impegni vincolanti su investimenti, ubicazione dei siti e mantenimento dell'occupazione. I datori di lavoro hanno offerto un pagamento unico seguito da un aumento salariale dell'1,3 % a partire da luglio 2028 nell'ambito di un contratto di 26 mesi, definendo gli scioperi irresponsabili.",
    "demands": [
-    "Aumento salariale del 5%",
-    "Impegni sulla sicurezza del lavoro",
-    "Impegni sulle sedi degli stabilimenti",
-    "Impegni sugli investimenti"
+    "Un aumento salariale del 5 % in 12 mesi",
+    "Garanzie per la sicurezza del lavoro e la protezione dei siti",
+    "Impegni vincolanti sugli investimenti e sulla produzione"
    ],
-   "response": "I rappresentanti dei datori di lavoro hanno descritto gli scioperi come \"irresponsabili e sproporzionati\", secondo rapporti che citano Deutsche Welle e Tagesschau.",
+   "response": "I datori di lavoro hanno definito gli scioperi irresponsabili e sproporzionati, offrendo un aumento salariale dell'1,3 % a partire da luglio 2028 insieme a pagamenti una tantum, adducendo debolezza economica e costi elevati.",
    "updates": [
-    "IG Metall ha annunciato uno sciopero di avvertimento di 24 ore per il 23 novembre coinvolgendo 23.000 lavoratori nel nord della Germania.",
-    "Lo sciopero di 24 ore ha avuto luogo in tutto il nord della Germania, inclusi Amburgo, Brema e la Bassa Sassonia."
+    "Oltre 150.000 lavoratori a livello nazionale hanno partecipato a precedenti azioni di sciopero proclamate da IG Metall in circa 100 aziende.",
+    "IG Metall ha annunciato uno sciopero di avvertimento di 24 ore in 19 aziende della Germania settentrionale a partire dai turni di notte di domenica.",
+    "La produzione si è fermata nello stabilimento Mercedes-Benz di Amburgo e in altri impianti industriali quando 23.000 lavoratori hanno incrociato le braccia."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Circa 23.000 lavoratori in 19 aziende nel nord della Germania, secondo IG Metall."
+    "crowd": "circa 23.000 lavoratori secondo IG Metall"
    }
   },
   "pt": {
-   "title": "Sindicato IG Metall realiza greve de aviso de 24 horas no norte da Alemanha",
-   "seoTitle": "Greve de aviso de 24 horas do IG Metall em Hamburgo",
+   "title": "Sindicato IG Metall realiza greve de advertência de 24 horas no norte da Alemanha",
+   "seoTitle": "Greve de advertência do IG Metall em Hamburgo",
    "tea": {
-    "why": "Os trabalhadores estão a protestar devido a uma disputa salarial estagnada e procuram garantias de segurança no emprego perante a incerteza económica no setor industrial.",
-    "want": "Um aumento salarial de 5% e compromissos vinculativos relativos a investimentos, desenvolvimento de produtos, localizações de instalações e segurança no emprego.",
-    "changed": "23 de novembro: Aproximadamente 23.000 trabalhadores em 19 empresas no norte da Alemanha participaram numa greve de aviso de 24 horas."
+    "why": "Os trabalhadores protestaram contra as negociações salariais estagnadas e as propostas patronais após três rondas de conversações terem terminado sem um acordo.",
+    "want": "O IG Metall exigiu um aumento salarial de 5% ao longo de 12 meses, segurança no emprego e compromissos de investimento para os locais industriais.",
+    "changed": "23 de nov.: Cerca de 23.000 trabalhadores em 19 empresas no norte da Alemanha aderiram a uma greve de advertência de 24 horas."
    },
-   "summary": "A 23 de novembro de 2026, o sindicato IG Metall organizou uma greve de aviso de 24 horas em todo o norte da Alemanha, envolvendo aproximadamente 23.000 funcionários de 19 empresas. A ação afetou grandes instalações industriais, incluindo a Mercedes-Benz, a Meyer Werft e a Siemens Gamesa. A greve, que começou para alguns trabalhadores na noite de 22 de novembro, faz parte de uma disputa salarial em escalada. O sindicato exige um aumento salarial de 5% e garantias de segurança no emprego e nas instalações. Os empregadores propuseram um aumento salarial de 1,3% a partir de julho de 2028, sem aumentos permanentes durante os primeiros 20 meses. Os representantes dos empregadores criticaram as greves como irresponsáveis e desproporcionadas. As negociações permaneceram num impasse após três rondas, sem data marcada para novas conversações.",
+   "summary": "Nos dias 22 e 23 de novembro de 2026, o sindicato IG Metall organizou uma greve de advertência de 24 horas no norte da Alemanha, afetando locais industriais em Hamburgo, Bremen, Baixa Saxónia, Schleswig-Holstein e Mecklemburgo-Pomerânia Ocidental. A paralisação envolveu cerca de 23.000 trabalhadores de 19 empresas, incluindo a Mercedes-Benz, a Meyer Werft e a Siemens Gamesa. Na fábrica da Mercedes-Benz em Hamburgo, as linhas de montagem pararam no final do dia 22 de novembro. O sindicato convocou a ação na sequência de três rondas negociais infrutíferas para um acordo coletivo que abrange 3,7 milhões de trabalhadores dos setores metalúrgico e elétrico a nível nacional. O IG Metall exigiu um aumento salarial de 5% por um período de 12 meses, juntamente com compromissos vinculativos sobre investimentos, localização de instalações e retenção de postos de trabalho. Os empregadores ofereceram um pagamento único seguido de um aumento salarial de 1,3% a partir de julho de 2028 ao abrigo de um contrato de 26 meses, classificando as greves como irresponsáveis.",
    "demands": [
-    "Aumento salarial de 5%",
-    "Compromissos sobre segurança no emprego",
-    "Compromissos sobre localizações de instalações",
-    "Compromissos sobre investimentos"
+    "Um aumento salarial de 5% ao longo de 12 meses",
+    "Garantias de segurança no emprego e proteção de locais",
+    "Compromissos vinculativos de investimento e produção"
    ],
-   "response": "Os representantes dos empregadores descreveram as greves como \"irresponsáveis e desproporcionadas\", de acordo com relatórios que citam a Deutsche Welle e a Tagesschau.",
+   "response": "Os empregadores classificaram as greves como irresponsáveis e desproporcionadas, oferecendo um aumento salarial de 1,3% a partir de julho de 2028 juntamente com pagamentos únicos, citando fraqueza económica e custos elevados.",
    "updates": [
-    "O IG Metall anunciou uma greve de aviso de 24 horas para 23 de novembro envolvendo 23.000 trabalhadores no norte da Alemanha.",
-    "A greve de 24 horas ocorreu em todo o norte da Alemanha, incluindo Hamburgo, Bremen e a Baixa Saxónia."
+    "Mais de 150.000 trabalhadores a nível nacional participaram em ações de greve anteriores convocadas pelo IG Metall em aproximadamente 100 empresas.",
+    "O IG Metall anunciou uma greve de advertência de 24 horas em 19 empresas no norte da Alemanha, começando com os turnos da noite de domingo.",
+    "A produção foi interrompida na fábrica da Mercedes-Benz em Hamburgo e noutras instalações industriais quando 23.000 trabalhadores pararam o trabalho."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Aproximadamente 23.000 trabalhadores em 19 empresas no norte da Alemanha, segundo o IG Metall."
+    "crowd": "cerca de 23.000 trabalhadores segundo o IG Metall"
    }
   },
   "nl": {
    "title": "Vakbond IG Metall houdt 24-uurs waarschuwingsstaking in Noord-Duitsland",
-   "seoTitle": "Hamburg IG Metall 24-uurs waarschuwingsstaking",
+   "seoTitle": "24-uurs waarschuwingsstaking IG Metall in Hamburg",
    "tea": {
-    "why": "Werknemers protesteren vanwege een vastgelopen loongeschil en zoeken garanties voor werkgelegenheid te midden van economische onzekerheid in de industriële sector.",
-    "want": "Een loonsverhoging van 5% en bindende toezeggingen met betrekking tot investeringen, productontwikkeling, vestigingslocaties en werkgelegenheidszekerheid.",
-    "changed": "23 november: Ongeveer 23.000 werknemers bij 19 bedrijven in Noord-Duitsland namen deel aan een 24-uurs waarschuwingsstaking."
+    "why": "Werknemers protesteerden tegen vastgelopen loononderhandelingen en voorstellen van werkgevers nadat drie rondes overleggen waren geëindigd zonder een akkoord.",
+    "want": "IG Metall eiste een loonsverhoging van 5% over 12 maanden, baanzekerheid en investeringstoezeggingen voor industriële locaties.",
+    "changed": "23 nov.: Ongeveer 23.000 werknemers bij 19 bedrijven in Noord-Duitsland deden mee aan een 24-uurs waarschuwingsstaking."
    },
-   "summary": "Op 23 november 2026 organiseerde de vakbond IG Metall een 24-uurs waarschuwingsstaking in Noord-Duitsland, waarbij ongeveer 23.000 werknemers van 19 bedrijven betrokken waren. De actie trof grote industriële locaties, waaronder Mercedes-Benz, Meyer Werft en Siemens Gamesa. De staking, die voor sommige werknemers begon in de nacht van 22 november, maakt deel uit van een escalerend loongeschil. De vakbond eist een loonsverhoging van 5% en garanties voor werkgelegenheid en locatieveiligheid. Werkgevers hebben een loonsverhoging van 1,3% voorgesteld vanaf juli 2028, zonder permanente verhogingen voor de eerste 20 maanden. Vertegenwoordigers van werkgevers hebben de stakingen bekritiseerd als onverantwoord en disproportioneel. De onderhandelingen zijn na drie rondes vastgelopen, zonder dat er een datum is vastgesteld voor verdere gesprekken.",
+   "summary": "Op 22 en 23 november 2026 organiseerde de vakbond IG Metall een 24-uurs waarschuwingsstaking in Noord-Duitsland, die industriële locaties in Hamburg, Bremen, Nedersaksen, Sleeswijk-Holstein en Mecklenburg-Voor-Pommeren raakte. Bij de werkonderbreking waren ongeveer 23.000 werknemers van 19 bedrijven betrokken, waaronder Mercedes-Benz, Meyer Werft en Siemens Gamesa. Bij de Mercedes-Benz-fabriek in Hamburg lagen de assemblagelijnen laat op 22 november stil. De vakbond riep tot de actie op na drie vruchteloze onderhandelingsrondes voor een collectieve arbeidsovereenkomst voor 3,7 miljoen werknemers in de metaal- en elektrosector landelijk. IG Metall eiste een loonsverhoging van 5% voor een periode van 12 maanden, samen met bindende toezeggingen over investeringen, locaties en behoud van banen. Werkgevers boden een eenmalige betaling aan, gevolgd door een loonsverhoging van 1,3% vanaf juli 2028 in het kader van een contract van 26 maanden, en omschreven de stakingen als onverantwoordelijk.",
    "demands": [
-    "5% loonsverhoging",
-    "Toezeggingen over werkgelegenheidszekerheid",
-    "Toezeggingen over vestigingslocaties",
-    "Toezeggingen over investeringen"
+    "Een loonsverhoging van 5% over 12 maanden",
+    "Garanties voor baanlokalisatie en vestigingsbescherming",
+    "Bindende investerings- en productietoezeggingen"
    ],
-   "response": "Vertegenwoordigers van werkgevers hebben de stakingen omschreven als \"onverantwoord en disproportioneel\", volgens berichten die Deutsche Welle en Tagesschau citeren.",
+   "response": "Werkgevers noemden de stakingen onverantwoordelijk en buitenproportioneel en boden een loonsverhoging van 1,3% aan vanaf juli 2028, samen met eenmalige betalingen, onder verwijzing naar economische zwakte en hoge kosten.",
    "updates": [
-    "IG Metall kondigde een 24-uurs waarschuwingsstaking aan voor 23 november met 23.000 werknemers in Noord-Duitsland.",
-    "De 24-uurs staking vond plaats in heel Noord-Duitsland, inclusief Hamburg, Bremen en Nedersaksen."
+    "Ruim 150.000 werknemers landelijk namen deel aan eerdere stakingsacties die door IG Metall waren uitgeroepen bij ongeveer 100 bedrijven.",
+    "IG Metall kondigde een 24-uurs waarschuwingsstaking aan bij 19 bedrijven in Noord-Duitsland, beginnend met de zondagnachtploegen.",
+    "De productie werd stilgelegd bij de Mercedes-Benz-fabriek in Hamburg en andere industriële faciliteiten toen 23.000 werknemers het werk neerlegden."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Ongeveer 23.000 werknemers bij 19 bedrijven in Noord-Duitsland, volgens IG Metall."
+    "crowd": "ongeveer 23.000 werknemers volgens IG Metall"
    }
   }
  },
  "endedOn": "2026-11-23",
- "summaryOf": "78deda8fc180"
+ "summaryOf": "2d9fd90eff78"
 }
