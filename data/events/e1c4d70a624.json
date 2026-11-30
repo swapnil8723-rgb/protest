@@ -21,10 +21,12 @@
  "kind": "multi-day",
  "startedOn": "2026-11-20",
  "status": "ongoing",
- "vibe": "heating-up",
+ "vibe": "cooling-down",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "top-10"
+ ],
  "isOngoing": true,
  "published": true,
  "tea": {
@@ -165,12 +167,12 @@
  "conflicts": [],
  "confidence": 0.95,
  "publishers": 10,
- "reports24h": 1,
- "reportsPrev24h": 0,
+ "reports24h": 0,
+ "reportsPrev24h": 1,
  "reports48h": 1,
  "firstSeenAt": "2026-11-21T10:54:00.309Z",
  "lastReportAt": "2026-11-29T16:36:51.000Z",
- "lastCheckedAt": "2026-11-30T12:54:06.648Z",
+ "lastCheckedAt": "2026-11-30T16:53:58.458Z",
  "updatedAt": "2026-11-29T20:55:57.083Z",
  "responseSources": [
   1,
