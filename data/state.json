@@ -1,44 +1,9 @@
 {
  "aiCalls": {
   "day": "2026-12-01",
-  "count": 32
+  "count": 52
  },
  "runs": [
-  {
-   "at": "2026-11-23T02:50:37.303Z",
-   "ms": 299555,
-   "discovered": 52,
-   "fetched": 46,
-   "classified": 36,
-   "protests": 23,
-   "summarized": 17,
-   "published": 691,
-   "live": 19,
-   "aiCalls": 37,
-   "notes": [
-    "run: AI provider gemini, reviewer none (strict auto-publish)",
-    "gdelt: 16 files, 23 protest URLs",
-    "rss indianexpress.com: 403",
-    "rss: 211 protest-word items",
-    "search: 25 single-source stories checked (13 in their own language), 23 other newsrooms found",
-    "sweep: 32 country searches, 0 new leads (rate-limited, stopped early)",
-    "fetch: 46 ok, 6 failed",
-    "classify: new candidate ed0ffedc4f7 \"Inclusive march against male violence in Nottingham\" (Nottingham)",
-    "classify: new candidate efb82de9254 \"Indore Congress leaders protest vegetable market eviction\" (Indore)",
-    "classify: new candidate ecaaaa67807 \"Opposition leader addresses small business rally in Canberra\" (Canberra)",
-    "classify: new candidate ee21108e968 \"Sunrise Movement protesters stage mock retirement party for Chuck Schumer\" (New York City)",
-    "classify: new candidate e9784ebf0be \"Congress leader leads Satya Sanatan Swabhiman Yatra march\" (Lalitpur)",
-    "classify: new candidate ec2e5bcdd45 \"Retirees and workers protest in Iranian cities over living conditions\" (Shush)",
-    "classify: new candidate e1e07933f2e \"CGIL union holds general strike in Liguria against government policies\" (Genoa)",
-    "dedupe: merged e082949c522 (istanbul-press-freedom-protest-nov-2026) into ef30fbf2497 (istanbul-media-freedom-protest-nov-2026), 2 articles",
-    "dedupe: merged e7397305919 into e46d8fb7a6b (berlin-ig-metall-warning-strikes-oct-2026), 1 articles",
-    "dedupe: merged ec7886ab95c into eea50213089 (besancon-cost-of-living-march-nov-2026), 1 articles",
-    "reader: 0 published, 0 held, 0 duplicates, 0 rejected, 0 waiting",
-    "translate: 16 events",
-    "timing: discover+fetch 20s, summaries waiting 48s, classify 17s, dedupe 4s, new summaries 91s, reader reports 1s, translate 118s"
-   ],
-   "translated": 16
-  },
   {
    "at": "2026-11-23T06:50:31.933Z",
    "ms": 337353,
@@ -2649,10 +2614,64 @@
     "timing: discover+fetch 32s, summaries waiting 11s, classify 25s, dedupe 6s, new summaries 41s, reader reports 1s, translate 44s"
    ],
    "translated": 6
+  },
+  {
+   "at": "2026-12-01T08:50:31.142Z",
+   "ms": 765332,
+   "discovered": 65,
+   "fetched": 64,
+   "classified": 49,
+   "protests": 18,
+   "summarized": 8,
+   "published": 830,
+   "live": 13,
+   "aiCalls": 20,
+   "notes": [
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss www.theguardian.com: 403",
+    "rss: 137 protest-word items",
+    "search: 25 single-source stories checked (1 in their own language), 1 other newsrooms found (rate-limited, stopped early)",
+    "sweep: 11 country searches, 0 new leads (rate-limited, stopped early)",
+    "fetch: 64 ok, 1 failed",
+    "classify: new candidate e31d33ea3e9 \"Left parties protest against delimitation bill\" (Chennai)",
+    "classify: new candidate ef0449251c6 \"DSS plans protests against book distorting Basavanna\" (Kalaburagi)",
+    "classify: new candidate e4697b42bb1 \"Mizo Students' Union suspends hunger strike\" (Aizawl)",
+    "classify: new candidate e9c4175b961 \"Cultural initiatives plan protest against budget cuts\" (Vienna)",
+    "classify: new candidate e924b6a455f \"Farmers protest Shaktipeeth Expressway land survey\" (Kolhapur)",
+    "classify: new candidate e800103dbed \"Congress workers call protest outside hospital after MP crash\" (Nagpur)",
+    "classify: new candidate e64d5654f7f \"Civic groups march for European values in Alba Iulia\" (Alba Iulia)",
+    "classify: new candidate e35153446e6 \"Tent camp outside Transport Ministry against Lobau motorway\" (Vienna)",
+    "classify: new candidate eb759a3397d \"BJP workers protest banner vandalism in Durgapur\" (Durgapur)",
+    "dedupe: merged e8a178d00bf into e58a032095b (new-york-city-pro-palestinian-rally-herald-square-nov-2026), 1 articles",
+    "dedupe: merged e8c341a4622 into e58a032095b (new-york-city-pro-palestinian-rally-herald-square-nov-2026), 1 articles",
+    "reader: 0 published, 0 held, 0 duplicates, 0 rejected, 0 waiting",
+    "stories: 6 picked from 140 headlines (2 updates)",
+    "stories: \"North Korean leader Kim Jong Un arrives in Beijing for…\" not published: copies a source: \"foreign minister choe son hui and workers party secretary jo yong won\"",
+    "stories: new spain-sanchez-resignation-election-nov-2026 (6 sources)",
+    "stories: new estonia-russia-border-closure-nov-2026 (3 sources)",
+    "stories: updated us-air-force-cloud-one-hack-nov-2026 (6 sources)",
+    "AI budget: run time cap 12 min reached — remaining work waits for a later run",
+    "translate: stopped: run time cap 12 min reached",
+    "timing: discover+fetch 17s, summaries waiting 0s, classify 376s, dedupe 34s, new summaries 201s, reader reports 0s, translate 136s"
+   ]
   }
  ],
- "gdeltCursor": "20261201050000",
- "lastRunAt": "2026-12-01T04:50:30.568Z",
+ "gdeltCursor": "20261201090000",
+ "lastRunAt": "2026-12-01T08:50:31.142Z",
  "swept": {
   "491155c53329": "2026-11-27T09:50:46.309Z",
   "0ef2cffb68f6": "2026-11-27T09:50:46.309Z",
@@ -3301,5 +3320,5 @@
   "eafbd604c740": "2026-12-01T04:50:50.183Z",
   "89fc0feb7bca": "2026-12-01T04:50:50.183Z"
  },
- "storiesDay": "2026-11-30"
+ "storiesDay": "2026-12-01"
 }

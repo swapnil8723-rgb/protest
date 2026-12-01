@@ -1,17 +1,16 @@
 {
  "slug": "us-air-force-cloud-one-hack-nov-2026",
- "title": "Hackers breach US Air Force Cloud One military platform",
- "seoTitle": "US Air Force Cloud One breached by hackers",
- "topic": "world",
+ "title": "UK Prime Minister confirms AI-enabled cyber attack on Department for Work and Pensions",
+ "seoTitle": "UK DWP cyber attack confirmed as AI-enabled",
+ "topic": "politics",
  "countries": [
-  "us"
+  "gb"
  ],
  "status": "developing",
  "startedOn": "2026-11-27",
- "dek": "Unidentified hackers breached the US Air Force's Cloud One computing platform, according to media reports. The Pentagon declined to confirm or deny the intrusion while maintaining its systems are secure.",
- "happened": "On 27 November 2026, media outlets reported that hackers breached Cloud One, the US Air Force's primary cloud computing platform. According to Reuters, the intrusion was uncovered during a system upgrade when attackers exploited a software vulnerability to gain access to the control system. The Air Force subsequently paused planned platform migrations, blocked updates to running applications, and revoked certain administrator permissions. Investigators contacted US Cyber Command to evaluate the incident. Cloud One integrates infrastructure from Amazon, Microsoft, Google, and Oracle, supporting critical functions such as logistics, aircraft maintenance, personnel records, ammunition tracking across more than 200 locations, and North American air defense radar integration. It remains unconfirmed whether classified data or sensitive military information was stolen. In response to inquiries, the US Department of Defense declined to confirm or deny the breach, citing operational security policy, while maintaining that military systems remain safe and operational.",
+ "dek": "Prime Minister Andy Burnham confirmed that a cyber attack on the Department for Work and Pensions was enabled by AI tools. While online services remain offline, the government reports that benefit payments are continuing as normal.",
+ "happened": "On 27 November 2026, the UK Department for Work and Pensions (DWP) took several online services offline following a cyber attack. According to Prime Minister Andy Burnham, the speed and nature of the activity indicated the incident was enabled using AI tools. Speaking to the Liaison Committee on 30 November, the Prime Minister stated that the government had a well-rehearsed plan in place and took systems offline as a precaution. The DWP has deployed 600 additional staff to manage telephone inquiries while online platforms for services such as Universal Credit and state pensions remain suspended. The department processes approximately 2.5 million payments daily, and officials confirmed that regular benefits and pensions payments are continuing. The DWP stated there is currently no evidence that personal data has been compromised. Investigations are being led by the National Cyber Security Centre and the Government Cyber Coordination Centre. The government has also initiated a review of cybersecurity defenses across the public sector.",
  "happenedSources": [
-  1,
   2,
   3,
   4,
@@ -20,77 +19,82 @@
  ],
  "sides": [
   {
-   "who": "US Department of Defense",
-   "says": "Asserted that its systems remain safe and managed continuously, while declining to address network intrusion reports due to security policies. Official statements noted that \"systems are safe, secure, and managed 24/7 by the best experts and teams in the world.\"",
+   "who": "UK Government",
+   "says": "Prime Minister Andy Burnham confirmed the attack was \"enabled using AI tools\" and stated there is \"no evidence at this point that personal data has been taken.\" The department has implemented a response plan and deployed extra staff to support claimants.",
    "sources": [
-    1,
     2,
-    5
-   ]
-  },
-  {
-   "who": "US Air Force",
-   "says": "Declined to comment on network security or operational status, stating it \"does not comment on the security posture, vulnerabilities or operational status of specific networks and systems.\"",
-   "sources": [
     4,
     5
    ]
+  },
+  {
+   "who": "SmartSearch",
+   "says": "CEO Phil Cotter warned that criminals may exploit the disruption to target vulnerable people through fraudulent emails or text messages, advising the public to avoid clicking links and to use official channels.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "who": "Cybersecurity experts",
+   "says": "Trevor Dearing of Illumio noted that \"AI-enabled\" can have various meanings and that AI often accelerates existing threats by helping attackers gain access faster.",
+   "sources": [
+    2
+   ]
   }
  ],
- "next": "US Cyber Command will continue evaluating potential data exposure while system updates and back-office migrations remain paused.",
+ "next": "The government has not provided a timeline for the restoration of online services. Investigations by the National Cyber Security Centre and the Government Cyber Coordination Centre are ongoing.",
  "nextSources": [
+  2,
   3,
-  4,
-  5,
   6
  ],
- "summary": "Hackers breached the US Air Force's Cloud One computing platform, according to reports published on 27 November 2026. The platform hosts critical operational applications, including weapons inventory tracking at over 200 sites and air defense radar integration. The intrusion was discovered during a system upgrade. The Air Force suspended updates and involved US Cyber Command, while the Pentagon declined to confirm the breach, maintaining its systems are secure.",
+ "summary": "The UK Department for Work and Pensions (DWP) is managing the aftermath of a cyber attack that forced the suspension of various online services on 27 November 2026. Prime Minister Andy Burnham confirmed the attack was enabled by AI tools but stated that regular benefit payments are continuing and there is no evidence of data theft. The government has deployed extra staff to handle phone inquiries and is conducting a cross-government review of cybersecurity defenses. Officials have urged the public to remain cautious of potential fraud attempts related to the incident.",
  "sources": [
   {
    "n": 1,
-   "url": "https://www.nzherald.co.nz/world/us-military-says-its-cyber-systems-are-secure-after-reports-of-air-force-hack/WKMGOF5KWFAQ7GUEWQDJRNEPZY/",
-   "publisher": "nzherald.co.nz",
-   "title": "US Air Force cloud platform reportedly hacked, Pentagon won't confirm",
-   "publishedAt": "2026-11-28T05:15:11.622Z"
+   "url": "https://thedroidguy.com/dwp-cyberattack-ai-enabled-what-it-means-1303979",
+   "publisher": "thedroidguy.com",
+   "title": "UK DWP Cyberattack Probably AI-Enabled, PM Burnham Says: What It Means",
+   "publishedAt": "2026-11-30T20:40:00.000Z"
   },
   {
    "n": 2,
-   "url": "https://www.tbsnews.net/worldbiz/usa/us-military-says-systems-secure-after-reported-air-force-cloud-platform-breach-1616246",
-   "publisher": "tbsnews.net",
-   "title": "US military says systems secure after reported Air Force cloud platform breach",
-   "publishedAt": "2026-11-28T05:10:00.000Z"
+   "url": "https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/",
+   "publisher": "cityam.com",
+   "title": "Prime Minsiter confirms DWP cyber attack was AI-assisted",
+   "publishedAt": "2026-11-30T16:21:25.000Z"
   },
   {
    "n": 3,
-   "url": "https://interestingengineering.com/military/us-air-force-cloud-one-cyberattack",
-   "publisher": "interestingengineering.com",
-   "title": "US Air Force Cloud One breach puts military systems under scrutiny",
-   "publishedAt": "2026-11-27T19:32:35.000Z"
+   "url": "https://www.getsurrey.co.uk/news/cost-of-living/dwp-shares-data-loss-update-34987591",
+   "publisher": "getsurrey.co.uk",
+   "title": "DWP shares",
+   "publishedAt": "2026-11-30T16:06:28.000Z"
   },
   {
    "n": 4,
-   "url": "https://www.aerotime.aero/articles/us-air-force-cloud-one-cyberattack",
-   "publisher": "aerotime.aero",
-   "title": "Hackers breach US Air Force Cloud One platform",
-   "publishedAt": "2026-11-27T19:28:25.000Z"
+   "url": "https://www.standard.co.uk/news/politics/department-work-pensions-ai-enabled-cyber-attack-prime-minister-andy-burnham-b1307052.html",
+   "publisher": "standard.co.uk",
+   "title": "Prime Minister Andy Burnham gives major update on ‘serious’ DWP cyber attack",
+   "publishedAt": "2026-11-30T15:58:29.000Z"
   },
   {
    "n": 5,
-   "url": "https://www.military.com/us-air-force-computing-platform-breached-by-hackers-report",
-   "publisher": "military.com",
-   "title": "Hackers Breached Air Force Cloud One, System Behind Payroll, Munition Tracking and Air Defense Radar: Report",
-   "publishedAt": "2026-11-27T18:28:40.000Z"
+   "url": "https://www.thenews.com.pk/latest/1425828-andy-burnham-unveils-ai-safety-principles-after-confirming-dwp-cyberattack-was-ai-enabled",
+   "publisher": "thenews.com.pk",
+   "title": "Andy Burnham unveils AI safety principles after confirming DWP cyberattack was AI-enabled",
+   "publishedAt": "2026-11-30T15:55:50.000Z"
   },
   {
    "n": 6,
-   "url": "https://coinpedia.org/crypto-live-news/us-air-force-hacked-as-cyberattack-breaches-cloud-one-platform/",
-   "publisher": "coinpedia.org",
-   "title": "US Air Force Hacked as Cyberattack Breaches Cloud One Platform",
-   "publishedAt": "2026-11-27T12:03:52.000Z"
+   "url": "https://cryptobriefing.com/uk-pm-ai-enabled-cyber-attack-dwp/",
+   "publisher": "cryptobriefing.com",
+   "title": "UK prime minister says AI tools enabled cyber attack on pensions and benefits services",
+   "publishedAt": "2026-11-30T15:35:27.000Z"
   }
  ],
  "conflicts": [],
- "verifiedAt": "2026-11-28T09:56:16.770Z",
- "updatedAt": "2026-11-28T09:56:16.770Z",
+ "verifiedAt": "2026-12-01T09:01:31.355Z",
+ "updatedAt": "2026-12-01T09:01:31.355Z",
  "auto": true
 }
