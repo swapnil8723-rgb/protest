@@ -13,53 +13,54 @@
   "citySlug": "florence",
   "regionSlug": "tuscany"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
-  "students",
   "labour",
+  "students",
   "prices"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-04",
- "status": "ongoing",
- "vibe": "heating-up",
+ "status": "ended",
+ "vibe": "wrapped-up",
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
   "low-confidence"
  ],
- "isOngoing": true,
+ "isOngoing": false,
  "published": true,
  "tea": {
   "why": "Protesters are demonstrating against the rising cost of living, government repression, and military rearmament.",
-  "want": "The protesters demand an end to the current economic policies and state repression.",
-  "changed": "Dec 4: Police and protesters clashed in Florence, resulting in two injuries and one detention."
+  "want": "The protesters are calling for an end to the cost of living crisis and state repression.",
+  "changed": "Dec 4: Police intervened during a student march in Florence, resulting in two injuries and one detention."
  },
- "summary": "On December 4, 2026, students and various trade unions held a demonstration in Florence, Italy. Organised by the Studenti Autorganizzati Firenze (Saf) and local school collectives, the march began at Piazza Santissima Annunziata under the banner 'Against the cost of living and repression, revolution.' Simultaneously, a general strike called by unions including Cub, Sgb, and Sgc caused significant transport disruptions across Tuscany. Tensions escalated when protesters attempted to reach Piazza della Signoria, leading to police intervention at Piazza San Firenze. According to reports, participants used smoke bombs and chanted slogans against law enforcement. Authorities blocked access to the square, and the situation remained tense with students refusing to disperse until a detained protester was released. Two people were reported injured, and one student was detained during the confrontation.",
+ "summary": "On December 4, 2026, a general strike and student demonstrations took place in Florence, Italy. The general strike, involving unions such as Cub, Sgb, Sgc, and Usb, caused significant disruptions to public transport, including buses, trams, and trains. Simultaneously, a student march organised by the Studenti Autorganizzati Firenze (Saf) and local school collectives moved from Piazza Santissima Annunziata. According to reports, tensions escalated when participants attempted to enter Via dei Gondi to reach Piazza della Signoria. Police blocked the path, leading to a confrontation. Approximately 300 students participated in the march, with around 100 remaining in Piazza San Firenze following the police intervention. Authorities reported two injuries and one person detained during the event. The demonstrators demanded action against the cost of living and state repression.",
  "organizers": [
-  "Studenti Autorganizzati Firenze",
   "Cub",
   "Sgb",
   "Sgc",
-  "Usb trasporti"
+  "Usb",
+  "Studenti Autorganizzati Firenze (Saf)",
+  "local school collectives"
  ],
  "demands": [
-  "End to the cost of living crisis",
-  "End to repression",
-  "End to rearmament"
+  "Address the cost of living crisis",
+  "End state repression",
+  "Oppose military rearmament"
  ],
- "response": "Police intervened to block the marchers from entering via dei Gondi to reach Piazza della Signoria, resulting in a 'lightening charge' against the crowd, according to Il Fatto Quotidiano.",
+ "response": "Police intervened to block the student march from entering Piazza della Signoria, resulting in a confrontation. According to reports, two people were injured and one student was detained.",
  "numbers": {
   "crowd": {
    "value": 300,
-   "text": "Approximately 300 students participated in the march according to Il Fatto Quotidiano.",
+   "text": "approximately 300 students",
    "sources": [
     2
    ]
   },
   "arrests": {
    "value": 1,
-   "text": "One student was detained during the clashes according to Il Fatto Quotidiano and Repubblica.",
+   "text": "one student was detained",
    "sources": [
     1,
     2
@@ -67,7 +68,7 @@
   },
   "injuries": {
    "value": 2,
-   "text": "Two people were reported injured according to Repubblica.",
+   "text": "two people injured",
    "sources": [
     1
    ]
@@ -76,21 +77,14 @@
  "updates": [
   {
    "at": "2026-12-04",
-   "text": "A general strike by transport unions caused widespread train cancellations and delays across Tuscany.",
+   "text": "A general strike causes widespread transport disruptions across Tuscany.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-04",
-   "text": "Students marched from Piazza Santissima Annunziata to Piazza San Firenze, where clashes with police occurred.",
-   "sources": [
-    2
-   ]
-  },
-  {
-   "at": "2026-12-04",
-   "text": "Police blocked access to Piazza della Signoria, and one student was detained following a police charge.",
+   "text": "Students march in Florence, leading to a police confrontation and one detention.",
    "sources": [
     2
    ]
@@ -118,128 +112,125 @@
  "reports24h": 2,
  "reportsPrev24h": 0,
  "reports48h": 2,
- "firstSeenAt": "2026-12-04T13:51:52.176Z",
+ "firstSeenAt": "2026-11-28T16:58:22.695Z",
  "lastReportAt": "2026-12-04T12:12:24.000Z",
- "lastCheckedAt": "2026-12-04T13:54:44.874Z",
- "updatedAt": "2026-12-04T13:54:44.291Z",
+ "lastCheckedAt": "2026-12-04T17:56:34.496Z",
+ "updatedAt": "2026-12-04T17:56:09.911Z",
  "responseSources": [
+  1,
   2
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-04T13:54:44.291Z",
- "summaryOf": "8e8cc0879951",
+ "summarizedAt": "2026-12-04T17:56:09.911Z",
+ "summaryOf": "a2ce1c143e52",
  "publishedAt": "2026-12-04T13:54:44.874Z",
  "i18n": {
-  "of": "7ac0a20a5b3c6715",
-  "at": "2026-12-04T13:55:21.332Z",
+  "of": "e62ca61a6606645c",
+  "at": "2026-12-04T17:58:50.918Z",
   "tries": 1,
   "es": {
    "title": "Estudiantes y sindicatos protestan en Florencia contra el coste de la vida y la represión",
    "seoTitle": "Protesta estudiantil y sindical en Florencia",
    "tea": {
     "why": "Los manifestantes se manifiestan contra el aumento del coste de la vida, la represión gubernamental y el rearme militar.",
-    "want": "Los manifestantes exigen el fin de las políticas económicas actuales y de la represión estatal.",
-    "changed": "4 de dic.: La policía y los manifestantes se enfrentaron en Florencia, lo que resultó en dos heridos y un detenido."
+    "want": "Los manifestantes piden el fin de la crisis del coste de la vida y de la represión estatal.",
+    "changed": "4 de diciembre: La policía intervino durante una marcha estudiantil en Florencia, lo que resultó en dos heridos y un detenido."
    },
-   "summary": "El 4 de diciembre de 2026, estudiantes y varios sindicatos celebraron una manifestación en Florencia, Italia. Organizada por Studenti Autorganizzati Firenze (Saf) y colectivos escolares locales, la marcha comenzó en la Piazza Santissima Annunziata bajo el lema 'Contra el coste de la vida y la represión, revolución'. Simultáneamente, una huelga general convocada por sindicatos como Cub, Sgb y Sgc provocó importantes interrupciones en el transporte en toda la Toscana. La tensión aumentó cuando los manifestantes intentaron llegar a la Piazza della Signoria, lo que provocó la intervención policial en la Piazza San Firenze. Según los informes, los participantes utilizaron bombas de humo y corearon consignas contra las fuerzas del orden. Las autoridades bloquearon el acceso a la plaza y la situación permaneció tensa, con los estudiantes negándose a dispersarse hasta que un manifestante detenido fuera puesto en libertad. Se informó de dos personas heridas y un estudiante fue detenido durante el enfrentamiento.",
+   "summary": "El 4 de diciembre de 2026, tuvieron lugar una huelga general y manifestaciones estudiantiles en Florencia, Italia. La huelga general, que contó con la participación de sindicatos como Cub, Sgb, Sgc y Usb, provocó importantes interrupciones en el transporte público, incluidos autobuses, tranvías y trenes. Simultáneamente, una marcha estudiantil organizada por Studenti Autorganizzati Firenze (Saf) y colectivos escolares locales partió de la Piazza Santissima Annunziata. Según los informes, la tensión aumentó cuando los participantes intentaron entrar en Via dei Gondi para llegar a la Piazza della Signoria. La policía bloqueó el paso, lo que dio lugar a un enfrentamiento. Aproximadamente 300 estudiantes participaron en la marcha, y alrededor de 100 permanecieron en la Piazza San Firenze tras la intervención policial. Las autoridades informaron de dos heridos y un detenido durante el suceso. Los manifestantes exigieron medidas contra el coste de la vida y la represión estatal.",
    "demands": [
-    "Fin de la crisis del coste de la vida",
-    "Fin de la represión",
-    "Fin del rearme"
+    "Abordar la crisis del coste de la vida",
+    "Poner fin a la represión estatal",
+    "Oponerse al rearme militar"
    ],
-   "response": "La policía intervino para impedir que los manifestantes entraran por via dei Gondi para llegar a la Piazza della Signoria, lo que resultó en una 'carga ligera' contra la multitud, según Il Fatto Quotidiano.",
+   "response": "La policía intervino para impedir que la marcha estudiantil entrara en la Piazza della Signoria, lo que provocó un enfrentamiento. Según los informes, dos personas resultaron heridas y un estudiante fue detenido.",
    "updates": [
-    "Una huelga general de los sindicatos de transporte provocó cancelaciones y retrasos generalizados de trenes en toda la Toscana.",
-    "Los estudiantes marcharon desde la Piazza Santissima Annunziata hasta la Piazza San Firenze, donde se produjeron enfrentamientos con la policía.",
-    "La policía bloqueó el acceso a la Piazza della Signoria y un estudiante fue detenido tras una carga policial."
+    "Una huelga general provoca interrupciones generalizadas del transporte en toda la Toscana.",
+    "Los estudiantes se manifiestan en Florencia, lo que da lugar a un enfrentamiento con la policía y a una detención."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Aproximadamente 300 estudiantes participaron en la marcha según Il Fatto Quotidiano.",
-    "arrests": "Un estudiante fue detenido durante los enfrentamientos según Il Fatto Quotidiano y Repubblica.",
-    "injuries": "Dos personas fueron reportadas heridas según Repubblica."
+    "crowd": "aproximadamente 300 estudiantes",
+    "arrests": "un estudiante fue detenido",
+    "injuries": "dos personas heridas"
    }
   },
   "fr": {
-   "title": "Des étudiants et des syndicats manifestent à Florence contre le coût de la vie et la répression",
+   "title": "Étudiants et syndicats manifestent à Florence contre le coût de la vie et la répression",
    "seoTitle": "Manifestation étudiante et syndicale à Florence",
    "tea": {
     "why": "Les manifestants protestent contre la hausse du coût de la vie, la répression gouvernementale et le réarmement militaire.",
-    "want": "Les manifestants exigent la fin des politiques économiques actuelles et de la répression étatique.",
-    "changed": "4 déc. : La police et les manifestants se sont affrontés à Florence, faisant deux blessés et une interpellation."
+    "want": "Les manifestants demandent la fin de la crise du coût de la vie et de la répression étatique.",
+    "changed": "4 décembre : La police est intervenue lors d'une marche étudiante à Florence, faisant deux blessés et une personne interpellée."
    },
-   "summary": "Le 4 décembre 2026, des étudiants et divers syndicats ont organisé une manifestation à Florence, en Italie. Organisée par les Studenti Autorganizzati Firenze (Saf) et des collectifs scolaires locaux, la marche a débuté sur la Piazza Santissima Annunziata sous la bannière « Contre le coût de la vie et la répression, révolution ». Simultanément, une grève générale appelée par des syndicats dont Cub, Sgb et Sgc a causé d'importantes perturbations des transports dans toute la Toscane. Les tensions ont escaladé lorsque les manifestants ont tenté d'atteindre la Piazza della Signoria, menant à une intervention policière sur la Piazza San Firenze. Selon les rapports, les participants ont utilisé des fumigènes et scandé des slogans contre les forces de l'ordre. Les autorités ont bloqué l'accès à la place, et la situation est restée tendue, les étudiants refusant de se disperser jusqu'à ce qu'un manifestant interpellé soit libéré. Deux personnes ont été signalées blessées et un étudiant a été interpellé lors de la confrontation.",
+   "summary": "Le 4 décembre 2026, une grève générale et des manifestations étudiantes ont eu lieu à Florence, en Italie. La grève générale, impliquant des syndicats tels que Cub, Sgb, Sgc et Usb, a causé d'importantes perturbations dans les transports publics, notamment les bus, les tramways et les trains. Parallèlement, une marche étudiante organisée par les Studenti Autorganizzati Firenze (Saf) et des collectifs scolaires locaux est partie de la Piazza Santissima Annunziata. Selon les rapports, les tensions se sont intensifiées lorsque les participants ont tenté d'entrer dans la Via dei Gondi pour rejoindre la Piazza della Signoria. La police a bloqué le passage, menant à une confrontation. Environ 300 étudiants ont participé à la marche, et une centaine sont restés sur la Piazza San Firenze après l'intervention policière. Les autorités ont fait état de deux blessés et d'une personne interpellée au cours de l'événement. Les manifestants ont exigé des mesures contre le coût de la vie et la répression étatique.",
    "demands": [
-    "Fin de la crise du coût de la vie",
-    "Fin de la répression",
-    "Fin du réarmement"
+    "Lutter contre la crise du coût de la vie",
+    "Mettre fin à la répression étatique",
+    "S'opposer au réarmement militaire"
    ],
-   "response": "La police est intervenue pour empêcher les manifestants d'entrer par la via dei Gondi pour atteindre la Piazza della Signoria, entraînant une « charge légère » contre la foule, selon Il Fatto Quotidiano.",
+   "response": "La police est intervenue pour empêcher la marche étudiante d'entrer sur la Piazza della Signoria, ce qui a entraîné une confrontation. Selon les rapports, deux personnes ont été blessées et un étudiant a été interpellé.",
    "updates": [
-    "Une grève générale des syndicats de transport a causé des annulations et des retards de trains généralisés dans toute la Toscane.",
-    "Les étudiants ont marché de la Piazza Santissima Annunziata à la Piazza San Firenze, où des affrontements avec la police ont eu lieu.",
-    "La police a bloqué l'accès à la Piazza della Signoria, et un étudiant a été interpellé suite à une charge policière."
+    "Une grève générale provoque des perturbations généralisées des transports en Toscane.",
+    "Des étudiants manifestent à Florence, menant à une confrontation avec la police et une interpellation."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Environ 300 étudiants ont participé à la marche selon Il Fatto Quotidiano.",
-    "arrests": "Un étudiant a été interpellé lors des affrontements selon Il Fatto Quotidiano et Repubblica.",
-    "injuries": "Deux personnes ont été signalées blessées selon Repubblica."
+    "crowd": "environ 300 étudiants",
+    "arrests": "un étudiant a été interpellé",
+    "injuries": "deux personnes blessées"
    }
   },
   "de": {
-   "title": "Studenten und Gewerkschaften protestieren in Florenz gegen Lebenshaltungskosten und Unterdrückung",
+   "title": "Studierende und Gewerkschaften protestieren in Florenz gegen Lebenshaltungskosten und Repression",
    "seoTitle": "Studenten- und Gewerkschaftsprotest in Florenz",
    "tea": {
-    "why": "Die Demonstranten protestieren gegen die steigenden Lebenshaltungskosten, staatliche Unterdrückung und militärische Aufrüstung.",
-    "want": "Die Demonstranten fordern ein Ende der aktuellen Wirtschaftspolitik und der staatlichen Unterdrückung.",
-    "changed": "4. Dez.: Polizei und Demonstranten stießen in Florenz zusammen, was zu zwei Verletzten und einer Festnahme führte."
+    "why": "Die Demonstranten protestieren gegen die steigenden Lebenshaltungskosten, staatliche Repression und militärische Aufrüstung.",
+    "want": "Die Demonstranten fordern ein Ende der Lebenshaltungskostenkrise und der staatlichen Repression.",
+    "changed": "4. Dezember: Die Polizei griff während eines Studentenmarsches in Florenz ein, was zu zwei Verletzten und einer Festnahme führte."
    },
-   "summary": "Am 4. Dezember 2026 hielten Studenten und verschiedene Gewerkschaften eine Demonstration in Florenz, Italien, ab. Organisiert von den Studenti Autorganizzati Firenze (Saf) und lokalen Schulkollektiven, begann der Marsch auf der Piazza Santissima Annunziata unter dem Banner 'Gegen die Lebenshaltungskosten und Unterdrückung, Revolution'. Gleichzeitig verursachte ein von Gewerkschaften wie Cub, Sgb und Sgc ausgerufener Generalstreik erhebliche Transportstörungen in der gesamten Toskana. Die Spannungen eskalierten, als Demonstranten versuchten, die Piazza della Signoria zu erreichen, was zu einem Polizeieinsatz auf der Piazza San Firenze führte. Berichten zufolge verwendeten die Teilnehmer Rauchbomben und skandierten Slogans gegen die Strafverfolgungsbehörden. Die Behörden blockierten den Zugang zum Platz, und die Situation blieb angespannt, da sich die Studenten weigerten, sich zu zerstreuen, bis ein festgenommener Demonstrant freigelassen wurde. Zwei Personen wurden als verletzt gemeldet, und ein Student wurde während der Konfrontation festgenommen.",
+   "summary": "Am 4. Dezember 2026 fanden in Florenz, Italien, ein Generalstreik und Studentendemonstrationen statt. Der Generalstreik, an dem Gewerkschaften wie Cub, Sgb, Sgc und Usb beteiligt waren, verursachte erhebliche Störungen im öffentlichen Nahverkehr, einschließlich Bussen, Straßenbahnen und Zügen. Gleichzeitig bewegte sich ein von den Studenti Autorganizzati Firenze (Saf) und lokalen Schulkollektiven organisierter Studentenmarsch von der Piazza Santissima Annunziata aus. Berichten zufolge eskalierten die Spannungen, als die Teilnehmer versuchten, in die Via dei Gondi zu gelangen, um die Piazza della Signoria zu erreichen. Die Polizei blockierte den Weg, was zu einer Konfrontation führte. Etwa 300 Studierende nahmen an dem Marsch teil, wobei etwa 100 nach dem Polizeieinsatz auf der Piazza San Firenze blieben. Die Behörden meldeten zwei Verletzte und eine festgenommene Person während des Ereignisses. Die Demonstranten forderten Maßnahmen gegen die Lebenshaltungskosten und die staatliche Repression.",
    "demands": [
-    "Ende der Lebenshaltungskostenkrise",
-    "Ende der Unterdrückung",
-    "Ende der Aufrüstung"
+    "Die Lebenshaltungskostenkrise angehen",
+    "Staatliche Repression beenden",
+    "Gegen militärische Aufrüstung eintreten"
    ],
-   "response": "Die Polizei intervenierte, um die Marschierer daran zu hindern, über die via dei Gondi die Piazza della Signoria zu erreichen, was laut Il Fatto Quotidiano zu einer 'leichten Attacke' gegen die Menge führte.",
+   "response": "Die Polizei griff ein, um den Studentenmarsch am Betreten der Piazza della Signoria zu hindern, was zu einer Konfrontation führte. Berichten zufolge wurden zwei Personen verletzt und ein Student festgenommen.",
    "updates": [
-    "Ein Generalstreik der Verkehrsgewerkschaften verursachte weit verbreitete Zugausfälle und Verspätungen in der gesamten Toskana.",
-    "Studenten marschierten von der Piazza Santissima Annunziata zur Piazza San Firenze, wo es zu Zusammenstößen mit der Polizei kam.",
-    "Die Polizei blockierte den Zugang zur Piazza della Signoria, und ein Student wurde nach einer Polizeiaufstellung festgenommen."
+    "Ein Generalstreik verursacht weitreichende Transportstörungen in der gesamten Toskana.",
+    "Studierende marschieren in Florenz, was zu einer Konfrontation mit der Polizei und einer Festnahme führt."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Etwa 300 Studenten nahmen laut Il Fatto Quotidiano an dem Marsch teil.",
-    "arrests": "Ein Student wurde laut Il Fatto Quotidiano und Repubblica während der Zusammenstöße festgenommen.",
-    "injuries": "Zwei Personen wurden laut Repubblica als verletzt gemeldet."
+    "crowd": "etwa 300 Studierende",
+    "arrests": "ein Student wurde festgenommen",
+    "injuries": "zwei Personen verletzt"
    }
   },
   "it": {
    "title": "Studenti e sindacati protestano a Firenze contro il costo della vita e la repressione",
    "seoTitle": "Protesta studentesca e sindacale a Firenze",
    "tea": {
-    "why": "I manifestanti stanno dimostrando contro l'aumento del costo della vita, la repressione governativa e il riarmo militare.",
-    "want": "I manifestanti chiedono la fine delle attuali politiche economiche e della repressione statale.",
-    "changed": "4 dic.: Polizia e manifestanti si sono scontrati a Firenze, provocando due feriti e un fermo."
+    "why": "I manifestanti protestano contro l'aumento del costo della vita, la repressione governativa e il riarmo militare.",
+    "want": "I manifestanti chiedono la fine della crisi del costo della vita e della repressione statale.",
+    "changed": "4 dicembre: La polizia è intervenuta durante un corteo studentesco a Firenze, causando due feriti e un fermo."
    },
-   "summary": "Il 4 dicembre 2026, studenti e vari sindacati hanno tenuto una manifestazione a Firenze, in Italia. Organizzata dagli Studenti Autorganizzati Firenze (Saf) e da collettivi scolastici locali, la marcia è iniziata in Piazza Santissima Annunziata sotto lo striscione 'Contro il costo della vita e la repressione, rivoluzione'. Contemporaneamente, uno sciopero generale indetto da sindacati tra cui Cub, Sgb e Sgc ha causato significativi disagi ai trasporti in tutta la Toscana. Le tensioni sono aumentate quando i manifestanti hanno tentato di raggiungere Piazza della Signoria, portando all'intervento della polizia in Piazza San Firenze. Secondo i rapporti, i partecipanti hanno usato fumogeni e scandito slogan contro le forze dell'ordine. Le autorità hanno bloccato l'accesso alla piazza e la situazione è rimasta tesa, con gli studenti che si sono rifiutati di disperdersi finché un manifestante fermato non fosse stato rilasciato. Due persone sono state segnalate come ferite e uno studente è stato fermato durante lo scontro.",
+   "summary": "Il 4 dicembre 2026, a Firenze, in Italia, si sono svolti uno sciopero generale e manifestazioni studentesche. Lo sciopero generale, che ha coinvolto sindacati come Cub, Sgb, Sgc e Usb, ha causato notevoli disagi al trasporto pubblico, inclusi autobus, tram e treni. Contemporaneamente, un corteo studentesco organizzato dagli Studenti Autorganizzati Firenze (Saf) e da collettivi scolastici locali si è mosso da Piazza Santissima Annunziata. Secondo quanto riferito, la tensione è salita quando i partecipanti hanno tentato di entrare in Via dei Gondi per raggiungere Piazza della Signoria. La polizia ha bloccato il passaggio, portando a uno scontro. Circa 300 studenti hanno partecipato al corteo, con circa 100 persone rimaste in Piazza San Firenze dopo l'intervento della polizia. Le autorità hanno segnalato due feriti e una persona fermata durante l'evento. I manifestanti hanno chiesto azioni contro il costo della vita e la repressione statale.",
    "demands": [
-    "Fine della crisi del costo della vita",
-    "Fine della repressione",
-    "Fine del riarmo"
+    "Affrontare la crisi del costo della vita",
+    "Porre fine alla repressione statale",
+    "Opporsi al riarmo militare"
    ],
-   "response": "La polizia è intervenuta per bloccare i manifestanti dall'entrare in via dei Gondi per raggiungere Piazza della Signoria, provocando una 'carica di alleggerimento' contro la folla, secondo Il Fatto Quotidiano.",
+   "response": "La polizia è intervenuta per impedire al corteo studentesco di entrare in Piazza della Signoria, provocando uno scontro. Secondo i rapporti, due persone sono rimaste ferite e uno studente è stato fermato.",
    "updates": [
-    "Uno sciopero generale dei sindacati dei trasporti ha causato diffuse cancellazioni di treni e ritardi in tutta la Toscana.",
-    "Gli studenti hanno marciato da Piazza Santissima Annunziata a Piazza San Firenze, dove si sono verificati scontri con la polizia.",
-    "La polizia ha bloccato l'accesso a Piazza della Signoria e uno studente è stato fermato in seguito a una carica della polizia."
+    "Uno sciopero generale causa diffusi disagi ai trasporti in tutta la Toscana.",
+    "Gli studenti marciano a Firenze, portando a uno scontro con la polizia e a un fermo."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Circa 300 studenti hanno partecipato alla marcia secondo Il Fatto Quotidiano.",
-    "arrests": "Uno studente è stato fermato durante gli scontri secondo Il Fatto Quotidiano e Repubblica.",
-    "injuries": "Due persone sono state segnalate come ferite secondo Repubblica."
+    "crowd": "circa 300 studenti",
+    "arrests": "uno studente è stato fermato",
+    "injuries": "due persone ferite"
    }
   },
   "pt": {
@@ -247,26 +238,25 @@
    "seoTitle": "Protesto estudantil e sindical em Florença",
    "tea": {
     "why": "Os manifestantes estão a demonstrar contra o aumento do custo de vida, a repressão governamental e o rearmamento militar.",
-    "want": "Os manifestantes exigem o fim das políticas económicas atuais e da repressão estatal.",
-    "changed": "4 de dez.: A polícia e os manifestantes entraram em confronto em Florença, resultando em dois feridos e uma detenção."
+    "want": "Os manifestantes pedem o fim da crise do custo de vida e da repressão estatal.",
+    "changed": "4 de dezembro: A polícia interveio durante uma marcha estudantil em Florença, resultando em dois feridos e um detido."
    },
-   "summary": "No dia 4 de dezembro de 2026, estudantes e vários sindicatos realizaram uma manifestação em Florença, Itália. Organizada pelos Studenti Autorganizzati Firenze (Saf) e coletivos escolares locais, a marcha começou na Piazza Santissima Annunziata sob o lema 'Contra o custo de vida e a repressão, revolução'. Simultaneamente, uma greve geral convocada por sindicatos incluindo Cub, Sgb e Sgc causou perturbações significativas nos transportes em toda a Toscana. As tensões aumentaram quando os manifestantes tentaram chegar à Piazza della Signoria, levando à intervenção policial na Piazza San Firenze. Segundo relatos, os participantes usaram bombas de fumo e entoaram palavras de ordem contra as forças da autoridade. As autoridades bloquearam o acesso à praça e a situação permaneceu tensa, com os estudantes a recusarem-se a dispersar até que um manifestante detido fosse libertado. Duas pessoas foram reportadas como feridas e um estudante foi detido durante o confronto.",
+   "summary": "No dia 4 de dezembro de 2026, uma greve geral e manifestações estudantis ocorreram em Florença, Itália. A greve geral, envolvendo sindicatos como Cub, Sgb, Sgc e Usb, causou perturbações significativas nos transportes públicos, incluindo autocarros, elétricos e comboios. Simultaneamente, uma marcha estudantil organizada pelos Studenti Autorganizzati Firenze (Saf) e coletivos escolares locais partiu da Piazza Santissima Annunziata. Segundo relatos, as tensões escalaram quando os participantes tentaram entrar na Via dei Gondi para chegar à Piazza della Signoria. A polícia bloqueou o caminho, levando a um confronto. Aproximadamente 300 estudantes participaram na marcha, com cerca de 100 a permanecerem na Piazza San Firenze após a intervenção policial. As autoridades reportaram dois feridos e uma pessoa detida durante o evento. Os manifestantes exigiram medidas contra o custo de vida e a repressão estatal.",
    "demands": [
-    "Fim da crise do custo de vida",
-    "Fim da repressão",
-    "Fim do rearmamento"
+    "Abordar a crise do custo de vida",
+    "Acabar com a repressão estatal",
+    "Opor-se ao rearmamento militar"
    ],
-   "response": "A polícia interveio para impedir que os manifestantes entrassem pela via dei Gondi para chegar à Piazza della Signoria, resultando numa 'carga de aligeiramento' contra a multidão, segundo o Il Fatto Quotidiano.",
+   "response": "A polícia interveio para impedir que a marcha estudantil entrasse na Piazza della Signoria, resultando num confronto. Segundo relatos, duas pessoas ficaram feridas e um estudante foi detido.",
    "updates": [
-    "Uma greve geral dos sindicatos de transportes causou cancelamentos e atrasos generalizados de comboios em toda a Toscana.",
-    "Os estudantes marcharam da Piazza Santissima Annunziata até à Piazza San Firenze, onde ocorreram confrontos com a polícia.",
-    "A polícia bloqueou o acesso à Piazza della Signoria e um estudante foi detido após uma carga policial."
+    "Uma greve geral causa perturbações generalizadas nos transportes em toda a Toscana.",
+    "Estudantes marcham em Florença, levando a um confronto com a polícia e a uma detenção."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Aproximadamente 300 estudantes participaram na marcha segundo o Il Fatto Quotidiano.",
-    "arrests": "Um estudante foi detido durante os confrontos segundo o Il Fatto Quotidiano e o Repubblica.",
-    "injuries": "Duas pessoas foram reportadas como feridas segundo o Repubblica."
+    "crowd": "aproximadamente 300 estudantes",
+    "arrests": "um estudante foi detido",
+    "injuries": "duas pessoas feridas"
    }
   },
   "nl": {
@@ -274,27 +264,27 @@
    "seoTitle": "Studenten- en vakbondsprotest in Florence",
    "tea": {
     "why": "De demonstranten protesteren tegen de stijgende kosten van levensonderhoud, overheidsrepressie en militaire herbewapening.",
-    "want": "De demonstranten eisen een einde aan het huidige economische beleid en de staatsrepressie.",
-    "changed": "4 dec.: Politie en demonstranten raakten slaags in Florence, wat resulteerde in twee gewonden en één aanhouding."
+    "want": "De demonstranten roepen op tot een einde aan de crisis van de kosten van levensonderhoud en staatsrepressie.",
+    "changed": "4 december: De politie greep in tijdens een studentenmars in Florence, wat resulteerde in twee gewonden en één arrestatie."
    },
-   "summary": "Op 4 december 2026 hielden studenten en diverse vakbonden een demonstratie in Florence, Italië. De mars, georganiseerd door de Studenti Autorganizzati Firenze (Saf) en lokale schoolcollectieven, begon op het Piazza Santissima Annunziata onder de vlag 'Tegen de kosten van levensonderhoud en repressie, revolutie'. Tegelijkertijd veroorzaakte een algemene staking, opgeroepen door vakbonden waaronder Cub, Sgb en Sgc, aanzienlijke verstoringen van het vervoer in heel Toscane. De spanningen liepen op toen demonstranten probeerden het Piazza della Signoria te bereiken, wat leidde tot politieoptreden op het Piazza San Firenze. Volgens berichten gebruikten deelnemers rookbommen en scandeerden ze slogans tegen de politie. De autoriteiten blokkeerden de toegang tot het plein en de situatie bleef gespannen, waarbij studenten weigerden uiteen te gaan totdat een aangehouden demonstrant was vrijgelaten. Twee mensen raakten gewond en één student werd aangehouden tijdens de confrontatie.",
+   "summary": "Op 4 december 2026 vonden er in Florence, Italië, een algemene staking en studentendemonstraties plaats. De algemene staking, waarbij vakbonden zoals Cub, Sgb, Sgc en Usb betrokken waren, veroorzaakte aanzienlijke verstoringen van het openbaar vervoer, waaronder bussen, trams en treinen. Tegelijkertijd bewoog een studentenmars, georganiseerd door de Studenti Autorganizzati Firenze (Saf) en lokale schoolcollectieven, zich vanaf de Piazza Santissima Annunziata. Volgens berichten liepen de spanningen op toen deelnemers probeerden de Via dei Gondi in te gaan om het Piazza della Signoria te bereiken. De politie blokkeerde het pad, wat leidde tot een confrontatie. Ongeveer 300 studenten namen deel aan de mars, waarbij ongeveer 100 mensen op het Piazza San Firenze bleven na het politieoptreden. De autoriteiten meldden twee gewonden en één aangehouden persoon tijdens het evenement. De demonstranten eisten actie tegen de kosten van levensonderhoud en staatsrepressie.",
    "demands": [
-    "Einde aan de crisis van de kosten van levensonderhoud",
-    "Einde aan de repressie",
-    "Einde aan de herbewapening"
+    "De crisis van de kosten van levensonderhoud aanpakken",
+    "Staatsrepressie beëindigen",
+    "Zich verzetten tegen militaire herbewapening"
    ],
-   "response": "De politie greep in om te voorkomen dat de demonstranten via de via dei Gondi het Piazza della Signoria zouden bereiken, wat volgens Il Fatto Quotidiano leidde tot een 'lichte charge' tegen de menigte.",
+   "response": "De politie greep in om te voorkomen dat de studentenmars het Piazza della Signoria zou betreden, wat resulteerde in een confrontatie. Volgens berichten raakten twee mensen gewond en werd één student aangehouden.",
    "updates": [
-    "Een algemene staking van vervoersbonden veroorzaakte wijdverbreide treincancelleringen en vertragingen in heel Toscane.",
-    "Studenten marcheerden van het Piazza Santissima Annunziata naar het Piazza San Firenze, waar confrontaties met de politie plaatsvonden.",
-    "De politie blokkeerde de toegang tot het Piazza della Signoria en één student werd aangehouden na een politiecharge."
+    "Een algemene staking veroorzaakt wijdverspreide transportverstoringen in heel Toscane.",
+    "Studenten marcheren in Florence, wat leidt tot een confrontatie met de politie en één aanhouding."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "Ongeveer 300 studenten namen deel aan de mars volgens Il Fatto Quotidiano.",
-    "arrests": "Eén student werd aangehouden tijdens de confrontaties volgens Il Fatto Quotidiano en Repubblica.",
-    "injuries": "Twee mensen raakten gewond volgens Repubblica."
+    "crowd": "ongeveer 300 studenten",
+    "arrests": "één student werd aangehouden",
+    "injuries": "twee mensen gewond"
    }
   }
- }
+ },
+ "endedOn": "2026-12-04"
 }

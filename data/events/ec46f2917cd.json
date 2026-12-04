@@ -2,8 +2,8 @@
  "id": "ec46f2917cd",
  "slug": "genoa-general-strike-dec-2026",
  "stage": "live",
- "title": "Unions and health workers hold general strike and marches in Genoa",
- "seoTitle": "Genoa general strike and marches",
+ "title": "Health workers and unions hold general strike and marches in Genoa",
+ "seoTitle": "Genoa health workers and union strike",
  "place": {
   "city": "Genoa",
   "region": "Liguria",
@@ -21,101 +21,110 @@
  ],
  "kind": "one-day",
  "startedOn": "2026-12-04",
- "status": "ongoing",
- "vibe": "heating-up",
+ "status": "ended",
+ "vibe": "wrapped-up",
  "severity": "normal",
  "review": "auto",
  "reviewReasons": [],
- "isOngoing": true,
+ "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters cite concerns over healthcare reform, staff shortages, heavy workloads, and workplace safety in the public health sector.",
-  "want": "Improved working conditions, better staffing levels, and protection of the right to health.",
-  "changed": "Dec 4: Multiple marches converged at the Maritime Station to proceed toward the Prefecture despite a requisition order issued by the Prefect."
+  "why": "Protesters oppose regional healthcare reforms, staffing shortages, use of temporary contractors, and recent wage agreements.",
+  "want": "They demand a comprehensive hiring plan, improved working conditions, and an end to the outsourcing of medical services.",
+  "changed": "Dec 4: Over 7,000 protesters marched in Genoa, with unions reporting high participation across the regional healthcare sector."
  },
- "summary": "On December 4, 2026, Genoa experienced a general strike involving public and private sector workers, including transport, education, and healthcare. Organised by various grassroots unions and the Fp Cgil and Uil Fp unions, the action included four separate marches across the city. Healthcare workers marched from Villa Scassi and Galliera hospitals to the Maritime Station, where they joined a larger demonstration heading to the Prefecture. A separate march was held by Iren group employees. The mobilisation occurred despite a requisition order from the Prefect intended to ensure essential services. Unions stated the protest was driven by issues following regional healthcare reforms, including staff shortages and high burnout rates. Transport services, including buses, trains, and flights, operated with limited guaranteed time slots throughout the day.",
+ "summary": "On December 4, 2026, a general strike and multiple marches took place in Genoa, involving health workers, public sector employees, and transport staff. Organised by Fp Cgil and Uil Fp, the healthcare-focused protests saw participants march from Villa Scassi and Galliera hospitals to the Prefecture to oppose regional healthcare reforms and recent wage agreements signed by other unions. Simultaneously, a national general strike called by various base unions affected local public transport, trains, and flights. Authorities issued mandatory work orders (precettazione) for essential healthcare staff to ensure emergency services remained operational. Organisers claimed over 7,000 people attended the demonstrations. Regional Health Councillor Massimo Nicolò defended the healthcare reforms, stating that the creation of the Metropolitan Hospital Company aims to strengthen local medical facilities.",
  "organizers": [
+  "Fp Cgil",
+  "Uil Fp",
   "Cub",
   "Usi",
   "Sgb",
-  "Adl",
-  "Sbm",
-  "Sgc"
+  "Adl"
  ],
  "demands": [
-  "Address healthcare staff shortages",
-  "Reduce excessive workloads",
-  "Improve workplace safety",
-  "Protect the right to health",
-  "Dignity of work"
+  "Comprehensive hiring plan",
+  "Improved working conditions",
+  "End to reliance on temporary contractors",
+  "Reversal of healthcare consolidation",
+  "Fairer wage agreements"
  ],
- "response": "The Prefect issued a requisition order to ensure essential services in hospitals and local health areas. The Azienda Ospedaliera Metropolitana stated that emergency services and inpatient care would remain guaranteed.",
- "numbers": {},
+ "response": "Regional Health Councillor Massimo Nicolò stated that the healthcare reforms are intended to strengthen the hospital system. Additionally, the Prefect issued mandatory work orders for healthcare staff to maintain essential services.",
+ "numbers": {
+  "crowd": {
+   "value": 7000,
+   "text": "Over 7,000 people, according to Fp Cgil and Uil Fp.",
+   "sources": [
+    3,
+    5
+   ]
+  }
+ },
  "updates": [
   {
-   "at": "2026-11-29",
-   "text": "Grassroots unions announce a 24-hour national general strike for December 4, alongside a regional healthcare strike.",
-   "sources": [
-    1
-   ]
-  },
-  {
    "at": "2026-12-03",
-   "text": "Details on transport service disruptions and guaranteed time slots are released for bus, train, and air travel.",
+   "text": "Prefect issued mandatory work orders for healthcare staff in the region.",
    "sources": [
-    2,
-    3
+    4
    ]
   },
   {
    "at": "2026-12-04",
-   "text": "Four marches take place in Genoa, with healthcare workers converging at the Maritime Station to march toward the Prefecture.",
+   "text": "Four separate marches took place in Genoa, converging at the Prefecture.",
    "sources": [
-    3,
-    4
+    2,
+    4,
+    5
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.genovatoday.it/cronaca/sciopero-4-dicembre-cosa-si-ferma-quando-orari-bus-treni-scuola-sanita-corteo.html",
-   "publisher": "genovatoday.it",
-   "title": "Sciopero 4 dicembre a Genova: sanit&agrave;, bus Amt e treni. Cosa c'&egrave; da sapere",
-   "publishedAt": "2026-11-29T05:52:47.000Z"
-  },
-  {
-   "n": 2,
    "url": "https://www.metroitalia.info/news/sciopero-4-dicembre-2026-a-genova/",
    "publisher": "metroitalia.info",
    "title": "Sciopero 4 dicembre 2026 a Genova: bus AMT, treni e fasce garantite",
    "publishedAt": "2026-12-03T12:27:12.000Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "url": "https://www.primocanale.it/attualit%C3%A0/74334-genova-corteo-4-dicembre-2026-programma.html",
    "publisher": "primocanale.it",
    "title": "Sciopero, domani quattro cortei a Genova: ecco il programma",
    "publishedAt": "2026-12-03T14:42:56.000Z"
   },
   {
-   "n": 4,
+   "n": 3,
    "url": "https://www.rainews.it/amp/tgr/liguria/articoli/2026/12/sciopero-generale-venerdi-difficile-a-genova-tra-trasporti-sanita-e-iren-40a3cf74-a391-4165-9342-b11dbe18b9ac.html",
    "publisher": "rainews.it",
    "title": "Sciopero generale, venerdì difficile a Genova tra trasporti, sanità e Iren",
    "publishedAt": "2026-12-03T15:02:56.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.genovatoday.it/cronaca/sciopero-oggi-orari-bus-amt-treni-cortei-4-dicembre.html",
+   "publisher": "genovatoday.it",
+   "title": "Sciopero oggi a Genova: fasce garantite Amt, treni, voli e i quattro cortei in citt&agrave;",
+   "publishedAt": "2026-12-04T03:27:00.000Z"
+  },
+  {
+   "n": 5,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/04/sciopero-sanita-liguria-genova-corteo-notizie/8593225/",
+   "publisher": "ilfattoquotidiano.it",
+   "title": "7mila in piazza a Genova per lo sciopero della sanità ligure",
+   "publishedAt": "2026-12-04T15:42:51.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.86,
- "publishers": 4,
+ "confidence": 0.9,
+ "publishers": 5,
  "reports24h": 2,
- "reportsPrev24h": 1,
- "reports48h": 3,
+ "reportsPrev24h": 3,
+ "reports48h": 5,
  "firstSeenAt": "2026-12-01T04:51:37.776Z",
- "lastReportAt": "2026-12-03T15:02:56.000Z",
- "lastCheckedAt": "2026-12-04T13:54:44.874Z",
- "updatedAt": "2026-12-04T13:54:08.439Z",
+ "lastReportAt": "2026-12-04T15:42:51.000Z",
+ "lastCheckedAt": "2026-12-04T17:56:34.496Z",
+ "updatedAt": "2026-12-04T17:55:55.686Z",
  "searchedAt": "2026-12-01T16:50:48.383Z",
  "endedOn": "2026-12-04",
  "responseSources": [
@@ -124,162 +133,168 @@
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-04T13:54:08.439Z",
- "summaryOf": "0723ec1b4c4d",
+ "summarizedAt": "2026-12-04T17:55:55.686Z",
+ "summaryOf": "322203e31505",
  "publishedAt": "2026-12-04T13:54:44.874Z",
  "i18n": {
-  "of": "e5b6f4ee00595a76",
-  "at": "2026-12-04T13:56:19.155Z",
+  "of": "73b32a658fc4d479",
+  "at": "2026-12-04T17:58:07.589Z",
   "tries": 1,
   "es": {
-   "title": "Sindicatos y trabajadores sanitarios realizan huelga general y marchas en Génova",
-   "seoTitle": "Huelga general y marchas en Génova",
+   "title": "Trabajadores de la salud y sindicatos realizan huelga general y marchas en Génova",
+   "seoTitle": "Huelga de trabajadores de la salud en Génova",
    "tea": {
-    "why": "Los manifestantes citan preocupaciones sobre la reforma sanitaria, la escasez de personal, las cargas de trabajo pesadas y la seguridad laboral en el sector de la salud pública.",
-    "want": "Mejores condiciones laborales, mejores niveles de dotación de personal y la protección del derecho a la salud.",
-    "changed": "4 de diciembre: Múltiples marchas convergieron en la Estación Marítima para dirigirse hacia la Prefectura a pesar de una orden de requisición emitida por el Prefecto."
+    "why": "Los manifestantes se oponen a las reformas sanitarias regionales, la escasez de personal, el uso de contratistas temporales y los recientes acuerdos salariales.",
+    "want": "Exigen un plan de contratación integral, mejores condiciones laborales y el fin de la externalización de los servicios médicos.",
+    "changed": "4 de diciembre: Más de 7.000 manifestantes marcharon en Génova, y los sindicatos informaron de una alta participación en todo el sector sanitario regional."
    },
-   "summary": "El 4 de diciembre de 2026, Génova experimentó una huelga general que involucró a trabajadores del sector público y privado, incluidos el transporte, la educación y la salud. Organizada por varios sindicatos de base y los sindicatos Fp Cgil y Uil Fp, la acción incluyó cuatro marchas separadas por toda la ciudad. Los trabajadores sanitarios marcharon desde los hospitales Villa Scassi y Galliera hasta la Estación Marítima, donde se unieron a una manifestación más grande que se dirigía a la Prefectura. Los empleados del grupo Iren realizaron una marcha por separado. La movilización ocurrió a pesar de una orden de requisición del Prefecto destinada a garantizar los servicios esenciales. Los sindicatos declararon que la protesta fue impulsada por problemas derivados de las reformas sanitarias regionales, incluida la escasez de personal y las altas tasas de agotamiento. Los servicios de transporte, incluidos autobuses, trenes y vuelos, operaron con franjas horarias garantizadas limitadas durante todo el día.",
+   "summary": "El 4 de diciembre de 2026, tuvo lugar una huelga general y varias marchas en Génova, en las que participaron trabajadores de la salud, empleados del sector público y personal de transporte. Organizadas por Fp Cgil y Uil Fp, las protestas centradas en la sanidad vieron a los participantes marchar desde los hospitales Villa Scassi y Galliera hasta la Prefectura para oponerse a las reformas sanitarias regionales y a los recientes acuerdos salariales firmados por otros sindicatos. Simultáneamente, una huelga general nacional convocada por varios sindicatos de base afectó al transporte público local, los trenes y los vuelos. Las autoridades emitieron órdenes de trabajo obligatorias (precettazione) para el personal sanitario esencial con el fin de garantizar que los servicios de emergencia siguieran operativos. Los organizadores afirmaron que más de 7.000 personas asistieron a las manifestaciones. El consejero regional de Salud, Massimo Nicolò, defendió las reformas sanitarias, afirmando que la creación de la Empresa Hospitalaria Metropolitana pretende fortalecer las instalaciones médicas locales.",
    "demands": [
-    "Abordar la escasez de personal sanitario",
-    "Reducir las cargas de trabajo excesivas",
-    "Mejorar la seguridad laboral",
-    "Proteger el derecho a la salud",
-    "Dignidad en el trabajo"
+    "Plan de contratación integral",
+    "Mejores condiciones laborales",
+    "Fin de la dependencia de contratistas temporales",
+    "Reversión de la consolidación sanitaria",
+    "Acuerdos salariales más justos"
    ],
-   "response": "El Prefecto emitió una orden de requisición para garantizar los servicios esenciales en hospitales y áreas de salud locales. La Azienda Ospedaliera Metropolitana declaró que los servicios de emergencia y la atención hospitalaria permanecerían garantizados.",
+   "response": "El consejero regional de Salud, Massimo Nicolò, declaró que las reformas sanitarias tienen como objetivo fortalecer el sistema hospitalario. Además, el Prefecto emitió órdenes de trabajo obligatorias para el personal sanitario con el fin de mantener los servicios esenciales.",
    "updates": [
-    "Los sindicatos de base anuncian una huelga general nacional de 24 horas para el 4 de diciembre, junto con una huelga sanitaria regional.",
-    "Se publican detalles sobre las interrupciones del servicio de transporte y las franjas horarias garantizadas para viajes en autobús, tren y avión.",
-    "Se llevan a cabo cuatro marchas en Génova, con trabajadores sanitarios convergiendo en la Estación Marítima para marchar hacia la Prefectura."
+    "El Prefecto emitió órdenes de trabajo obligatorias para el personal sanitario en la región.",
+    "Cuatro marchas separadas tuvieron lugar en Génova, convergiendo en la Prefectura."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Más de 7.000 personas, según Fp Cgil y Uil Fp."
+   }
   },
   "fr": {
-   "title": "Les syndicats et les travailleurs de la santé organisent une grève générale et des marches à Gênes",
-   "seoTitle": "Grève générale et marches à Gênes",
+   "title": "Les travailleurs de la santé et les syndicats organisent une grève générale et des marches à Gênes",
+   "seoTitle": "Grève des travailleurs de la santé à Gênes",
    "tea": {
-    "why": "Les manifestants citent des préoccupations concernant la réforme de la santé, les pénuries de personnel, les lourdes charges de travail et la sécurité au travail dans le secteur de la santé publique.",
-    "want": "De meilleures conditions de travail, de meilleurs niveaux de dotation en personnel et la protection du droit à la santé.",
-    "changed": "4 décembre : De multiples marches ont convergé vers la gare maritime pour se diriger vers la préfecture malgré un arrêté de réquisition émis par le préfet."
+    "why": "Les manifestants s'opposent aux réformes régionales de la santé, aux pénuries de personnel, au recours à des contractuels temporaires et aux récents accords salariaux.",
+    "want": "Ils exigent un plan d'embauche complet, l'amélioration des conditions de travail et la fin de l'externalisation des services médicaux.",
+    "changed": "4 décembre : Plus de 7 000 manifestants ont défilé à Gênes, les syndicats faisant état d'une forte participation dans tout le secteur de la santé régional."
    },
-   "summary": "Le 4 décembre 2026, Gênes a connu une grève générale impliquant des travailleurs des secteurs public et privé, notamment les transports, l'éducation et la santé. Organisée par divers syndicats de base ainsi que les syndicats Fp Cgil et Uil Fp, l'action comprenait quatre marches distinctes à travers la ville. Les travailleurs de la santé ont marché depuis les hôpitaux Villa Scassi et Galliera jusqu'à la gare maritime, où ils ont rejoint une manifestation plus large se dirigeant vers la préfecture. Une marche séparée a été organisée par les employés du groupe Iren. La mobilisation a eu lieu malgré un arrêté de réquisition du préfet visant à assurer les services essentiels. Les syndicats ont déclaré que la protestation était motivée par des problèmes découlant des réformes régionales de la santé, notamment les pénuries de personnel et les taux élevés d'épuisement professionnel. Les services de transport, y compris les bus, les trains et les vols, ont fonctionné avec des créneaux horaires garantis limités tout au long de la journée.",
+   "summary": "Le 4 décembre 2026, une grève générale et plusieurs marches ont eu lieu à Gênes, impliquant des travailleurs de la santé, des employés du secteur public et du personnel de transport. Organisées par la Fp Cgil et l'Uil Fp, les manifestations axées sur la santé ont vu les participants marcher des hôpitaux Villa Scassi et Galliera jusqu'à la préfecture pour s'opposer aux réformes régionales de la santé et aux récents accords salariaux signés par d'autres syndicats. Parallèlement, une grève générale nationale appelée par divers syndicats de base a affecté les transports publics locaux, les trains et les vols. Les autorités ont émis des ordres de travail obligatoires (precettazione) pour le personnel de santé essentiel afin de garantir le maintien des services d'urgence. Les organisateurs ont affirmé que plus de 7 000 personnes ont assisté aux manifestations. Le conseiller régional à la santé, Massimo Nicolò, a défendu les réformes de la santé, déclarant que la création de la Compagnie hospitalière métropolitaine vise à renforcer les établissements médicaux locaux.",
    "demands": [
-    "Remédier aux pénuries de personnel de santé",
-    "Réduire les charges de travail excessives",
-    "Améliorer la sécurité au travail",
-    "Protéger le droit à la santé",
-    "Dignité du travail"
+    "Plan d'embauche complet",
+    "Amélioration des conditions de travail",
+    "Fin de la dépendance aux contractuels temporaires",
+    "Inversion de la consolidation des soins de santé",
+    "Accords salariaux plus équitables"
    ],
-   "response": "Le préfet a émis un arrêté de réquisition pour assurer les services essentiels dans les hôpitaux et les zones de santé locales. L'Azienda Ospedaliera Metropolitana a déclaré que les services d'urgence et les soins hospitaliers resteraient garantis.",
+   "response": "Le conseiller régional à la santé, Massimo Nicolò, a déclaré que les réformes de la santé sont destinées à renforcer le système hospitalier. De plus, le préfet a émis des ordres de travail obligatoires pour le personnel de santé afin de maintenir les services essentiels.",
    "updates": [
-    "Les syndicats de base annoncent une grève générale nationale de 24 heures pour le 4 décembre, parallèlement à une grève régionale de la santé.",
-    "Des détails sur les perturbations des services de transport et les créneaux horaires garantis sont publiés pour les voyages en bus, en train et en avion.",
-    "Quatre marches ont lieu à Gênes, les travailleurs de la santé convergeant vers la gare maritime pour marcher vers la préfecture."
+    "Le préfet a émis des ordres de travail obligatoires pour le personnel de santé dans la région.",
+    "Quatre marches distinctes ont eu lieu à Gênes, convergeant vers la préfecture."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Plus de 7 000 personnes, selon la Fp Cgil et l'Uil Fp."
+   }
   },
   "de": {
-   "title": "Gewerkschaften und Beschäftigte im Gesundheitswesen halten Generalstreik und Märsche in Genua ab",
-   "seoTitle": "Generalstreik und Märsche in Genua",
+   "title": "Gesundheitsarbeiter und Gewerkschaften halten Generalstreik und Märsche in Genua ab",
+   "seoTitle": "Streik der Gesundheitsarbeiter in Genua",
    "tea": {
-    "why": "Die Demonstranten nennen Bedenken hinsichtlich der Gesundheitsreform, Personalmangel, hoher Arbeitsbelastung und Arbeitssicherheit im öffentlichen Gesundheitssektor.",
-    "want": "Verbesserte Arbeitsbedingungen, bessere Personalausstattung und Schutz des Rechts auf Gesundheit.",
-    "changed": "4. Dezember: Mehrere Märsche trafen am Seehafenbahnhof zusammen, um trotz einer vom Präfekten erlassenen Requisitionsanordnung in Richtung der Präfektur zu ziehen."
+    "why": "Die Demonstranten lehnen regionale Gesundheitsreformen, Personalmangel, den Einsatz von Zeitarbeitskräften und kürzliche Lohnvereinbarungen ab.",
+    "want": "Sie fordern einen umfassenden Einstellungsplan, verbesserte Arbeitsbedingungen und ein Ende der Auslagerung medizinischer Dienste.",
+    "changed": "4. Dezember: Über 7.000 Demonstranten marschierten in Genua, wobei Gewerkschaften von einer hohen Beteiligung im gesamten regionalen Gesundheitssektor berichteten."
    },
-   "summary": "Am 4. Dezember 2026 erlebte Genua einen Generalstreik, an dem Beschäftigte des öffentlichen und privaten Sektors, einschließlich Verkehr, Bildung und Gesundheitswesen, beteiligt waren. Die von verschiedenen Basisgewerkschaften sowie den Gewerkschaften Fp Cgil und Uil Fp organisierte Aktion umfasste vier separate Märsche durch die Stadt. Beschäftigte im Gesundheitswesen marschierten von den Krankenhäusern Villa Scassi und Galliera zum Seehafenbahnhof, wo sie sich einer größeren Demonstration anschlossen, die zur Präfektur zog. Ein separater Marsch wurde von Mitarbeitern der Iren-Gruppe abgehalten. Die Mobilisierung fand trotz einer Requisitionsanordnung des Präfekten statt, die die Sicherstellung wesentlicher Dienste gewährleisten sollte. Die Gewerkschaften erklärten, der Protest sei durch Probleme infolge regionaler Gesundheitsreformen ausgelöst worden, darunter Personalmangel und hohe Burnout-Raten. Verkehrsdienste, einschließlich Busse, Züge und Flüge, operierten den ganzen Tag über mit begrenzten garantierten Zeitfenstern.",
+   "summary": "Am 4. Dezember 2026 fanden in Genua ein Generalstreik und mehrere Märsche statt, an denen Gesundheitsarbeiter, Beschäftigte des öffentlichen Dienstes und Transportpersonal teilnahmen. Die von Fp Cgil und Uil Fp organisierten, auf das Gesundheitswesen ausgerichteten Proteste führten die Teilnehmer von den Krankenhäusern Villa Scassi und Galliera zur Präfektur, um gegen regionale Gesundheitsreformen und kürzlich von anderen Gewerkschaften unterzeichnete Lohnvereinbarungen zu protestieren. Gleichzeitig beeinträchtigte ein von verschiedenen Basisgewerkschaften ausgerufener nationaler Generalstreik den lokalen öffentlichen Nahverkehr, Züge und Flüge. Die Behörden erließen obligatorische Arbeitsanordnungen (precettazione) für essentielles Gesundheitspersonal, um sicherzustellen, dass Notdienste betriebsbereit blieben. Die Organisatoren behaupteten, dass über 7.000 Menschen an den Demonstrationen teilnahmen. Der regionale Gesundheitsrat Massimo Nicolò verteidigte die Gesundheitsreformen und erklärte, dass die Schaffung der Metropolitan Hospital Company darauf abziele, lokale medizinische Einrichtungen zu stärken.",
    "demands": [
-    "Personalmangel im Gesundheitswesen beheben",
-    "Übermäßige Arbeitsbelastung reduzieren",
-    "Arbeitssicherheit verbessern",
-    "Recht auf Gesundheit schützen",
-    "Würde der Arbeit"
+    "Umfassender Einstellungsplan",
+    "Verbesserte Arbeitsbedingungen",
+    "Ende der Abhängigkeit von Zeitarbeitskräften",
+    "Rücknahme der Gesundheitskonsolidierung",
+    "Fairere Lohnvereinbarungen"
    ],
-   "response": "Der Präfekt erließ eine Requisitionsanordnung, um wesentliche Dienste in Krankenhäusern und lokalen Gesundheitsbereichen sicherzustellen. Die Azienda Ospedaliera Metropolitana erklärte, dass Notdienste und stationäre Versorgung weiterhin garantiert blieben.",
+   "response": "Der regionale Gesundheitsrat Massimo Nicolò erklärte, dass die Gesundheitsreformen dazu dienen sollen, das Krankenhaussystem zu stärken. Zudem erließ der Präfekt obligatorische Arbeitsanordnungen für Gesundheitspersonal, um wesentliche Dienste aufrechtzuerhalten.",
    "updates": [
-    "Basisgewerkschaften kündigen einen 24-stündigen nationalen Generalstreik für den 4. Dezember an, zusammen mit einem regionalen Streik im Gesundheitswesen.",
-    "Details zu Störungen im Verkehrsdienst und garantierten Zeitfenstern für Bus-, Bahn- und Flugreisen werden veröffentlicht.",
-    "Vier Märsche finden in Genua statt, wobei Beschäftigte im Gesundheitswesen am Seehafenbahnhof zusammenkommen, um zur Präfektur zu marschieren."
+    "Der Präfekt erließ obligatorische Arbeitsanordnungen für Gesundheitspersonal in der Region.",
+    "Vier getrennte Märsche fanden in Genua statt und trafen sich an der Präfektur."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Über 7.000 Menschen, laut Fp Cgil und Uil Fp."
+   }
   },
   "it": {
-   "title": "Sindacati e lavoratori della sanità tengono sciopero generale e cortei a Genova",
-   "seoTitle": "Sciopero generale e cortei a Genova",
+   "title": "Operatori sanitari e sindacati tengono sciopero generale e cortei a Genova",
+   "seoTitle": "Sciopero sanità a Genova",
    "tea": {
-    "why": "I manifestanti citano preoccupazioni riguardo alla riforma sanitaria, carenza di personale, carichi di lavoro pesanti e sicurezza sul lavoro nel settore della sanità pubblica.",
-    "want": "Migliori condizioni di lavoro, migliori livelli di organico e protezione del diritto alla salute.",
-    "changed": "4 dicembre: Molteplici cortei sono confluiti alla Stazione Marittima per procedere verso la Prefettura nonostante un'ordinanza di precettazione emessa dal Prefetto."
+    "why": "I manifestanti si oppongono alle riforme sanitarie regionali, alla carenza di personale, all'uso di contratti temporanei e ai recenti accordi salariali.",
+    "want": "Chiedono un piano di assunzioni completo, migliori condizioni di lavoro e la fine dell'esternalizzazione dei servizi medici.",
+    "changed": "4 dicembre: Oltre 7.000 manifestanti hanno sfilato a Genova, con i sindacati che hanno riportato un'alta partecipazione in tutto il settore sanitario regionale."
    },
-   "summary": "Il 4 dicembre 2026, Genova ha vissuto uno sciopero generale che ha coinvolto lavoratori del settore pubblico e privato, inclusi trasporti, istruzione e sanità. Organizzata da vari sindacati di base e dai sindacati Fp Cgil e Uil Fp, l'azione ha incluso quattro cortei separati in tutta la città. I lavoratori della sanità hanno marciato dagli ospedali Villa Scassi e Galliera verso la Stazione Marittima, dove si sono uniti a una manifestazione più ampia diretta alla Prefettura. Un corteo separato è stato tenuto dai dipendenti del gruppo Iren. La mobilitazione è avvenuta nonostante un'ordinanza di precettazione del Prefetto intesa a garantire i servizi essenziali. I sindacati hanno dichiarato che la protesta è stata guidata da problemi a seguito delle riforme sanitarie regionali, tra cui carenza di personale e alti tassi di burnout. I servizi di trasporto, inclusi autobus, treni e voli, hanno operato con fasce orarie garantite limitate per tutta la giornata.",
+   "summary": "Il 4 dicembre 2026, si sono svolti a Genova uno sciopero generale e diversi cortei, che hanno coinvolto operatori sanitari, dipendenti del settore pubblico e personale dei trasporti. Organizzate da Fp Cgil e Uil Fp, le proteste incentrate sulla sanità hanno visto i partecipanti marciare dagli ospedali Villa Scassi e Galliera verso la Prefettura per opporsi alle riforme sanitarie regionali e ai recenti accordi salariali firmati da altri sindacati. Contemporaneamente, uno sciopero generale nazionale indetto da vari sindacati di base ha interessato il trasporto pubblico locale, i treni e i voli. Le autorità hanno emesso ordinanze di precettazione per il personale sanitario essenziale per garantire che i servizi di emergenza rimanessero operativi. Gli organizzatori hanno dichiarato che oltre 7.000 persone hanno partecipato alle manifestazioni. L'assessore regionale alla Sanità Massimo Nicolò ha difeso le riforme sanitarie, affermando che la creazione dell'Azienda Ospedaliera Metropolitana mira a rafforzare le strutture mediche locali.",
    "demands": [
-    "Affrontare la carenza di personale sanitario",
-    "Ridurre i carichi di lavoro eccessivi",
-    "Migliorare la sicurezza sul lavoro",
-    "Proteggere il diritto alla salute",
-    "Dignità del lavoro"
+    "Piano di assunzioni completo",
+    "Migliori condizioni di lavoro",
+    "Fine della dipendenza da contratti temporanei",
+    "Inversione del consolidamento sanitario",
+    "Accordi salariali più equi"
    ],
-   "response": "Il Prefetto ha emesso un'ordinanza di precettazione per garantire i servizi essenziali negli ospedali e nelle aree sanitarie locali. L'Azienda Ospedaliera Metropolitana ha dichiarato che i servizi di emergenza e l'assistenza ospedaliera sarebbero rimasti garantiti.",
+   "response": "L'assessore regionale alla Sanità Massimo Nicolò ha dichiarato che le riforme sanitarie sono intese a rafforzare il sistema ospedaliero. Inoltre, il Prefetto ha emesso ordinanze di precettazione per il personale sanitario per mantenere i servizi essenziali.",
    "updates": [
-    "I sindacati di base annunciano uno sciopero generale nazionale di 24 ore per il 4 dicembre, insieme a uno sciopero regionale della sanità.",
-    "Vengono rilasciati i dettagli sulle interruzioni del servizio di trasporto e sulle fasce orarie garantite per i viaggi in autobus, treno e aereo.",
-    "Quattro cortei si svolgono a Genova, con i lavoratori della sanità che convergono alla Stazione Marittima per marciare verso la Prefettura."
+    "Il Prefetto ha emesso ordinanze di precettazione per il personale sanitario nella regione.",
+    "Quattro cortei separati si sono svolti a Genova, convergendo presso la Prefettura."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Oltre 7.000 persone, secondo Fp Cgil e Uil Fp."
+   }
   },
   "pt": {
-   "title": "Sindicatos e trabalhadores da saúde realizam greve geral e marchas em Génova",
-   "seoTitle": "Greve geral e marchas em Génova",
+   "title": "Trabalhadores da saúde e sindicatos realizam greve geral e marchas em Génova",
+   "seoTitle": "Greve dos trabalhadores da saúde em Génova",
    "tea": {
-    "why": "Os manifestantes citam preocupações sobre a reforma da saúde, escassez de pessoal, cargas de trabalho pesadas e segurança no local de trabalho no setor da saúde pública.",
-    "want": "Melhores condições de trabalho, melhores níveis de pessoal e proteção do direito à saúde.",
-    "changed": "4 de dezembro: Múltiplas marchas convergiram para a Estação Marítima para seguir em direção à Prefeitura, apesar de uma ordem de requisição emitida pelo Prefeito."
+    "why": "Os manifestantes opõem-se às reformas regionais de saúde, à escassez de pessoal, ao uso de contratados temporários e aos recentes acordos salariais.",
+    "want": "Exigem um plano de contratação abrangente, melhores condições de trabalho e o fim da subcontratação de serviços médicos.",
+    "changed": "4 de dezembro: Mais de 7.000 manifestantes marcharam em Génova, com os sindicatos a reportarem uma elevada participação em todo o setor regional de saúde."
    },
-   "summary": "No dia 4 de dezembro de 2026, Génova viveu uma greve geral envolvendo trabalhadores dos setores público e privado, incluindo transportes, educação e saúde. Organizada por vários sindicatos de base e pelos sindicatos Fp Cgil e Uil Fp, a ação incluiu quatro marchas separadas pela cidade. Os trabalhadores da saúde marcharam dos hospitais Villa Scassi e Galliera até à Estação Marítima, onde se juntaram a uma manifestação maior que se dirigia à Prefeitura. Uma marcha separada foi realizada pelos funcionários do grupo Iren. A mobilização ocorreu apesar de uma ordem de requisição do Prefeito destinada a garantir os serviços essenciais. Os sindicatos declararam que o protesto foi impulsionado por questões decorrentes das reformas regionais de saúde, incluindo escassez de pessoal e altas taxas de esgotamento. Os serviços de transporte, incluindo autocarros, comboios e voos, operaram com horários garantidos limitados ao longo do dia.",
+   "summary": "A 4 de dezembro de 2026, ocorreu uma greve geral e várias marchas em Génova, envolvendo trabalhadores da saúde, funcionários do setor público e pessoal dos transportes. Organizados pela Fp Cgil e pela Uil Fp, os protestos focados na saúde viram os participantes marchar dos hospitais Villa Scassi e Galliera até à Prefeitura para se oporem às reformas regionais de saúde e aos recentes acordos salariais assinados por outros sindicatos. Simultaneamente, uma greve geral nacional convocada por vários sindicatos de base afetou os transportes públicos locais, comboios e voos. As autoridades emitiram ordens de trabalho obrigatórias (precettazione) para o pessoal de saúde essencial para garantir que os serviços de emergência permanecessem operacionais. Os organizadores afirmaram que mais de 7.000 pessoas compareceram nas manifestações. O conselheiro regional de Saúde, Massimo Nicolò, defendeu as reformas de saúde, afirmando que a criação da Empresa Hospitalar Metropolitana visa fortalecer as instalações médicas locais.",
    "demands": [
-    "Abordar a escassez de pessoal de saúde",
-    "Reduzir cargas de trabalho excessivas",
-    "Melhorar a segurança no local de trabalho",
-    "Proteger o direito à saúde",
-    "Dignidade do trabalho"
+    "Plano de contratação abrangente",
+    "Melhores condições de trabalho",
+    "Fim da dependência de contratados temporários",
+    "Reversão da consolidação da saúde",
+    "Acordos salariais mais justos"
    ],
-   "response": "O Prefeito emitiu uma ordem de requisição para garantir os serviços essenciais nos hospitais e áreas de saúde locais. A Azienda Ospedaliera Metropolitana declarou que os serviços de emergência e o atendimento hospitalar permaneceriam garantidos.",
+   "response": "O conselheiro regional de Saúde, Massimo Nicolò, declarou que as reformas de saúde pretendem fortalecer o sistema hospitalar. Além disso, o Prefeito emitiu ordens de trabalho obrigatórias para o pessoal de saúde para manter os serviços essenciais.",
    "updates": [
-    "Sindicatos de base anunciam uma greve geral nacional de 24 horas para o dia 4 de dezembro, juntamente com uma greve regional da saúde.",
-    "São divulgados detalhes sobre as interrupções nos serviços de transporte e os horários garantidos para viagens de autocarro, comboio e avião.",
-    "Quatro marchas ocorrem em Génova, com trabalhadores da saúde a convergirem para a Estação Marítima para marchar em direção à Prefeitura."
+    "O Prefeito emitiu ordens de trabalho obrigatórias para o pessoal de saúde na região.",
+    "Quatro marchas separadas ocorreram em Génova, convergindo na Prefeitura."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Mais de 7.000 pessoas, segundo a Fp Cgil e a Uil Fp."
+   }
   },
   "nl": {
-   "title": "Vakbonden en zorgmedewerkers houden algemene staking en marsen in Genua",
-   "seoTitle": "Algemene staking en marsen in Genua",
+   "title": "Gezondheidswerkers en vakbonden houden algemene staking en marsen in Genua",
+   "seoTitle": "Staking gezondheidswerkers in Genua",
    "tea": {
-    "why": "Betogers noemen zorgen over de hervorming van de gezondheidszorg, personeelstekorten, zware werkdruk en arbeidsveiligheid in de publieke gezondheidssector.",
-    "want": "Betere arbeidsomstandigheden, betere personeelsbezetting en bescherming van het recht op gezondheid.",
-    "changed": "4 december: Meerdere marsen kwamen samen bij het Maritiem Station om door te gaan naar de Prefectuur, ondanks een vorderingsbevel uitgevaardigd door de Prefect."
+    "why": "De demonstranten verzetten zich tegen regionale hervormingen in de gezondheidszorg, personeelstekorten, het gebruik van tijdelijke contractanten en recente loonafspraken.",
+    "want": "Zij eisen een alomvattend aanwervingsplan, verbeterde arbeidsomstandigheden en een einde aan de uitbesteding van medische diensten.",
+    "changed": "4 december: Meer dan 7.000 demonstranten marcheerden in Genua, waarbij vakbonden een hoge opkomst rapporteerden in de gehele regionale gezondheidszorgsector."
    },
-   "summary": "Op 4 december 2026 beleefde Genua een algemene staking waarbij werknemers uit de publieke en private sector betrokken waren, waaronder transport, onderwijs en gezondheidszorg. De actie, georganiseerd door verschillende basisvakbonden en de vakbonden Fp Cgil en Uil Fp, omvatte vier afzonderlijke marsen door de stad. Zorgmedewerkers marcheerden vanaf de ziekenhuizen Villa Scassi en Galliera naar het Maritiem Station, waar ze zich aansloten bij een grotere demonstratie die naar de Prefectuur trok. Een aparte mars werd gehouden door werknemers van de Iren-groep. De mobilisatie vond plaats ondanks een vorderingsbevel van de Prefect dat bedoeld was om essentiële diensten te garanderen. Vakbonden verklaarden dat het protest werd gedreven door kwesties na regionale hervormingen in de gezondheidszorg, waaronder personeelstekorten en hoge burn-outcijfers. Transportdiensten, waaronder bussen, treinen en vluchten, werkten de hele dag met beperkte gegarandeerde tijdslots.",
+   "summary": "Op 4 december 2026 vonden een algemene staking en meerdere marsen plaats in Genua, waarbij gezondheidswerkers, werknemers in de publieke sector en transportpersoneel betrokken waren. De protesten, georganiseerd door Fp Cgil en Uil Fp en gericht op de gezondheidszorg, zagen deelnemers marcheren van de ziekenhuizen Villa Scassi en Galliera naar de Prefectuur om zich te verzetten tegen regionale hervormingen in de gezondheidszorg en recente loonafspraken die door andere vakbonden waren ondertekend. Tegelijkertijd trof een nationale algemene staking, opgeroepen door diverse basisvakbonden, het lokale openbaar vervoer, treinen en vluchten. De autoriteiten vaardigden verplichte werkorders (precettazione) uit voor essentieel zorgpersoneel om ervoor te zorgen dat hulpdiensten operationeel bleven. De organisatoren claimden dat meer dan 7.000 mensen deelnamen aan de demonstraties. De regionale gezondheidsraadslid Massimo Nicolò verdedigde de hervormingen in de gezondheidszorg en stelde dat de oprichting van de Metropolitan Hospital Company bedoeld is om lokale medische faciliteiten te versterken.",
    "demands": [
-    "Personeelstekorten in de zorg aanpakken",
-    "Overmatige werkdruk verminderen",
-    "Arbeidsveiligheid verbeteren",
-    "Recht op gezondheid beschermen",
-    "Waardigheid van werk"
+    "Alomvattend aanwervingsplan",
+    "Verbeterde arbeidsomstandigheden",
+    "Einde aan de afhankelijkheid van tijdelijke contractanten",
+    "Terugdraaien van de consolidatie in de gezondheidszorg",
+    "Eerlijkere loonafspraken"
    ],
-   "response": "De Prefect vaardigde een vorderingsbevel uit om essentiële diensten in ziekenhuizen en lokale gezondheidsgebieden te garanderen. De Azienda Ospedaliera Metropolitana verklaarde dat spoedeisende hulp en klinische zorg gegarandeerd zouden blijven.",
+   "response": "Regionaal gezondheidsraadslid Massimo Nicolò verklaarde dat de hervormingen in de gezondheidszorg bedoeld zijn om het ziekenhuissysteem te versterken. Daarnaast vaardigde de Prefect verplichte werkorders uit voor zorgpersoneel om essentiële diensten te behouden.",
    "updates": [
-    "Basisvakbonden kondigen een nationale algemene staking van 24 uur aan voor 4 december, naast een regionale staking in de gezondheidszorg.",
-    "Details over verstoringen in het transport en gegarandeerde tijdslots voor bus-, trein- en vliegreizen worden vrijgegeven.",
-    "Vier marsen vinden plaats in Genua, waarbij zorgmedewerkers samenkomen bij het Maritiem Station om naar de Prefectuur te marcheren."
+    "De Prefect vaardigde verplichte werkorders uit voor zorgpersoneel in de regio.",
+    "Vier afzonderlijke marsen vonden plaats in Genua en kwamen samen bij de Prefectuur."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Meer dan 7.000 mensen, volgens Fp Cgil en Uil Fp."
+   }
   }
  }
 }
