@@ -3,7 +3,7 @@
  "slug": "boston-school-closure-protest-dec-2026",
  "stage": "live",
  "title": "Boston Families and Teachers Protest School Closure Plans",
- "seoTitle": "Boston school closure protest",
+ "seoTitle": "Boston protest over school closure plans",
  "place": {
   "city": "Boston",
   "region": "Massachusetts",
@@ -23,32 +23,27 @@
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Boston public school enrollment has declined sharply, leading to a proposal to close three schools by 2028.",
-  "want": "Protesters want the city to halt plans to shutter Charlestown High School, Greater Egleston High School, and East Boston Early Education Center.",
-  "changed": "Dec 2, 2026: Roughly 80 people gathered outside the Bolling Building in Roxbury as the school committee prepared to vote on closures."
+  "why": "Boston families, teachers, and students protested against a school board proposal to close three public schools.",
+  "want": "Protesters demanded that the Boston School Committee reject the school closure plans.",
+  "changed": "Dec 2: The Boston School Committee voted 6-1 to approve the closure of three schools by June 2028."
  },
- "summary": "Families, teachers, and students gathered outside the Boston Public Schools headquarters in Roxbury to protest a proposal to close three public schools by 2028. Demonstrators carried signs and chanted slogans criticizing Mayor Michelle Wu and Superintendent Mary Skipper, arguing that the closures would disrupt student learning and social life while cutting communities out of the decision-making process. The demonstrations coincided with a meeting of the mayoral-appointed Boston School Committee, which was poised to vote on shutting down Charlestown High School, Greater Egleston High School, and the East Boston Early Education Center. Local officials and administrators defended the measure, stating that steep enrollment drops and underutilized facilities make the closures necessary to properly distribute funding and resources across the district.",
- "organizers": [
-  "Boston Public Schools"
- ],
+ "summary": "Families, teachers, and students gathered outside school headquarters in Roxbury and inside the Boston School Committee meeting to protest plans to close Charlestown High School, Greater Egleston High School, and the East Boston Early Education Center. Demonstrators chanted slogans, carried signs, and criticized Mayor Michelle Wu and Superintendent Mary Skipper over the proposed closures, which are driven by a sharp decline in public school enrollment. Despite the emotional protests, interruptions, and testimony from staff and parents warning about disrupted learning, the Boston School Committee voted 6-1 to approve the closures by June 2028.",
+ "organizers": [],
  "demands": [
   "Keep Charlestown High School open",
   "Keep Greater Egleston High School open",
-  "Keep East Boston Early Education Center open",
-  "Protect specialized programs like the Chinese sheltered immersion program"
+  "Keep East Boston Early Education Center open"
  ],
- "response": "Mayor Michelle Wu's administration and Superintendent Mary Skipper stated that the closures are necessary due to a 20 percent decline in public school enrollment over the past decade, arguing that resources are currently spread too thin across underutilized buildings.",
+ "response": "Mayor Michelle Wu's administration and Superintendent Mary Skipper stated that the closures are necessary due to a steep decline in public school enrollment over the past decade, with Skipper emphasizing the responsibility to manage district resources effectively.",
  "numbers": {
   "crowd": {
-   "value": 250,
-   "text": "As many as 250 people packed an auditorium for the opportunity to speak, while roughly 80 people gathered outside in…",
+   "value": 80,
+   "text": "roughly 80 people gathered in protest",
    "sources": [
     2
    ]
@@ -57,10 +52,19 @@
  "updates": [
   {
    "at": "2026-12-02",
-   "text": "Teachers, parents, and students gathered outside the school headquarters in Roxbury to protest upcoming school closure votes.",
+   "text": "Teachers, parents, and students gathered outside school headquarters to protest upcoming votes on school closures.",
    "sources": [
     1,
-    2
+    2,
+    3
+   ]
+  },
+  {
+   "at": "2026-12-02",
+   "text": "The Boston School Committee voted 6-1 to close Charlestown High, Greater Egleston High, and East Boston Early Education Center by June 2028.",
+   "sources": [
+    2,
+    3
    ]
   }
  ],
@@ -78,27 +82,33 @@
    "publisher": "bostonglobe.com",
    "title": "Boston School Committee poised to vote on Charlestown High closure as protesters chant, ‘shame on you’ - The Boston Globe",
    "publishedAt": "2026-12-02T17:57:54.666Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.wbur.org/news/2026/12/03/boston-school-closures-approved-charlestown-egleston",
+   "publisher": "wbur.org",
+   "title": "Boston School Committee votes to close three schools, despite protests from students and staff",
+   "publishedAt": "2026-12-03T11:51:56.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
+ "confidence": 0.8,
+ "publishers": 3,
  "reports24h": 1,
  "reportsPrev24h": 2,
  "reports48h": 3,
  "firstSeenAt": "2026-12-02T20:51:50.860Z",
  "lastReportAt": "2026-12-03T11:51:56.000Z",
- "lastCheckedAt": "2026-12-03T20:55:25.655Z",
- "updatedAt": "2026-12-03T00:54:55.633Z",
+ "lastCheckedAt": "2026-12-04T01:00:56.496Z",
+ "updatedAt": "2026-12-04T00:54:43.524Z",
  "endedOn": "2026-12-02",
  "responseSources": [
-  1,
   2
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-03T00:54:55.633Z",
- "summaryOf": "a108a60cbcb6",
+ "summarizedAt": "2026-12-04T00:54:43.524Z",
+ "summaryOf": "5e27d5e240d4",
  "publishedAt": "2026-12-03T00:55:04.314Z",
  "i18n": {
   "of": "e53589034b043847",
@@ -248,5 +258,8 @@
     "crowd": "Maar liefst 250 mensen pakten een auditorium vol voor de gelegenheid om te spreken, terwijl ongeveer 80 mensen zich buiten verzamelden in..."
    }
   }
- }
+ },
+ "distinctFrom": [
+  "e2050649844"
+ ]
 }
