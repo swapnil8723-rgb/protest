@@ -13,32 +13,30 @@
   "citySlug": "milan",
   "regionSlug": "lombardy"
  },
- "scope": "nationwide",
+ "scope": "multi-city",
  "causes": [
   "labour",
-  "prices",
-  "jobs"
+  "jobs",
+  "prices"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-04",
  "status": "ongoing",
  "vibe": "cooling-down",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesting against rising living costs, job insecurity, and government economic policies, including military spending and public service cuts.",
-  "want": "Higher wages, a minimum wage, pension protection, reduced working hours, and increased investment in public services.",
-  "changed": "Dec 4: A march organized by various base unions is moving through Milan's city center toward the Teatro alla Scala."
+  "why": "Protesters oppose rising living costs, job insecurity, government economic policies, and military spending.",
+  "want": "They demand wage increases, a minimum wage, pension protection, reduced working hours, and more investment in public services.",
+  "changed": "Dec 4: Protesters marched through Milan city center towards the Teatro alla Scala as part of a nationwide general strike."
  },
- "summary": "A national general strike is taking place on December 4, 2026, involving a protest march in Milan. Organized by several base unions, including Cub, Sgc, Sgb, Adl Varese, Si Cobas, Sbm, Usb, and Al Cobas, the demonstration began at Largo Cairoli at 9:30 a.m. Participants are marching through the city center to the Teatro alla Scala to protest against the rising cost of living, job instability, and government spending priorities, which they argue favor military rearmament over public health, education, and housing. The unions are demanding wage increases, the introduction of a minimum wage, and the protection of pension systems. The strike is expected to cause disruptions to transportation and public services, though essential services remain guaranteed according to university communications.",
+ "summary": "On December 4, 2026, a national general strike took place across Italy, involving various sectors including transport, education, and healthcare. In Milan, a protest march organized by several grassroots unions, including Sgc, Cub, and Usb, moved from Largo Cairoli through the city center, concluding near the Teatro alla Scala. The demonstrators expressed opposition to the government's economic policies, citing concerns over inflation, precarious employment, and military expenditure. They called for higher wages, the introduction of a minimum wage, and increased funding for public services such as health and education. The strike caused significant disruptions to public transport and air travel throughout the country. While major confederated unions did not participate in this specific mobilization, various grassroots organizations coordinated the day of action across multiple Italian cities.",
  "organizers": [
+  "Sindacato generale di classe (Sgc)",
   "Cub",
-  "Sgc",
   "Sgb",
   "Adl Varese",
   "Si Cobas",
@@ -47,18 +45,19 @@
  "demands": [
   "Wage increases",
   "Introduction of a minimum wage",
-  "Protection of pension system",
-  "Reduced working hours",
-  "Increased investment in public services"
+  "Protection of the public pension system",
+  "Increased investment in public services",
+  "Improved workplace health and safety"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-04",
-   "text": "The protest march began at 9:30 a.m. in Largo Cairoli, moving through the city center toward the Teatro alla Scala.",
+   "text": "Protesters marched in Milan city center as part of a national general strike.",
    "sources": [
-    2
+    2,
+    4
    ]
   }
  ],
@@ -76,23 +75,180 @@
    "publisher": "milanotoday.it",
    "title": "Sciopero generale: a Milano i lavoratori scendono in piazza in corteo: il percorso e le strade chiuse",
    "publishedAt": "2026-12-03T08:42:52.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.repubblica.it/economia/2026/12/03/news/sciopero_4_dicembre_2026_treni_mezzi-425768397/",
+   "publisher": "repubblica.it",
+   "title": "Sciopero generale del 4 dicembre, dai treni agli aerei: gli orari dello stop",
+   "publishedAt": "2026-12-03T09:08:03.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.teraz.sk/foto-tasr/protest-pred-la-scalou-v-milane/126880680-fotografia.html",
+   "publisher": "teraz.sk",
+   "title": "Protest pred La Scalou v Miláne",
+   "publishedAt": "2026-12-04T14:05:02.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
+ "confidence": 0.86,
+ "publishers": 4,
  "reports24h": 0,
- "reportsPrev24h": 1,
- "reports48h": 1,
- "firstSeenAt": "2026-12-04T05:53:50.326Z",
- "lastReportAt": "2026-12-03T08:42:52.000Z",
- "lastCheckedAt": "2026-12-04T10:02:43.273Z",
- "updatedAt": "2026-12-04T10:02:04.713Z",
+ "reportsPrev24h": 2,
+ "reports48h": 2,
+ "firstSeenAt": "2026-11-29T20:54:40.028Z",
+ "lastReportAt": "2026-12-04T13:54:44.874Z",
+ "lastCheckedAt": "2026-12-04T13:54:44.874Z",
+ "updatedAt": "2026-12-04T13:53:45.930Z",
  "endedOn": "2026-12-04",
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-04T10:02:04.713Z",
- "summaryOf": "46e96bb7e8dd",
- "publishedAt": "2026-12-04T10:02:43.273Z"
+ "summarizedAt": "2026-12-04T13:53:45.930Z",
+ "summaryOf": "dbe9dc75ca7d",
+ "publishedAt": "2026-12-04T10:02:43.273Z",
+ "i18n": {
+  "of": "78db62a86a7b7003",
+  "at": "2026-12-04T13:54:58.267Z",
+  "tries": 1,
+  "es": {
+   "title": "Trabajadores marchan en Milán durante huelga general nacional",
+   "seoTitle": "Trabajadores marchan en Milán durante huelga general",
+   "tea": {
+    "why": "Los manifestantes se oponen al aumento del coste de la vida, la inseguridad laboral, las políticas económicas del gobierno y el gasto militar.",
+    "want": "Exigen aumentos salariales, un salario mínimo, protección de las pensiones, reducción de la jornada laboral y mayor inversión en servicios públicos.",
+    "changed": "4 de dic: Los manifestantes marcharon por el centro de Milán hacia el Teatro alla Scala como parte de una huelga general nacional."
+   },
+   "summary": "El 4 de diciembre de 2026, tuvo lugar una huelga general nacional en toda Italia, que involucró a varios sectores, incluidos el transporte, la educación y la salud. En Milán, una marcha de protesta organizada por varios sindicatos de base, incluidos Sgc, Cub y Usb, se trasladó desde Largo Cairoli a través del centro de la ciudad, concluyendo cerca del Teatro alla Scala. Los manifestantes expresaron su oposición a las políticas económicas del gobierno, citando preocupaciones sobre la inflación, el empleo precario y el gasto militar. Pidieron salarios más altos, la introducción de un salario mínimo y un mayor financiamiento para servicios públicos como la salud y la educación. La huelga causó interrupciones significativas en el transporte público y los viajes aéreos en todo el país. Si bien los principales sindicatos confederados no participaron en esta movilización específica, varias organizaciones de base coordinaron la jornada de acción en múltiples ciudades italianas.",
+   "demands": [
+    "Aumentos salariales",
+    "Introducción de un salario mínimo",
+    "Protección del sistema público de pensiones",
+    "Mayor inversión en servicios públicos",
+    "Mejora de la salud y seguridad en el trabajo"
+   ],
+   "response": "No se informó de ninguna respuesta oficial en las fuentes.",
+   "updates": [
+    "Los manifestantes marcharon en el centro de Milán como parte de una huelga general nacional."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "fr": {
+   "title": "Des travailleurs manifestent à Milan lors d'une grève générale nationale",
+   "seoTitle": "Des travailleurs manifestent à Milan lors d'une grève",
+   "tea": {
+    "why": "Les manifestants s'opposent à la hausse du coût de la vie, à l'insécurité de l'emploi, aux politiques économiques du gouvernement et aux dépenses militaires.",
+    "want": "Ils exigent des augmentations de salaire, un salaire minimum, la protection des retraites, une réduction du temps de travail et davantage d'investissements dans les services publics.",
+    "changed": "4 déc. : Les manifestants ont défilé dans le centre-ville de Milan en direction du Teatro alla Scala dans le cadre d'une grève générale nationale."
+   },
+   "summary": "Le 4 décembre 2026, une grève générale nationale a eu lieu dans toute l'Italie, impliquant divers secteurs, notamment les transports, l'éducation et la santé. À Milan, une marche de protestation organisée par plusieurs syndicats de base, dont Sgc, Cub et Usb, est partie de Largo Cairoli à travers le centre-ville pour se terminer près du Teatro alla Scala. Les manifestants ont exprimé leur opposition aux politiques économiques du gouvernement, citant des préoccupations concernant l'inflation, la précarité de l'emploi et les dépenses militaires. Ils ont réclamé des salaires plus élevés, l'introduction d'un salaire minimum et une augmentation du financement des services publics tels que la santé et l'éducation. La grève a provoqué d'importantes perturbations dans les transports publics et le trafic aérien à travers le pays. Bien que les principaux syndicats confédérés n'aient pas participé à cette mobilisation spécifique, diverses organisations de base ont coordonné la journée d'action dans plusieurs villes italiennes.",
+   "demands": [
+    "Augmentations de salaire",
+    "Introduction d'un salaire minimum",
+    "Protection du système public de retraite",
+    "Augmentation des investissements dans les services publics",
+    "Amélioration de la santé et de la sécurité au travail"
+   ],
+   "response": "Aucune réponse officielle n'a été signalée dans les sources.",
+   "updates": [
+    "Les manifestants ont défilé dans le centre-ville de Milan dans le cadre d'une grève générale nationale."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "de": {
+   "title": "Arbeiter demonstrieren in Mailand während eines landesweiten Generalstreiks",
+   "seoTitle": "Arbeiter demonstrieren in Mailand bei Generalstreik",
+   "tea": {
+    "why": "Die Demonstranten wenden sich gegen steigende Lebenshaltungskosten, Arbeitsplatzunsicherheit, die Wirtschaftspolitik der Regierung und Militärausgaben.",
+    "want": "Sie fordern Lohnerhöhungen, einen Mindestlohn, den Schutz der Renten, eine Verkürzung der Arbeitszeit und mehr Investitionen in öffentliche Dienste.",
+    "changed": "4. Dez.: Demonstranten zogen im Rahmen eines landesweiten Generalstreiks durch die Mailänder Innenstadt in Richtung Teatro alla Scala."
+   },
+   "summary": "Am 4. Dezember 2026 fand in ganz Italien ein landesweiter Generalstreik statt, an dem verschiedene Sektoren wie Verkehr, Bildung und Gesundheitswesen beteiligt waren. In Mailand bewegte sich ein von mehreren Basisgewerkschaften, darunter Sgc, Cub und Usb, organisierter Protestmarsch vom Largo Cairoli durch die Innenstadt und endete in der Nähe des Teatro alla Scala. Die Demonstranten äußerten ihren Widerstand gegen die Wirtschaftspolitik der Regierung und verwiesen auf Bedenken hinsichtlich der Inflation, prekärer Beschäftigungsverhältnisse und Militärausgaben. Sie forderten höhere Löhne, die Einführung eines Mindestlohns und eine Aufstockung der Mittel für öffentliche Dienste wie Gesundheit und Bildung. Der Streik führte zu erheblichen Störungen im öffentlichen Nahverkehr und im Flugverkehr im ganzen Land. Während sich die großen Gewerkschaftsbünde nicht an dieser spezifischen Mobilisierung beteiligten, koordinierten verschiedene Basisorganisationen den Aktionstag in mehreren italienischen Städten.",
+   "demands": [
+    "Lohnerhöhungen",
+    "Einführung eines Mindestlohns",
+    "Schutz des öffentlichen Rentensystems",
+    "Erhöhte Investitionen in öffentliche Dienste",
+    "Verbesserung von Gesundheit und Sicherheit am Arbeitsplatz"
+   ],
+   "response": "In den Quellen wurde keine offizielle Stellungnahme gemeldet.",
+   "updates": [
+    "Demonstranten zogen im Rahmen eines landesweiten Generalstreiks durch die Mailänder Innenstadt."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "it": {
+   "title": "Lavoratori in corteo a Milano durante lo sciopero generale nazionale",
+   "seoTitle": "Lavoratori in corteo a Milano durante lo sciopero",
+   "tea": {
+    "why": "I manifestanti si oppongono all'aumento del costo della vita, all'insicurezza lavorativa, alle politiche economiche del governo e alle spese militari.",
+    "want": "Chiedono aumenti salariali, un salario minimo, la tutela delle pensioni, la riduzione dell'orario di lavoro e maggiori investimenti nei servizi pubblici.",
+    "changed": "4 dic: I manifestanti hanno sfilato nel centro di Milano verso il Teatro alla Scala nell'ambito di uno sciopero generale nazionale."
+   },
+   "summary": "Il 4 dicembre 2026 si è svolto in tutta Italia uno sciopero generale nazionale che ha coinvolto diversi settori, tra cui trasporti, istruzione e sanità. A Milano, un corteo di protesta organizzato da diversi sindacati di base, tra cui Sgc, Cub e Usb, si è mosso da Largo Cairoli attraverso il centro città, concludendosi vicino al Teatro alla Scala. I manifestanti hanno espresso la loro opposizione alle politiche economiche del governo, citando preoccupazioni per l'inflazione, il lavoro precario e le spese militari. Hanno chiesto salari più alti, l'introduzione di un salario minimo e un aumento dei finanziamenti per i servizi pubblici come la sanità e l'istruzione. Lo sciopero ha causato notevoli disagi al trasporto pubblico e al traffico aereo in tutto il Paese. Sebbene i principali sindacati confederali non abbiano partecipato a questa specifica mobilitazione, diverse organizzazioni di base hanno coordinato la giornata di azione in molte città italiane.",
+   "demands": [
+    "Aumenti salariali",
+    "Introduzione di un salario minimo",
+    "Tutela del sistema pensionistico pubblico",
+    "Maggiori investimenti nei servizi pubblici",
+    "Miglioramento della salute e sicurezza sul lavoro"
+   ],
+   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
+   "updates": [
+    "I manifestanti hanno sfilato nel centro di Milano nell'ambito di uno sciopero generale nazionale."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "pt": {
+   "title": "Trabalhadores marcham em Milão durante greve geral nacional",
+   "seoTitle": "Trabalhadores marcham em Milão durante greve geral",
+   "tea": {
+    "why": "Os manifestantes opõem-se ao aumento do custo de vida, à insegurança laboral, às políticas económicas do governo e às despesas militares.",
+    "want": "Exigem aumentos salariais, um salário mínimo, a proteção das pensões, a redução do horário de trabalho e mais investimento nos serviços públicos.",
+    "changed": "4 de dez: Os manifestantes marcharam pelo centro da cidade de Milão em direção ao Teatro alla Scala como parte de uma greve geral nacional."
+   },
+   "summary": "No dia 4 de dezembro de 2026, realizou-se uma greve geral nacional em toda a Itália, envolvendo vários setores, incluindo transportes, educação e saúde. Em Milão, uma marcha de protesto organizada por vários sindicatos de base, incluindo Sgc, Cub e Usb, deslocou-se de Largo Cairoli através do centro da cidade, terminando perto do Teatro alla Scala. Os manifestantes expressaram a sua oposição às políticas económicas do governo, citando preocupações com a inflação, o emprego precário e as despesas militares. Pediram salários mais elevados, a introdução de um salário mínimo e um aumento do financiamento para serviços públicos como a saúde e a educação. A greve causou perturbações significativas nos transportes públicos e no tráfego aéreo em todo o país. Embora os principais sindicatos confederados não tenham participado nesta mobilização específica, várias organizações de base coordenaram o dia de ação em várias cidades italianas.",
+   "demands": [
+    "Aumentos salariais",
+    "Introdução de um salário mínimo",
+    "Proteção do sistema público de pensões",
+    "Aumento do investimento nos serviços públicos",
+    "Melhoria da saúde e segurança no trabalho"
+   ],
+   "response": "Nenhuma resposta oficial comunicada nas fontes.",
+   "updates": [
+    "Os manifestantes marcharam no centro de Milão como parte de uma greve geral nacional."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "nl": {
+   "title": "Arbeiders demonstreren in Milaan tijdens nationale algemene staking",
+   "seoTitle": "Arbeiders demonstreren in Milaan bij algemene staking",
+   "tea": {
+    "why": "De demonstranten verzetten zich tegen de stijgende kosten van levensonderhoud, onzekerheid over banen, het economisch beleid van de regering en militaire uitgaven.",
+    "want": "Zij eisen loonsverhogingen, een minimumloon, bescherming van pensioenen, kortere werktijden en meer investeringen in openbare diensten.",
+    "changed": "4 dec: Demonstranten trokken door het centrum van Milaan richting het Teatro alla Scala als onderdeel van een nationale algemene staking."
+   },
+   "summary": "Op 4 december 2026 vond er in heel Italië een nationale algemene staking plaats, waarbij verschillende sectoren betrokken waren, waaronder transport, onderwijs en gezondheidszorg. In Milaan trok een protestmars, georganiseerd door verschillende basisvakbonden, waaronder Sgc, Cub en Usb, vanaf Largo Cairoli door het stadscentrum en eindigde nabij het Teatro alla Scala. De demonstranten uitten hun verzet tegen het economisch beleid van de regering, onder verwijzing naar zorgen over inflatie, onzekere werkgelegenheid en militaire uitgaven. Zij riepen op tot hogere lonen, de invoering van een minimumloon en meer financiering voor openbare diensten zoals gezondheidszorg en onderwijs. De staking veroorzaakte aanzienlijke verstoringen in het openbaar vervoer en het vliegverkeer in het hele land. Hoewel de grote vakbondsfederaties niet deelnamen aan deze specifieke mobilisatie, coördineerden verschillende basisorganisaties de actiedag in meerdere Italiaanse steden.",
+   "demands": [
+    "Loonsverhogingen",
+    "Invoering van een minimumloon",
+    "Bescherming van het openbare pensioenstelsel",
+    "Verhoogde investeringen in openbare diensten",
+    "Verbetering van gezondheid en veiligheid op het werk"
+   ],
+   "response": "Geen officiële reactie gemeld in de bronnen.",
+   "updates": [
+    "Demonstranten trokken door het centrum van Milaan als onderdeel van een nationale algemene staking."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  }
+ }
 }
