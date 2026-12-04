@@ -13,8 +13,9 @@
   "citySlug": "magdeburg",
   "regionSlug": "saxony-anhalt"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
+  "elections",
   "governance",
   "anti-government"
  ],
@@ -28,44 +29,62 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the potential election of an AfD politician as minister-president in Saxony-Anhalt.",
-  "want": "To prevent a far-right politician from taking governmental power and to defend democracy.",
-  "changed": "Dec 3: Federal ministers and parliamentary groups confirmed plans to travel to Magdeburg for demonstrations."
+  "why": "Protesters oppose the potential election of AfD politician Ulrich Siegmund as Minister-President of Saxony-Anhalt.",
+  "want": "To prevent the election of an AfD-led government and demonstrate against the party's political influence.",
+  "changed": "Dec 4: Authorities announced five registered demonstrations in Magdeburg with expected attendance in the thousands."
  },
- "summary": "Political parties and citizen groups have organized a protest demonstration in Magdeburg on the day of the state premier election, where an AfD candidate seeks to become minister-president. Parliamentary fractions from the SPD, Greens, and Die Linke announced plans to travel to Magdeburg with special buses and hold internal strategy sessions alongside a central demonstration on Domplatz. Organizers and political leaders stated the goal is to show solidarity with residents who feel threatened by the rise of a far-right head of government. Critics, including BSW representatives, dismissed the actions as a political class trip, while other commentators questioned the effectiveness of such protests against regional electoral outcomes.",
+ "summary": "Multiple political parties, unions, and civil society groups have scheduled protests in Magdeburg for December 8, coinciding with the state parliament's vote for a new Minister-President. The AfD candidate, Ulrich Siegmund, is seeking election to the office. The SPD, Green, and Left party parliamentary groups in the Bundestag have announced plans to travel to Magdeburg to participate in demonstrations and hold special sessions. The alliance 'widersetzen' is coordinating bus arrivals from over 20 cities, while the 'Solidarisches Magdeburg' group has organized a rally on the Domplatz featuring various public speakers. The state police expect traffic disruptions and have requested support from other federal states to manage the gatherings. Organizers anticipate several thousand participants across the various planned events.",
  "organizers": [
   "SPD-Bundestagsfraktion",
-  "Grünen-Bundestagsfraktion",
-  "Linken-Bundestagsfraktion"
+  "Grüne-Bundestagsfraktion",
+  "Linke-Bundestagsfraktion",
+  "widersetzen",
+  "Solidarisches Magdeburg"
  ],
  "demands": [
-  "Prevent the election of a far-right minister-president",
-  "Stand in solidarity with civil society and democratic values"
+  "Prevent the election of an AfD Minister-President",
+  "Defend democratic values",
+  "Support an open society"
  ],
- "response": "No official restrictive police response reported yet; political criticism came from BSW founder Sahra Wagenknecht, who termed the protest a political excursion.",
- "numbers": {},
+ "response": "The Saxony-Anhalt Interior Ministry confirmed that five demonstrations are registered in Magdeburg. Police expect traffic restrictions and have secured support from other federal states, though they declined to provide details on the security situation or specific force numbers.",
+ "numbers": {
+  "crowd": {
+   "value": 2000,
+   "text": "The organizers expect several thousand participants.",
+   "sources": [
+    9
+   ]
+  }
+ },
  "updates": [
   {
    "at": "2026-11-26",
-   "text": "Media reported that a protest in Magdeburg was scheduled for December 8.",
+   "text": "A protest in Magdeburg is announced for December 8.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-11-29",
-   "text": "The SPD parliamentary group announced plans to travel to Magdeburg with buses for a demonstration.",
+   "text": "SPD, Green, and Left party parliamentary groups confirm plans to travel to Magdeburg for the protest.",
    "sources": [
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "at": "2026-12-03",
-   "text": "Additional political figures and groups, including Greens and Die Linke representatives, confirmed their participation.",
+   "text": "The Berlin Green party faction cancels its session to allow members to attend the protest in Magdeburg.",
    "sources": [
-    6,
     7
+   ]
+  },
+  {
+   "at": "2026-12-04",
+   "text": "Authorities report five registered demonstrations in Magdeburg and expect traffic disruptions.",
+   "sources": [
+    9
    ]
   }
  ],
@@ -86,31 +105,31 @@
   },
   {
    "n": 3,
+   "url": "https://www.welt.de/politik/deutschland/article6b0c40ca7df78695bac9817a/sachsen-anhalt-spd-will-mit-sonderbussen-zum-anti-afd-protest-nach-sachsen-anhalt-fahren.html",
+   "publisher": "welt.de",
+   "title": "Sachsen-Anhalt: SPD will mit Sonderbussen zum Anti-AfD-Protest nach Sachsen-Anhalt fahren - WELT",
+   "publishedAt": "2026-11-29T16:48:45.810Z"
+  },
+  {
+   "n": 4,
    "url": "https://www.bild.de/politik/inland/spd-faehrt-nach-magdeburg-protest-gegen-siegmunds-wahl-6b0c0316741a4ef94784c571",
    "publisher": "bild.de",
    "title": "SPD fährt nach Magdeburg: Protest gegen Siegmunds Wahl",
    "publishedAt": "2026-11-29T18:31:29.900Z"
   },
   {
-   "n": 4,
-   "url": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056",
-   "publisher": "spiegel.de",
-   "title": "Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
-   "publishedAt": "2026-11-29T20:41:00.000Z"
+   "n": 5,
+   "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+   "publisher": "tagesschau.de",
+   "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+   "publishedAt": "2026-11-30T09:45:51.908Z"
   },
   {
-   "n": 5,
+   "n": 6,
    "url": "https://taz.de/SPD-Gruene-und-Linke/!6234447/",
    "publisher": "taz.de",
    "title": "SPD, Grüne und Linke: Bundestagsfraktionen demonstrieren in Magdeburg gegen AfD",
    "publishedAt": "2026-11-30T11:39:00.000Z"
-  },
-  {
-   "n": 6,
-   "url": "https://www.welt.de/politik/deutschland/article6b111cd0cfe3cdaee39fa4f2/sachsen-anhalt-sz-klingbeil-und-pistorius-bei-anti-afd-demo-wagenknecht-spottet-ueber-polit-klassenfahrt.html",
-   "publisher": "welt.de",
-   "title": "Sachsen-Anhalt: +SZ+Klingbeil und Pistorius bei Anti-AfD-Demo – Wagenknecht spottet über „Polit-Klassenfahrt“ - WELT",
-   "publishedAt": "2026-12-03T09:45:36.091Z"
   },
   {
    "n": 7,
@@ -125,162 +144,194 @@
    "publisher": "faz.net",
    "title": "SPD-Demo in Magdeburg: Ersatzhandlung statt echtem Kampf gegen die AfD",
    "publishedAt": "2026-12-03T13:04:47.000Z"
+  },
+  {
+   "n": 9,
+   "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/magdeburg-halle-bitterfeld-demonstrationen-polizei-sicherheit,ministerpraesidentenwahl-protest-demonstartion-100.html",
+   "publisher": "mdr.de",
+   "title": "Demos, Straßensperrungen, Polizeieinsatz: Was Sachsen-Anhalt zur Ministerpräsidentenwahl erwartet",
+   "publishedAt": "2026-12-04T20:32:42.891Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.95,
- "publishers": 8,
- "reports24h": 0,
+ "confidence": 0.9,
+ "publishers": 9,
+ "reports24h": 1,
  "reportsPrev24h": 3,
- "reports48h": 3,
+ "reports48h": 4,
  "firstSeenAt": "2026-11-26T02:53:26.729Z",
- "lastReportAt": "2026-12-03T13:04:47.000Z",
- "lastCheckedAt": "2026-12-04T17:56:34.496Z",
- "updatedAt": "2026-12-04T00:53:46.305Z",
+ "lastReportAt": "2026-12-04T20:32:42.891Z",
+ "lastCheckedAt": "2026-12-04T21:53:38.669Z",
+ "updatedAt": "2026-12-04T21:52:54.891Z",
  "searchedAt": "2026-11-26T13:59:06.370Z",
  "responseSources": [
-  6
+  9
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-04T00:53:46.305Z",
- "summaryOf": "8f33d0ef0396",
+ "summarizedAt": "2026-12-04T21:52:54.891Z",
+ "summaryOf": "fe416c99598e",
  "publishedAt": "2026-11-29T16:54:23.433Z",
  "i18n": {
-  "of": "8a9f74742943965e",
-  "at": "2026-12-04T05:59:16.645Z",
+  "of": "93db33ed21757f58",
+  "at": "2026-12-04T21:54:39.726Z",
   "tries": 1,
   "es": {
-   "title": "Partidos y grupos planean protesta en Magdeburgo contra candidato de AfD",
+   "title": "Partidos y grupos planean una protesta en Magdeburgo contra un candidato de AfD",
    "seoTitle": "Protesta en Magdeburgo contra candidato de AfD",
    "tea": {
-    "why": "Los manifestantes se oponen a la posible elección de un político de AfD como ministro presidente en Sajonia-Anhalt.",
-    "want": "Impedir que un político de extrema derecha tome el poder gubernamental y defender la democracia.",
-    "changed": "3 de diciembre: Ministros federales y grupos parlamentarios confirmaron planes de viajar a Magdeburgo para las manifestaciones."
+    "why": "Los manifestantes se oponen a la posible elección del político de AfD Ulrich Siegmund como ministro presidente de Sajonia-Anhalt.",
+    "want": "Evitar la elección de un gobierno liderado por AfD y manifestarse contra la influencia política del partido.",
+    "changed": "4 de diciembre: Las autoridades anunciaron cinco manifestaciones registradas en Magdeburgo con una asistencia prevista de miles de personas."
    },
-   "summary": "Partidos políticos y grupos ciudadanos han organizado una manifestación de protesta en Magdeburgo el día de la elección del primer ministro estatal, donde un candidato de AfD busca convertirse en ministro presidente. Las fracciones parlamentarias del SPD, Los Verdes y Die Linke anunciaron planes de viajar a Magdeburgo en autobuses especiales y celebrar sesiones de estrategia internas junto a una manifestación central en la Domplatz. Los organizadores y líderes políticos afirmaron que el objetivo es mostrar solidaridad con los residentes que se sienten amenazados por el ascenso de un jefe de gobierno de extrema derecha. Los críticos, incluidos representantes de BSW, descartaron las acciones como un viaje de clase político, mientras que otros comentaristas cuestionaron la eficacia de tales protestas frente a los resultados electorales regionales.",
+   "summary": "Múltiples partidos políticos, sindicatos y grupos de la sociedad civil han programado protestas en Magdeburgo para el 8 de diciembre, coincidiendo con la votación del parlamento estatal para un nuevo ministro presidente. El candidato de AfD, Ulrich Siegmund, busca ser elegido para el cargo. Los grupos parlamentarios del SPD, Los Verdes y La Izquierda en el Bundestag han anunciado planes para viajar a Magdeburgo para participar en las manifestaciones y celebrar sesiones especiales. La alianza 'widersetzen' está coordinando la llegada de autobuses desde más de 20 ciudades, mientras que el grupo 'Solidarisches Magdeburg' ha organizado una concentración en la Domplatz con varios oradores públicos. La policía estatal espera interrupciones en el tráfico y ha solicitado apoyo a otros estados federados para gestionar las concentraciones. Los organizadores prevén varios miles de participantes en los diversos eventos planeados.",
    "demands": [
-    "Impedir la elección de un ministro presidente de extrema derecha",
-    "Mostrar solidaridad con la sociedad civil y los valores democráticos"
+    "Evitar la elección de un ministro presidente de AfD",
+    "Defender los valores democráticos",
+    "Apoyar una sociedad abierta"
    ],
-   "response": "Aún no se ha informado de una respuesta policial restrictiva oficial; las críticas políticas provinieron de la fundadora de BSW, Sahra Wagenknecht, quien calificó la protesta de excursión política.",
+   "response": "El Ministerio del Interior de Sajonia-Anhalt confirmó que hay cinco manifestaciones registradas en Magdeburgo. La policía espera restricciones de tráfico y ha obtenido apoyo de otros estados federados, aunque se negó a dar detalles sobre la situación de seguridad o el número específico de efectivos.",
    "updates": [
-    "Los medios informaron que se programó una protesta en Magdeburgo para el 8 de diciembre.",
-    "El grupo parlamentario del SPD anunció planes de viajar a Magdeburgo en autobuses para una manifestación.",
-    "Figuras políticas y grupos adicionales, incluidos representantes de Los Verdes y Die Linke, confirmaron su participación."
+    "Se anuncia una protesta en Magdeburgo para el 8 de diciembre.",
+    "Los grupos parlamentarios del SPD, Los Verdes y La Izquierda confirman sus planes de viajar a Magdeburgo para la protesta.",
+    "La facción del partido Verde de Berlín cancela su sesión para permitir que sus miembros asistan a la protesta en Magdeburgo.",
+    "Las autoridades informan de cinco manifestaciones registradas en Magdeburgo y esperan interrupciones en el tráfico."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Los organizadores esperan varios miles de participantes."
+   }
   },
   "fr": {
    "title": "Des partis et des groupes prévoient une manifestation à Magdebourg contre un candidat de l'AfD",
-   "seoTitle": "Manifestation à Magdebourg contre un candidat AfD",
+   "seoTitle": "Manifestation à Magdebourg contre un candidat de l'AfD",
    "tea": {
-    "why": "Les manifestants s'opposent à l'élection potentielle d'un homme politique de l'AfD au poste de ministre-président en Saxe-Anhalt.",
-    "want": "Empêcher un homme politique d'extrême droite d'accéder au pouvoir gouvernemental et défendre la démocratie.",
-    "changed": "3 déc. : Des ministres fédéraux et des groupes parlementaires ont confirmé leur intention de se rendre à Magdebourg pour des manifestations."
+    "why": "Les manifestants s'opposent à l'élection potentielle du politicien de l'AfD Ulrich Siegmund au poste de ministre-président de Saxe-Anhalt.",
+    "want": "Empêcher l'élection d'un gouvernement dirigé par l'AfD et manifester contre l'influence politique du parti.",
+    "changed": "4 décembre : Les autorités ont annoncé cinq manifestations enregistrées à Magdebourg avec une participation attendue de plusieurs milliers de personnes."
    },
-   "summary": "Des partis politiques et des groupes de citoyens ont organisé une manifestation de protestation à Magdebourg le jour de l'élection du premier ministre du Land, où un candidat de l'AfD cherche à devenir ministre-président. Les fractions parlementaires du SPD, des Verts et de Die Linke ont annoncé leur intention de se rendre à Magdebourg à bord de bus spéciaux et de tenir des sessions de stratégie internes en marge d'une manifestation centrale sur la Domplatz. Les organisateurs et les dirigeants politiques ont déclaré que l'objectif est de montrer la solidarité avec les habitants qui se sentent menacés par la montée d'un chef de gouvernement d'extrême droite. Des critiques, notamment des représentants du BSW, ont qualifié ces actions de voyage scolaire politique, tandis que d'autres commentateurs ont remis en question l'efficacité de telles protestations contre les résultats électoraux régionaux.",
+   "summary": "De multiples partis politiques, syndicats et groupes de la société civile ont prévu des manifestations à Magdebourg pour le 8 décembre, coïncidant avec le vote du parlement régional pour un nouveau ministre-président. Le candidat de l'AfD, Ulrich Siegmund, cherche à être élu à ce poste. Les groupes parlementaires du SPD, des Verts et du parti La Gauche au Bundestag ont annoncé leur intention de se rendre à Magdebourg pour participer aux manifestations et tenir des sessions spéciales. L'alliance « widersetzen » coordonne l'arrivée de bus en provenance de plus de 20 villes, tandis que le groupe « Solidarisches Magdeburg » a organisé un rassemblement sur la Domplatz avec divers intervenants publics. La police régionale prévoit des perturbations de la circulation et a demandé le soutien d'autres États fédéraux pour gérer les rassemblements. Les organisateurs prévoient plusieurs milliers de participants à travers les divers événements prévus.",
    "demands": [
-    "Empêcher l'élection d'un ministre-président d'extrême droite",
-    "Manifester de la solidarité envers la société civile et les valeurs démocratiques"
+    "Empêcher l'élection d'un ministre-président de l'AfD",
+    "Défendre les valeurs démocratiques",
+    "Soutenir une société ouverte"
    ],
-   "response": "Aucune réponse policière restrictive officielle n'a encore été signalée ; des critiques politiques sont venues de la fondatrice du BSW, Sahra Wagenknecht, qui a qualifié la manifestation d'excursion politique.",
+   "response": "Le ministère de l'Intérieur de Saxe-Anhalt a confirmé que cinq manifestations sont enregistrées à Magdebourg. La police prévoit des restrictions de circulation et a obtenu le soutien d'autres États fédéraux, bien qu'elle ait refusé de fournir des détails sur la situation sécuritaire ou les effectifs spécifiques.",
    "updates": [
-    "Les médias ont rapporté qu'une manifestation à Magdebourg était prévue pour le 8 décembre.",
-    "Le groupe parlementaire du SPD a annoncé son intention de se rendre à Magdebourg en bus pour une manifestation.",
-    "D'autres personnalités et groupes politiques, dont des représentants des Verts et de Die Linke, ont confirmé leur participation."
+    "Une manifestation à Magdebourg est annoncée pour le 8 décembre.",
+    "Les groupes parlementaires du SPD, des Verts et du parti La Gauche confirment leurs plans de se rendre à Magdebourg pour la manifestation.",
+    "La faction du parti Vert de Berlin annule sa session pour permettre à ses membres d'assister à la manifestation à Magdebourg.",
+    "Les autorités signalent cinq manifestations enregistrées à Magdebourg et prévoient des perturbations de la circulation."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Les organisateurs attendent plusieurs milliers de participants."
+   }
   },
   "de": {
-   "title": "Parteien und Gruppen planen Magdeburg-Protest gegen AfD-Kandidaten",
-   "seoTitle": "Magdeburg-Protest gegen AfD-Kandidaten",
+   "title": "Parteien und Gruppen planen Protest in Magdeburg gegen AfD-Kandidaten",
+   "seoTitle": "Magdeburg Protest gegen AfD-Kandidaten",
    "tea": {
-    "why": "Demonstranten wenden sich gegen die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten in Sachsen-Anhalt.",
-    "want": "Die Regierungsübernahme durch einen rechtsextremen Politiker verhindern und die Demokratie verteidigen.",
-    "changed": "3. Dez.: Bundesminister und Fraktionen bestätigten Pläne zur Anreise nach Magdeburg für Kundgebungen."
+    "why": "Demonstranten wenden sich gegen die mögliche Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt.",
+    "want": "Die Wahl einer AfD-geführten Regierung verhindern und gegen den politischen Einfluss der Partei demonstrieren.",
+    "changed": "4. Dezember: Die Behörden kündigten fünf angemeldete Demonstrationen in Magdeburg mit einer erwarteten Teilnehmerzahl in die Tausende an."
    },
-   "summary": "Politische Parteien und Bürgergruppen haben am Tag der Ministerpräsidentenwahl, bei der ein AfD-Kandidat das Amt des Ministerpräsidenten anstrebt, eine Protestdemonstration in Magdeburg organisiert. Bundestagsfraktionen von SPD, Grünen und Die Linke kündigten an, mit Sonderbussen nach Magdeburg zu reisen und neben einer zentralen Kundgebung auf dem Domplatz interne Strategietagungen abzuhalten. Organisatoren und politische Führungspersönlichkeiten erklärten, das Ziel bestehe darin, Solidarität mit Anwohnern zu zeigen, die sich durch den Aufstieg eines rechtsextremen Regierungschefs bedroht fühlen. Kritiker, darunter BSW-Vertreter, taten die Aktionen als politische Kaffeefahrt ab, während andere Kommentatoren die Wirksamkeit solcher Proteste gegen regionale Wahlergebnisse infrage stellten.",
+   "summary": "Mehrere politische Parteien, Gewerkschaften und zivilgesellschaftliche Gruppen haben für den 8. Dezember Proteste in Magdeburg geplant, die mit der Wahl eines neuen Ministerpräsidenten durch den Landtag zusammenfallen. Der AfD-Kandidat Ulrich Siegmund strebt die Wahl in das Amt an. Die Bundestagsfraktionen von SPD, Grünen und Linken haben angekündigt, nach Magdeburg zu reisen, um an Demonstrationen teilzunehmen und Sondersitzungen abzuhalten. Das Bündnis 'widersetzen' koordiniert die Anreise von Bussen aus über 20 Städten, während die Gruppe 'Solidarisches Magdeburg' eine Kundgebung auf dem Domplatz mit verschiedenen Rednern organisiert hat. Die Landespolizei erwartet Verkehrsbehinderungen und hat Unterstützung aus anderen Bundesländern angefordert, um die Versammlungen zu bewältigen. Die Organisatoren erwarten mehrere tausend Teilnehmer bei den verschiedenen geplanten Veranstaltungen.",
    "demands": [
-    "Die Wahl eines rechtsextremen Ministerpräsidenten verhindern",
-    "Sich solidarisch mit der Zivilgesellschaft und demokratischen Werten zeigen"
+    "Die Wahl eines AfD-Ministerpräsidenten verhindern",
+    "Demokratische Werte verteidigen",
+    "Eine offene Gesellschaft unterstützen"
    ],
-   "response": "Bisher wurde keine offizielle restriktive Polizeimaßnahme gemeldet; politische Kritik kam von der BSW-Gründerin Sahra Wagenknecht, die den Protest als politischen Ausflug bezeichnete.",
+   "response": "Das Innenministerium von Sachsen-Anhalt bestätigte, dass fünf Demonstrationen in Magdeburg angemeldet sind. Die Polizei erwartet Verkehrsbeschränkungen und hat Unterstützung aus anderen Bundesländern gesichert, lehnte es jedoch ab, Details zur Sicherheitslage oder zu spezifischen Einsatzstärken zu nennen.",
    "updates": [
-    "Medien berichteten, dass für den 8. Dezember ein Protest in Magdeburg angesetzt war.",
-    "Die SPD-Fraktion kündigte an, mit Bussen zu einer Demonstration nach Magdeburg zu reisen.",
-    "Weitere politische Persönlichkeiten und Gruppen, darunter Vertreter der Grünen und von Die Linke, bestätigten ihre Teilnahme."
+    "Ein Protest in Magdeburg ist für den 8. Dezember angekündigt.",
+    "Die Bundestagsfraktionen von SPD, Grünen und Linken bestätigen Pläne, für den Protest nach Magdeburg zu reisen.",
+    "Die Berliner Grünen-Fraktion sagt ihre Sitzung ab, um Mitgliedern die Teilnahme am Protest in Magdeburg zu ermöglichen.",
+    "Die Behörden melden fünf angemeldete Demonstrationen in Magdeburg und erwarten Verkehrsbehinderungen."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Die Organisatoren erwarten mehrere tausend Teilnehmer."
+   }
   },
   "it": {
-   "title": "Partiti e gruppi pianificano una protesta a Magdeburgo contro il candidato di AfD",
+   "title": "Partiti e gruppi pianificano una protesta a Magdeburgo contro un candidato dell'AfD",
    "seoTitle": "Protesta a Magdeburgo contro candidato AfD",
    "tea": {
-    "why": "I manifestanti si oppongono alla potenziale elezione di un politico di AfD a ministro-presidente in Sassonia-Anhalt.",
-    "want": "Impedire a un politico di estrema estrema destra di assumere il potere di governo e difendere la democrazia.",
-    "changed": "3 dic.: Ministri federali e gruppi parlamentari hanno confermato i piani per recarsi a Magdeburgo per le manifestazioni."
+    "why": "I manifestanti si oppongono alla possibile elezione del politico dell'AfD Ulrich Siegmund a ministro presidente della Sassonia-Anhalt.",
+    "want": "Impedire l'elezione di un governo guidato dall'AfD e manifestare contro l'influenza politica del partito.",
+    "changed": "4 dicembre: Le autorità hanno annunciato cinque manifestazioni registrate a Magdeburgo con una partecipazione prevista di migliaia di persone."
    },
-   "summary": "Partiti politici e gruppi di cittadini hanno organizzato una manifestazione di protesta a Magdeburgo il giorno dell'elezione del primo ministro statale, in cui un candidato di AfD cerca di diventare ministro-presidente. Le frazioni parlamentari di SPD, Verdi e Die Linke hanno annunciato l'intenzione di recarsi a Magdeburgo con autobus speciali e di tenere sessioni di strategia interne insieme a una manifestazione centrale sulla Domplatz. Gli organizzatori e i leader politici hanno dichiarato che l'obiettivo è mostrare solidarietà ai residenti che si sentono minacciati dall'ascesa di un capo del governo di estrema destra. I critici, inclusi i rappresentanti del BSW, hanno liquidato le azioni come una gita scolastica politica, mentre altri commentatori hanno messo in dubbio l'efficacia di tali proteste contro i risultati elettorali regionali.",
+   "summary": "Numerosi partiti politici, sindacati e gruppi della società civile hanno programmato proteste a Magdeburgo per l'8 dicembre, in concomitanza con il voto del parlamento statale per un nuovo ministro presidente. Il candidato dell'AfD, Ulrich Siegmund, cerca di essere eletto alla carica. I gruppi parlamentari dell'SPD, dei Verdi e del partito La Sinistra al Bundestag hanno annunciato l'intenzione di recarsi a Magdeburgo per partecipare alle manifestazioni e tenere sessioni speciali. L'alleanza 'widersetzen' sta coordinando l'arrivo di autobus da oltre 20 città, mentre il gruppo 'Solidarisches Magdeburg' ha organizzato un raduno sulla Domplatz con vari oratori pubblici. La polizia statale prevede interruzioni del traffico e ha richiesto il supporto di altri stati federali per gestire i raduni. Gli organizzatori prevedono diverse migliaia di partecipanti ai vari eventi pianificati.",
    "demands": [
-    "Impedire l'elezione di un ministro-presidente di estrema destra",
-    "Essere solidali con la società civile e i valori democratici"
+    "Impedire l'elezione di un ministro presidente dell'AfD",
+    "Difendere i valori democratici",
+    "Sostenere una società aperta"
    ],
-   "response": "Non è stata ancora segnalata alcuna risposta restrittiva ufficiale della polizia; le critiche politiche sono arrivate dalla fondatrice del BSW Sahra Wagenknecht, che ha definito la protesta un'escursione politica.",
+   "response": "Il Ministero dell'Interno della Sassonia-Anhalt ha confermato che ci sono cinque manifestazioni registrate a Magdeburgo. La polizia prevede restrizioni al traffico e ha ottenuto il supporto di altri stati federali, sebbene abbia rifiutato di fornire dettagli sulla situazione della sicurezza o sul numero specifico di agenti.",
    "updates": [
-    "I media hanno riferito che una protesta a Magdeburgo era prevista per l'8 dicembre.",
-    "Il gruppo parlamentare dell'SPD ha annunciato l'intenzione di recarsi a Magdeburgo con autobus per una manifestazione.",
-    "Ulteriori figure politiche e gruppi, inclusi rappresentanti dei Verdi e di Die Linke, hanno confermato la loro partecipazione."
+    "È annunciata una protesta a Magdeburgo per l'8 dicembre.",
+    "I gruppi parlamentari dell'SPD, dei Verdi e del partito La Sinistra confermano i piani di recarsi a Magdeburgo per la protesta.",
+    "La fazione del partito Verde di Berlino annulla la propria sessione per consentire ai membri di partecipare alla protesta a Magdeburgo.",
+    "Le autorità segnalano cinque manifestazioni registrate a Magdeburgo e prevedono interruzioni del traffico."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Gli organizzatori prevedono diverse migliaia di partecipanti."
+   }
   },
   "pt": {
-   "title": "Partidos e grupos planeiam protesto em Magdeburgo contra candidato do AfD",
-   "seoTitle": "Protesto em Magdeburgo contra candidato do AfD",
+   "title": "Partidos e grupos planeiam protesto em Magdeburgo contra candidato da AfD",
+   "seoTitle": "Protesto em Magdeburgo contra candidato da AfD",
    "tea": {
-    "why": "Os manifestantes opõem-se à potencial eleição de um político do AfD como ministro-presidente na Saxónia-Anhalt.",
-    "want": "Impedir que um político de extrema-direita assuma o poder governamental e defender a democracia.",
-    "changed": "3 de dez.: Ministros federais e grupos parlamentares confirmaram planos de viajar para Magdeburgo para manifestações."
+    "why": "Os manifestantes opõem-se à possível eleição do político da AfD Ulrich Siegmund como ministro-presidente da Saxónia-Anhalt.",
+    "want": "Impedir a eleição de um governo liderado pela AfD e manifestar contra a influência política do partido.",
+    "changed": "4 de dezembro: As autoridades anunciaram cinco manifestações registadas em Magdeburgo com uma afluência esperada de milhares de pessoas."
    },
-   "summary": "Partidos políticos e grupos de cidadãos organizaram uma manifestação de protesto em Magdeburgo no dia da eleição do primeiro-ministro regional, onde um candidato do AfD procura tornar-se ministro-presidente. As bancadas parlamentares do SPD, dos Verdes e do Die Linke anunciaram planos de viajar para Magdeburgo em autocarros especiais e realizar sessões de estratégia internas a par de uma manifestação central na Domplatz. Os organizadores e líderes políticos declararam que o objetivo é mostrar solidariedade para com os residentes que se sentem ameaçados pela ascensão de um chefe do governo de extrema-direita. Os críticos, incluindo representantes do BSW, descartaram as ações como uma viagem de estudo política, enquanto outros comentadores questionaram a eficácia de tais protestos contra os resultados eleitorais regionais.",
+   "summary": "Vários partidos políticos, sindicatos e grupos da sociedade civil agendaram protestos em Magdeburgo para 8 de dezembro, coincidindo com a votação do parlamento estadual para um novo ministro-presidente. O candidato da AfD, Ulrich Siegmund, procura ser eleito para o cargo. Os grupos parlamentares do SPD, dos Verdes e do partido A Esquerda no Bundestag anunciaram planos para viajar até Magdeburgo para participar nas manifestações e realizar sessões especiais. A aliança 'widersetzen' está a coordenar a chegada de autocarros de mais de 20 cidades, enquanto o grupo 'Solidarisches Magdeburg' organizou um comício na Domplatz com vários oradores públicos. A polícia estadual espera perturbações no trânsito e solicitou apoio de outros estados federais para gerir as concentrações. Os organizadores preveem vários milhares de participantes nos diversos eventos planeados.",
    "demands": [
-    "Impedir a eleição de um ministro-presidente de extrema-direita",
-    "Demonstrar solidariedade para com a sociedade civil e os valores democráticos"
+    "Impedir a eleição de um ministro-presidente da AfD",
+    "Defender os valores democráticos",
+    "Apoiar uma sociedade aberta"
    ],
-   "response": "Ainda não foi registada nenhuma resposta policial restritiva oficial; as críticas políticas vieram da fundadora do BSW, Sahra Wagenknecht, que qualificou o protesto como uma excursão política.",
+   "response": "O Ministério do Interior da Saxónia-Anhalt confirmou que cinco manifestações estão registadas em Magdeburgo. A polícia espera restrições de trânsito e garantiu apoio de outros estados federais, embora tenha recusado fornecer detalhes sobre a situação de segurança ou números específicos de efetivos.",
    "updates": [
-    "Os meios de comunicação social noticiaram que um protesto em Magdeburgo estava agendado para 8 de dezembro.",
-    "O grupo parlamentar do SPD anunciou planos de viajar para Magdeburgo em autocarros para uma manifestação.",
-    "Figuras políticas e grupos adicionais, incluindo representantes dos Verdes e do Die Linke, confirmaram a sua participação."
+    "Um protesto em Magdeburgo é anunciado para 8 de dezembro.",
+    "Os grupos parlamentares do SPD, dos Verdes e do partido A Esquerda confirmam planos para viajar até Magdeburgo para o protesto.",
+    "A fação do partido Verde de Berlim cancela a sua sessão para permitir que os membros compareçam ao protesto em Magdeburgo.",
+    "As autoridades reportam cinco manifestações registadas em Magdeburgo e esperam perturbações no trânsito."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Os organizadores esperam vários milhares de participantes."
+   }
   },
   "nl": {
    "title": "Partijen en groepen plannen protest in Maagdenburg tegen AfD-kandidaat",
    "seoTitle": "Protest in Maagdenburg tegen AfD-kandidaat",
    "tea": {
-    "why": "Demonstranten verzetten zich tegen de mogelijke verkiezing van een AfD-politicus tot minister-president in Saksen-Anhalt.",
-    "want": "Voorkomen dat een extreemrechtse politicus regeringsmacht verwerft en de democratie verdedigen.",
-    "changed": "3 dec.: Bondsministers en fracties bevestigden plannen om naar Maagdenburg te reizen voor demonstraties."
+    "why": "Betogers verzetten zich tegen de mogelijke verkiezing van AfD-politicus Ulrich Siegmund tot minister-president van Saksen-Anhalt.",
+    "want": "De verkiezing van een door de AfD geleide regering voorkomen en demonstreren tegen de politieke invloed van de partij.",
+    "changed": "4 december: De autoriteiten kondigden vijf aangemelde demonstraties in Maagdenburg aan met een verwachte opkomst in de duizenden."
    },
-   "summary": "Politieke partijen en burgergroepen hebben een protestdemonstratie georganiseerd in Maagdenburg op de dag van de verkiezing van de minister-president van de deelstaat, waar een AfD-kandidaat probeert minister-president te worden. Parlementaire fracties van de SPD, de Groenen en Die Linke kondigden plannen aan om met speciale bussen naar Maagdenburg te reizen en interne strategiebijeenkomsten te houden naast een centrale demonstratie op de Domplatz. Organisatoren en politieke leiders verklaarden dat het doel is om solidariteit te tonen met inwoners die zich bedreigd voelen door de opkomst van een extreemrechtse regeringsleider. Critici, waaronder BSW-vertegenwoordigers, deden de acties af als een politiek klasseuitje, terwijl andere commentatoren de effectiviteit van dergelijke protesten tegen regionale verkiezingsresultaten in twijfel trokken.",
+   "summary": "Meerdere politieke partijen, vakbonden en maatschappelijke groeperingen hebben protesten gepland in Maagdenburg voor 8 december, samenvallend met de stemming van het deelstaatparlement voor een nieuwe minister-president. De AfD-kandidaat, Ulrich Siegmund, streeft naar verkiezing voor het ambt. De fracties van de SPD, de Groenen en Die Linke in de Bondsdag hebben plannen aangekondigd om naar Maagdenburg te reizen om deel te nemen aan demonstraties en speciale zittingen te houden. De alliantie 'widersetzen' coördineert de aankomst van bussen uit meer dan 20 steden, terwijl de groep 'Solidarisches Magdeburg' een bijeenkomst op de Domplatz heeft georganiseerd met diverse sprekers. De politie van de deelstaat verwacht verkeershinder en heeft steun gevraagd van andere deelstaten om de bijeenkomsten in goede banen te leiden. De organisatoren verwachten enkele duizenden deelnemers bij de verschillende geplande evenementen.",
    "demands": [
-    "De verkiezing van een extreemrechtse minister-president verhinderen",
-    "Solidariteit tonen met het middenveld en democratische waarden"
+    "De verkiezing van een AfD-minister-president voorkomen",
+    "Democratische waarden verdedigen",
+    "Een open samenleving steunen"
    ],
-   "response": "Er is nog geen officiële restrictieve politiereactie gemeld; politieke kritiek kwam van BSW-oprichtster Sahra Wagenknecht, die het protest betitelde als een politiek uitje.",
+   "response": "Het ministerie van Binnenlandse Zaken van Saksen-Anhalt bevestigde dat er vijf demonstraties zijn aangemeld in Maagdenburg. De politie verwacht verkeersbeperkingen en heeft steun gekregen van andere deelstaten, hoewel ze weigerden details te verstrekken over de veiligheidssituatie of specifieke inzetcijfers.",
    "updates": [
-    "Media meldden dat er op 8 december een protest in Maagdenburg gepland stond.",
-    "De SPD-fractie kondigde plannen aan om met bussen naar Maagdenburg te reizen voor een demonstratie.",
-    "Extra politieke figuren en groepen, waaronder vertegenwoordigers van de Groenen en Die Linke, bevestigden hun deelname."
+    "Een protest in Maagdenburg is aangekondigd voor 8 december.",
+    "De fracties van de SPD, de Groenen en Die Linke bevestigen plannen om naar Maagdenburg te reizen voor het protest.",
+    "De fractie van de Groenen in Berlijn annuleert haar zitting om leden in staat te stellen het protest in Maagdenburg bij te wonen.",
+    "De autoriteiten melden vijf aangemelde demonstraties in Maagdenburg en verwachten verkeershinder."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "De organisatoren verwachten enkele duizenden deelnemers."
+   }
   }
- }
+ },
+ "endedOn": "2026-12-08"
 }
