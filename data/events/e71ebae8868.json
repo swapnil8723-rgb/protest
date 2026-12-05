@@ -15,8 +15,7 @@
  },
  "scope": "local",
  "causes": [
-  "governance",
-  "anti-government"
+  "labour"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-05",
@@ -25,32 +24,42 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "top-10"
+  "top-10",
+  "low-confidence",
+  "sources-disagree"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the Canon Français banquet, viewing it as a front for far-right political messaging.",
-  "want": "Organizers aim to denounce the banquet and host a counter-gathering promoting solidarity.",
-  "changed": "Dec 5: Police reported multiple arrests and seized weapons ahead of the static gathering in Vannes."
+  "why": "Protesters oppose the Canon Français banquet, linked to ultraconservative billionaire Pierre-Édouard Stérin, seeing it as reactionary.",
+  "want": "To denounce the event and oppose the far-right ideas it allegedly promotes.",
+  "changed": "Dec 5: Police deployed water cannons and tear gas and charged at protesters trying to approach the banquet area."
  },
- "summary": "Trade unions, left-wing political parties, and local associations organized a counter-protest titled Fête des solidarités in Vannes on December 5, 2026, coinciding with a private banquet hosted by Canon Français. Opponents argued that the traditional event promotes a far-right political agenda. Morbihan Prefect Michaël Galy prohibited a moving demonstration, allowing only a stationary gathering at a distance from the venue due to safety concerns following earlier clashes in Biarritz. Interior Minister Laurent Nuñez deployed 650 security personnel, including specialized riot police. On the morning of the event, prefecture officials stated that police made several arrests and confiscated weapons during perimeter checks.",
+ "summary": "Left-wing groups, trade unions, and associations organised a static rally in Vannes on December 5, 2026, to protest against the Canon Français banquet. The banquet, backed by ultraconservative billionaire Pierre-Édouard Stérin, was held at the Parc des Expositions Le Chorus under a heavy security operation involving around 650 police officers and gendarmes. Protesters denounced the event as a vehicle for far-right and reactionary ideologies. Authorities restricted the protest to a static gathering, citing risks of violence from radical groups. During the morning, police used tear gas, water cannons, and a charge to push back demonstrators attempting to approach the venue. Union representatives criticized the heavy police intervention and noted that vehicle and station checks prevented many participants from joining the rally.",
  "organizers": [
-  "CGT du Morbihan"
+  "CGT du Morbihan",
+  "left-wing parties",
+  "trade unions",
+  "associations"
  ],
  "demands": [
   "Denounce the Canon Français banquet",
-  "Oppose far-right political influence"
+  "Oppose far-right and reactionary ideas"
  ],
- "response": "Morbihan Prefect Michaël Galy banned a moving march, permitting only a static gathering, while Interior Minister Laurent Nuñez deployed 650 security personnel to secure the area.",
+ "response": "Authorities deployed 650 police and gendarmes, enforced travel and vehicle controls, restricted the protest to a static site, and used water cannons, tear gas, and a charge to keep demonstrators away from the banquet venue, according to police and news reports.",
  "numbers": {
   "crowd": {
-   "value": 3000,
-   "text": "2,000 to 3,000 estimated by authorities",
+   "value": 1000,
+   "text": "1,000 people",
    "sources": [
-    1,
+    3
+   ]
+  },
+  "arrests": {
+   "value": 2,
+   "text": "Two people were taken into police custody",
+   "sources": [
     2,
-    3,
     4
    ]
   }
@@ -58,17 +67,25 @@
  "updates": [
   {
    "at": "2026-12-04",
-   "text": "Authorities announced that 650 security personnel would be deployed and restricted the counter-protest to a stationary rally.",
+   "text": "The prefect of Morbihan announced that the banquet and a static protest would be allowed under heavy security.",
    "sources": [
-    1,
-    2,
-    3
+    1
    ]
   },
   {
    "at": "2026-12-05",
-   "text": "Morbihan prefecture reported early morning arrests and weapon seizures ahead of the counter-rally.",
+   "text": "Police conducted extensive checks on vehicles and railway stations, arresting two individuals and seizing dangerous items.",
    "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "at": "2026-12-05",
+   "text": "Forces deployed tear gas, a water cannon, and charged at demonstrators attempting to approach the banquet area.",
+   "sources": [
+    2,
+    3,
     4
    ]
   }
@@ -76,43 +93,45 @@
  "sources": [
   {
    "n": 1,
-   "url": "https://www.lefigaro.fr/nantes/le-banquet-francais-a-vannes-maintenu-samedi-malgre-des-risques-importants-de-troubles-20261204",
-   "publisher": "lefigaro.fr",
-   "title": "Le banquet du Canon français aura bien lieu ce samedi à Vannes malgré « des risques importants » de troubles",
-   "publishedAt": "2026-12-04T08:52:07.000Z"
-  },
-  {
-   "n": 2,
    "url": "https://www.20minutes.fr/societe/4267806-20261204-aucune-violence-toleree-banquet-canon-francais-bien-lieu-vannes?at_medium=display&at_campaign=149",
    "publisher": "20minutes.fr",
    "title": "« Aucune violence tolérée »… Le banquet du Canon français aura bien lieu",
    "publishedAt": "2026-12-04T08:55:49.459Z"
   },
   {
-   "n": 3,
-   "url": "https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html",
-   "publisher": "franceinfo.fr",
-   "title": "Un dispositif de s&eacute;curit&eacute; \"extr&ecirc;mement important\" d&eacute;ploy&eacute; &agrave; Vannes pour garantir la tenue d'un banquet du Canon fran&ccedil;ais et la libert&eacute; de…",
-   "publishedAt": "2026-12-04T09:43:46.000Z"
-  },
-  {
-   "n": 4,
+   "n": 2,
    "url": "https://www.laprovence.com/article/france-monde/19456198209475/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes",
    "publisher": "laprovence.com",
    "title": "Manifestation et banquet du Canon français : Vannes sous haute sécurité",
    "publishedAt": "2026-12-05T05:55:08.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.lefigaro.fr/actualite-france/en-direct-banquet-du-canon-francais-a-vannes-ce-samedi-un-important-dispositif-de-securite-deploye-deja-plusieurs-interpellations-20261205",
+   "publisher": "lefigaro.fr",
+   "title": "EN DIRECT - Banquet du Canon français à Vannes : le préfet du Morbihan signale la présence de «profils radicalisés» ayant «l’intention d’en découdre»",
+   "publishedAt": "2026-12-05T08:42:15.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html",
+   "publisher": "franceinfo.fr",
+   "title": "&Agrave; Vannes, le banquet du Canon fran&ccedil;ais plac&eacute; sous haute s&eacute;curit&eacute;",
+   "publishedAt": "2026-12-05T12:37:22.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.86,
+ "conflicts": [
+  "The prefect estimated between 2,000 and 3,000 participants in the opposition rally, while media on-site reported around 400 to 1,000 protesters present."
+ ],
+ "confidence": 0.71,
  "publishers": 4,
- "reports24h": 1,
- "reportsPrev24h": 5,
- "reports48h": 6,
+ "reports24h": 4,
+ "reportsPrev24h": 4,
+ "reports48h": 8,
  "firstSeenAt": "2026-12-04T09:53:15.067Z",
- "lastReportAt": "2026-12-05T05:55:08.000Z",
- "lastCheckedAt": "2026-12-05T09:59:02.905Z",
- "updatedAt": "2026-12-05T09:57:02.740Z",
+ "lastReportAt": "2026-12-05T12:37:22.000Z",
+ "lastCheckedAt": "2026-12-05T13:54:57.207Z",
+ "updatedAt": "2026-12-05T13:54:06.058Z",
  "responseSources": [
   1,
   2,
@@ -121,149 +140,173 @@
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-05T09:57:02.740Z",
- "summaryOf": "9c3ef224db99",
+ "summarizedAt": "2026-12-05T13:54:06.058Z",
+ "summaryOf": "3f3a8d214611",
  "publishedAt": "2026-12-04T10:02:43.273Z",
  "i18n": {
-  "of": "e53975909e0d72c9",
-  "at": "2026-12-05T09:59:27.083Z",
+  "of": "4a8ee5838432b476",
+  "at": "2026-12-05T13:55:31.585Z",
   "tries": 1,
   "es": {
-   "title": "Sindicatos y grupos de izquierda se manifiestan en Vannes contra el banquete de Canon Français",
-   "seoTitle": "Manifestación en Vannes contra banquete de Canon Français",
+   "title": "Sindicatos y grupos de izquierda se manifiestan en Vannes contra el banquete del Canon Français",
+   "seoTitle": "Protesta en Vannes contra el banquete del Canon Français",
    "tea": {
-    "why": "Los manifestantes se oponen al banquete de Canon Français, al considerarlo una fachada para mensajes políticos de extrema derecha.",
-    "want": "Los organizadores pretenden denunciar el banquete y celebrar una contra-concentración que promueva la solidaridad.",
-    "changed": "5 de diciembre: La policía informó de múltiples detenciones y la incautación de armas antes de la concentración estática en Vannes."
+    "why": "Los manifestantes se oponen al banquete del Canon Français, vinculado al multimillonario ultraconservador Pierre-Édouard Stérin, por considerarlo reaccionario.",
+    "want": "Denunciar el evento y oponerse a las ideas de ultraderecha que supuestamente promueve.",
+    "changed": "5 de diciembre: La policía desplegó cañones de agua y gases lacrimógenos y cargó contra los manifestantes que intentaban acercarse a la zona del banquete."
    },
-   "summary": "Sindicatos, partidos políticos de izquierda y asociaciones locales organizaron una contra-protesta titulada Fête des solidarités en Vannes el 5 de diciembre de 2026, coincidiendo con un banquete privado organizado por Canon Français. Los opositores argumentaron que el evento tradicional promueve una agenda política de extrema derecha. El prefecto de Morbihan, Michaël Galy, prohibió una manifestación en movimiento, permitiendo solo una concentración estática a distancia del lugar debido a preocupaciones de seguridad tras enfrentamientos previos en Biarritz. El ministro del Interior, Laurent Nuñez, desplegó 650 efectivos de seguridad, incluidos agentes antidisturbios especializados. En la mañana del evento, funcionarios de la prefectura declararon que la policía realizó varias detenciones y confiscó armas durante los controles perimetrales.",
+   "summary": "Grupos de izquierda, sindicatos y asociaciones organizaron una concentración estática en Vannes el 5 de diciembre de 2026 para protestar contra el banquete del Canon Français. El banquete, respaldado por el multimillonario ultraconservador Pierre-Édouard Stérin, se celebró en el Parc des Expositions Le Chorus bajo un fuerte dispositivo de seguridad con unos 650 policías y gendarmes. Los manifestantes denunciaron el evento como un vehículo para ideologías de ultraderecha y reaccionarias. Las autoridades limitaron la protesta a una concentración estática, alegando riesgos de violencia por parte de grupos radicales. Durante la mañana, la policía empleó gases lacrimógenos, cañones de agua y una carga para hacer retroceder a los manifestantes que intentaban acercarse al recinto. Representantes sindicales criticaron la fuerte intervención policial y señalaron que los controles de vehículos y estaciones impidieron que muchos participantes se sumaran a la protesta.",
    "demands": [
-    "Denunciar el banquete de Canon Français",
-    "Oponerse a la influencia política de extrema derecha"
+    "Denunciar el banquete del Canon Français",
+    "Oponerse a las ideas de ultraderecha y reaccionarias"
    ],
-   "response": "El prefecto de Morbihan, Michaël Galy, prohibió una marcha en movimiento, permitiendo solo una concentración estática, mientras que el ministro del Interior, Laurent Nuñez, desplegó 650 efectivos de seguridad para asegurar la zona.",
+   "response": "Las autoridades desplegaron 650 policías y gendarmes, aplicaron controles de viaje y de vehículos, limitaron la protesta a un lugar estático y utilizaron cañones de agua, gases lacrimógenos y una carga para mantener a los manifestantes alejados del recinto del banquete, según la policía y los medios de comunicación.",
    "updates": [
-    "Las autoridades anunciaron que se desplegarían 650 efectivos de seguridad y restringieron la contra-protesta a una concentración estática.",
-    "La prefectura de Morbihan informó de detenciones a primera hora de la mañana e incautaciones de armas antes de la contra-concentración."
+    "El prefecto de Morbihan anunció que se permitirían el banquete y una protesta estática bajo estrictas medidas de seguridad.",
+    "La policía llevó a cabo controles exhaustivos en vehículos y estaciones de ferrocarril, deteniendo a dos personas e incautando objetos peligrosos.",
+    "Las fuerzas de seguridad desplegaron gases lacrimógenos, un cañón de agua y cargaron contra los manifestantes que intentaban acercarse a la zona del banquete."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "El prefecto calculó entre 2.000 y 3.000 participantes en la concentración de oposición, mientras que los medios presentes en el lugar informaron de entre 400 y 1.000 manifestantes."
+   ],
    "numbers": {
-    "crowd": "2.000 a 3.000 estimados por las autoridades"
+    "crowd": "1.000 personas",
+    "arrests": "Dos personas fueron detenidas bajo custodia policial"
    }
   },
   "fr": {
-   "title": "Des syndicats et des groupes de gauche manifestent à Vannes contre le banquet de Canon Français",
-   "seoTitle": "Manifestation à Vannes contre le banquet de Canon Français",
+   "title": "Syndicats et groupes de gauche manifestent à Vannes contre le banquet du Canon Français",
+   "seoTitle": "Manifestation à Vannes contre le banquet du Canon Français",
    "tea": {
-    "why": "Les manifestants s'opposent au banquet de Canon Français, le considérant comme une façade pour des messages politiques d'extrême droite.",
-    "want": "Les organisateurs visent à dénoncer le banquet et à tenir un contre-rassemblement promouvant la solidarité.",
-    "changed": "5 décembre : La police a signalé de multiples arrestations et la saisie d'armes avant le rassemblement statique à Vannes."
+    "why": "Les manifestants s'opposent au banquet du Canon Français, lié au milliardaire ultraconservateur Pierre-Édouard Stérin, le jugeant réactionnaire.",
+    "want": "Dénoncer l'événement et s'opposer aux idées d'extrême droite qu'il promeut prétendument.",
+    "changed": "5 déc. : La police a déployé des canons à eau et des gaz lacrymogènes et a chargé les manifestants essayant de s'approcher de la zone du banquet."
    },
-   "summary": "Des syndicats, des partis politiques de gauche et des associations locales ont organisé une contre-manifestation intitulée Fête des solidarités à Vannes le 5 décembre 2026, coïncidant avec un banquet privé organisé par Canon Français. Les opposants ont fait valoir que cet événement traditionnel promeut un agenda politique d'extrême droite. Le préfet du Morbihan, Michaël Galy, a interdit une manifestation mobile, autorisant uniquement un rassemblement statique à distance du lieu en raison de préoccupations de sécurité suite à des affrontements antérieurs à Biarritz. Le ministre de l'Intérieur, Laurent Nuñez, a déployé 650 membres des forces de l'ordre, dont des unités spécialisées dans le maintien de l'ordre. Au matin de l'événement, les services de la préfecture ont déclaré que la police avait procédé à plusieurs arrestations et confisqué des armes lors de contrôles périmétriques.",
+   "summary": "Des groupes de gauche, des syndicats et des associations ont organisé un rassemblement statique à Vannes le 5 décembre 2026 pour protester contre le banquet du Canon Français. Le banquet, soutenu par le milliardaire ultraconservateur Pierre-Édouard Stérin, s'est tenu au Parc des Expositions Le Chorus sous une lourde opération de sécurité impliquant environ 650 policiers et gendarmes. Les manifestants ont dénoncé l'événement comme un vecteur d'idéologies d'extrême droite et réactionnaires. Les autorités ont restreint la manifestation à un rassemblement statique, invoquant des risques de violence de la part de groupes radicaux. Durant la matinée, la repoussant les manifestants tentant d'approcher du site, la police a fait usage de gaz lacrymogènes, de canons à eau et d'une charge. Des représentants syndicaux ont critiqué l'intervention policière musclée et ont noté que des contrôles de véhicules et de gares avaient empêché de nombreux participants de se joindre au rassemblement.",
    "demands": [
-    "Dénoncer le banquet de Canon Français",
-    "S'opposer à l'influence politique d'extrême droite"
+    "Dénoncer le banquet du Canon Français",
+    "S'opposer aux idées d'extrême droite et réactionnaires"
    ],
-   "response": "Le préfet du Morbihan, Michaël Galy, a interdit une marche mobile, autorisant uniquement un rassemblement statique, tandis que le ministre de l'Intérieur, Laurent Nuñez, a déployé 650 membres des forces de l'ordre pour sécuriser la zone.",
+   "response": "Les autorités ont déployé 650 policiers et gendarmes, appliqué des contrôles de déplacement et de véhicules, restreint la manifestation à un site statique et utilisé des canons à eau, des gaz lacrymogènes et une charge pour maintenir les manifestants à l'écart du lieu du banquet, selon la police et des reportages de presse.",
    "updates": [
-    "Les autorités ont annoncé que 650 membres des forces de l'ordre seraient déployés et ont restreint la contre-manifestation à un rassemblement statique.",
-    "La préfecture du Morbihan a fait état d'arrestations tôt le matin et de saisies d'armes avant le contre-rassemblement."
+    "Le préfet du Morbihan a annoncé que le banquet et une manifestation statique seraient autorisés sous haute sécurité.",
+    "La police a mené des contrôles approfondis sur les véhicules et dans les gares, arrêtant deux individus et saisissant des objets dangereux.",
+    "Les forces ont déployé des gaz lacrymogènes, un canon à eau et ont chargé les manifestants tentant d'approcher de la zone du banquet."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le préfet a estimé entre 2 000 et 3 000 le nombre de participants au rassemblement d'opposition, tandis que les médias sur place ont rapporté environ 400 à 1 000 manifestants présents."
+   ],
    "numbers": {
-    "crowd": "2 000 à 3 000 estimés par les autorités"
+    "crowd": "1 000 personnes",
+    "arrests": "Deux personnes ont été placées en garde à vue"
    }
   },
   "de": {
-   "title": "Gewerkschaften und linke Gruppen demonstrieren in Vannes gegen das Bankett von Canon Français",
-   "seoTitle": "Protest in Vannes gegen Bankett von Canon Français",
+   "title": "Gewerkschaften und linke Gruppen demonstrieren in Vannes gegen das Canon-Français-Bankett",
+   "seoTitle": "Vannes: Kundgebung gegen Canon-Français-Bankett",
    "tea": {
-    "why": "Die Demonstranten lehnen das Bankett von Canon Français ab, da sie es als Fassade für rechtsextreme politische Botschaften betrachten.",
-    "want": "Die Organisatoren wollen das Bankett anprangern und eine Gegenveranstaltung zur Förderung der Solidarität abhalten.",
-    "changed": "5. Dezember: Die Polizei meldete mehrere Festnahmen und die Beschlagnahmung von Waffen vor der stationären Versammlung in Vannes."
+    "why": "Demonstranten wenden sich gegen das Canon-Français-Bankett, das mit dem ultrakonservativen Milliardär Pierre-Édouard Stérin in Verbindung steht, und betrachten es als reaktionär.",
+    "want": "Die Veranstaltung anzuprangern und sich gegen die rechtsextremen Ideen zu stellen, die sie angeblich fördert.",
+    "changed": "5. Dez.: Die Polizei setzte Wasserwerfer und Tränengas ein und ging gegen Demonstranten vor, die versuchten, sich dem Bankettbereich zu nähern."
    },
-   "summary": "Gewerkschaften, linke politische Parteien und lokale Verbände organisierten am 5. Dezember 2026 eine Gegenprotestveranstaltung mit dem Titel Fête des solidarités in Vannes, die mit einem privaten Bankett von Canon Français zusammenfiel. Die Gegner argumentierten, dass die traditionelle Veranstaltung eine rechtsextreme politische Agenda fördere. Der Präfekt von Morbihan, Michaël Galy, verbot einen Demonstrationszug und erlaubte aufgrund von Sicherheitsbedenken nach früheren Zusammenstößen in Biarritz nur eine stationäre Versammlung in einiger Entfernung vom Veranstaltungsort. Innenminister Laurent Nuñez setzte 650 Sicherheitskräfte ein, darunter spezialisierte Bereitschaftspolizei. Am Morgen der Veranstaltung teilten Präfekturbeamte mit, dass die Polizei bei Kontrollen des Umkreises mehrere Festnahmen vorgenommen und Waffen beschlagnahmt habe.",
+   "summary": "Linke Gruppen, Gewerkschaften und Verbände organisierten am 5. Dezember 2026 eine stationäre Kundgebung in Vannes, um gegen das Bankett des Canon Français zu protestieren. Das vom ultrakonservativen Milliardär Pierre-Édouard Stérin unterstützte Bankett fand im Parc des Expositions Le Chorus unter einem massiven Polizeiaufgebot mit rund 650 Polizisten und Gendarmen statt. Demonstranten prangerten die Veranstaltung als Vehikel für rechtsextreme und reaktionäre Ideologien an. Die Behörden beschränkten den Protest auf eine ortsfeste Versammlung und verwiesen dabei auf Gewaltgefahren durch radikale Gruppen. Am Vormittag setzte die Polizei Tränengas, Wasserwerfer und einen Sturmangriff ein, um Demonstranten zurückzudrängen, die sich dem Veranstaltungsort nähern wollten. Gewerkschaftsvertreter kritisierten den heftigen Polizeieinsatz und wiesen darauf hin, dass Fahrzeug- und Bahnhofskontrollen viele Teilnehmer daran gehindert hätten, sich der Kundgebung anzuschließen.",
    "demands": [
-    "Das Bankett von Canon Français anprangern",
-    "Sich gegen rechtsextremen politischen Einfluss stellen"
+    "Das Canon-Français-Bankett anprangern",
+    "Sich rechtsextremen und reaktionären Ideen widersetzen"
    ],
-   "response": "Der Präfekt von Morbihan, Michaël Galy, verbot einen Demonstrationszug und erlaubte nur eine stationäre Versammlung, während Innenminister Laurent Nuñez 650 Sicherheitskräfte zur Sicherung des Gebiets einsetzte.",
+   "response": "Die Behörden setzten 650 Polizisten und Gendarmen ein, führten Reise- und Fahrzeugkontrollen durch, beschränkten den Protest auf einen stationären Ort und setzten Wasserwerfer, Tränengas sowie einen Angriff ein, um Demonstranten vom Bankettgelände fernzuhalten, wie Polizei und Berichte von Medien mitteilten.",
    "updates": [
-    "Die Behörden kündigten den Einsatz von 650 Sicherheitskräften an und beschränkten den Gegenprotest auf eine stationäre Versammlung.",
-    "Die Präfektur von Morbihan meldete Festnahmen am frühen Morgen und Waffenbeschlagnahmungen vor der Gegenkundgebung."
+    "Der Präfekt des Départements Morbihan kündigte an, dass das Bankett und eine stationäre Kundgebung unter starken Sicherheitsvorkehrungen erlaubt würden.",
+    "Die Polizei führte umfangreiche Kontrollen an Fahrzeugen und Bahnhöfen durch, nahm zwei Personen fest und stellte gefährliche Gegenstände sicher.",
+    "Die Einsatzkräfte setzten Tränengas und einen Wasserwerfer ein und stürmten auf Demonstranten zu, die versuchten, sich dem Bankettbereich zu nähern."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Der Präfekt schätzte die Zahl der Teilnehmer an der Oppositionskundgebung auf 2.000 bis 3.000, während Medien vor Ort von rund 400 bis 1.000 anwesenden Demonstranten berichteten."
+   ],
    "numbers": {
-    "crowd": "2.000 bis 3.000 geschätzt durch die Behörden"
+    "crowd": "1.000 Personen",
+    "arrests": "Zwei Personen wurden in Polizeigewahrsam genommen"
    }
   },
   "it": {
-   "title": "Sindacati e gruppi di sinistra manifestano a Vannes contro il banchetto di Canon Français",
-   "seoTitle": "Manifestazione a Vannes contro il banchetto di Canon Français",
+   "title": "Sindacati e gruppi di sinistra manifestano a Vannes contro il banchetto del Canon Français",
+   "seoTitle": "Protesta a Vannes contro il banchetto del Canon Français",
    "tea": {
-    "why": "I manifestanti si oppongono al banchetto di Canon Français, considerandolo una copertura per messaggi politici di estrema destra.",
-    "want": "Gli organizzatori mirano a denunciare il banchetto e a ospitare un contro-raduno che promuova la solidarietà.",
-    "changed": "5 dicembre: La polizia ha riferito di molteplici arresti e del sequestro di armi prima del raduno statico a Vannes."
+    "why": "I manifestanti si oppongono al banchetto del Canon Français, legato al miliardario ultraconservatore Pierre-Édouard Stérin, considerandolo reazionario.",
+    "want": "Denunciare l'evento e opporsi alle idee di estrema destra che presumibilmente promuove.",
+    "changed": "5 dic.: La polizia ha impiegato idranti e lacrimogeni e ha caricato i manifestanti che cercavano di avvicinarsi all'area del banchetto."
    },
-   "summary": "Sindacati, partiti politici di sinistra e associazioni locali hanno organizzato una contro-protesta intitolata Fête des solidarités a Vannes il 5 dicembre 2026, in concomitanza con un banchetto privato ospitato da Canon Français. Gli oppositori hanno sostenuto che l'evento tradizionale promuova un'agenda politica di estrema destra. Il prefetto del Morbihan, Michaël Galy, ha vietato una manifestazione in movimento, consentendo solo un raduno statico a distanza dalla sede a causa di preoccupazioni per la sicurezza in seguito ai precedenti scontri a Biarritz. Il ministro dell'Interno, Laurent Nuñez, ha dispiegato 650 agenti di sicurezza, inclusa la polizia antisommossa specializzata. La mattina dell'evento, i funzionari della prefettura hanno dichiarato che la polizia ha effettuato diversi arresti e confiscato armi durante i controlli perimetrali.",
+   "summary": "Gruppi di sinistra, sindacati e associazioni hanno organizzato un presidio statico a Vannes il 5 dicembre 2026 per protestare contro il banchetto del Canon Français. Il banchetto, sostenuto dal miliardario ultraconservatore Pierre-Édouard Stérin, si è tenuto al Parc des Expositions Le Chorus sotto una imponente operazione di sicurezza che ha coinvolto circa 650 agenti di polizia e gendarmi. I manifestanti hanno denunciato l'evento come un veicolo per ideologie di estrema destra e reazionarie. Le autorità hanno limitato la protesta a un raduno statico, adducendo rischi di violenza da parte di gruppi radicali. Durante la mattina, la polizia ha usato gas lacrimogeni, idranti e una carica per respingere i dimostranti che tentavano di avvicinarsi alla sede. I rappresentanti sindacali hanno criticato il pesante intervento della polizia e hanno fatto notare che i controlli sui veicoli e nelle stazioni hanno impedito a molti partecipanti di unirsi al raduno.",
    "demands": [
-    "Denunciare il banchetto di Canon Français",
-    "Opporsi all'influenza politica di estrema destra"
+    "Denunciare il banchetto del Canon Français",
+    "Opporsi alle idee di estrema destra e reazionarie"
    ],
-   "response": "Il prefetto del Morbihan, Michaël Galy, ha vietato un corteo in movimento, consentendo solo un raduno statico, mentre il ministro dell'Interno, Laurent Nuñez, ha dispiegato 650 agenti di sicurezza per mettere in sicurezza l'area.",
+   "response": "Le autorità hanno dispiegato 650 agenti di polizia e gendarmi, applicato controlli sui viaggi e sui veicoli, limitato la protesta a un sito statico e utilizzato idranti, gas lacrimogeni e una carica per tenere i dimostranti lontani dal luogo del banchetto, secondo quanto riferito dalla polizia e da notizie di stampa.",
    "updates": [
-    "Le autorità hanno annunciato che sarebbero stati dispiegati 650 agenti di sicurezza e hanno limitato la contro-protesta a un raduno statico.",
-    "La prefettura del Morbihan ha riferito di arresti avvenuti nelle prime ore del mattino e di sequestri di armi prima del contro-raduno."
+    "Il prefetto del Morbihan ha annunciato che il banchetto e una protesta statica sarebbero stati consentiti sotto una pesante sorveglianza.",
+    "La polizia ha effettuato ampi controlli su veicoli e stazioni ferroviarie, arrestando due individui e sequestrando oggetti pericolosi.",
+    "Le forze hanno impiegato gas lacrimogeni, un idrante e hanno caricato i manifestanti che cercavano di avvicinarsi all'area del banchetto."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Il prefetto ha stimato tra i 2.000 e i 3.000 partecipanti alla protesta di opposizione, mentre i media sul posto hanno riportato circa 400-1.000 manifestanti presenti."
+   ],
    "numbers": {
-    "crowd": "2.000-3.000 stimati dalle autorità"
+    "crowd": "1.000 persone",
+    "arrests": "Due persone sono state poste in custodia di polizia"
    }
   },
   "pt": {
-   "title": "Sindicatos e grupos de esquerda manifestam-se em Vannes contra o banquete da Canon Français",
-   "seoTitle": "Manifestação em Vannes contra banquete da Canon Français",
+   "title": "Sindicatos e grupos de esquerda manifestam-se em Vannes contra o banquete do Canon Français",
+   "seoTitle": "Protesto em Vannes contra o banquete do Canon Français",
    "tea": {
-    "why": "Os manifestantes opõem-se ao banquete da Canon Français, considerando-o uma fachada para mensagens políticas de extrema-direita.",
-    "want": "Os organizadores pretendem denunciar o banquete e realizar uma contra-concentração que promova a solidariedade.",
-    "changed": "5 de dezembro: A polícia informou sobre múltiplas detenções e a apreensão de armas antes da concentração estática em Vannes."
+    "why": "Os manifestantes opõem-se ao banquete do Canon Français, ligado ao bilionário ultraconservador Pierre-Édouard Stérin, considerando-o reacionário.",
+    "want": "Denunciar o evento e opor-se às ideias de extrema-direita que alegadamente promove.",
+    "changed": "5 de dez.: A polícia mobilizou canhões de água e gás lacrimogéneo e carregou sobre os manifestantes que tentavam aproximar-se da zona do banquete."
    },
-   "summary": "Sindicatos, partidos políticos de esquerda e associações locais organizaram um contraprotesto intitulado Fête des solidarités em Vannes no dia 5 de dezembro de 2026, coincidindo com um banquete privado organizado pela Canon Français. Os opositores argumentaram que o evento tradicional promove uma agenda política de extrema-direita. O prefeito de Morbihan, Michaël Galy, proibiu uma manifestação em movimento, permitindo apenas uma concentração estática a uma distância do local devido a preocupações de segurança após confrontos anteriores em Biarritz. O ministro do Interior, Laurent Nuñez, destacou 650 elementos das forças de segurança, incluindo polícia de choque especializada. Na manhã do evento, funcionários da prefeitura declararam que a polícia efetuou várias detenções e confiscou armas durante os controlos perimetrais.",
+   "summary": "Grupos de esquerda, sindicatos e associações organizaram um protesto estático em Vannes a 5 de dezembro de 2026 para contestar o banquete do Canon Français. O banquete, apoiado pelo bilionário ultraconservador Pierre-Édouard Stérin, realizou-se no Parc des Expositions Le Chorus sob uma forte operação de segurança que envolveu cerca de 650 polícias e gendarmes. Os manifestantes denunciaram o evento como um veículo para ideologias de extrema-direita e reacionárias. As autoridades restringiram o protesto a uma concentração estática, invocando riscos de violência por parte de grupos radicais. Durante a manhã, a polícia utilizou gás lacrimogéneo, canhões de água e uma carga para repelir os manifestantes que tentavam aproximar-se do local. Os representantes sindicais criticaram a pesada intervenção policial e assinalaram que os controlos de veículos e nas estações impediram muitos participantes de se juntarem ao protesto.",
    "demands": [
-    "Denunciar o banquete da Canon Français",
-    "Opor-se à influência política de extrema-direita"
+    "Denunciar o banquete do Canon Français",
+    "Opor-se a ideias de extrema-direita e reacionárias"
    ],
-   "response": "O prefeito de Morbihan, Michaël Galy, proibiu uma marcha em movimento, permitindo apenas uma concentração estática, enquanto o ministro do Interior, Laurent Nuñez, destacou 650 elementos das forças de segurança para assegurar a zona.",
+   "response": "As autoridades mobilizaram 650 polícias e gendarmes, aplicaram controlos de circulação e de veículos, restringiram o protesto a um local estático e utilizaram canhões de água, gás lacrimogéneo e uma carga para manter os manifestantes afastados do local do banquete, de acordo com a polícia e notícias da imprensa.",
    "updates": [
-    "As autoridades anunciaram que seriam destacados 650 elementos das forças de segurança e restringiram o contraprotesto a uma concentração estática.",
-    "A prefeitura de Morbihan reportou detenções logo pela manhã e apreensões de armas antes da contraconcentração."
+    "O prefecto de Morbihan anunciou que o banquete e um protesto estático seriam permitidos sob forte segurança.",
+    "A polícia realizou controlos exaustivos em veículos e estações ferroviárias, detendo dois indivíduos e apreendendo objetos perigosos.",
+    "As forças mobilizaram gás lacrimogéneo, um canhão de água e carregaram sobre os manifestantes que tentavam aproximar-se da zona do banquete."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "O prefecto estimou entre 2 000 e 3 000 participantes na concentração da oposição, enquanto os órgãos de comunicação social no local relataram cerca de 400 a 1 000 manifestantes presentes."
+   ],
    "numbers": {
-    "crowd": "2.000 a 3.000 estimados pelas autoridades"
+    "crowd": "1 000 pessoas",
+    "arrests": "Duas pessoas foram colocadas sob custódia policial"
    }
   },
   "nl": {
-   "title": "Vakbonden en linkse groepen demonstreren in Vannes tegen banket van Canon Français",
-   "seoTitle": "Protest in Vannes tegen banket van Canon Français",
+   "title": "Vakbonden and linkse groepen demonstreren in Vannes tegen banket van Canon Français",
+   "seoTitle": "Demonstratie in Vannes tegen banket van Canon Français",
    "tea": {
-    "why": "De demonstranten verzetten zich tegen het banket van Canon Français, omdat zij het zien als een dekmantel voor extreemrechtse politieke boodschappen.",
-    "want": "De organisatoren willen het banket aan de kaak stellen en een tegenmanifestatie houden die solidariteit bevordert.",
-    "changed": "5 december: De politie meldde meerdere arrestaties en de inbeslagname van wapens voorafgaand aan de statische bijeenkomst in Vannes."
+    "why": "Demonstranten verzetten zich tegen het banket van Canon Français, dat verbonden is aan de ultraconservatieve miljardair Pierre-Édouard Stérin, en beschouwen het als reactionair.",
+    "want": "Het evenement aan de kaak stellen en zich verzetten tegen de extreemrechtse ideeën die het naar verluidt bevordert.",
+    "changed": "5 dec.: De politie zette waterkanonnen en traangas in en voerde charges uit op demonstranten die probeerden de banketlocatie te naderen."
    },
-   "summary": "Vakbonden, linkse politieke partijen en lokale verenigingen organiseerden op 5 december 2026 een tegenprotest genaamd Fête des solidarités in Vannes, dat samenviel met een privébanket georganiseerd door Canon Français. Tegenstanders voerden aan dat het traditionele evenement een extreemrechtse politieke agenda bevordert. De prefect van Morbihan, Michaël Galy, verbood een bewegende demonstratie en stond vanwege veiligheidsoverwegingen na eerdere botsingen in Biarritz alleen een statische bijeenkomst op afstand van de locatie toe. Minister van Binnenlandse Zaken Laurent Nuñez zette 650 veiligheidsmensen in, waaronder gespecialiseerde oproerpolitie. Op de ochtend van het evenement verklaarden functionarissen van de prefectuur dat de politie tijdens perimetercontroles verschillende arrestaties had verricht en wapens in beslag had genomen.",
+   "summary": "Linkse groepen, vakbonden en verenigingen organiseerden op 5 december 2026 een statische demonstratie in Vannes om te protesteren tegen het banket van Canon Français. Het banket, gesteund door de ultraconservatieve miljardair Pierre-Édouard Stérin, vond plaats in het Parc des Expositions Le Chorus onder een zware beveiligingsoperatie met ongeveer 650 agenten en gendarmes. Demonstranten bestempelden het evenement als een voertuig voor extreemrechtse en reactionaire theorieën. De autoriteiten beperkten het protest tot een statische bijeenkomst vanwege vermoedelijke risico's op geweld door radicale groepen. In de loop van de ochtend zette de politie traangas, waterkanonnen en een charge in om demonstranten die de locatie probeerden te naderen terug te dringen. Vertegenwoordigers van vakbonden bekritiseerden de zware politie-inzet en merkten op dat voertuig- en stationcontroles veel deelnemers verhinderden zich bij de betoging aan te sluiten.",
    "demands": [
     "Het banket van Canon Français aan de kaak stellen",
-    "Zich verzetten tegen extreemrechtse politieke invloed"
+    "Zich verzetten tegen extreemrechtse en reactionaire ideeën"
    ],
-   "response": "De prefect van Morbihan, Michaël Galy, verbood een bewegende mars en stond alleen een statische bijeenkomst toe, terwijl minister van Binnenlandse Zaken Laurent Nuñez 650 veiligheidsmensen inzette om het gebied te beveiligen.",
+   "response": "De autoriteiten zetten 650 agenten en gendarmes in, voerden reis- en voertuigcontroles uit, beperkten het protest tot een statische locatie en gebruikten waterkanonnen, traangas en een charge om demonstranten weg te houden bij de banketlocatie, aldus de politie en nieuwsmedia.",
    "updates": [
-    "De autoriteiten kondigden aan dat er 650 veiligheidsmensen zouden worden ingezet en beperkten het tegenprotest tot een statische bijeenkomst.",
-    "De prefectuur van Morbihan rapporteerde arrestaties in de vroege ochtend en wapeninbeslagnames voorafgaand aan de tegenmanifestatie."
+    "De prefect van Morbihan kondigde aan dat het banket en een statische protestactie zouden worden toegestaan onder zware beveiliging.",
+    "De politie voerde grondige controles uit bij voertuigen en treinstations, waarbij twee personen werden aangehouden en gevaarlijke voorwerpen in beslag werden genomen.",
+    "De eenheden zetten traangas en een waterkanon in en voerden een charge uit op demonstranten die probeerden de banketzone te bereiken."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "De prefect schatte het aantal deelnemers aan de oppositiedemonstratie op 2.000 tot 3.000, terwijl media ter plaatse meldden dat er ongeveer 400 tot 1.000 demonstranten aanwezig waren."
+   ],
    "numbers": {
-    "crowd": "2.000 tot 3.000 geschat door de autoriteiten"
+    "crowd": "1.000 mensen",
+    "arrests": "Twee personen zijn in politiebewaring genomen"
    }
   }
  }
