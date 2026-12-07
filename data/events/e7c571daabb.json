@@ -3,7 +3,7 @@
  "slug": "helsinki-independence-day-rallies-dec-2026",
  "stage": "live",
  "title": "Independence Day rallies and marches held across Helsinki",
- "seoTitle": "Helsinki Independence Day rallies",
+ "seoTitle": "Helsinki Independence Day rallies and marches",
  "place": {
   "city": "Helsinki",
   "region": "Uusimaa",
@@ -16,6 +16,7 @@
  "scope": "local",
  "causes": [
   "environment",
+  "ethnic-rights",
   "local-civic"
  ],
  "kind": "one-day",
@@ -28,11 +29,11 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Participants are holding various demonstrations on Independence Day amid rising societal polarization and environmental concerns.",
-  "want": "Demands include opposing fascism, nationalism, and the construction of data centers.",
-  "changed": "Dec 6: Multiple demonstrations including the Helsinki Without Nazis march, the 612 torchlight procession, the Suomi Herää march, and a protest against data centers took…"
+  "why": "Groups gathered in Helsinki on Independence Day for various political, nationalist, antifasist, and environmental causes.",
+  "want": "Protesters demanded actions against data centers, opposed fascism, or advanced nationalist and anti-EU stances.",
+  "changed": "Dec 6: Police reported taking seven people into custody during the demonstrations and related incidents."
  },
- "summary": "On Independence Day, multiple rallies and marches took place across central Helsinki, drawing thousands of participants. According to police, heightened risk levels were anticipated this year due to increased societal polarization and larger groups of participants across opposing ideological movements. Major demonstrations included the nationalist 612 torchlight procession, the antifasist Helsinki Without Nazis march, the nationalist Suomi Herää procession by the Blue-and-Black Movement, and a protest organized by Luontoliitto's policy group against data centers in Finland, which saw attendance from environmental activists. Police deployed measures to keep opposing groups separated and managed traffic disruptions across the city center.",
+ "summary": "On Independence Day, multiple simultaneous rallies and marches took place across central Helsinki, drawing thousands of participants amid heightened police risk assessments. Prominent events included the nationalist 612 torchlight procession, the antifasist Helsinki ilman natseja march, the far-right Suomi herää procession, and demonstrations opposing data centers and EU membership. Police deployed units to keep opposing ideological groups separated and managed significant traffic disruptions across the city center. According to police reports, seven individuals were detained over the course of the events, including four for the alleged mishandling of pyrotechnics and three to maintain public order.",
  "organizers": [
   "Helsinki ilman natseja -koalitio",
   "Varisverkosto",
@@ -42,32 +43,48 @@
   "Sinimusta liike"
  ],
  "demands": [
-  "Oppose fascism and racism",
-  "Protest against the construction and environmental impact of data centers"
+  "Stop the construction of data centers in Finland",
+  "Oppose fascism and nationalism",
+  "Oppose Finland's EU membership"
  ],
- "response": "Police stated they elevated risk assessments and aimed to keep ideologically opposed groups separated. Officers negotiated routes with organizers and retained the authority to disperse crowds if situations escalated.",
- "numbers": {},
+ "response": "Police increased security risk levels for the day, deployed riot police, managed traffic blockages, and stated they detained seven individuals in connection with the demonstrations. (Sources: 3, 5)",
+ "numbers": {
+  "crowd": {
+   "value": 1000,
+   "text": "about one thousand participants at the 612 torchlight procession, with thousands expected overall across the day's…",
+   "sources": [
+    1,
+    5
+   ]
+  },
+  "arrests": {
+   "value": 7,
+   "text": "seven people taken into custody by police",
+   "sources": [
+    5
+   ]
+  }
+ },
  "updates": [
   {
    "at": "2026-12-01",
-   "text": "Police announced expectations of thousands of participants for Independence Day demonstrations and raised concerns over potential clashes between opposing groups.",
+   "text": "Helsinki police estimated that thousands of participants would attend multiple demonstrations scheduled for Independence Day.",
    "sources": [
-    1
-   ]
-  },
-  {
-   "at": "2026-12-05",
-   "text": "Police raised the risk level for the demonstrations compared to the previous year due to increased recruitment by extremist groups and societal polarization.",
-   "sources": [
+    1,
     2
    ]
   },
   {
-   "at": "2026-12-06",
-   "text": "Demonstrations including the Helsinki Without Nazis march, the Suomi Herää procession, the 612 torchlight march, and a protest against data centers were held in Helsinki.",
+   "at": "2026-12-05",
+   "text": "Police raised the risk level for the Independence Day demonstrations due to anticipated higher crowds and societal polarization.",
    "sources": [
-    3,
-    4,
+    3
+   ]
+  },
+  {
+   "at": "2026-12-06",
+   "text": "Several demonstrations concluded by early evening, with police confirming a total of seven arrests related to the events.",
+   "sources": [
     5
    ]
   }
@@ -82,17 +99,17 @@
   },
   {
    "n": 2,
+   "url": "https://www.mtvuutiset.fi/artikkeli/poliisi-arvioi-itsenaisyyspaivan-mielenosoituksiin-tuhansia-ihmisia/9428766",
+   "publisher": "mtvuutiset.fi",
+   "title": "Poliisi arvioi: Itsenäisyyspäivän mielenosoituksiin tuhansia ihmisiä",
+   "publishedAt": "2026-12-01T14:28:30.000Z"
+  },
+  {
+   "n": 3,
    "url": "https://yle.fi/a/74-20260772",
    "publisher": "yle.fi",
    "title": "Poliisi nosti itsenäisyyspäivän mielenosoituksien riskitasoa viime vuodesta",
    "publishedAt": "2026-12-05T11:17:49.000Z"
-  },
-  {
-   "n": 3,
-   "url": "https://www.mtvuutiset.fi/artikkeli/itsenaisyyspaivan-mielenosoituksiin-odotetaan-tuhansia-osallistujia/9430846",
-   "publisher": "mtvuutiset.fi",
-   "title": "Itsenäisyyspäivän mielenosoituksiin odotetaan tuhansia osallistujia",
-   "publishedAt": "2026-12-06T04:22:11.000Z"
   },
   {
    "n": 4,
@@ -103,6 +120,13 @@
   },
   {
    "n": 5,
+   "url": "https://www.hs.fi/helsinki/art-2000012449563.html",
+   "publisher": "hs.fi",
+   "title": "Mielenosoituksia Helsingissä | Seitsemän ihmistä otettiin kiinni mielenosoituksissa",
+   "publishedAt": "2026-12-06T13:24:00.000Z"
+  },
+  {
+   "n": 6,
    "url": "https://www.hbl.fi/helsingfors/annu-en-demonstration-datacenter-en-kortsiktig-losning/",
    "publisher": "hbl.fi",
    "title": "Ännu en demonstration – ”Datacenter en kortsiktig lösning”",
@@ -111,160 +135,183 @@
  ],
  "conflicts": [],
  "confidence": 0.9,
- "publishers": 5,
+ "publishers": 6,
  "reports24h": 4,
- "reportsPrev24h": 1,
- "reports48h": 5,
+ "reportsPrev24h": 2,
+ "reports48h": 6,
  "firstSeenAt": "2026-12-01T20:53:19.853Z",
  "lastReportAt": "2026-12-06T16:45:46.090Z",
- "lastCheckedAt": "2026-12-07T01:52:55.292Z",
- "updatedAt": "2026-12-06T17:52:57.183Z",
+ "lastCheckedAt": "2026-12-07T05:53:30.128Z",
+ "updatedAt": "2026-12-07T05:53:17.148Z",
  "searchedAt": "2026-12-02T00:50:46.279Z",
  "responseSources": [
-  1,
-  2,
-  4
+  3,
+  5
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-06T17:52:57.183Z",
- "summaryOf": "70707dfc21cc",
+ "summarizedAt": "2026-12-07T05:53:17.148Z",
+ "summaryOf": "59f30845c4e6",
  "publishedAt": "2026-12-02T12:54:21.038Z",
  "i18n": {
-  "of": "da0ae60b4e5066b7",
-  "at": "2026-12-06T17:54:27.697Z",
+  "of": "49ef8e947a9a8cca",
+  "at": "2026-12-07T05:54:28.086Z",
   "tries": 1,
   "es": {
-   "title": "Mitines y marchas del Día de la Independencia en Helsinki",
-   "seoTitle": "Mitines del Día de la Independencia en Helsinki",
+   "title": "Manifestaciones y marchas del Día de la Independencia en Helsinki",
+   "seoTitle": "Manifestaciones del Día de la Independencia en Helsinki",
    "tea": {
-    "why": "Los participantes realizan diversas manifestaciones en el Día de la Independencia en medio de una creciente polarización social y preocupación medioambiental.",
-    "want": "Las demandas incluyen la oposición al fascismo, al nacionalismo y a la construcción de centros de datos.",
-    "changed": "6 de dic.: Múltiples manifestaciones, incluida la marcha Helsinki sin Nazis, la procesión de antorchas 612, la marcha Suomi Herää y una protesta contra los centros de datos, se…"
+    "why": "Grupos se reunieron en Helsinki el Día de la Independencia por diversas causas políticas, nacionalistas, antifascistas y medioambientales.",
+    "want": "Los manifestantes exigieron acciones contra los centros de datos, se opusieron al fascismo o promovieron posturas nacionalistas y antieuropeas.",
+    "changed": "6 de diciembre: La policía informó de que detuvo a siete personas durante las manifestaciones y los incidentes relacionados."
    },
-   "summary": "En el Día de la Independencia, múltiples mítines y marchas tuvieron lugar en el centro de Helsinki, atrayendo a miles de participantes. Según la policía, este año se anticipaban niveles de riesgo elevados debido al aumento de la polarización social y a grupos más grandes de participantes de movimientos ideológicos opuestos. Las principales manifestaciones incluyeron la procesión nacionalista de antorchas 612, la marcha antifascista Helsinki sin Nazis, la procesión nacionalista Suomi Herää del Movimiento Azul y Negro, y una protesta organizada por el grupo político de Luontoliitto contra los centros de datos en Finlandia, que contó con la asistencia de activistas medioambientales. La policía desplegó medidas para mantener separados a los grupos opuestos y gestionó las interrupciones del tráfico en el centro de la ciudad.",
+   "summary": "El Día de la Independencia se celebraron múltiples mítines y marchas simultáneos en el centro de Helsinki, que atrajeron a miles de participantes en un contexto de mayor evaluación de riesgos policiales. Entre los eventos destacados figuraron la procesión de antorchas nacionalista 612, la marcha antifascista Helsinki ilman natseja, la procesión de ultraderecha Suomi herää y manifestaciones en contra de los centros de datos y de la pertenencia a la UE. La policía desplegó unidades para mantener separados a los grupos ideológicos contrarios y gestionó importantes alteraciones del tráfico en el centro de la ciudad. Según los informes policiales, siete personas fueron detenidas a lo largo de los acontecimientos, entre ellas cuatro por el presunto mal uso de pirotecnia y tres para mantener el orden público.",
    "demands": [
-    "Oponerse al fascismo y al racismo",
-    "Protestar contra la construcción y el impacto ambiental de los centros de datos"
+    "Detener la construcción de centros de datos en Finlandia",
+    "Oponerse al fascismo y al nacionalismo",
+    "Oponerse a la pertenencia de Finlandia a la UE"
    ],
-   "response": "La policía declaró que elevó las evaluaciones de riesgo y tuvo como objetivo mantener separados a los grupos ideológicamente opuestos. Los agentes negociaron las rutas con los organizadores y conservaron la autoridad para dispersar a las multitudes si las situaciones escalaban.",
+   "response": "La policía aumentó los niveles de riesgo de seguridad para el día, desplegó agentes antidisturbios, gestionó cortes de tráfico y declaró que detuvo a siete personas en relación con las manifestaciones. (Fuentes: 3, 5)",
    "updates": [
-    "La policía anunció que esperaba miles de participantes para las manifestaciones del Día de la Independencia y expresó su preocupación por posibles enfrentamientos entre grupos opuestos.",
-    "La policía elevó el nivel de riesgo para las manifestaciones en comparación con el año anterior debido a un mayor reclutamiento por parte de grupos extremistas y a la polarización social.",
-    "Se celebraron en Helsinki manifestaciones como la marcha Helsinki sin Nazis, la procesión Suomi Herää, la marcha de antorchas 612 y una protesta contra los centros de datos."
+    "La policía de Helsinki calculó que miles de participantes asistirían a las múltiples manifestaciones programadas para el Día de la Independencia.",
+    "La policía elevó el nivel de riesgo para las manifestaciones del Día de la Independencia debido a la previsión de una mayor afluencia de público y polarización social.",
+    "Varias manifestaciones concluyeron a primera hora de la tarde y la policía confirmó un total de siete detenciones relacionadas con los acontecimientos."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "cerca de mil participantes en la procesión de antorchas 612, con miles de previstos en total para toda la jornada...",
+    "arrests": "siete personas detenidas por la policía"
+   }
   },
   "fr": {
    "title": "Rassemblements et marches de la fête de l'Indépendance à Helsinki",
-   "seoTitle": "Rassemblements du jour de l'Indépendance à Helsinki",
+   "seoTitle": "Rassembl. fête de l'Indépendance à Helsinki",
    "tea": {
-    "why": "Des participants tiennent diverses manifestations le jour de la fête de l'Indépendance dans un contexte de polarisation sociétale croissante et de préoccupations environnementales.",
-    "want": "Les revendications incluent l'opposition au fascisme, au nationalisme et à la construction de centres de données.",
-    "changed": "6 déc. : De nombreuses manifestations, dont la marche Helsinki sans nazis, la procession aux flambeaux 612, la marche Suomi Herää et une manifestation contre les centres de données, ont eu…"
+    "why": "Des groupes se sont rassemblés à Helsinki le jour de la fête de l'Indépendance pour diverses causes politiques, nationalistes, antifascistes et environnementales.",
+    "want": "Les manifestants ont exigé des mesures contre les centres de données, se sont opposés au fascisme ou ont défendu des positions nationalistes et anti-UE.",
+    "changed": "6 déc. : La police a indiqué avoir placé sept personnes en garde à vue lors des manifestations et des incidents connexes."
    },
-   "summary": "Le jour de la fête de l'Indépendance, de multiples rassemblements et marches ont eu lieu dans le centre d'Helsinki, attirant des milliers de participants. Selon la police, des niveaux de risque accrus étaient anticipés cette année en raison d'une polarisation sociétale accrue et de groupes de participants plus importants issus de mouvements idéologiques opposés. Les principales manifestations comprenaient la procession nationaliste aux flambeaux 612, la marche antifasciste Helsinki sans nazis, la procession nationaliste Suomi Herää du Mouvement bleu et noir, ainsi qu'une manifestation organisée par le groupe politique de Luontoliitto contre les centres de données en Finlande, qui a vu la participation de militants écologistes. La police a déployé des mesures pour maintenir les groupes opposés séparés et a géré les perturbations de la circulation dans le centre-ville.",
+   "summary": "Le jour de la fête de l'Indépendance, de multiples rassemblements et marches simultanés ont eu lieu dans le centre d'Helsinki, attirant des milliers de participants dans un contexte d'évaluations des risques de sécurité accrues par la police. Les événements marquants comprenaient la procession aux flambeaux nationaliste 612, la marche antifasciste Helsinki ilman natseja, la procession d'extrême droite Suomi herää ainsi que des manifestations contre les centres de données et l'adhésion à l'UE. La police a déployé des unités pour maintenir les groupes idéologiques opposés à l'écart et a géré d'importantes perturbations de la circulation dans le centre-ville. Selon les rapports de police, sept individus ont été interpellés au cours des événements, dont quatre pour manipulation présumée d'articles pyrotechniques et trois pour le maintien de l'ordre public.",
    "demands": [
-    "S'opposer au fascisme et au racisme",
-    "Protester contre la construction et l'impact environnemental des centres de données"
+    "Arrêter la construction de centres de données en Finlande",
+    "S'opposer au fascisme et au nationalisme",
+    "S'opposer à l'adhésion de la Finlande à l'UE"
    ],
-   "response": "La police a déclaré avoir relevé les évaluations des risques et viser à maintenir séparés les groupes idéologiquement opposés. Les agents ont négocié les itinéraires avec les organisateurs et ont conservé le pouvoir de disperser les foules en cas d'escalade des situations.",
+   "response": "La police a relevé les niveaux de risque de sécurité pour la journée, déployé des forces antiémeute, géré des blocages de circulation et déclaré avoir arrêté sept personnes en lien avec les manifestations. (Sources : 3, 5)",
    "updates": [
-    "La police a annoncé s'attendre à des milliers de participants pour les manifestations de la fête de l'Indépendance et a soulevé des inquiétudes concernant de potentiels affrontements entre groupes opposés.",
-    "La police a rehaussé le niveau de risque pour les manifestations par rapport à l'année précédente en raison d'un recrutement accru par les groupes extremistes et de la polarisation sociétale.",
-    "Des manifestations, dont la marche Helsinki sans nazis, la procession Suomi Herää, la marche aux flambeaux 612 et une manifestation contre les centres de données, ont eu lieu à Helsinki."
+    "La police d'Helsinki a estimé que des milliers de participants assisteraient aux multiples manifestations prévues pour la fête de l'Indépendance.",
+    "La police a rehaussé le niveau de risque pour les manifestations de la fête de l'Indépendance en raison d'une affluence plus importante attendue et d'une polarisation sociétale.",
+    "Plusieurs manifestations se sont achevées en début de soirée, la police confirmant un total de sept arrestations liées à ces événements."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "environ un millier de participants lors de la procession aux flambeaux 612, avec des milliers de personnes attendues au total sur l'ensemble de la journée...",
+    "arrests": "sept personnes interpellées par la police"
+   }
   },
   "de": {
    "title": "Unabhängigkeitstag-Kundgebungen und Märsche in Helsinki",
-   "seoTitle": "Helsinki-Unabhängigkeitstag-Kundgebungen",
+   "seoTitle": "Unabhängigkeitstag-Kundgebungen in Helsinki",
    "tea": {
-    "why": "Teilnehmer halten am Unabhängigkeitstag verschiedene Demonstrationen inmitten wachsender gesellschaftlicher Polarisierung und Umweltbedenken ab.",
-    "want": "Zu den Forderungen gehören die Ablehnung von Faschismus, Nationalismus und dem Bau von Rechenzentren.",
-    "changed": "6. Dez.: Zahlreiche Demonstrationen, darunter der „Helsinki ohne Nazis“-Marsch, der 612-Fackelumzug, der „Suomi Herää“-Marsch und eine Protestaktion gegen Rechenzentren, fanden…"
+    "why": "Gruppen versammelten sich am Unabhängigkeitstag in Helsinki für verschiedene politische, nationalistische, antifaschistische und ökologische Anliegen.",
+    "want": "Demonstranten forderten Maßnahmen gegen Rechenzentren, wandten sich gegen Faschismus oder vertraten nationalistische und EU-feindliche Positionen.",
+    "changed": "6. Dez.: Die Polizei gab an, im Zuge der Demonstration und damit verbundener Vorfälle sieben Personen in Gewahrsam genommen zu haben."
    },
-   "summary": "Am Unabhängigkeitstag fanden im Zentrum von Helsinki zahlreiche Kundgebungen und Märsche statt, die Tausende Teilnehmer anzog. Nach Angaben der Polizei wurden in diesem Jahr aufgrund einer verstärkten gesellschaftlichen Polarisierung und größerer Gruppen von Teilnehmern aus entgegengesetzten ideologischen Bewegungen erhöhte Risikostufen erwartet. Zu den großen Demonstrationen gehörten der nationalistische 612-Fackelumzug, der antifaschistische „Helsinki ohne Nazis“-Marsch, der nationalistische „Suomi Herää“-Zug der Blau-Schwarzen Bewegung sowie eine vom Politikausschuss von Luontoliitto organisierte Protestaktion gegen Rechenzentren in Finnland, an der Umweltschutzaktivisten teilnahmen. Die Polizei setzte Maßnahmen ein, um ideologisch gegnerische Gruppen getrennt zu halten, und regelte Verkehrsbehinderungen im Stadtzentrum.",
+   "summary": "Am Unabhängigkeitstag fanden im Zentrum von Helsinki mehrere gleichzeitige Kundgebungen und Märsche statt, die angesichts erhöhter polizeilicher Risikobewertungen Tausende von Teilnehmern anlockten. Zu den prominenten Veranstaltungen zählten der nationalistische Fackelmarsch 612, der antifaschistische Marsch Helsinki ilman natseja, der rechtsextreme Fackelzug Suomi herää sowie Kundgebungen gegen Rechenzentren und die EU-Mitgliedschaft. Die Polizei setzte Einheiten ein, um die gegnerischen ideologischen Gruppen getrennt zu halten, und bewältigte erhebliche Verkehrsbehinderungen im Stadtzentrum. Polizeiberichten zufolge wurden im Verlauf der Veranstaltungen sieben Personen festgenommen, darunter vier wegen des mutmaßlichen Umgangs mit Pyrotechnik und drei zur Aufrechterhaltung der öffentlichen Ordnung.",
    "demands": [
-    "Faschismus und Rassismus ablehnen",
-    "Gegen den Bau und die Umweltauswirkungen von Rechenzentren protestieren"
+    "Den Bau von Rechenzentren in Finnland stoppen",
+    "Sich gegen Faschismus und Nationalismus stellen",
+    "Sich gegen Finnlands EU-Mitgliedschaft aussprechen"
    ],
-   "response": "Die Polizei erklärte, sie habe die Risikobewertungen angehoben und darauf abgezielt, ideologisch gegnerische Gruppen getrennt zu halten. Die Beamten verhandelten Routen mit Organisatoren und behielten die Befugnis, Menschenmengen aufzulösen, falls sich die Situationen zuspitzten.",
+   "response": "Die Polizei erhöhte die Sicherheitsrisikostufen für diesen Tag, setzte Bereitschaftspolizei ein, regelte Straßensperren und erklärte, sieben Personen im Zusammenhang mit den Demonstrationen festgenommen zu haben. (Quellen: 3, 5)",
    "updates": [
-    "Die Polizei kündigte an, Tausende Teilnehmer für die Demonstrationen zum Unabhängigkeitstag zu erwarten, und äußerte Besorgnis über mögliche Zusammenstöße zwischen gegnerischen Gruppen.",
-    "Die Polizei erhöhte das Risikoniveau für die Demonstrationen im Vergleich zum Vorjahr aufgrund verstärkter Rekrutierung durch extremistische Gruppen und gesellschaftlicher Polarisierung.",
-    "In Helsinki fanden Demonstrationen statt, darunter der „Helsinki ohne Nazis“-Marsch, der „Suomi Herää“-Zug, der 612-Fackellauf und eine Protestaktion gegen Rechenzentren."
+    "Die Polizei von Helsinki schätzte, dass Tausende Teilnehmer zu den mehreren für den Unabhängigkeitstag geplanten Demonstrationen kommen würden.",
+    "Die Polizei stufte das Risikoniveau für die Kundgebungen zum Unabhängigkeitstag wegen erwarteter größerer Menschenmengen und gesellschaftlicher Polarisierung herauf.",
+    "Mehrere Demonstrationen klangen am frühen Abend aus, wobei die Polizei insgesamt sieben Festnahmen im Zusammenhang mit den Ereignissen bestätigte."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "etwa tausend Teilnehmer beim 612-Fackelmarsch, wobei über den gesamten Tag hinweg insgesamt Tausende erwartet wurden...",
+    "arrests": "sieben Personen von der Polizei in Gewahrsam genommen"
+   }
   },
   "it": {
-   "title": "Raduni e marce del Giorno dell'Indipendenza a Helsinki",
-   "seoTitle": "Raduni del Giorno dell'Indipendenza a Helsinki",
+   "title": "Raduni e cortei per il Giorno dell'Indipendenza a Helsinki",
+   "seoTitle": "Raduni e cortei per il Giorno dell'Indipendenza a Helsinki",
    "tea": {
-    "why": "I partecipanti tengono varie manifestazioni nel Giorno dell'Indipendenza sullo sfondo di una crescente polarizzazione sociale e di preoccupazioni ambientali.",
-    "want": "Le richieste includono l'opposizione al fascismo, al nazionalismo e alla costruzione di centri dati.",
-    "changed": "6 dic.: Molteplici manifestazioni, tra cui la marcia Helsinki senza nazisti, il corteo di torce 612, la marcia Suomi Herää e una protesta contro i centri dati, si sono…"
+    "why": "Gruppi si sono riuniti a Helsinki nel Giorno dell'Indipendenza per varie cause politiche, nazionaliste, antifasciste e ambientali.",
+    "want": "I manifestanti hanno chiesto azioni contro i centri dati, si sono opposti al fascismo o hanno portato avanti posizioni nazionaliste e anti-UE.",
+    "changed": "6 dic.: la polizia ha riferito di aver preso in custodia sette persone durante le manifestazioni e i relativi incidenti."
    },
-   "summary": "Nel Giorno dell'Indipendenza, molteplici raduni e marce hanno avuto luogo nel centro di Helsinki, attirando migliaia di partecipanti. Secondo la polizia, quest'anno erano previsti livelli di rischio elevati a causa di una maggiore polarizzazione sociale e di gruppi più ampi di partecipanti provenienti da movimenti ideologici opposti. Le principali manifestazioni hanno incluso il corteo nazionalista di torce 612, la marcia antifascista Helsinki senza nazisti, il corteo nazionalista Suomi Herää del Movimento Nero-Blu e una protesta organizzata dal gruppo politico di Luontoliitto contro i centri dati in Finlandia, che ha visto la partecipazione di attivisti ambientali. La polizia ha dispiegato misure per mantenere separati i gruppi contrapposti e ha gestito i disagi al traffico nel centro della città.",
+   "summary": "Nel Giorno dell'Indipendenza, molteplici raduni e cortei simultanei hanno avuto luogo nel centro di Helsinki, attirando migliaia di partecipanti in un clima di accresciute valutazioni del rischio di sicurezza da parte della polizia. Tra gli eventi di rilievo figuravano il corteo di torce nazionalista 612, la marcia antifascista Helsinki ilman natseja, il corteo di estrema destra Suomi herää e manifestazioni contrarie ai centri dati e all'adesione all'UE. La polizia ha schierato reparti per mantenere separati i gruppi ideologici contrapposti e ha gestito significativi disagi al traffico nel centro della città. Secondo i rapporti della polizia, sette individui sono stati fermati nel corso degli eventi, di cui quattro per il presunto uso improprio di fuochi d'artificio e tre per mantenere l'ordine pubblico.",
    "demands": [
-    "Opporsi al fascismo e al razzismo",
-    "Protestare contro la costruzione e l'impatto ambientale dei centri dati"
+    "Fermare la costruzione di centri dati in Finlandia",
+    "Opporsi al fascismo e al nazionalismo",
+    "Opporsi all'adesione della Finlandia all'UE"
    ],
-   "response": "La polizia ha dichiarato di aver innalzato le valutazioni del rischio e di aver mirato a mantenere separati i gruppi ideologicamente contrapposti. Gli agenti hanno negoziato i percorsi con gli organizzatori e hanno mantenuto l'autorità di disperdere la folla in caso di escalation della situazione.",
+   "response": "La polizia ha innalzato i livelli di rischio per la sicurezza della giornata, ha schierato la polizia antisommossa, ha gestito i blocchi del traffico e ha dichiarato di aver fermato sette individui in relazione alle manifestazioni. (Fonti: 3, 5)",
    "updates": [
-    "La polizia ha annunciato di attendersi migliaia di partecipanti per le manifestazioni del Giorno dell'Indipendenza e ha sollevato preoccupazioni su potenziali scontri tra gruppi contrapposti.",
-    "La polizia ha innalzato il livello di rischio per le manifestazioni rispetto all'anno precedente a causa di un maggiore reclutamento da parte di gruppi estremisti e della polarizzazione sociale.",
-    "A Helsinki si sono tenute manifestazioni tra cui la marcia Helsinki senza nazisti, il corteo Suomi Herää, la marcia con le torce 612 e una protesta contro i centri dati."
+    "La polizia di Helsinki ha stimato che migliaia di partecipanti avrebbero preso parte alle diverse manifestazioni programmate per il Giorno dell'Indipendenza.",
+    "La polizia ha innalzato il livello di rischio per le manifestazioni del Giorno dell'Indipendenza a causa della previsione di una maggiore affluenza di folla e della polarizzazione sociale.",
+    "Diverse manifestazioni si sono concluse in prima serata e la polizia ha confermato un totale di sette arresti legati agli eventi."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "circa mille partecipanti alla sfilata con le torcia 612, con migliaia di persone previste in totale nel corso dell'intera giornata...",
+    "arrests": "sette persone prese in custodia dalla polizia"
+   }
   },
   "pt": {
-   "title": "Comícios e marchas do Dia da Independência realizados em Helsínquia",
+   "title": "Comícios e marchas do Dia da Independência realizados por Helsínquia",
    "seoTitle": "Comícios do Dia da Independência em Helsínquia",
    "tea": {
-    "why": "Os participantes realizam várias demonstrações no Dia da Independência em plena crescente polarização societal e preocupações ambientais.",
-    "want": "As exigências incluem a oposição ao fascismo, ao nacionalismo e à construção de centros de dados.",
-    "changed": "6 de dez.: Várias manifestações, incluindo a marcha Helsínquia sem Nazis, a procissão de tochas 612, a marcha Suomi Herää e um protesto contra os centros de dados, decorreram…"
+    "why": "Grupos reuniram-se em Helsínquia no Dia da Independência por várias causas políticas, nacionalistas, antifascistas e ambientais.",
+    "want": "Os manifestantes exigiram ações contra centros de dados, opuseram-se ao fascismo ou promoveram posturas nacionalistas e anti-UE.",
+    "changed": "6 de dez.: A polícia informou ter colocado sete pessoas sob custódia durante as manifestações e incidentes relacionados."
    },
-   "summary": "No Dia da Independência, vários comícios e marchas tiveram lugar no centro de Helsínquia, atraindo milhares de participantes. Segundo a polícia, previam-se níveis de risco elevados este ano devido a uma maior polarização societal e a maiores grupos de participantes de movimentos ideológicos opostos. As principais manifestações incluíram a procissão nacionalista de tochas 612, a marcha antifascista Helsínquia sem Nazis, a procissão nacionalista Suomi Herää do Movimento Azul e Preto, e um protesto organizado pelo grupo político de Luontoliitto contra os centros de dados na Finlândia, que contou com a presença de ativistas ambientais. A polícia implementou medidas para manter os grupos opostos separados e geriu as perturbações no tráfego no centro da cidade.",
+   "summary": "No Dia da Independência, vários comícios e marchas simultâneos decorreram pelo centro de Helsínquia, atraindo milhares de participantes num contexto de avaliações de risco policial acrescidas. Os eventos de destaque incluíram a procissão de tochas nacionalista 612, a marcha antifascista Helsinki ilman natseja, a procissão de extrema-direita Suomi herää e manifestações de oposição aos centros de dados e à adesão à UE. A polícia mobilizou unidades para manter os grupos ideológicos opostos separados e geriu perturbações significativas no tráfego no centro da cidade. De acordo com relatórios policiais, sete indivíduos foram detidos ao longo dos eventos, incluindo quatro pelo alegado manuseamento incorreto de pirotecnia e três para manter a ordem pública.",
    "demands": [
-    "Opor-se ao fascismo e ao racismo",
-    "Protestar contra a construção e o impacto ambiental dos centros de dados"
+    "Parar a construção de centros de dados na Finlândia",
+    "Opor-se ao fascismo e ao nacionalismo",
+    "Opor-se à adesão da Finlândia à UE"
    ],
-   "response": "A polícia declarou que elevou as avaliações de risco e teve como objetivo manter os grupos ideologicamente opostos separados. Os agentes negociaram percursos com os organizadores e mantiveram a autoridade para dispersar multidões caso as situações escalassem.",
+   "response": "A polícia aumentou os níveis de risco de segurança para o dia, mobilizou a polícia de choque, geriu bloqueios de trânsito e afirmou ter detido sete indivíduos em ligação com as manifestações. (Fontes: 3, 5)",
    "updates": [
-    "A polícia anunciou expetativas de milhares de participantes para as demonstrações do Dia da Independência e levantou preocupações sobre potenciais confrontos entre grupos opostos.",
-    "A polícia aumentou o nível de risco para as demonstrações em comparação com o ano anterior devido ao aumento do recrutamento por parte de grupos extremistas e à polarização societal.",
-    "Manifestações incluindo a marcha Helsínquia sem Nazis, a procissão Suomi Herää, a marcha de tochas 612 e um protesto contra os centros de dados foram realizadas em Helsínquia."
+    "A polícia de Helsínquia estimou que milhares de participantes estariam presentes nas várias manifestações agendadas para o Dia da Independência.",
+    "A polícia elevou o nível de risco para as manifestações do Dia da Independência devido ao aumento previsto de multidões e à polarização social.",
+    "Várias manifestações terminaram ao início da noite, tendo a polícia confirmado um total de sete detenções relacionadas com os acontecimentos."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "cerca de mil participantes na procissão de tochas 612, com milhares de pessoas esperadas no total ao longo do dia...",
+    "arrests": "sete pessoas sob custódia policial"
+   }
   },
   "nl": {
-   "title": "Rally's en marsen voor Onafhankelijkheidsdag gehouden in Helsinki",
-   "seoTitle": "Helsinki Onafhankelijkheidsdag rally's",
+   "title": "Bijeenkomsten en optochten op Onafhankelijkheidsdag gehouden door Helsinki",
+   "seoTitle": "Optochten Onafhankelijkheidsdag in Helsinki",
    "tea": {
-    "why": "Deelnemers houden verschillende demonstraties op Onafhankelijkheidsdag te midden van toenemende maatschappelijke polarisatie en milieuoverwegingen.",
-    "want": "Eisen omvatten verzet tegen fascisme, nationalisme en de bouw van datacenters.",
-    "changed": "6 dec.: Meerdere demonstraties, waaronder de Helsinki Zonder Nazi's-mars, de 612-fakkeltocht, de Suomi Herää-mars en een protest tegen datacenters, vonden…"
+    "why": "Groepen verzamelden zich op Onafhankelijkheidsdag in Helsinki voor uiteenlopende politieke, nationalisten-, antifascistische en milieugerelateerde doelen.",
+    "want": "Demonstranten eisten maatregelen tegen datacenters, waren tegen fascisme of brachten nationalistische en anti-EU-standpunten naar voren.",
+    "changed": "6 dec.: De politie meldde dat ze zeven personen in de cel had genomen tijdens de demonstraties en gerelateerde incidenten."
    },
-   "summary": "Op Onafhankelijkheidsdag vonden verscheidene rally's en marsen plaats in het centrum van Helsinki, die duizenden deelnemers trokken. Volgens de politie werden dit jaar verhoogde risiconiveaus verwacht als gevolg van toegenomen maatschappelijke polarisatie en grotere groepen deelnemers uit tegenover elkaar staande ideologische bewegingen. Grote demonstraties waren onder meer de nationalistische 612-fakkeltocht, de antifascistische Helsinki Zonder Nazi's-mars, de nationalistische Suomi Herää-prosessie van de Blauw-Zwarte Beweging en een protest georganiseerd door Luontoliitto's beleidsgroep tegen datacenters in Finland, dat werd bijgewoond door milieiactivisten. De politie zette maatregelen in om ideologisch tegenover elkaar staande groepen gescheiden te houden en beheerde verkeersontregelingen in het stadscentrum.",
+   "summary": "Op Onafhankelijkheidsdag vonden er tegelijkertijd meerdere bijeenkomsten en optochten plaats door het centrum van Helsinki, die duizenden deelnemers trokken te midden van aangescherpte risicobeoordelingen door de politie. Prominente evenementen waren onder meer de nationalistische fakkeloptocht 612, de antifascistische mars Helsinki ilman natseja, de uiterst rechtse optocht Suomi herää en demonstraties tegen datacenters en het EU-lidmaatschap. De politie zette eenheden in om tegengestelde ideologische groepen uit elkaar te houden en leidde aanzienlijke verkeersontregelingen in de binnenstad in goede banen. Volgens politierapporten werden er in de loop van de evenementen zeven individuen aangehouden, waaronder vier vanwege het vermoedelijk verkeerd gebruiken van vuurwerk en drie terhandhaving van de openbare orde.",
    "demands": [
-    "Verzet tegen fascisme en racisme",
-    "Protesteren tegen de bouw en milieueffecten van datacenters"
+    "De bouw van datacenters in Finland stopzetten",
+    "Zich verzetten tegen fascisme en nationalisme",
+    "Tegen het EU-lidmaatschap van Finland zijn"
    ],
-   "response": "De politie verklaarde dat zij de risicobeoordelingen had verhoogd en ernaar streefde ideologisch tegenover elkaar staande groepen gescheiden te houden. Agenten onderhandelden over routes met organisatoren en behielden de bevoegdheid om menigten uiteen te drijven als situaties zouden escaleren.",
+   "response": "De politie verhoogde de veiligheidsrisiconiveaus voor de dag, zette mobiele eenheid in, beheerde wegafzettingen en verklaarde dat ze zeven personen had aangehouden in verband met de demonstraties. (Bronnen: 3, 5)",
    "updates": [
-    "De politie kondigde aan duizenden deelnemers te verwachten voor de demonstraties op Onafhankelijkheidsdag en uitte bezorgdheid over mogelijke botsingen tussen tegengestelde groepen.",
-    "De politie verhoogde het risiconiveau voor de demonstraties vergeleken met het voorgaande jaar vanwege toegenomen werving door extremistische groepen en maatschappelijke polarisatie.",
-    "Demonstraties waaronder de Helsinki Zonder Nazi's-mars, de Suomi Herää-prosessie, de 612-fakkeltocht en een protest tegen datacenters werden gehouden in Helsinki."
+    "De politie van Helsinki schatte dat duizenden deelnemers aanwezig zouden zijn bij de meerdere demonstraties die gepland waren voor Onafhankelijkheidsdag.",
+    "De politie schroefde het risiconiveau voor de demonstraties op Onafhankelijkheidsdag op vanwege verwachte grotere menigten en maatschappelijke polarisatie.",
+    "Verschillende demonstraties liepen begin van de avond ten einde, waarbij de politie in totaal zeven arrestaties in verband met de gebeurtenissen bevestigde."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "ongeveer duizend deelnemers bij de fakkeloptocht 612, waarbij er over de hele dag in totaal duizenden werden verwacht...",
+    "arrests": "zeven personen in hechtenis genomen door de politie"
+   }
   }
  },
  "distinctFrom": [
@@ -274,5 +321,6 @@
   "efa73dde140",
   "efd8cad790b",
   "e7d45e9945d"
- ]
+ ],
+ "endedOn": "2026-12-06"
 }
