@@ -25,30 +25,32 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "top-10"
+  "top-10",
+  "low-confidence",
+  "sources-disagree"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Teachers and education staff protested against low wages and the government's planned insufficient salary increases in the state budget.",
-  "want": "A 10 percent increase in the base salary coefficient for pedagogical staff and clear steps toward reaching 130% of the national average wage.",
-  "changed": "Dec 6: The union announced that while teachers are returning to classrooms, the strike will officially end on Dec 22 after the budget vote."
+  "why": "Teachers protested low wages and the government's failure to meet promised education funding targets.",
+  "want": "A 10 percent increase in teachers' base salary coefficients and steps toward the national education agreement target.",
+  "changed": "Dec 7: The Lithuanian Education Employees Trade Union announced teachers are returning to classrooms while formally suspending the multi-week strike until the budget…"
  },
- "summary": "An indefinite nationwide strike by teachers began in Lithuania on November 16, organized by the Lithuanian Educational Employees Trade Union (LŠDPS). Hundreds of educational institutions and thousands of teachers joined the action to demand a minimum 10 percent increase in base salary coefficients, creation of a transparent long-term wage growth system, and a revision of workload and payment regulations. Prime Minister Mindaugas Sinkevičius and Education Minister Raminta Popovienė maintained that the state budget could not accommodate higher demands beyond a proposed 7.56% wage increase and 245 million euros allocated for educators. After weeks of rallies, meetings, and negotiations, the union announced that teachers would gradually return to classes to ensure a smooth educational process, with the strike scheduled to officially conclude on December 22 following the budget adoption.",
+ "summary": "A nationwide indefinite teachers' strike began on November 16, 2026, organised by the Lithuanian Education Employees Trade Union (LŠDPS). Hundreds of educational institutions and thousands of teachers joined the action across Lithuania to demand a minimum 10 percent increase in base salary coefficients, arguing that the government's planned 7.56 percent pay rise for the upcoming year was insufficient. Prime Minister Mindaugas Sinkevičius and Education, Science and Sports Minister Raminta Popovienė maintained that the state budget was too constrained to accommodate the union's demands, which would require an additional 78.5 million euros. Throughout the multi-week action, rallies were organised near Parliament and negotiations stalled over disagreements regarding working conditions and salary calculation systems. By early December, union leadership announced that teachers would gradually return to classes while keeping the strike suspended until the formal budget adoption before Christmas.",
  "organizers": [
   "Lietuvos švietimo darbuotojų profesinė sąjunga (LŠDPS)"
  ],
  "demands": [
-  "Increase pedagogical staff base salary coefficients by at least 10 percent",
-  "Take concrete steps toward the target of 130% of the national average wage",
-  "Establish a clear, transparent, and long-term wage growth system",
-  "Review the workload and payment system for teachers"
+  "Increase pedagogues' base salary coefficients by at least 10 percent",
+  "Progress toward the target where average teacher salaries reach 130 percent of the national average",
+  "Create a clear, transparent, and long-term wage growth system",
+  "Review the workload and remuneration system for teachers"
  ],
- "response": "Prime Minister Mindaugas Sinkevičius and Education Minister Raminta Popovienė stated that the state budget faced a tight deficit and could not afford larger funding, proposing a 7.56% salary increase instead and offering to form working groups to review payment systems.",
+ "response": "Prime Minister Mindaugas Sinkevičius stated that the state budget deficit prevents larger salary increases, noting that educators were allocated 245 million euros for the following year. Education Minister Raminta Popovienė argued that a strike was unjustified and proposed forming a working group to improve the existing remuneration…",
  "numbers": {
   "crowd": {
    "value": 4000,
-   "text": "about 4,000 teachers",
+   "text": "around 4,000 teachers",
    "sources": [
     3,
     6
@@ -58,38 +60,44 @@
  "updates": [
   {
    "at": "2026-11-16",
-   "text": "An indefinite nationwide teachers' strike began in Lithuania, with hundreds of educational institutions joining.",
+   "text": "A nationwide indefinite teachers' strike began, with hundreds of educational institutions joining the action.",
    "sources": [
     3
    ]
   },
   {
-   "at": "2026-11-23",
-   "text": "Prime Minister Mindaugas Sinkevičius stated he sees no room for budget changes to meet the strikers' demands.",
+   "at": "2026-11-24",
+   "text": "Union representatives met with Prime Minister Mindaugas Sinkevičius as the strike continued into its second week.",
    "sources": [
-    4
+    4,
+    5
    ]
   },
   {
-   "at": "2026-11-24",
-   "text": "Union representatives met with the Prime Minister, warning of a rally if negotiations fail.",
+   "at": "2026-11-27",
+   "text": "Union leader Andrius Navickas announced that talks with Education Minister Raminta Popovienė had stalled.",
    "sources": [
-    5,
-    6
+    7
    ]
   },
   {
    "at": "2026-12-01",
-   "text": "A rally was held at Independence Square in Vilnius by teachers and supporting trade unions.",
+   "text": "Teachers and allied trade unions held a rally outside Parliament in Vilnius to support the striking educators.",
    "sources": [
     8
    ]
   },
   {
    "at": "2026-12-03",
-   "text": "The union announced that teachers are returning to classrooms while negotiations stall, pending the budget vote.",
+   "text": "The union announced that teachers would return to classes while keeping the strike suspended pending the budget vote.",
    "sources": [
-    9,
+    9
+   ]
+  },
+  {
+   "at": "2026-12-07",
+   "text": "Reports confirmed the strike's suspension as teachers returned to schools ahead of the formal budget adoption.",
+   "sources": [
     10
    ]
   }
@@ -160,34 +168,36 @@
   },
   {
    "n": 10,
-   "url": "https://www.tv3.lt/naujiena/lietuva/navicko-profsajunga-ivardijo-kada-mokytojai-nutrauktu-streika-n1574484",
+   "url": "https://www.tv3.lt/naujiena/lietuva/mokytoju-streikas-nutrauktas-navickas-atskleide-kas-labiausiai-piktino-pedagogus-n1573991",
    "publisher": "tv3.lt",
-   "title": "Navicko profsąjunga įvardijo, kada mokytojai nutrauktų streiką",
-   "publishedAt": "2026-12-06T09:44:18.000Z"
+   "title": "Mokytojų streikas nutrauktas: Navickas atskleidė, kas labiausiai piktino pedagogus",
+   "publishedAt": "2026-12-07T09:59:38.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
+ "conflicts": [
+  "The union claimed about 4,000 teachers joined at the start, while the National Education Agency recorded 3,200 on the first day and slightly over 2,000 by the second week."
+ ],
+ "confidence": 0.75,
  "publishers": 10,
- "reports24h": 0,
+ "reports24h": 1,
  "reportsPrev24h": 1,
- "reports48h": 1,
+ "reports48h": 2,
  "firstSeenAt": "2026-11-06T09:52:59.618Z",
- "lastReportAt": "2026-12-06T09:44:18.000Z",
- "lastCheckedAt": "2026-12-07T17:56:43.859Z",
- "updatedAt": "2026-12-06T17:52:44.613Z",
+ "lastReportAt": "2026-12-07T09:59:38.000Z",
+ "lastCheckedAt": "2026-12-07T22:02:45.402Z",
+ "updatedAt": "2026-12-07T22:01:02.094Z",
  "searchedAt": "2026-11-06T19:29:02.548Z",
  "responseSources": [
+  1,
   2,
   3,
   4,
-  7,
-  10
+  7
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-06T17:52:44.613Z",
- "summaryOf": "5da4b1194e3c",
+ "summarizedAt": "2026-12-07T22:01:02.094Z",
+ "summaryOf": "6335dbe14c27",
  "publishedAt": "2026-11-06T19:33:52.349Z",
  "i18n": {
   "of": "9f1e2f3bd5efcd4b",
@@ -423,6 +433,5 @@
   "e9329e4a55a",
   "e8aef6dfe02",
   "e73d70e2eb6"
- ],
- "endedOn": "2026-12-22"
+ ]
 }
