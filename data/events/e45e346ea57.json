@@ -13,11 +13,11 @@
   "citySlug": "beirut",
   "regionSlug": "beirut"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "justice",
   "governance",
-  "war-peace"
+  "anti-government"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-01",
@@ -27,96 +27,92 @@
  "review": "pending",
  "reviewReasons": [
   "serious",
-  "top-10"
+  "top-10",
+  "sources-disagree"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters are demonstrating against the Lebanese cabinet's decision to refer a Hezbollah explosives case to the Judicial Council.",
-  "want": "Demonstrators demand that the government reverse its decisions to ban the group's military activities and refer the case to court.",
-  "changed": "Dec 8: Security forces fired tear gas as protesters clashed near the government headquarters in Beirut on the seventh day of unrest."
+  "why": "Protesters oppose the government's decision to refer a case involving seized Hezbollah explosives to the Judicial Council.",
+  "want": "The reversal of the government's decision to prosecute the explosives case before the Judicial Council.",
+  "changed": "Dec 8: President Joseph Aoun signed a decree formalizing the referral of the explosives case to the Judicial Council."
  },
- "summary": "Supporters of Hezbollah have staged multi-day protests and roadblocks across Beirut following the Lebanese cabinet's decision to refer a seized explosives case to the Judicial Council, the country's highest security court. The protests, which began on December 1, involved road blockages with burning tires, marches toward the airport highway, and clashes with security forces. Hezbollah officials denounced the move as political and judicial hostility aimed at the group's existence. Authorities deployed the army and police to keep roads open and protect government buildings. According to Information Minister Paul Morcos, over 115 soldiers and police officers have been injured since the demonstrations started.",
+ "summary": "Since December 1, 2026, supporters of Hezbollah have engaged in ongoing protests across Beirut and other regions, including the Bekaa Valley, to oppose the Lebanese government's decision to refer a weapons-smuggling case to the Judicial Council. The case involves 13 individuals accused of transporting over half a tonne of explosives seized at a checkpoint in October. Hezbollah, which acknowledged ownership of the explosives, has labeled the government's actions as political and judicial aggression. The demonstrations have involved road blockades, the burning of tires, and confrontations with security forces, with protesters reportedly using fireworks, Molotov cocktails, and grenades. Authorities have responded with tear gas and increased security deployments. Prime Minister Nawaf Salam and President Joseph Aoun have defended the legal proceedings as an application of the law, while Hezbollah leadership has warned of further escalations.",
  "organizers": [
   "Hezbollah"
  ],
  "demands": [
-  "Reverse the decision to refer the explosives case to the Judicial Council",
-  "Halt measures targeting the group's military and security activities",
-  "Release detained members connected to the case"
+  "Stop the referral of the explosives case to the Judicial Council",
+  "End judicial proceedings against Hezbollah members"
  ],
- "response": "According to the sources, Prime Minister Nawaf Salam stated that the cabinet's decisions were constitutional and the government would not back down. President Joseph Aoun urged security forces to protect the right to peaceful protest while keeping roads open. The army deployed personnel to clear roadblocks, and Information Minister Paul…",
+ "response": "The government has maintained its decision to prosecute the case. President Joseph Aoun signed a formal decree on December 8 to refer the case to the Judicial Council. Security forces have used tear gas and arrests to clear blocked roads.",
  "numbers": {
-  "arrests": {
-   "value": 20,
-   "text": "The Lebanese army arrested 7 people and previously 13 people connected to the case.",
+  "crowd": {
+   "value": 1000,
+   "text": "Thousands of supporters",
    "sources": [
-    11,
-    12
+    1,
+    2
+   ]
+  },
+  "arrests": {
+   "value": 32,
+   "text": "32 detained protesters",
+   "sources": [
+    10
    ]
   },
   "injuries": {
    "value": 115,
-   "text": "More than 115 soldiers and police officers have been injured since the demonstrations began, Information Minister Paul…",
+   "text": "more than 115 personnel",
    "sources": [
-    8,
-    9,
     10
    ]
   },
   "deaths": {
    "value": 1,
-   "text": "one soldier killed",
+   "text": "a soldier was killed",
    "sources": [
-    13
+    2,
+    3
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-01",
-   "text": "Thousands of Hezbollah supporters rallied in Beirut as the cabinet debated referring a seized weapons shipment case to the Judicial Council.",
+   "text": "Hezbollah supporters rally in Beirut as the cabinet debates the explosives case referral.",
    "sources": [
-    1,
+    1
+   ]
+  },
+  {
+   "at": "2026-12-02",
+   "text": "Protesters block roads in Beirut; a soldier is killed during the unrest.",
+   "sources": [
     2
    ]
   },
   {
    "at": "2026-12-04",
-   "text": "Protests entered a fourth day with roadblocks, tire burning, and clashes involving firecrackers and Molotov cocktails.",
+   "text": "Hezbollah calls for a 'Friday of Popular Anger' across the country.",
    "sources": [
-    3,
-    4
+    3
    ]
   },
   {
    "at": "2026-12-05",
-   "text": "Hezbollah leader Naim Qassem vowed the movement would protest indefinitely, while the army reported 13 overnight arrests and five wounded soldiers.",
+   "text": "Confrontations continue; security forces report 17 arrests for throwing grenades and Molotov cocktails.",
    "sources": [
-    5
-   ]
-  },
-  {
-   "at": "2026-12-06",
-   "text": "Qassem announced a broad political campaign to defend the group's existence through sit-ins and demonstrations.",
-   "sources": [
-    6
-   ]
-  },
-  {
-   "at": "2026-12-07",
-   "text": "Demonstrations entered a sixth and seventh day with roadblocks on the airport highway and a gathering in Martyrs' Square.",
-   "sources": [
-    7,
-    8,
-    9
+    4
    ]
   },
   {
    "at": "2026-12-08",
-   "text": "Hezbollah supporters clashed with security forces near the Grand Serail government headquarters in Beirut.",
+   "text": "President Aoun signs a decree confirming the referral of the explosives case to the Judicial Council.",
    "sources": [
-    10
+    8,
+    9
    ]
   }
  ],
@@ -130,113 +126,90 @@
   },
   {
    "n": 2,
-   "url": "https://www.arabnews.jp/en/middle-east/how-lebanons-hezbollah-explosives-case-became-a-test-of-state-authority-3001724",
-   "publisher": "arabnews.jp",
-   "title": "How Lebanon’s Hezbollah explosives case became a test of state authority",
-   "publishedAt": "2026-12-02T11:01:12.196Z"
+   "url": "https://www.naharnet.com/stories/en/324156-aoun-says-right-to-peaceful-protests-guaranteed-praises-army-s-efforts",
+   "publisher": "naharnet.com",
+   "title": "Aoun says right to peaceful protests guaranteed, praises army"
   },
   {
    "n": 3,
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
-   "publisher": "thenationalnews.com",
-   "title": "Hezbollah calls for ‘day of anger’ as protests over explosives case enter fourth day | The National",
-   "publishedAt": "2026-12-04T08:56:51.072Z"
-  },
-  {
-   "n": 4,
-   "url": "https://www.interfax.ru/amp/1133509",
-   "publisher": "interfax.ru",
-   "title": "В Бейруте прошли протесты сторонников Хезболлы",
-   "publishedAt": "2026-12-04T23:19:00.000Z"
-  },
-  {
-   "n": 5,
-   "url": "https://english.aawsat.com/arab-world/5349396-hezbollah-vows-protest-government-decisions-indefinitely",
-   "publisher": "english.aawsat.com",
-   "title": "Hezbollah Vows to Protest Government Decisions 'Indefinitely'",
-   "publishedAt": "2026-12-05T15:32:15.000Z"
-  },
-  {
-   "n": 6,
-   "url": "https://kenya-today.com/report-hezbollah-announces-ongoing-political-campaign-to-safeguard-its-existence-38814/",
-   "publisher": "kenya-today.com",
-   "title": "Hezbollah Announces Ongoing Political Campaign to Safeguard Its Existence",
-   "publishedAt": "2026-12-06T09:13:11.596Z"
-  },
-  {
-   "n": 7,
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/astrejant-protestams-hezbollah-remejai-uzblokavo-kelia-i-beiruto-oro-uosta-57-2822684",
-   "publisher": "15min.lt",
-   "title": "Aštrėjant protestams, „Hezbollah“ rėmėjai užblokavo kelią į Beiruto oro uostą",
-   "publishedAt": "2026-12-07T08:23:02.000Z"
-  },
-  {
-   "n": 8,
-   "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-   "publisher": "aljazeera.com",
-   "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-   "publishedAt": "2026-12-07T21:11:38.000Z"
-  },
-  {
-   "n": 9,
-   "url": "https://dominicanrepublicpost.com/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist/",
-   "publisher": "dominicanrepublicpost.com",
-   "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
-   "publishedAt": "2026-12-07T21:49:52.000Z"
-  },
-  {
-   "n": 10,
-   "url": "https://aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut/4151235",
-   "publisher": "aa.com.tr",
-   "title": "Hezbollah supporters clash with security forces near government headquarters in Beirut",
-   "publishedAt": "2026-12-08T03:37:13.557Z"
-  },
-  {
-   "n": 11,
-   "url": "https://www.arabnews.com/middle-east/lebanese-army-arrests-7-after-pro-hezbollah-protesters-pelt-soldiers-with-stones-in-beirut-3015117",
-   "publisher": "arabnews.com",
-   "title": "Lebanese army arrests 7 after pro-Hezbollah protesters pelt soldiers with stones in Beirut",
-   "publishedAt": "2026-12-03T18:31:06.132Z"
-  },
-  {
-   "n": 12,
-   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-   "publisher": "aljazeera.com",
-   "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-   "publishedAt": "2026-12-04T12:38:40.000Z"
-  },
-  {
-   "n": 13,
    "url": "https://www.iranintl.com/en/202612044234",
    "publisher": "iranintl.com",
    "title": "Hezbollah's street protests test Lebanon's drive to end Iran's grip",
    "publishedAt": "2026-12-04T12:08:48.142Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.arabnews.jp/en/middle-east/hezbollah-warns-of-surprises-as-clashes-with-lebanese-army-continue-3001755",
+   "publisher": "arabnews.jp",
+   "title": "Hezbollah warns of ‘surprises’ as clashes with Lebanese army continue",
+   "publishedAt": "2026-12-05T04:19:06.822Z"
+  },
+  {
+   "n": 5,
+   "url": "https://www.digi24.ro/stiri/externe/mapamond/hezbollah-anunta-o-campanie-politica-de-amploare-in-liban-pentru-a-si-apara-existenta-si-refuza-sa-renunte-la-arme-4067249",
+   "publisher": "digi24.ro",
+   "title": "Hezbollah anunță o campanie politică de amploare în Liban pentru a-și „apăra existența” și refuză să renunțe la arme",
+   "publishedAt": "2026-12-05T22:36:24.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://telex.hu/kulfold/2026/12/06/hezbollah-politikai-kampany-libanon-tuntetes-polgarhaboru",
+   "publisher": "telex.hu",
+   "title": "A libanoni kormánnyal is szembeszáll a Hezbollah, de polgárháborút nem akar",
+   "publishedAt": "2026-12-06T12:21:37.000Z"
+  },
+  {
+   "n": 7,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/07/libano-guerriglia-beirut-hezbollah-notizie/8594914/",
+   "publisher": "ilfattoquotidiano.it",
+   "title": "Beirut in fiamme: giorni di rabbia e guerriglia urbana in Libano",
+   "publishedAt": "2026-12-07T10:15:46.000Z"
+  },
+  {
+   "n": 8,
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
+   "publisher": "aljazeera.com",
+   "title": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
+   "publishedAt": "2026-12-08T13:26:57.000Z"
+  },
+  {
+   "n": 9,
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/08/lebanon-braces-for-further-unrest-as-aoun-signs-hezbollah-case-referral/",
+   "publisher": "thenationalnews.com",
+   "title": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral | The National",
+   "publishedAt": "2026-12-08T13:59:04.906Z"
+  },
+  {
+   "n": 10,
+   "url": "https://www.naharnet.com/stories/en/324291-32-detained-protesters-referred-to-military-judge-over-attacks-on-security-forces",
+   "publisher": "naharnet.com",
+   "title": "32 detained protesters referred to military judge over attacks on security forces"
   }
  ],
- "conflicts": [],
- "confidence": 0.95,
- "publishers": 12,
- "reports24h": 5,
+ "conflicts": [
+  "A source reported over 111 deaths and injuries among security forces, while another source stated more than 115 personnel were wounded."
+ ],
+ "confidence": 0.8,
+ "publishers": 9,
+ "reports24h": 9,
  "reportsPrev24h": 14,
- "reports48h": 19,
+ "reports48h": 23,
  "firstSeenAt": "2026-12-01T16:52:04.887Z",
- "lastReportAt": "2026-12-08T03:37:13.557Z",
- "lastCheckedAt": "2026-12-08T13:52:23.842Z",
- "updatedAt": "2026-12-08T09:57:53.111Z",
+ "lastReportAt": "2026-12-08T16:00:00.000Z",
+ "lastCheckedAt": "2026-12-08T18:02:52.649Z",
+ "updatedAt": "2026-12-08T17:59:17.356Z",
  "searchedAt": "2026-12-01T20:50:56.705Z",
  "responseSources": [
   2,
-  3,
-  5,
-  7,
+  4,
   8,
   9,
   10
  ],
- "seriousInjuries": false,
+ "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-08T09:57:53.111Z",
- "summaryOf": "53359ce2506b",
+ "summarizedAt": "2026-12-08T17:59:17.356Z",
+ "summaryOf": "b85a226517e0",
  "publishedAt": "2026-12-01T20:55:12.193Z",
  "i18n": {
   "of": "1e9b6b0408c0a1d7",
