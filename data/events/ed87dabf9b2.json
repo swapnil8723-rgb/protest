@@ -13,7 +13,7 @@
   "citySlug": "namur",
   "regionSlug": "wallonia"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "labour",
   "jobs"
@@ -28,28 +28,35 @@
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Staff oppose mandatory Sunday work, unequal treatment of new hires, and unsustainable productivity demands from management.",
-  "want": "Better working conditions, reduced workload, and a resolution to disputes regarding Sunday opening hours.",
-  "changed": "Dec 8: CNE union members established picket lines at multiple Action and Lidl stores across Wallonia."
+  "why": "Staff oppose mandatory Sunday work, perceived pressure to work Sundays, and high workload/productivity demands.",
+  "want": "Better working conditions, reduced workload, and a resolution to disputes over Sunday opening policies.",
+  "changed": "Dec 9: The CNE union indicated that the strike action at Action stores has been suspended pending a conciliation meeting on December 15."
  },
- "summary": "Staff at Action stores in Wallonia have initiated a strike to protest against new policies regarding Sunday opening hours and increasing workload. Organised by the CNE union, the action involves picket lines and store closures, with participants aiming to disrupt business during the busy end-of-year period. The union argues that the management is ignoring concerns about unsustainable productivity and opposes the structure of the Sunday work agreement, which they claim creates unfair differences between existing and new employees. While a collective agreement was signed with another union, the CNE has refused to support it, citing concerns over the impact on family life. A mediation meeting between the union and management is scheduled for December 15. A second day of strike action is planned for December 16.",
+ "summary": "On December 8, 2026, the CNE union initiated strike actions at Action stores across Wallonia to protest against new policies regarding Sunday openings and high workload demands. Protesters established picket lines at various locations, leading to the closure of several stores. The union expressed dissatisfaction with an agreement signed by other social partners, arguing that the proposed Sunday work arrangements, while officially voluntary, are effectively pressured by management. Beyond the Sunday opening issue, the CNE cited unsustainable productivity levels as a primary grievance. While the strike at Action stores was suspended on December 9 ahead of a scheduled mediation meeting on December 15, the union continues to advocate for better working conditions. Similar actions were also reported at Lidl stores in the region during the same period.",
  "organizers": [
   "CNE"
  ],
  "demands": [
-  "Stop unsustainable productivity",
-  "Address Sunday work concerns",
-  "Improve working conditions"
+  "End to unsustainable productivity demands",
+  "Better working conditions",
+  "Opposition to mandatory Sunday work"
  ],
- "response": "Action management expressed surprise at the strike call. A mediation meeting between the company and the unions is scheduled for December 15.",
+ "response": "The company expressed surprise at the strike call. A mediation meeting between the direction and the unions is scheduled for December 15.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-08",
-   "text": "CNE union members began strikes and picket lines at Action and Lidl stores across Wallonia.",
+   "text": "CNE union members began strike actions and picket lines at various Action and Lidl stores across Wallonia.",
    "sources": [
     2,
     3
+   ]
+  },
+  {
+   "at": "2026-12-09",
+   "text": "The CNE union announced the suspension of strike actions at Action stores, awaiting a conciliation meeting on December 15.",
+   "sources": [
+    4
    ]
   }
  ],
@@ -74,49 +81,58 @@
    "publisher": "bruxellestoday.be",
    "title": "Mouvement de gr&egrave;ve chez Action et Lidl : des dizaines de magasins ferm&eacute;s ce mardi",
    "publishedAt": "2026-12-08T13:00:00.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/09/mobilisation-chez-lidl-une-trentaine-de-lidl-en-greve-ce-matin-NTKVQSPUKZCDPDSAHRRZHUS6ZY/",
+   "publisher": "lalibre.be",
+   "title": "Grèves chez Lidl : une trentaine de magasins fermés ce matin",
+   "publishedAt": "2026-12-09T08:23:09.455Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 2,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 3,
  "reportsPrev24h": 0,
- "reports48h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-03T20:53:17.873Z",
- "lastReportAt": "2026-12-08T13:00:00.000Z",
- "lastCheckedAt": "2026-12-09T05:54:18.932Z",
- "updatedAt": "2026-12-08T21:56:23.719Z",
+ "lastReportAt": "2026-12-09T08:23:09.455Z",
+ "lastCheckedAt": "2026-12-09T10:00:56.164Z",
+ "updatedAt": "2026-12-09T09:58:38.316Z",
  "searchedAt": "2026-12-04T09:50:45.749Z",
  "responseSources": [
   1,
-  2
+  2,
+  4
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-08T21:56:23.719Z",
- "summaryOf": "7a2313ae5fb1",
+ "summarizedAt": "2026-12-09T09:58:38.316Z",
+ "summaryOf": "c0a3636891b0",
  "publishedAt": "2026-12-08T21:56:50.175Z",
  "i18n": {
-  "of": "c4b70b9ba672c5aa",
-  "at": "2026-12-08T21:57:27.245Z",
+  "of": "505cdd4769e8e942",
+  "at": "2026-12-09T10:02:09.932Z",
   "tries": 1,
   "es": {
-   "title": "Personal de tiendas Action en Valonia en huelga por la apertura dominical y la carga de trabajo",
+   "title": "El personal de las tiendas Action en Valonia se declara en huelga por la apertura dominical y la carga de trabajo",
    "seoTitle": "Huelga del personal de Action en Namur",
    "tea": {
-    "why": "El personal se opone al trabajo dominical obligatorio, al trato desigual de las nuevas contrataciones y a las exigencias de productividad insostenibles de la dirección.",
-    "want": "Mejores condiciones laborales, reducción de la carga de trabajo y una resolución a las disputas sobre el horario de apertura dominical.",
-    "changed": "8 de diciembre: miembros del sindicato CNE establecieron piquetes en varias tiendas Action y Lidl en toda Valonia."
+    "why": "El personal se opone al trabajo dominical obligatorio, a la presión percibida para trabajar los domingos y a las elevadas exigencias de carga de trabajo y productividad.",
+    "want": "Mejores condiciones laborales, una reducción de la carga de trabajo y una resolución a las disputas sobre las políticas de apertura dominical.",
+    "changed": "9 de diciembre: El sindicato CNE indicó que la huelga en las tiendas Action ha sido suspendida a la espera de una reunión de conciliación el 15 de diciembre."
    },
-   "summary": "El personal de las tiendas Action en Valonia ha iniciado una huelga para protestar contra las nuevas políticas sobre el horario de apertura dominical y el aumento de la carga de trabajo. Organizada por el sindicato CNE, la acción incluye piquetes y cierres de tiendas, con los participantes buscando interrumpir la actividad comercial durante el ajetreado periodo de fin de año. El sindicato argumenta que la dirección ignora las preocupaciones sobre la productividad insostenible y se opone a la estructura del acuerdo de trabajo dominical, que según ellos crea diferencias injustas entre los empleados existentes y los nuevos. Aunque se firmó un convenio colectivo con otro sindicato, el CNE se ha negado a apoyarlo, citando preocupaciones sobre el impacto en la vida familiar. Una reunión de mediación entre el sindicato y la dirección está programada para el 15 de diciembre. Se planea un segundo día de huelga para el 16 de diciembre.",
+   "summary": "El 8 de diciembre de 2026, el sindicato CNE inició acciones de huelga en las tiendas Action de toda Valonia para protestar contra las nuevas políticas relativas a las aperturas dominicales y las elevadas exigencias de carga de trabajo. Los manifestantes establecieron piquetes en varios lugares, lo que provocó el cierre de varias tiendas. El sindicato expresó su insatisfacción con un acuerdo firmado por otros interlocutores sociales, argumentando que los acuerdos de trabajo dominical propuestos, aunque oficialmente voluntarios, están efectivamente presionados por la dirección. Más allá de la cuestión de la apertura dominical, el CNE citó niveles de productividad insostenibles como una queja principal. Aunque la huelga en las tiendas Action se suspendió el 9 de diciembre antes de una reunión de mediación programada para el 15 de diciembre, el sindicato sigue abogando por mejores condiciones laborales. También se informaron acciones similares en las tiendas Lidl de la región durante el mismo período.",
    "demands": [
-    "Detener la productividad insostenible",
-    "Abordar las preocupaciones sobre el trabajo dominical",
-    "Mejorar las condiciones laborales"
+    "Fin de las exigencias de productividad insostenibles",
+    "Mejores condiciones laborales",
+    "Oposición al trabajo dominical obligatorio"
    ],
-   "response": "La dirección de Action expresó su sorpresa ante la convocatoria de huelga. Una reunión de mediación entre la empresa y los sindicatos está programada para el 15 de diciembre.",
+   "response": "La empresa expresó su sorpresa ante la convocatoria de huelga. Está prevista una reunión de mediación entre la dirección y los sindicatos para el 15 de diciembre.",
    "updates": [
-    "Miembros del sindicato CNE comenzaron huelgas y piquetes en tiendas Action y Lidl en toda Valonia."
+    "Los miembros del sindicato CNE iniciaron acciones de huelga y piquetes en varias tiendas Action y Lidl en toda Valonia.",
+    "El sindicato CNE anunció la suspensión de las acciones de huelga en las tiendas Action, a la espera de una reunión de conciliación el 15 de diciembre."
    ],
    "conflicts": [],
    "numbers": {}
@@ -125,19 +141,20 @@
    "title": "Grève du personnel des magasins Action en Wallonie concernant l'ouverture le dimanche et la charge de travail",
    "seoTitle": "Grève du personnel Action à Namur",
    "tea": {
-    "why": "Le personnel s'oppose au travail dominical obligatoire, au traitement inégal des nouvelles recrues et aux exigences de productivité insoutenables de la direction.",
-    "want": "De meilleures conditions de travail, une réduction de la charge de travail et une résolution des litiges concernant les heures d'ouverture le dimanche.",
-    "changed": "8 décembre : des membres du syndicat CNE ont établi des piquets de grève devant plusieurs magasins Action et Lidl en Wallonie."
+    "why": "Le personnel s'oppose au travail dominical obligatoire, à la pression perçue pour travailler le dimanche, ainsi qu'aux exigences élevées en matière de charge de travail et de productivité.",
+    "want": "De meilleures conditions de travail, une réduction de la charge de travail et une résolution des litiges concernant les politiques d'ouverture le dimanche.",
+    "changed": "9 décembre : Le syndicat CNE a indiqué que l'action de grève dans les magasins Action a été suspendue dans l'attente d'une réunion de conciliation le 15 décembre."
    },
-   "summary": "Le personnel des magasins Action en Wallonie a entamé une grève pour protester contre les nouvelles politiques concernant les heures d'ouverture le dimanche et l'augmentation de la charge de travail. Organisée par le syndicat CNE, l'action implique des piquets de grève et des fermetures de magasins, les participants visant à perturber les activités pendant la période chargée de fin d'année. Le syndicat soutient que la direction ignore les préoccupations concernant la productivité insoutenable et s'oppose à la structure de l'accord sur le travail dominical, qui, selon eux, crée des différences injustes entre les employés existants et les nouveaux. Bien qu'une convention collective ait été signée avec un autre syndicat, la CNE a refusé de la soutenir, invoquant des préoccupations concernant l'impact sur la vie de famille. Une réunion de médiation entre le syndicat et la direction est prévue le 15 décembre. Une deuxième journée de grève est prévue le 16 décembre.",
+   "summary": "Le 8 décembre 2026, le syndicat CNE a entamé des actions de grève dans les magasins Action à travers la Wallonie pour protester contre les nouvelles politiques concernant les ouvertures le dimanche et les exigences élevées en matière de charge de travail. Les manifestants ont mis en place des piquets de grève à divers endroits, entraînant la fermeture de plusieurs magasins. Le syndicat a exprimé son mécontentement face à un accord signé par d'autres partenaires sociaux, arguant que les dispositions relatives au travail dominical proposées, bien qu'officiellement volontaires, sont soumises à une pression effective de la direction. Au-delà de la question de l'ouverture le dimanche, la CNE a cité des niveaux de productivité insoutenables comme grief principal. Bien que la grève dans les magasins Action ait été suspendue le 9 décembre avant une réunion de médiation prévue le 15 décembre, le syndicat continue de plaider pour de meilleures conditions de travail. Des actions similaires ont également été signalées dans les magasins Lidl de la région au cours de la même période.",
    "demands": [
-    "Arrêter la productivité insoutenable",
-    "Répondre aux préoccupations concernant le travail dominical",
-    "Améliorer les conditions de travail"
+    "Fin des exigences de productivité insoutenables",
+    "De meilleures conditions de travail",
+    "Opposition au travail dominical obligatoire"
    ],
-   "response": "La direction d'Action a exprimé sa surprise face à l'appel à la grève. Une réunion de médiation entre l'entreprise et les syndicats est prévue le 15 décembre.",
+   "response": "L'entreprise a exprimé sa surprise face à l'appel à la grève. Une réunion de médiation entre la direction et les syndicats est prévue le 15 décembre.",
    "updates": [
-    "Des membres du syndicat CNE ont entamé des grèves et des piquets de grève devant des magasins Action et Lidl en Wallonie."
+    "Les membres du syndicat CNE ont entamé des actions de grève et des piquets de grève dans divers magasins Action et Lidl à travers la Wallonie.",
+    "Le syndicat CNE a annoncé la suspension des actions de grève dans les magasins Action, dans l'attente d'une réunion de conciliation le 15 décembre."
    ],
    "conflicts": [],
    "numbers": {}
@@ -146,19 +163,20 @@
    "title": "Streik des Personals der Action-Filialen in Wallonien wegen Sonntagsöffnung und Arbeitsbelastung",
    "seoTitle": "Streik des Action-Personals in Namur",
    "tea": {
-    "why": "Das Personal lehnt die obligatorische Sonntagsarbeit, die ungleiche Behandlung neuer Mitarbeiter und die unhaltbaren Produktivitätsanforderungen des Managements ab.",
-    "want": "Bessere Arbeitsbedingungen, verringerte Arbeitsbelastung und eine Lösung der Streitigkeiten bezüglich der Sonntagsöffnungszeiten.",
-    "changed": "8. Dezember: Mitglieder der Gewerkschaft CNE errichteten Streikposten vor mehreren Action- und Lidl-Filialen in ganz Wallonien."
+    "why": "Das Personal lehnt verpflichtende Sonntagsarbeit, den wahrgenommenen Druck zur Sonntagsarbeit sowie hohe Anforderungen an Arbeitsbelastung und Produktivität ab.",
+    "want": "Bessere Arbeitsbedingungen, eine verringerte Arbeitsbelastung und eine Lösung der Streitigkeiten über die Richtlinien zur Sonntagsöffnung.",
+    "changed": "9. Dezember: Die Gewerkschaft CNE gab an, dass die Streikmaßnahmen in den Action-Filialen bis zu einem Schlichtungstreffen am 15. Dezember ausgesetzt wurden."
    },
-   "summary": "Das Personal der Action-Filialen in Wallonien hat einen Streik begonnen, um gegen neue Richtlinien bezüglich der Sonntagsöffnungszeiten und der steigenden Arbeitsbelastung zu protestieren. Die von der Gewerkschaft CNE organisierte Aktion umfasst Streikposten und Filialschließungen, wobei die Teilnehmer darauf abzielen, den Geschäftsbetrieb während der geschäftigen Jahresendzeit zu stören. Die Gewerkschaft argumentiert, dass das Management Bedenken hinsichtlich der unhaltbaren Produktivität ignoriert und lehnt die Struktur der Sonntagsarbeitsvereinbarung ab, die ihrer Meinung nach ungerechte Unterschiede zwischen bestehenden und neuen Mitarbeitern schafft. Obwohl ein Tarifvertrag mit einer anderen Gewerkschaft unterzeichnet wurde, hat die CNE ihre Unterstützung verweigert und Bedenken hinsichtlich der Auswirkungen auf das Familienleben angeführt. Ein Schlichtungstreffen zwischen der Gewerkschaft und dem Management ist für den 15. Dezember geplant. Ein zweiter Streiktag ist für den 16. Dezember vorgesehen.",
+   "summary": "Am 8. Dezember 2026 leitete die Gewerkschaft CNE Streikmaßnahmen in Action-Filialen in ganz Wallonien ein, um gegen neue Richtlinien bezüglich Sonntagsöffnungen und hohe Anforderungen an die Arbeitsbelastung zu protestieren. Die Streikenden errichteten an verschiedenen Standorten Streikposten, was zur Schließung mehrerer Filialen führte. Die Gewerkschaft äußerte ihre Unzufriedenheit mit einer von anderen Sozialpartnern unterzeichneten Vereinbarung und argumentierte, dass die vorgeschlagenen Regelungen zur Sonntagsarbeit, obwohl offiziell freiwillig, durch die Geschäftsführung faktisch erzwungen würden. Über die Frage der Sonntagsöffnung hinaus nannte die CNE ein nicht tragbares Produktivitätsniveau als Hauptbeschwerdegrund. Obwohl der Streik in den Action-Filialen am 9. Dezember vor einem für den 15. Dezember geplanten Vermittlungstreffen ausgesetzt wurde, setzt sich die Gewerkschaft weiterhin für bessere Arbeitsbedingungen ein. Ähnliche Aktionen wurden im gleichen Zeitraum auch aus Lidl-Filialen in der Region gemeldet.",
    "demands": [
-    "Stopp der unhaltbaren Produktivität",
-    "Adressierung der Bedenken zur Sonntagsarbeit",
-    "Verbesserung der Arbeitsbedingungen"
+    "Ende der nicht tragbaren Produktivitätsanforderungen",
+    "Bessere Arbeitsbedingungen",
+    "Widerstand gegen verpflichtende Sonntagsarbeit"
    ],
-   "response": "Das Management von Action äußerte sich überrascht über den Streikaufruf. Ein Schlichtungstreffen zwischen dem Unternehmen und den Gewerkschaften ist für den 15. Dezember geplant.",
+   "response": "Das Unternehmen äußerte sich überrascht über den Streikaufruf. Ein Vermittlungstreffen zwischen der Geschäftsführung und den Gewerkschaften ist für den 15. Dezember angesetzt.",
    "updates": [
-    "Mitglieder der Gewerkschaft CNE begannen Streiks und Streikposten vor Action- und Lidl-Filialen in ganz Wallonien."
+    "Mitglieder der Gewerkschaft CNE begannen Streikmaßnahmen und errichteten Streikposten an verschiedenen Action- und Lidl-Filialen in ganz Wallonien.",
+    "Die Gewerkschaft CNE kündigte die Aussetzung der Streikmaßnahmen in den Action-Filialen an und wartet auf ein Schlichtungstreffen am 15. Dezember."
    ],
    "conflicts": [],
    "numbers": {}
@@ -167,19 +185,20 @@
    "title": "Sciopero del personale dei negozi Action in Vallonia per l'apertura domenicale e il carico di lavoro",
    "seoTitle": "Sciopero del personale Action a Namur",
    "tea": {
-    "why": "Il personale si oppone al lavoro domenicale obbligatorio, al trattamento ineguale delle nuove assunzioni e alle insostenibili richieste di produttività da parte della direzione.",
-    "want": "Migliori condizioni di lavoro, riduzione del carico di lavoro e una risoluzione delle controversie riguardanti gli orari di apertura domenicali.",
-    "changed": "8 dicembre: i membri del sindacato CNE hanno stabilito picchetti davanti a diversi negozi Action e Lidl in tutta la Vallonia."
+    "why": "Il personale si oppone al lavoro domenicale obbligatorio, alla pressione percepita per lavorare la domenica e alle elevate richieste di carico di lavoro e produttività.",
+    "want": "Migliori condizioni di lavoro, una riduzione del carico di lavoro e una risoluzione delle controversie sulle politiche di apertura domenicale.",
+    "changed": "9 dicembre: Il sindacato CNE ha indicato che l'azione di sciopero nei negozi Action è stata sospesa in attesa di una riunione di conciliazione il 15 dicembre."
    },
-   "summary": "Il personale dei negozi Action in Vallonia ha avviato uno sciopero per protestare contro le nuove politiche riguardanti gli orari di apertura domenicali e il crescente carico di lavoro. Organizzata dal sindacato CNE, l'azione prevede picchetti e chiusure dei negozi, con i partecipanti che mirano a interrompere l'attività commerciale durante l'intenso periodo di fine anno. Il sindacato sostiene che la direzione stia ignorando le preoccupazioni sulla produttività insostenibile e si oppone alla struttura dell'accordo sul lavoro domenicale, che a loro dire crea differenze ingiuste tra i dipendenti esistenti e quelli nuovi. Sebbene sia stato firmato un contratto collettivo con un altro sindacato, la CNE si è rifiutata di sostenerlo, citando preoccupazioni sull'impatto sulla vita familiare. Un incontro di mediazione tra il sindacato e la direzione è previsto per il 15 dicembre. Una seconda giornata di sciopero è prevista per il 16 dicembre.",
+   "summary": "L'8 dicembre 2026, il sindacato CNE ha avviato azioni di sciopero nei negozi Action in tutta la Vallonia per protestare contro le nuove politiche riguardanti le aperture domenicali e le elevate richieste di carico di lavoro. I manifestanti hanno stabilito picchetti in varie località, portando alla chiusura di diversi negozi. Il sindacato ha espresso insoddisfazione per un accordo firmato da altre parti sociali, sostenendo che gli accordi proposti per il lavoro domenicale, sebbene ufficialmente volontari, sono effettivamente soggetti a pressioni da parte della direzione. Oltre alla questione dell'apertura domenicale, il CNE ha citato livelli di produttività insostenibili come principale rimostranza. Sebbene lo sciopero nei negozi Action sia stato sospeso il 9 dicembre prima di una riunione di mediazione programmata per il 15 dicembre, il sindacato continua a sostenere migliori condizioni di lavoro. Azioni simili sono state segnalate anche nei negozi Lidl della regione durante lo stesso periodo.",
    "demands": [
-    "Fermare la produttività insostenibile",
-    "Affrontare le preoccupazioni sul lavoro domenicale",
-    "Migliorare le condizioni di lavoro"
+    "Fine delle richieste di produttività insostenibili",
+    "Migliori condizioni di lavoro",
+    "Opposizione al lavoro domenicale obbligatorio"
    ],
-   "response": "La direzione di Action ha espresso sorpresa per la proclamazione dello sciopero. Un incontro di mediazione tra l'azienda e i sindacati è previsto per il 15 dicembre.",
+   "response": "L'azienda ha espresso sorpresa per la proclamazione dello sciopero. Una riunione di mediazione tra la direzione e i sindacati è prevista per il 15 dicembre.",
    "updates": [
-    "I membri del sindacato CNE hanno iniziato scioperi e picchetti davanti ai negozi Action e Lidl in tutta la Vallonia."
+    "I membri del sindacato CNE hanno iniziato azioni di sciopero e picchetti in vari negozi Action e Lidl in tutta la Vallonia.",
+    "Il sindacato CNE ha annunciato la sospensione delle azioni di sciopero nei negozi Action, in attesa di una riunione di conciliazione il 15 dicembre."
    ],
    "conflicts": [],
    "numbers": {}
@@ -188,40 +207,42 @@
    "title": "Greve do pessoal das lojas Action na Valónia devido à abertura ao domingo e à carga de trabalho",
    "seoTitle": "Greve do pessoal da Action em Namur",
    "tea": {
-    "why": "O pessoal opõe-se ao trabalho obrigatório ao domingo, ao tratamento desigual das novas contratações e às exigências de produtividade insustentáveis da gestão.",
-    "want": "Melhores condições de trabalho, redução da carga de trabalho e uma resolução para os litígios relativos aos horários de abertura ao domingo.",
-    "changed": "8 de dezembro: membros do sindicato CNE estabeleceram piquetes de greve em várias lojas Action e Lidl em toda a Valónia."
+    "why": "O pessoal opõe-se ao trabalho obrigatório ao domingo, à pressão sentida para trabalhar aos domingos e às elevadas exigências de carga de trabalho e produtividade.",
+    "want": "Melhores condições de trabalho, uma redução da carga de trabalho e uma resolução para as disputas sobre as políticas de abertura ao domingo.",
+    "changed": "9 de dezembro: O sindicato CNE indicou que a ação de greve nas lojas Action foi suspensa a aguardar uma reunião de conciliação a 15 de dezembro."
    },
-   "summary": "O pessoal das lojas Action na Valónia iniciou uma greve para protestar contra as novas políticas relativas aos horários de abertura ao domingo e ao aumento da carga de trabalho. Organizada pelo sindicato CNE, a ação envolve piquetes de greve e encerramentos de lojas, com os participantes a pretenderem perturbar a atividade comercial durante o movimentado período de fim de ano. O sindicato argumenta que a gestão está a ignorar as preocupações sobre a produtividade insustentável e opõe-se à estrutura do acordo de trabalho ao domingo, que alegam criar diferenças injustas entre os funcionários existentes e os novos. Embora tenha sido assinado um acordo coletivo com outro sindicato, a CNE recusou-se a apoiá-lo, citando preocupações sobre o impacto na vida familiar. Uma reunião de mediação entre o sindicato e a gestão está agendada para 15 de dezembro. Um segundo dia de greve está planeado para 16 de dezembro.",
+   "summary": "A 8 de dezembro de 2026, o sindicato CNE iniciou ações de greve nas lojas Action em toda a Valónia para protestar contra as novas políticas relativas às aberturas ao domingo e às elevadas exigências de carga de trabalho. Os manifestantes estabeleceram piquetes de greve em vários locais, levando ao encerramento de várias lojas. O sindicato expressou insatisfação com um acordo assinado por outros parceiros sociais, argumentando que os acordos de trabalho ao domingo propostos, embora oficialmente voluntários, são efetivamente pressionados pela gestão. Para além da questão da abertura ao domingo, o CNE citou níveis de produtividade insustentáveis como uma queixa principal. Embora a greve nas lojas Action tenha sido suspensa a 9 de dezembro antes de uma reunião de mediação agendada para 15 de dezembro, o sindicato continua a defender melhores condições de trabalho. Ações semelhantes foram também reportadas nas lojas Lidl da região durante o mesmo período.",
    "demands": [
-    "Parar a produtividade insustentável",
-    "Abordar as preocupações sobre o trabalho ao domingo",
-    "Melhorar as condições de trabalho"
+    "Fim das exigências de produtividade insustentáveis",
+    "Melhores condições de trabalho",
+    "Oposição ao trabalho obrigatório ao domingo"
    ],
-   "response": "A gestão da Action expressou surpresa com a convocação da greve. Uma reunião de mediação entre a empresa e os sindicatos está agendada para 15 de dezembro.",
+   "response": "A empresa expressou surpresa perante o aviso de greve. Uma reunião de mediação entre a direção e os sindicatos está agendada para 15 de dezembro.",
    "updates": [
-    "Membros do sindicato CNE iniciaram greves e piquetes de greve em lojas Action e Lidl em toda a Valónia."
+    "Membros do sindicato CNE iniciaram ações de greve e piquetes em várias lojas Action e Lidl em toda a Valónia.",
+    "O sindicato CNE anunciou a suspensão das ações de greve nas lojas Action, a aguardar uma reunião de conciliação a 15 de dezembro."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Staking van Action-winkelpersoneel in Wallonië vanwege zondagsopening en werkdruk",
+   "title": "Staking van Action-personeel in Wallonië vanwege zondagsopening en werkdruk",
    "seoTitle": "Staking Action-personeel in Namen",
    "tea": {
-    "why": "Het personeel verzet zich tegen verplichte zondagsarbeid, ongelijke behandeling van nieuwe medewerkers en onhoudbare productiviteitseisen van het management.",
-    "want": "Betere arbeidsomstandigheden, lagere werkdruk en een oplossing voor de geschillen over de zondagsopeningstijden.",
-    "changed": "8 december: leden van de vakbond CNE stelden stakingsposten op bij meerdere Action- en Lidl-winkels in heel Wallonië."
+    "why": "Het personeel verzet zich tegen verplichte zondagsarbeid, de ervaren druk om op zondag te werken en de hoge eisen aan werkdruk en productiviteit.",
+    "want": "Betere arbeidsomstandigheden, een lagere werkdruk en een oplossing voor de geschillen over het beleid rond zondagsopeningen.",
+    "changed": "9 december: De vakbond CNE gaf aan dat de stakingsacties bij Action-winkels zijn opgeschort in afwachting van een bemiddelingsvergadering op 15 december."
    },
-   "summary": "Het personeel van Action-winkels in Wallonië is een staking begonnen om te protesteren tegen het nieuwe beleid rond zondagsopeningstijden en de toenemende werkdruk. De actie, georganiseerd door de vakbond CNE, omvat stakingsposten en winkelsluitingen, waarbij de deelnemers de bedrijfsvoering willen verstoren tijdens de drukke eindejaarsperiode. De vakbond stelt dat het management zorgen over de onhoudbare productiviteit negeert en verzet zich tegen de structuur van de zondagsarbeidsovereenkomst, die volgens hen oneerlijke verschillen creëert tussen bestaande en nieuwe werknemers. Hoewel er een collectieve arbeidsovereenkomst is getekend met een andere vakbond, heeft de CNE geweigerd deze te steunen, onder verwijzing naar zorgen over de impact op het gezinsleven. Een bemiddelingsvergadering tussen de vakbond en het management staat gepland voor 15 december. Een tweede stakingsdag staat gepland voor 16 december.",
+   "summary": "Op 8 december 2026 startte de vakbond CNE stakingsacties bij Action-winkels in heel Wallonië om te protesteren tegen nieuw beleid rond zondagsopeningen en hoge eisen aan de werkdruk. Betogers stelden stakingsposten op bij diverse locaties, wat leidde tot de sluiting van meerdere winkels. De vakbond uitte ontevredenheid over een akkoord dat door andere sociale partners was ondertekend, met het argument dat de voorgestelde regelingen voor zondagsarbeid, hoewel officieel vrijwillig, in de praktijk onder druk van het management staan. Naast de kwestie van de zondagsopening noemde de CNE onhoudbare productiviteitsniveaus als een voornaamste grief. Hoewel de staking bij Action-winkels op 9 december werd opgeschort in afwachting van een bemiddelingsvergadering op 15 december, blijft de vakbond pleiten voor betere arbeidsomstandigheden. Soortgelijke acties werden in dezelfde periode ook gemeld bij Lidl-winkels in de regio.",
    "demands": [
-    "Stop de onhoudbare productiviteit",
-    "Pak de zorgen over zondagsarbeid aan",
-    "Verbeter de arbeidsomstandigheden"
+    "Einde aan onhoudbare productiviteitseisen",
+    "Betere arbeidsomstandigheden",
+    "Verzet tegen verplichte zondagsarbeid"
    ],
-   "response": "Het management van Action reageerde verrast op de stakingsoproep. Een bemiddelingsvergadering tussen het bedrijf en de vakbonden staat gepland voor 15 december.",
+   "response": "Het bedrijf reageerde verrast op de stakingsoproep. Een bemiddelingsvergadering tussen de directie en de vakbonden staat gepland voor 15 december.",
    "updates": [
-    "Leden van de vakbond CNE begonnen stakingen en stakingsposten bij Action- en Lidl-winkels in heel Wallonië."
+    "Leden van de vakbond CNE startten stakingsacties en stakingsposten bij diverse Action- en Lidl-winkels in heel Wallonië.",
+    "De vakbond CNE kondigde de opschorting van de stakingsacties bij Action-winkels aan, in afwachting van een bemiddelingsvergadering op 15 december."
    ],
    "conflicts": [],
    "numbers": {}

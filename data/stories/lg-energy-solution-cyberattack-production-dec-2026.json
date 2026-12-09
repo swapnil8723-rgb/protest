@@ -1,111 +1,99 @@
 {
  "slug": "lg-energy-solution-cyberattack-production-dec-2026",
- "title": "LG Energy Solution halts global battery production following cyberattack",
- "seoTitle": "LG Energy Solution halts global battery production",
- "topic": "business",
+ "title": "Software outage at Amadeus causes flight cancellations and delays across Japan",
+ "seoTitle": "Japan airport software outage causes flight cancellations",
+ "topic": "world",
  "countries": [
-  "kr",
-  "us",
-  "pl",
-  "cn",
-  "ca",
-  "id"
+  "jp"
  ],
- "status": "developing",
+ "status": "settled",
  "startedOn": "2026-12-06",
- "dek": "LG Energy Solution has suspended worldwide battery production after detecting an external cyberattack. While seven US facilities have resumed operations, the company is conducting safety checks before restarting its remaining plants.",
- "happened": "On 6 December 2026, LG Energy Solution detected an external cyberattack on its corporate network systems. To prevent the spread of the intrusion, the company initiated a preemptive shutdown of its network systems globally, which resulted in the suspension of production at all 15 of its manufacturing facilities. In a regulatory filing, the company confirmed the incident and noted that it had implemented a security fix across its systems. By 7 December, the company announced that seven facilities located in the United States had resumed operations following security inspections. The remaining eight plants, located in South Korea, China, Poland, Canada, and Indonesia, are expected to restart in stages. LG CNS, the IT services arm of the LG Group, also reported suspected intrusions into cloud-based computer systems used by several affiliates, leading to the temporary suspension of cloud PC access for employees. LG Energy Solution is currently working with the Korea Internet & Security Agency to investigate the scope of the damage and the nature of the attack.",
+ "dek": "A technical failure in Amadeus infrastructure systems caused widespread flight cancellations and delays at airports across Japan on 9 December. Major carriers including Japan Airlines and All Nippon Airways were affected before systems began to recover.",
+ "happened": "On 9 December 2026, a software outage disrupted airport operations across Japan, affecting major carriers including Japan Airlines (JAL) and All Nippon Airways (ANA). According to JAL, the issues began around 12:30 pm, impacting security screening, check-in, and boarding systems at more than 50 airports, including Haneda and Narita. JAL reported 84 domestic flight cancellations affecting 9,278 passengers by the afternoon, with later reports indicating over 110 cancellations affecting nearly 15,000 customers. ANA also experienced system malfunctions starting around 12:45 pm, which impacted baggage processing and boarding gate access. Other carriers, including Airdo and Starflyer, reported similar technical difficulties. The Spain-based aviation software provider Amadeus confirmed that an infrastructure configuration change caused the disruption. By late afternoon, JAL and ANA reported that their systems were returning to normal, though flight delays were expected to persist. Separately, Hong Kong International Airport also experienced check-in disruptions on the same day due to an international provider's system issue, which was resolved by the afternoon.",
  "happenedSources": [
   1,
   2,
   3,
   4,
-  5,
-  6
+  5
  ],
  "sides": [
   {
-   "who": "LG Energy Solution",
-   "says": "The company stated it shut down systems as a \"precaution to prevent further spread of damage\" and is working to \"minimize the impact on our customers and business partners.\"",
+   "who": "Amadeus",
+   "says": "The company confirmed that an issue relating to an infrastructure configuration change affected some customers. A spokesperson stated that the company was \"seeing recovery\" as of 08:00 AM CET.",
    "sources": [
-    1,
-    4,
+    2,
     5
    ]
   },
   {
-   "who": "LG CNS",
-   "says": "The IT services provider reported detecting signs of unauthorized access to cloud-based systems and stated that \"no leak of personal or customer information had been confirmed.\"",
+   "who": "Japan Airlines",
+   "says": "The airline reported that system malfunctions affected security and boarding processes at over 50 airports. It confirmed that its passenger management system was back to normal as of 5:00 pm local time.",
    "sources": [
+    1,
     2,
     3,
-    4,
-    6
+    4
    ]
   },
   {
-   "who": "Cho Hyun-ryul (Samsung Securities analyst)",
-   "says": "The analyst estimated a potential revenue impact of approximately 44 billion won ($33 million) per day specifically from energy storage system batteries due to low inventory levels.",
+   "who": "All Nippon Airways",
+   "says": "The carrier reported malfunctions in passenger service systems, including baggage and boarding gate access, starting around 12:45 pm, which resulted in flight delays.",
    "sources": [
-    4,
+    1,
+    2,
+    3,
     5
    ]
   }
  ],
- "next": "The company will continue to restart its remaining eight global facilities in phases following the completion of safety and security inspections. No timeline for a full return to normal operations has been provided.",
+ "next": "Airlines have advised passengers to check their flight status and arrive at airports with extra time as operations return to normal following the system recovery.",
  "nextSources": [
-  1,
   2,
-  4,
   5
  ],
- "summary": "LG Energy Solution has halted production at its 15 global battery manufacturing plants following an external cyberattack detected on 6 December 2026. The company shut down its network systems to contain the breach. As of 7 December, seven US-based facilities have resumed production, while others remain offline pending safety checks. LG Group's IT arm, LG CNS, also reported suspected intrusions into cloud systems used by affiliates. The company is investigating the incident with authorities, and while no data leaks have been confirmed, the shutdown has impacted operations and triggered a decline in the company's stock price.",
+ "summary": "A software outage at aviation technology provider Amadeus caused significant flight disruptions across Japan on 9 December 2026. The failure affected passenger processing, security screening, and boarding systems at over 50 airports, leading to the cancellation of over 110 flights and impacting thousands of passengers. Major airlines including Japan Airlines and All Nippon Airways were forced to switch to manual processing before the technical issue was resolved later that day. Amadeus attributed the disruption to an infrastructure configuration change.",
  "sources": [
   {
    "n": 1,
-   "url": "https://thenextweb.com/news/lg-energy-solution-cyberattack-plants-restart",
-   "publisher": "thenextweb.com",
-   "title": "LG Energy Solution restarts seven US battery plants after cyberattack",
-   "publishedAt": "2026-12-07T09:16:05.000Z"
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/jal-and-ana-flights-delayed-by-airport-system-malfunctions",
+   "publisher": "thestar.com.my",
+   "title": "JAL and ANA flights delayed by airport system malfunctions",
+   "publishedAt": "2026-12-09T15:35:00.000Z"
   },
   {
    "n": 2,
-   "url": "https://www.pv-magazine.com/2026/12/07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/",
-   "publisher": "pv-magazine.com",
-   "title": "LG Energy Solution partly resumes battery production after cyberattack - pv magazine Global",
-   "publishedAt": "2026-12-07T09:15:00.000Z"
+   "url": "https://www.independent.co.uk/asia/japan/japan-airlines-system-failure-flights-cancelled-b3099367.html",
+   "publisher": "independent.co.uk",
+   "title": "System failure hits Japan’s two largest airlines with dozens of flights affected",
+   "publishedAt": "2026-12-09T09:32:30.000Z"
   },
   {
    "n": 3,
-   "url": "https://www.androidauthority.com/lg-cyberattack-3743402/",
-   "publisher": "androidauthority.com",
-   "title": "LG halts global battery production after cyberattack, suspects a wider breach",
-   "publishedAt": "2026-12-07T08:42:58.000Z"
+   "url": "https://www.channelnewsasia.com/asia/japan-hong-kong-airports-flights-delay-cancellations-system-malfunction-6649331",
+   "publisher": "channelnewsasia.com",
+   "title": "Airline system problems disrupt flights and check-ins at Japan, Hong Kong airports",
+   "publishedAt": "2026-12-09T08:46:00.000Z"
   },
   {
    "n": 4,
-   "url": "https://www.ntd.com/south-korean-battery-maker-lges-partially-resumes-production-after-cyberattack_1189556.html",
-   "publisher": "ntd.com",
-   "title": "South Korean Battery Maker LGES Partially Resumes Production After Cyberattack",
-   "publishedAt": "2026-12-07T08:25:36.000Z"
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
+   "publisher": "co.jp",
+   "title": "System failures disrupt flights at multiple airports in Japan",
+   "publishedAt": "2026-12-09T08:39:00.000Z"
   },
   {
    "n": 5,
-   "url": "https://motorillustrated.com/lg-energy-solution-cyberattack-production-halted/204015/",
-   "publisher": "motorillustrated.com",
-   "title": "Cyberattack Forces LG Energy Solution to Halt Production at All Plants",
-   "publishedAt": "2026-12-07T06:46:37.000Z"
-  },
-  {
-   "n": 6,
-   "url": "https://thedeepdive.ca/south-koreas-largest-battery-maker-stops-production-worldwide-after-cyberattack/",
-   "publisher": "thedeepdive.ca",
-   "title": "South Korea's Largest Battery Maker Stops Production Worldwide After Cyberattack | the deep dive",
-   "publishedAt": "2026-12-07T06:16:48.000Z"
+   "url": "https://www.firstpost.com/world/japan-airports-system-glitch-jal-ana-flights-disrupted-14065446.html",
+   "publisher": "firstpost.com",
+   "title": "System glitches disrupt flights across Japan, over 9,000 passengers affected",
+   "publishedAt": "2026-12-09T08:28:57.000Z"
   }
  ],
- "conflicts": [],
- "verifiedAt": "2026-12-07T10:02:15.674Z",
- "updatedAt": "2026-12-07T10:02:15.674Z",
+ "conflicts": [
+  "Japan Airlines reported 84 cancellations affecting 9,278 passengers in early reports (Source 4, 5), while later reports stated over 110 cancellations affecting nearly 15,000 customers (Source 3)."
+ ],
+ "verifiedAt": "2026-12-09T10:00:39.658Z",
+ "updatedAt": "2026-12-09T10:00:39.658Z",
  "auto": true
 }
