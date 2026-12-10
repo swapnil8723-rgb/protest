@@ -13,9 +13,10 @@
   "citySlug": "paris",
   "regionSlug": "ile-de-france"
  },
- "scope": "nationwide",
+ "scope": "local",
  "causes": [
-  "labour"
+  "labour",
+  "transport"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-17",
@@ -27,35 +28,29 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Unions are protesting a proposed tax cap on employment termination benefits within the 2027 finance bill.",
-  "want": "Withdrawal of the tax cap on severance pay, exclusion of cabin crew from the measure, and financial compensation.",
-  "changed": "Dec 8: SNPNC-FO issued a statement demanding the exclusion of commercial flight crews from the new tax capping."
+  "why": "Protesting a 2027 budget proposal capping tax exemptions on severance and termination payments.",
+  "want": "Withdrawal of the tax exemption cap, exclusion of flight crews from the measure, and financial compensation.",
+  "changed": "Dec 9: Four unions representing Air France and Transavia flight crews filed a strike notice for December 17 to 26."
  },
- "summary": "Air France and Transavia employee unions, including pilot and flight attendant representatives, have filed a strike notice spanning the peak winter holiday season from December 17 to December 26, 2026. According to reports, the industrial action is primarily aimed at a provision in the 2027 finance bill that caps tax exemptions on severance and termination indemnities. The SPAF union also seeks compensation from the company for financial losses resulting from the changes. Government officials, including Minister David Amiel, have defended the measure by stating that the vast majority of employees fall below the proposed cap and that the retroactive application date prevents rushed departures. Meanwhile, unions representing navigators argue that sector-specific professional constraints justify maintaining the existing favorable tax regime.",
+ "summary": "Four trade unions representing Air France and Transavia pilots and flight attendants have filed a strike notice for the peak winter holiday season, running from December 17 to 26, 2026. The job action is organized in response to a provision in the draft 2027 finance bill that caps tax exemptions on termination and severance payments. Cabin crew unions are demanding the removal of this proposed fiscal cap, the exclusion of aviation personnel from the new rules, and compensation for potential financial losses. Additionally, separate airport ground staff unions have announced walkouts for December 17 to 20 over staffing and transport subsidies. The French government, through minister David Amiel, has defended the budgetary reform, stating that the overwhelming majority of employees will fall below the envisioned threshold.",
  "organizers": [
   "SPAF",
   "SNPNC-FO"
  ],
  "demands": [
-  "Exclude flight crews from the severance pay tax cap",
-  "Withdraw the tax measure from the 2027 finance bill",
-  "Compensate employees for financial losses resulting from the tax changes"
+  "Withdrawal of the tax exemption cap on severance payments",
+  "Exclusion of flight crews from the new fiscal restrictions",
+  "Compensation for potential financial losses resulting from regulatory changes"
  ],
- "response": "Minister David Amiel defended the measure during Senate debates, stating that 95 percent of employees would receive indemnities below the proposed cap and that the retroactive start date prevents rushed departures under the old tax rules.",
+ "response": "According to sources, government minister David Amiel defended the budgetary reform during Senate debates, stating that 95 percent of employees would receive indemnities below the proposed cap and that only top earners would be affected.",
  "numbers": {},
  "updates": [
   {
-   "at": "2026-12-08",
-   "text": "The SNPNC-FO union released a statement demanding that commercial flight crews be excluded from the new severance tax cap.",
-   "sources": [
-    3
-   ]
-  },
-  {
    "at": "2026-12-09",
-   "text": "Reports indicated that four unions representing pilots and flight attendants filed a strike notice for December 17 to 26.",
+   "text": "Four unions representing Air France and Transavia flight crews filed a strike notice for December 17 to 26.",
    "sources": [
-    1
+    1,
+    3
    ]
   }
  ],
@@ -80,18 +75,25 @@
    "publisher": "politiquematin.fr",
    "title": "Budget 2027 : la réforme fiscale qui provoque la grève d'Air France",
    "publishedAt": "2026-12-09T15:05:00.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.airporthaber2.com/havacilik-haberleri/havacilik-sektorunde-grev-alarmi.html",
+   "publisher": "airporthaber2.com",
+   "title": "Havacılık sektöründe grev alarmı!",
+   "publishedAt": "2026-12-10T08:22:29.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 2,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 3,
  "reportsPrev24h": 1,
- "reports48h": 3,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-09T17:57:43.041Z",
- "lastReportAt": "2026-12-09T15:05:00.000Z",
- "lastCheckedAt": "2026-12-10T05:52:19.478Z",
- "updatedAt": "2026-12-10T05:52:19.082Z",
+ "lastReportAt": "2026-12-10T08:22:29.000Z",
+ "lastCheckedAt": "2026-12-10T08:58:55.000Z",
+ "updatedAt": "2026-12-10T08:57:07.088Z",
  "distinctFrom": [
   "ec6385243c0",
   "e2838ef5f58"
@@ -103,97 +105,93 @@
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-10T05:52:19.082Z",
- "summaryOf": "3090f88a5d35",
+ "summarizedAt": "2026-12-10T08:57:07.088Z",
+ "summaryOf": "26db07e97a91",
  "publishedAt": "2026-12-10T01:55:20.903Z",
  "i18n": {
-  "of": "ceee26579e82df30",
-  "at": "2026-12-10T05:52:58.691Z",
+  "of": "a47286696f97ec2c",
+  "at": "2026-12-10T08:59:59.687Z",
   "tries": 1,
   "es": {
-   "title": "Los sindicatos de Air France y Transavia anuncian huelga de vacaciones en París",
+   "title": "Sindicatos de Air France y Transavia anuncian huelga navideña en París",
    "seoTitle": "Aviso de huelga de Air France y Transavia en París",
    "tea": {
-    "why": "Los sindicatos protestan contra un tope fiscal propuesto para las indemnizaciones por despido dentro del proyecto de ley de finanzas de 2027.",
-    "want": "Retirada del tope fiscal a las indemnizaciones por despido, exclusión de la tripulación de cabina de la medida y compensación financiera.",
-    "changed": "8 de diciembre: El SNPNC-FO emitió un comunicado exigiendo la exclusión de las tripulaciones de vuelo comercial de la nueva limitación fiscal."
+    "why": "En protesta por una propuesta de presupuesto para 2027 que limita las exenciones fiscales en los pagos por indemnización y despido.",
+    "want": "La retirada del límite a la exención fiscal, la exclusión de las tripulaciones de vuelo de la medida y compensación financiera.",
+    "changed": "9 de dic.: Cuatro sindicatos que representan a las tripulaciones de vuelo de Air France y Transavia presentaron un aviso de huelga del 17 al 26 de diciembre."
    },
-   "summary": "Los sindicatos de empleados de Air France y Transavia, incluidos los representantes de pilotos y auxiliares de vuelo, han presentado un aviso de huelga que abarca el período pico de las vacaciones de invierno, del 17 al 26 de diciembre de 2026. Según los informes, la acción sindical se dirige principalmente contra una disposición del proyecto de ley de finanzas de 2027 que limita las exenciones fiscales sobre las indemnizaciones por despido y cese. El sindicato SPAF también reclama a la compañía una compensación por las pérdidas financieras derivadas de los cambios. Los funcionarios del gobierno, incluido el ministro David Amiel, han defendido la medida afirmando que la gran mayoría de los empleados se sitúan por debajo del tope propuesto y que la fecha de aplicación retroactiva evita salidas precipitadas. Por su parte, los sindicatos que representan a los navegantes argumentan que las limitaciones profesionales específicas del sector justifican el mantenimiento del régimen fiscal favorable existente.",
+   "summary": "Cuatro sindicatos que representan a pilotos y auxiliares de vuelo de Air France y Transavia han presentado un aviso de huelga para la temporada alta de vacaciones de invierno, que se llevará a cabo del 17 al 26 de diciembre de 2026. La protesta se organiza en respuesta a una disposición del proyecto de ley de presupuesto de 2027 que limita las exenciones fiscales en los pagos por despido e indemnización. Los sindicatos de tripulación de cabina exigen la eliminación de este tope fiscal propuesto, la exclusión del personal de aviación de las nuevas normas y una compensación por las posibles pérdidas financieras. Además, sindicatos independientes del personal de tierra del aeropuerto han anunciado paros del 17 al 20 de diciembre debido a la dotación de personal y los subsidios de transporte. El gobierno francés, a través del ministro David Amiel, ha defendido la reforma presupuestaria, afirmando que la gran mayoría de los empleados se situará por debajo del umbral previsto.",
    "demands": [
-    "Excluir a las tripulaciones de vuelo del tope fiscal a las indemnizaciones por despido",
-    "Retirar la medida fiscal del proyecto de ley de finanzas de 2027",
-    "Compensar a los empleados por las pérdidas financieras derivadas de los cambios fiscales"
+    "Retirada del límite de exención fiscal en los pagos por indemnización",
+    "Exclusión de las tripulaciones de vuelo de las nuevas restricciones fiscales",
+    "Compensación por las posibles pérdidas financieras derivadas de los cambios reglamentarios"
    ],
-   "response": "El ministro David Amiel defendió la medida durante los debates en el Senado, afirmando que el 95 por ciento de los empleados recibiría indemnizaciones por debajo del tope propuesto y que la fecha de inicio retroactiva evita salidas precipitadas bajo las antiguas normas fiscales.",
+   "response": "Según las fuentes, el ministro del gobierno David Amiel defendió la reforma presupuestaria durante los debates en el Senado, afirmando que el 95 por ciento de los empleados recibiría indemnizaciones por debajo del tope propuesto y que solo los de mayores ingresos se verían afectados.",
    "updates": [
-    "El sindicato SNPNC-FO publicó un comunicado en el que exige que las tripulaciones de vuelo comercial queden excluidas del nuevo tope fiscal por despido.",
-    "Los informes indicaron que cuatro sindicatos que representan a pilotos y auxiliares de vuelo presentaron un aviso de huelga para los días 17 al 26 de diciembre."
+    "Cuatro sindicatos que representan a las tripulaciones de vuelo de Air France y Transavia presentaron un aviso de huelga del 17 al 26 de diciembre."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
-   "title": "Les syndicats d'Air France et Transavia annoncent une grève de vacances à Paris",
+   "title": "Les syndicats d'Air France et de Transavia annoncent une grève pour les fêtes à Paris",
    "seoTitle": "Préavis de grève Air France et Transavia à Paris",
    "tea": {
-    "why": "Les syndicats protestent contre un plafonnement fiscal proposé pour les indemnités de cessation de fonction dans le projet de loi de finances 2027.",
-    "want": "Retrait du plafonnement fiscal des indemnités de départ, exclusion du personnel navigant commercial de la mesure et compensation financière.",
-    "changed": "8 déc. : Le SNPNC-FO a publié un communiqué exigeant l'exclusion des équipages de vol commercial du nouveau plafonnement fiscal."
+    "why": "Pour protester contre un projet de budget pour 2027 plafonnant les exonérations fiscales sur les indemnités de licenciement et de départ.",
+    "want": "Le retrait du plafonnement de l'exonération fiscale, l'exclusion des équipages de la mesure et une compensation financière.",
+    "changed": "9 déc. : Quatre syndicats représentant les équipages d'Air France et de Transavia ont déposé un préavis de grève du 17 au 26 décembre."
    },
-   "summary": "Les syndicats de salariés d'Air France et Transavia, incluant des représentants de pilotes et de membres du personnel navigant, ont déposé un préavis de grève couvrant la période de pointe des vacances d'hiver du 17 au 26 décembre 2026. Selon les rapports, l'action syndicale vise principalement une disposition du projet de loi de finances 2027 qui plafonne les exonérations fiscales sur les indemnités de licenciement et de fin de contrat. Le syndicat SPAF réclame également à l'entreprise une compensation pour les pertes financières résultant de ces changements. Des représentants du gouvernement, dont le ministre David Amiel, ont défendu la mesure en déclarant que la grande majorité des salariés se situent sous le plafond proposé et que la date d'application rétroactive prévient les départs précipités. Parallèlement, les syndicats représentant les navigateurs soutiennent que les contraintes professionnelles propres au secteur justifient le maintien du régime fiscal favorable existant.",
+   "summary": "Quatre syndicats représentant les pilotes et le personnel navigant d'Air France et de Transavia ont déposé un préavis de grève pour la période de pointe des vacances d'hiver, du 17 au 26 décembre 2026. Le mouvement est organisé en réponse à une disposition du projet de loi de finances 2027 qui plafonne les exonérations fiscales sur les indemnités de départ et de licenciement. Les syndicats du personnel navigant commercial exigent la suppression de ce plafond fiscal proposé, l'exclusion du personnel de l'aviation des nouvelles règles et une compensation pour les pertes financières potentielles. Par ailleurs, des syndicats distincts du personnel au sol des aéroports ont annoncé des débrayages du 17 au 20 décembre concernant les effectifs et les subventions de transport. Le gouvernement français, par l'intermédiaire du ministre David Amiel, a défendu la réforme budgétaire, déclarant que la grande majorité des salariés se situera sous le seuil envisagé.",
    "demands": [
-    "Exclure les équipages de vol du plafonnement fiscal des indemnités de départ",
-    "Retirer la mesure fiscale du projet de loi de finances 2027",
-    "Compenser les salariés pour les pertes financières résultant des modifications fiscales"
+    "Retrait du plafonnement de l'exonération fiscale sur les indemnités de licenciement",
+    "Exclusion des équipages des nouvelles restrictions fiscales",
+    "Compensation pour les pertes financières potentielles résultant des modifications réglementaires"
    ],
-   "response": "Le ministre David Amiel a défendu la mesure lors des débats au Sénat, déclarant que 95 pour cent des salariés percevraient des indemnités inférieures au plafond proposé et que la date de début rétroactive évite les départs précipités sous l'ancien régime fiscal.",
+   "response": "Selon des sources, le ministre du gouvernement David Amiel a défendu la réforme budgétaire lors des débats au Sénat, affirmant que 95 pour cent des salariés recevraient des indemnités inférieures au plafond proposé et que seuls les hauts revenus seraient touchés.",
    "updates": [
-    "Le syndicat SNPNC-FO a diffusé un communiqué exigeant que les équipages de vol commercial soient exclus du nouveau plafonnement de la taxe sur les indemnités de départ.",
-    "Des rapports ont indiqué que quatre syndicats représentant des pilotes et des hôtesses et stewards ont déposé un préavis de grève du 17 au 26 décembre."
+    "Quatro syndicats représentant les équipages d'Air France et de Transavia ont déposé un préavis de grève du 17 au 26 décembre."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Air-France- und Transavia-Gewerkschaften kündigen Streik in den Ferien in Paris an",
-   "seoTitle": "Streikaufruf bei Air France und Transavia in Paris",
+   "title": "Gewerkschaften von Air France und Transavia kündigen Weihnachtsstreik in Paris an",
+   "seoTitle": "Streikaufruf Air France und Transavia in Paris",
    "tea": {
-    "why": "Gewerkschaften protestieren gegen eine vorgeschlagene Obergrenze für die Besteuerung von Abfindungen im Haushaltsgesetz 2027.",
-    "want": "Rücknahme der steuerlichen Obergrenze für Abfindungen, Ausschluss des Kabinenpersonals von dieser Maßnahme sowie finanzielle Entschädigung.",
-    "changed": "8. Dez.: SNPNC-FO veröffentlichte eine Erklärung mit der Forderung, kommerzielle Flugbesatzungen von der neuen Steuerbegrenzung auszunehmen."
+    "why": "Aus Protest gegen einen Haushaltsentwurf für 2027, der Steuerbefreiungen für Abfindungs- und Entlassungszahlungen deckelt.",
+    "want": "Die Rücknahme des Steuerbefreiungsdeckels, den Ausschluss von Flugbesatzungen von dieser Maßnahme sowie finanzielle Entschädigung.",
+    "changed": "9. Dez.: Vier Gewerkschaften, die Air-France- und Transavia-Flugbesatzungen vertreten, reichten einen Streikaufruf für den 17. bis 26. Dezember ein."
    },
-   "summary": "Gewerkschaften der Beschäftigten von Air France und Transavia, darunter Vertreter von Piloten und Flugbegleitern, haben einen Streikaufruf für die Hauptferienzeit im Winter vom 17. bis zum 26. Dezember 2026 eingereicht. Berichten zufolge richtet sich die Arbeitsniederlegung in erster Linie gegen eine Bestimmung im Haushaltsgesetz 2027, die Steuerbefreiungen für Abfindungen und Beendigungszahlungen deckelt. Die Gewerkschaft SPAF fordert zudem eine Entschädigung vom Unternehmen für finanzielle Verluste infolge der Änderungen. Regierungsvertreter, darunter Minister David Amiel, verteidigten die Maßnahme mit der Begründung, dass die große Mehrheit der Beschäftigten unter der vorgeschlagenen Obergrenze liege und das rückwirkende Anwendungsdatum überstürzte Abgänge verhindere. Unterdessen argumentieren Gewerkschaften, die das Flugpersonal vertreten, dass branchenspezifische berufliche Einschränkungen die Beibehaltung des bestehenden günstigen Steuerehrs rechtfertigen.",
+   "summary": "Vier Gewerkschaften, die Piloten und Flugbegleiter von Air France und Transavia vertreten, haben einen Streikaufruf für die Hauptwinterferienzeit vom 17. bis 26. Dezember 2026 eingereicht. Die Arbeitsniederlegung erfolgt als Reaktion auf eine Bestimmung im Haushaltsentwurf für 2027, die Steuerbefreiungen für Entlassungs- und Abfindungszahlungen deckelt. Die Kabinengewerkschaften fordern die Abschaffung dieser vorgeschlagenen steuerlichen Obergrenze, den Ausschluss von Luftfahrtpersonal von den neuen Vorschriften sowie eine Entschädigung für mögliche finanzielle Verluste. Darüber hinaus haben separate Gewerkschaften des Flughafen-Bodenpersonals Arbeitsniederlegungen für den 17. bis 20. Dezember aufgrund von Personalbesetzung und Transportsubventionen angekündigt. Die französische Regierung hat die Haushaltsreform durch Minister David Amiel verteidigt und erklärt, dass die überwiegende Mehrheit der Arbeitnehmer unter der vorgesehenen Schwelle liegen wird.",
    "demands": [
-    "Flugbesatzungen von der Steuerdeckelung für Abfindungen ausnehmen",
-    "Die Steuermaßnahme aus dem Haushaltsgesetz 2027 zurückziehen",
-    "Beschäftigte für finanzielle Verluste aus den Steueränderungen entschädigen"
+    "Rücknahme der Steuerbefreiungsobergrenze für Abfindungszahlungen",
+    "Ausschluss von Flugbesatzungen von den neuen steuerlichen Beschränkungen",
+    "Entschädigung für mögliche finanzielle Verluste infolge von regulatorischen Änderungen"
    ],
-   "response": "Minister David Amiel verteidigte die Maßnahme während der Senatsdebatten und erklärte, dass 95 Prozent der Beschäftigten Abfindungen unterhalb der vorgeschlagenen Obergrenze erhalten würden und das rückwirkende Startdatum überstürzte Abgänge nach den alten Steuerregeln verhindere.",
+   "response": "Quellen zufolge verteidigte Regierungsminister David Amiel die Haushaltsreform während der Senatsdebatten und erklärte, dass 95 Prozent der Arbeitnehmer Abfindungen unterhalb der vorgeschlagenen Obergrenze erhalten würden und nur Spitzenverdiener betroffen wären.",
    "updates": [
-    "Die Gewerkschaft SNPNC-FO veröffentlichte eine Erklärung, in der sie fordert, kommerzielle Flugbesatzungen von der neuen Abfindungssteuerdeckelung auszunehmen.",
-    "Berichten zufolge haben vier Gewerkschaften, die Piloten und Flugbegleiter vertreten, einen Streikaufruf für den 17. bis 26. Dezember eingereicht."
+    "Vier Gewerkschaften, die Air-France- und Transavia-Flugbesatzungen vertreten, reichten einen Streikaufruf für den 17. bis 26. Dezember ein."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
-   "title": "I sindacati di Air France e Transavia annunciano uno sciopero durante le vacanze a Parigi",
+   "title": "I sindacati di Air France e Transavia annunciano uno sciopero per le feste a Parigi",
    "seoTitle": "Preavviso di sciopero per Air France e Transavia a Parigi",
    "tea": {
-    "why": "I sindacati protestano contro una proposta di tetto fiscale sulle indennità di fine rapporto all'interno del disegno di legge finanziaria per il 2027.",
-    "want": "Ritiro del tetto fiscale sulla liquidazione, esclusione del personale di cabina dalla misura e compensazione finanziaria.",
-    "changed": "8 dic: Il SNPNC-FO ha emesso una nota in cui chiede l'esclusione degli equipaggi dei voli commerciali dal nuovo tetto fiscale."
+    "why": "Per protestare contro una proposta di bilancio per il 2027 che pone un tetto alle esenzioni fiscali sui pagamenti di fine rapporto e liquidazione.",
+    "want": "Il ritiro del tetto all'esenzione fiscale, l'esclusione degli equipaggi di volo dalla misura e un risarcimento finanziario.",
+    "changed": "9 dic.: Quattro sindacati che rappresentano gli equipaggi di volo di Air France e Transavia hanno depositato un preavviso di sciopero dal 17 al 26 dicembre."
    },
-   "summary": "I sindacati dei dipendenti di Air France e Transavia, compresi i rappresentanti di piloti e assistenti di volo, hanno depositato un preavviso di sciopero che copre il periodo di punta delle vacanze invernali dal 17 al 26 dicembre 2026. Secondo quanto riportato, l'agitazione sindacale è mirata principalmente a una disposizione della legge finanziaria 2027 che pone un tetto alle esenzioni fiscali sulle indennità di licenziamento e fine rapporto. Il sindacato SPAF chiede inoltre alla compagnia un risarcimento per le perdite finanziarie derivanti dai cambiamenti. I funzionari governativi, tra cui il ministro David Amiel, hanno difeso la misura affermando che la stragrande maggioranza dei dipendenti rientra al di sotto del tetto proposto e che la data di applicazione retroattiva impedisce partenze affrettate. Nel frattempo, i sindacati che rappresentano i navigatori sostengono che i vincoli professionali specifici del settore giustifichino il mantenimento del regime fiscale favorevole esistente.",
+   "summary": "Quattro sindacati che rappresentano piloti e assistenti di volo di Air France e Transavia hanno depositato un preavviso di sciopero per il periodo di punta delle vacanze invernali, dal 17 al 26 dicembre 2026. L'azione di sciopero è organizzata in risposta a una disposizione del disegno di legge di bilancio per il 2027 che pone un tetto alle esenzioni fiscali sui pagamenti di liquidazione e fine rapporto. I sindacati del personale di cabina chiedono la rimozione di questo tetto fiscale proposto, l'esclusione del personale aeronautico dalle nuove regole e un risarcimento per le potenziali perdite finanziarie. Inoltre, sindacati separati del personale di terra aeroportuale hanno annunciato astensioni dal lavoro dal 17 al 20 dicembre in merito a organico e sussidi per i trasporti. Il governo francese, tramite il ministro David Amiel, ha difeso la riforma di bilancio, dichiarando che la stragrande maggioranza dei dipendenti rientrerà al di sotto della soglia prevista.",
    "demands": [
-    "Escludere gli equipaggi di volo dal tetto fiscale sulle indennità di fine rapporto",
-    "Ritirare la misura fiscale dal disegno di legge finanziaria del 2027",
-    "Risarcire i dipendenti per le perdite finanziarie derivanti dalle modifiche fiscali"
+    "Ritiro del tetto di esenzione fiscale sui pagamenti di liquidazione",
+    "Esclusione degli equipaggi di volo dalle nuove restrizioni fiscali",
+    "Risarcimento per le potenziali perdite finanziarie derivanti dai cambiamenti normativi"
    ],
-   "response": "Il ministro David Amiel ha difeso la misura durante i dibattiti al Senato, affermando che il 95 percento dei dipendenti riceverebbe indennità inferiori al tetto proposto e che la data di inizio retroattiva evita partenze affrettate secondo le vecchie regole fiscali.",
+   "response": "Secondo quanto riferito da fonti, il ministro del governo David Amiel ha difeso la riforma di bilancio durante i dibattiti al Senato, affermando che il 95 percento dei dipendenti riceverà indennità inferiori al tetto proposto e che solo i redditi più alti saranno interessati.",
    "updates": [
-    "Il sindacato SNPNC-FO ha diffuso un comunicato in cui richiede che gli equipaggi dei voli commerciali siano esclusi dal nuovo tetto fiscale sulle liquidazioni.",
-    "Le notizie hanno indicato che quattro sindacati rappresentanti piloti e assistenti di volo hanno presentato un preavviso di sciopero dal 17 al 26 dicembre."
+    "Quattro sindacati che rappresentano gli equipaggi di volo di Air France e Transavia hanno depositato un preavviso di sciopero dal 17 al 26 dicembre."
    ],
    "conflicts": [],
    "numbers": {}
@@ -202,42 +200,40 @@
    "title": "Sindicatos da Air France e da Transavia anunciam greve de férias em Paris",
    "seoTitle": "Aviso de greve da Air France e Transavia em Paris",
    "tea": {
-    "why": "Os sindicatos protestam contra um teto fiscal proposto para os benefícios de rescisão de contrato dentro do orçamento de 2027.",
-    "want": "Retirada do teto fiscal sobre as indemnizações por despedimento, exclusão da tripulação de cabina da medida e compensação financeira.",
-    "changed": "8 de dez.: O SNPNC-FO emitiu um comunicado a exigir a exclusão das tripulações de voo comercial do novo limite fiscal."
+    "why": "Em protesto contra uma proposta de orçamento para 2027 que limita as isenções fiscais em pagamentos de indemnização e rescisão.",
+    "want": "A retirada do limite de isenção fiscal, a exclusão das tripulações de voo da medida e compensação financeira.",
+    "changed": "9 de dez.: Quatro sindicatos que representam as tripulações de voo da Air France e da Transavia entregaram um aviso de greve para 17 a 26 de dezembro."
    },
-   "summary": "Os sindicatos de trabalhadores da Air France e da Transavia, incluindo representantes de pilotos e assistentes de bordo, apresentaram um aviso de greve que abrange o período de pico das férias de inverno, de 17 a 26 de dezembro de 2026. Segundo relatos, a ação sindical visa principalmente uma disposição do orçamento de 2027 que limita as isenções fiscais sobre indemnizações por rescisão e cessação de contrato. O sindicato SPAF também exige à empresa uma compensação pelas perdas financeiras resultantes das alterações. Representantes do governo, incluindo o ministro David Amiel, defenderam a medida afirmando que a vasta maioria dos trabalhadores fica abaixo do teto proposto e que a data de aplicação retroativa evita saídas precipitadas. Por outro lado, os sindicatos que representam os navegantes argumentam que as restrições profissionais específicas do setor justificam a manutenção do regime fiscal favorável existente.",
+   "summary": "Quatro sindicatos que representam pilotos e assistentes de bordo da Air France e da Transavia entregaram um aviso de greve para a época festiva de inverno, de 17 a 26 de dezembro de 2026. A paralisação é organizada em resposta a uma disposição da proposta de lei do orçamento de 2027 que limita as isenções fiscais em pagamentos de rescisão e indemnização. Os sindicatos de tripulantes de cabina exigem a remoção deste teto fiscal proposto, a exclusão do pessoal da aviação das novas regras e compensação por potenciais perdas financeiras. Além disso, sindicatos separados do pessoal de terra dos aeroportos anunciaram paralisações de 17 a 20 de dezembro devido a questões de pessoal e subsídios de transporte. O governo francês, através do ministro David Amiel, defendeu a reforma orçamental, afirmando que a esmagadora maioria dos trabalhadores ficará abaixo do limiar previsto.",
    "demands": [
-    "Excluir as tripulações de voo do teto fiscal das indemnizações por rescisão",
-    "Retirar a medida fiscal do orçamento de 2027",
-    "Compensar os trabalhadores pelas perdas financeiras resultantes das alterações fiscais"
+    "Retirada do limite de isenção fiscal em pagamentos de indemnização",
+    "Exclusão das tripulações de voo das novas restrições fiscais",
+    "Compensación por potenciais perdas financeiras resultantes de alterações regulamentares"
    ],
-   "response": "O ministro David Amiel defendeu a medida durante os debates no Senado, afirmando que 95 por cento dos trabalhadores receberiam indemnizações abaixo do teto proposto e que a data de início retroativa evita saídas precipitadas ao abrigo das regras fiscais antigas.",
+   "response": "Segundo fontes, o ministro do governo David Amiel defendeu a reforma orçamental durante os debates no Senado, afirmando que 95 por cento dos trabalhadores receberiam indemnizações abaixo do limite proposto e que apenas os maiores rendimentos seriam afetados.",
    "updates": [
-    "O sindicato SNPNC-FO divulgou um comunicado a exigir que as tripulações de voo comercial sejam excluídas do novo teto fiscal de indemnizações.",
-    "Notícias indicaram que quatro sindicatos representantes de pilotos e assistentes de bordo apresentaram um aviso de greve para os dias 17 a 26 de dezembro."
+    "Quatro sindicatos que representam as tripulações de voo da Air France e da Transavia entregaram um aviso de greve para 17 a 26 de dezembro."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Vakbonden Air France en Transavia kondigen vakantiestaking aan in Parijs",
-   "seoTitle": "Stakingsaankondiging Air France en Transavia in Parijs",
+   "title": "Vakbonden van Air France en Transavia kondigen vakantiestaking aan in Parijs",
+   "seoTitle": "Stakingsaankondiging Air France en Transavia Parijs",
    "tea": {
-    "why": "Vakbonden protesteren tegen een voorgesteld belastingplafond op ontslagvergoedingen in de begrotingswet van 2027.",
-    "want": "Intrekking van het belastingplafond op vertrekpremies, uitsluiting van het cabinepersoneel van de maatregel en financiële compensatie.",
-    "changed": "8 dec.: SNPNC-FO bracht een verklaring uit waarin werd geëist dat commerciële vluchtbemanningen worden uitgesloten van de nieuwe belastingbegrenzing."
+    "why": "Uit protest tegen een begrotingsvoorstel voor 2027 dat belastingvrijstellingen op ontslagvergoedingen en beëindigingsbetalingen plafonneert.",
+    "want": "Intrekking van het belastingvrijstellingsplafond, uitsluiting van vluchtpersoneel van de maatregel en financiële compensatie.",
+    "changed": "9 dec.: Vier vakbonden die vluchtpersoneel van Air France en Transavia vertegenwoordigen, hebben een stakingsaankondiging ingediend voor 17 tot 26 december."
    },
-   "summary": "Vakbonden van werknemers bij Air France en Transavia, waaronder vertegenwoordigers van pilooten en stewards en stewardessen, hebben een stakingsaankondiging ingediend die de drukke wintervakantieperiode van 17 tot en met 26 december 2026 bestrijkt. Volgens berichten is de actie voornamelijk gericht tegen een bepaling in de begrotingswet van 2027 die belastingvrijstellingen op ontslag- en beëindigingsvergoedingen aan een plafond bindt. De vakbond SPAF eist daarnaast compensatie van het bedrijf voor financiële verliezen als gevolg van de wijzigingen. Regeringsfunctionarissen, onder wie minister David Amiel, hebben de maatregel verdedigd door te stellen dat de grote meerderheid van de werknemers onder het voorgestelde plafond valt en dat de retroactieve ingangsdatum overhaast vertrek voorkomt. Ondertussen beweren bonden die navigators vertegenwoordigen dat sectorgebonden beroepsbeperkingen het behoud van het bestaande gunstige belastingregime rechtvaardigen.",
+   "summary": "Vier vakbonden die piloten en cabinepersoneel van Air France en Transavia vertegenwoordigen, hebben een stakingsaankondiging ingediend voor het piekseizoen van de kerstvakantie, lopende van 17 tot 26 december 2026. De werkonderbreking wordt georganiseerd als reactie op een bepaling in het ontwerpbegrotingsvoorstel voor 2027 die belastingvrijstellingen op beëindigings- en ontslagvergoedingen maximeert. Vakbonden van het cabinepersoneel eisen de schrapping van dit voorgestelde fiscale plafond, de uitsluiting van luchtvaartpersoneel van de nieuwe regels en compensatie voor mogelijke financiële verliezen. Daarnaast hebben afzonderlijke vakbonden van grondpersoneel op luchthavens werkonderbrekingen aangekondigd voor 17 tot 20 december vanwege personeelsbezetting en vervoerssubsidies. De Franse regering heeft de begrotingshervorming verdedigd via minister David Amiel, die verklaarde dat de overgrote meerderheid van de werknemers onder de beoogde drempel zal vallen.",
    "demands": [
-    "Vluchtbemanningen uitsluiten van het belastingplafond op ontslagvergoedingen",
-    "De belastingmaatregel intrekken uit de begrotingswet van 2027",
-    "Werknemers compenseren voor financiële verliezen als gevolg van de belastingwijzigingen"
+    "Intrekking van het belastingvrijstellingsplafond op ontslagvergoedingen",
+    "Uitsluiting van vluchtpersoneel van de nieuwe fiscale beperkingen",
+    "Compensatie voor mogelijke financiële verliezen als gevolg van regelgevende wijzigingen"
    ],
-   "response": "Minister David Amiel verdedigde de maatregel tijdens debatten in de Senaat en verklaarde dat 95 procent van de werknemers vergoedingen onder het voorgestelde plafond zou ontvangen en dat de retroactieve ingangsdatum overhaast vertrek onder de oude belastingregels voorkomt.",
+   "response": "Volgens bronnen verdedigde regeringsminister David Amiel de begrotingshervorming tijdens de senaatsdebatten, waarbij hij verklaarde dat 95 procent van de werknemers vergoedingen zou ontvangen die onder het voorgestelde plafond lagen en dat alleen de best verdienden zouden worden getroffen.",
    "updates": [
-    "De vakbond SNPNC-FO bracht een verklaring uit waarin werd geëist dat commerciële vluchtbemanningen worden uitgesloten van het nieuwe ontslagbelastingplafond.",
-    "Berichten gaven aan dat vier vakbonden die piloten en cabinepersoneel vertegenwoordigen een stakingsaankondiging hebben ingediend voor 17 tot 26 december."
+    "Vier vakbonden die vluchtpersoneel van Air France en Transavia vertegenwoordigen, hebben een stakingsaankondiging ingediend voor 17 tot 26 december."
    ],
    "conflicts": [],
    "numbers": {}
