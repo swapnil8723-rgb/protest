@@ -22,44 +22,64 @@
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "top-10"
+ ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Tech employees and unions want a collective agreement to secure stable working conditions that the employer cannot alter unilaterally.",
-  "want": "A signed collective agreement ensuring worker influence, security, and better terms.",
-  "changed": "Dec 9: Striking engineers and union representatives continued their picket outside the company office on Götgatan for a full week."
+  "why": "Employees want a collective bargaining agreement to secure better working conditions, transparency, and a voice in company decisions.",
+  "want": "A signed collective bargaining agreement with management.",
+  "changed": "Dec 10: The strike entered its second week with workers maintaining picket lines outside the Stockholm office."
  },
- "summary": "Employees at the tech company Silobreaker in Stockholm, supported by the trade unions Unionen, Sveriges Ingenjörer, and Naturvetarna, launched a strike to demand a formal collective agreement. Negotiations and mediation efforts had broken down after months of talks without an agreement. Union representatives and workers stated that an agreement is necessary to guarantee secure conditions, co-determination, and transparency regarding working terms. The company previously maintained that its current employment terms are comparable to a collective agreement and that it had participated constructively in mediation.",
+ "summary": "Employees at the tech company Silobreaker in Stockholm launched a strike after months of failed negotiations regarding a collective agreement. Organized by unions including Sveriges Ingenjörer, Unionen, and Naturvetarna, the action involves about a dozen workers picketing outside the company's office on Götgatan. The striking workers demand secure employment conditions, transparency, and codetermination rights that cannot be unilaterally altered by management. Silobreaker has previously stated that its existing terms are comparable to a collective agreement and that it participated constructively in mediation. The strike marks the first time Sveriges Ingenjörer has launched a strike action in 40 years.",
  "organizers": [
-  "Unionen",
   "Sveriges Ingenjörer",
+  "Unionen",
   "Naturvetarna"
  ],
  "demands": [
-  "Sign a collective agreement",
-  "Secure reliable and unalterable working conditions",
-  "Ensure codetermination and workplace influence"
+  "Sign a collective bargaining agreement",
+  "Secure working conditions and better transparency",
+  "Provide employee influence and codetermination"
  ],
- "response": "Silobreaker previously stated that its employees already have conditions comparable to a collective agreement and that it engaged constructively during mediation.",
- "numbers": {},
+ "response": "Silobreaker has previously stated that its employees already have conditions comparable to a collective agreement and that the company participated constructively in mediation.",
+ "numbers": {
+  "crowd": {
+   "value": 10,
+   "text": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18.",
+   "sources": [
+    4,
+    6
+   ]
+  }
+ },
  "updates": [
   {
    "at": "2026-12-03",
-   "text": "Employees and union members initiated a strike at Silobreaker in Stockholm after mediation efforts collapsed.",
+   "text": "Employees at Silobreaker in Stockholm went out on strike at 5:00 AM after mediation broke down.",
    "sources": [
     1,
     2,
-    5
+    5,
+    6
    ]
   },
   {
    "at": "2026-12-09",
-   "text": "Striking engineers and union members gathered outside the company's Stockholm office as the industrial action entered its second week.",
+   "text": "Strikers gathered outside the office on Götgatan holding banners and wearing festive hats.",
    "sources": [
     4,
     5
+   ]
+  },
+  {
+   "at": "2026-12-10",
+   "text": "The strike continued into its second week, noted as the first strike by Engineers of Sweden in 40 years.",
+   "sources": [
+    5,
+    6
    ]
   }
  ],
@@ -98,161 +118,186 @@
    "publisher": "ingenjoren.se",
    "title": "Ingenjörerna på Silobreaker fortsätter strejka för kollektivavtal",
    "publishedAt": "2026-12-09T15:50:39.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://www.thelocal.se/20261210/swedish-union-launches-first-strike-in-40-years-at-swedish-tech-company",
+   "publisher": "thelocal.se",
+   "title": "Swedish union launches first strike in 40 years at Swedish tech company",
+   "publishedAt": "2026-12-10T10:23:54.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.9,
- "publishers": 5,
+ "publishers": 6,
  "reports24h": 2,
- "reportsPrev24h": 0,
- "reports48h": 2,
+ "reportsPrev24h": 1,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-02T20:52:23.534Z",
- "lastReportAt": "2026-12-09T15:50:39.000Z",
- "lastCheckedAt": "2026-12-10T08:58:55.000Z",
- "updatedAt": "2026-12-09T21:55:27.820Z",
+ "lastReportAt": "2026-12-10T10:23:54.000Z",
+ "lastCheckedAt": "2026-12-10T12:54:16.870Z",
+ "updatedAt": "2026-12-10T12:53:18.658Z",
  "searchedAt": "2026-12-03T12:50:39.106Z",
  "responseSources": [
   1
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-09T21:55:27.820Z",
+ "summarizedAt": "2026-12-10T12:53:18.658Z",
  "publishedAt": "2026-12-04T01:00:56.496Z",
  "i18n": {
-  "of": "fc86ffdcb15c9576",
-  "at": "2026-12-09T21:57:37.304Z",
+  "of": "17156f96803142fb",
+  "at": "2026-12-10T12:54:55.354Z",
   "tries": 1,
   "es": {
    "title": "Trabajadores tecnológicos se huelgan en Silobreaker en Estocolmo por un convenio colectivo",
    "seoTitle": "Huelga de trabajadores de Silobreaker en Estocolmo",
    "tea": {
-    "why": "Los empleados tecnológicos y los sindicatos quieren un convenio colectivo para garantizar unas condiciones de trabajo estables que el empleador no pueda alterar unilateralmente.",
-    "want": "Un convenio colectivo firmado que garantice la influencia de los trabajadores, la seguridad y mejores condiciones.",
-    "changed": "9 de dic.: Los ingenieros en huelga y los representantes sindicales continuaron con su piquete frente a la oficina de la empresa en Götgatan durante una semana entera."
+    "why": "Los empleados quieren un convenio colectivo para asegurar mejores condiciones laborales, transparencia y voz en las decisiones de la empresa.",
+    "want": "Un convenio colectivo firmado con la dirección.",
+    "changed": "10 de dic.: La huelga entró en su segunda semana y los trabajadores mantuvieron piquetes frente a la oficina de Estocolmo."
    },
-   "summary": "Los empleados de la empresa tecnológica Silobreaker en Estocolmo, con el apoyo de los sindicatos Unionen, Sveriges Ingenjörer y Naturvetarna, lanzaron una huelga para exigir un convenio colectivo formal. Las negociaciones y los esfuerzos de mediación se habían roto tras meses de conversaciones sin un acuerdo. Los representantes sindicales y los trabajadores afirmaron que un acuerdo es necesario para garantizar condiciones seguras, codeterminación y transparencia en cuanto a los términos laborales. La empresa había sostenido anteriormente que sus condiciones de empleo actuales son comparables a un convenio colectivo y que había participado constructivamente en la mediación.",
+   "summary": "Los empleados de la empresa tecnológica Silobreaker en Estocolmo iniciaron una huelga tras meses de negociaciones fallidas sobre un convenio colectivo. Organizada por sindicatos como Sveriges Ingenjörer, Unionen y Naturvetarna, la acción involucra a una docena de trabajadores que realizan piquetes frente a la oficina de la empresa en Götgatan. Los trabajadores en huelga exigen condiciones de empleo seguras, transparencia y derechos de codeterminación que no puedan ser alterados unilateralmente por la dirección. Silobreaker ha declarado previamente que sus condiciones actuales son comparables a un convenio colectivo y que participó constructivamente en la mediación. La huelga marca la primera vez que Sveriges Ingenjörer emprende una acción de huelga en 40 años.",
    "demands": [
     "Firmar un convenio colectivo",
-    "Asegurar condiciones de trabajo fiables e inalterables",
-    "Garantizar la codeterminación y la influencia en el lugar de trabajo"
+    "Garantizar condiciones de trabajo y mayor transparencia",
+    "Proporcionar influencia a los empleados y codeterminación"
    ],
-   "response": "Silobreaker declaró anteriormente que sus empleados ya cuentan con condiciones comparables a un convenio colectivo y que participó constructivamente durante la mediación.",
+   "response": "Silobreaker ha declarado previamente que sus empleados ya cuentan con condiciones comparables a un convenio colectivo y que la empresa participó constructivamente en la mediación.",
    "updates": [
-    "Los empleados y los miembros del sindicato iniciaron una huelga en Silobreaker en Estocolmo tras el colapso de los esfuerzos de mediación.",
-    "Los ingenieros en huelga y los miembros del sindicato se reunieron frente a la oficina de la empresa en Estocolmo mientras la acción industrial entraba en su segunda semana."
+    "Los empleados de Silobreaker en Estocolmo se fueron a la huelga a las 5:00 tras romperse la mediación.",
+    "Los huelguistas se congregaron frente a la oficina en Götgatan con pancartas y gorros festivos.",
+    "La huelga continuó en su segunda semana, señalada como la primera huelga de Ingenieros de Suecia en 40 años."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   },
   "fr": {
    "title": "Des travailleurs technologiques font grève chez Silobreaker à Stockholm pour une convention collective",
    "seoTitle": "Grève des travailleurs de Silobreaker à Stockholm",
    "tea": {
-    "why": "Les employés du secteur technologique et les syndicats réclament une convention collective afin de garantir des conditions de travail stables que l'employeur ne peut pas modifier unilatéralement.",
-    "want": "La signature d'une convention collective garantissant l'influence des salariés, la sécurité et de meilleures conditions.",
-    "changed": "9 déc. : Les ingénieurs en grève et les représentants syndicaux ont poursuivi leur piquet de grève devant le bureau de l'entreprise sur Götgatan pendant une semaine entière."
+    "why": "Les employés réclament une convention collective afin de garantir de meilleures conditions de travail, de la transparence et un droit de regard sur les décisions de l'entreprise.",
+    "want": "Une convention collective signée avec la direction.",
+    "changed": "10 déc. : La grève est entrée dans sa deuxième semaine, les travailleurs maintenant des piquets de grève devant le bureau de Stockholm."
    },
-   "summary": "Des salariés de l'entreprise technologique Silobreaker à Stockholm, soutenus par les syndicats Unionen, Sveriges Ingenjörer et Naturvetarna, ont déclenché une grève pour exiger une convention collective formelle. Les négociations et les efforts de médiation avaient échoué après des mois de pourparlers sans accord. Les représentants syndicaux et les travailleurs ont déclaré qu'un accord est nécessaire pour garantir des conditions sûres, la co-détermination et la transparence en matière de conditions de travail. L'entreprise avait auparavant soutenu que ses conditions d'emploi actuelles sont comparables à une convention collective et qu'elle avait participé de manière constructive à la médiation.",
+   "summary": "Les employés de l'entreprise technologique Silobreaker à Stockholm ont entamé une grève après des mois de négociations infructueuses concernant une convention collective. Organisée par des syndicats dont Sveriges Ingenjörer, Unionen et Naturvetarna, l'action mobilise une douzaine de travailleurs qui manifestent devant les bureaux de l'entreprise situés sur Götgatan. Les grévistes exigent des conditions d'emploi sûres, de la transparence et des droits de co-décision qui ne peuvent pas être modifiés unilatéralement par la direction. Silobreaker a précédemment déclaré que ses conditions actuelles étaient comparables à une convention collective et qu'elle avait participé de manière constructive à la médiation. Cette grève constitue la première action de grève menée par Sveriges Ingenjörer en 40 ans.",
    "demands": [
     "Signer une convention collective",
-    "Garantir des conditions de travail fiables et inaltérables",
-    "Assurer la co-détermination et l'influence sur le lieu de travail"
+    "Assurer des conditions de travail et une meilleure transparence",
+    "Offrir une influence aux employés et un droit de co-décision"
    ],
-   "response": "Silobreaker a déclaré auparavant que ses employés bénéficient déjà de conditions comparables à une convention collective et qu'elle s'est engagée de manière constructive lors de la médiation.",
+   "response": "Silobreaker a déclaré auparavant que ses employés bénéficient déjà de conditions comparables à une convention collective et que l'entreprise a participé de manière constructive à la médiation.",
    "updates": [
-    "Des employés et des membres de syndicats ont entamé une grève chez Silobreaker à Stockholm après l'échec des efforts de médiation.",
-    "Des ingénieurs en grève et des syndicalistes se sont rassemblés devant le bureau de l'entreprise à Stockholm alors que l'action syndicale entrait dans sa deuxième semaine."
+    "Les employés de Silobreaker à Stockholm se sont mis en grève à 5:00 après l'échec de la médiation.",
+    "Les grévistes se sont rassemblés devant le bureau sur Götgatan en tenant des pancartes et en portant des bonnets de fête.",
+    "La grève s'est poursuivie pour sa deuxième semaine, notée comme la première grève des Ingénieurs de Suède en 40 ans."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   },
   "de": {
-   "title": "Tech-Beschäftigte streiken bei Silobreaker in Stockholm für einen Tarifvertrag",
-   "seoTitle": "Streik der Silobreaker-Tech-Beschäftigten in Stockholm",
+   "title": "Tech-Arbeiter streiken bei Silobreaker in Stockholm für Tarifvertrag",
+   "seoTitle": "Stockholmer Silobreaker-Tech-Arbeiter im Streik",
    "tea": {
-    "why": "Tech-Angestellte und Gewerkschaften wollen einen Tarifvertrag, um stabile Arbeitsbedingungen zu sichern, die der Arbeitgeber nicht einseitig ändern kann.",
-    "want": "Ein unterzeichneter Tarifvertrag, der Mitsprache, Sicherheit und bessere Bedingungen für die Beschäftigten garantiert.",
-    "changed": "9. Dez.: Streikende Ingenieure und Gewerkschaftsvertreter setzten ihren Streikposten vor dem Unternehmensbüro in der Götgatan eine volle Woche lang fort."
+    "why": "Beschäftigte wollen einen Tarifvertrag zur Sicherung besserer Arbeitsbedingungen, Transparenz und Mitsprache bei Unternehmensentscheidungen.",
+    "want": "Einen unterzeichneten Tarifvertrag mit der Geschäftsführung.",
+    "changed": "10. Dez.: Der Streik ging in seine zweite Woche, wobei Arbeiter Streikposten vor dem Stockholmer Büro aufrechterhielten."
    },
-   "summary": "Beschäftigte des Tech-Unternehmens Silobreaker in Stockholm traten, unterstützt von den Gewerkschaften Unionen, Sveriges Ingenjörer und Naturvetarna, in den Streik, um einen formalen Tarifvertrag zu fordern. Verhandlungen und Vermittlungsbemühungen waren nach monatelanger Rederei ohne Einigung gescheitert. Gewerkschaftsvertreter und Arbeiter erklärten, dass eine Vereinbarung notwendig sei, um sichere Bedingungen, Mitbestimmung und Transparenz bezüglich der Arbeitsbedingungen zu garantieren. Das Unternehmen hatte zuvor erklärt, dass seine aktuellen Beschäftigungsbedingungen mit einem Tarifvertrag vergleichbar seien und dass es sich konstruktiv an der Vermittlung beteiligt habe.",
+   "summary": "Beschäftigte des Technologieunternehmens Silobreaker in Stockholm begannen einen Streik nach monatelangen gescheiterten Verhandlungen über einen Tarifvertrag. Organisiert von Gewerkschaften wie Sveriges Ingenjörer, Unionen und Naturvetarna, umfasst die Aktion etwa ein Dutzend Arbeiter, die vor dem Bürosgebäude des Unternehmens in der Götgatan Streikposten bilden. Die streikenden Arbeiter fordern sichere Arbeitsbedingungen, Transparenz und Mitbestimmungsrechte, die nicht einseitig von der Geschäftsführung geändert werden können. Silobreaker hat zuvor erklärt, dass seine bestehenden Bedingungen mit einem Tarifvertrag vergleichbar seien und dass sich das Unternehmen konstruktiv an der Schlichtung beteiligt habe. Der Streik markiert das erste Mal seit 40 Jahren, dass Sveriges Ingenjörer zu einer Streikmaßnahme aufgerufen hat.",
    "demands": [
     "Einen Tarifvertrag unterzeichnen",
-    "Zuverlässige und unumstößliche Arbeitsbedingungen sichern",
-    "Mitbestimmung und Arbeitsplatzeinfluss sicherstellen"
+    "Sichere Arbeitsbedingungen und bessere Transparenz gewährleisten",
+    "Einflussnahme der Beschäftigten und Mitbestimmung ermöglichen"
    ],
-   "response": "Silobreaker erklärte zuvor, dass seine Beschäftigten bereits Bedingungen haben, die mit einem Tarifvertrag vergleichbar sind, und dass es sich während der Vermittlung konstruktiv eingebracht hat.",
+   "response": "Silobreaker hat zuvor erklärt, dass seine Beschäftigten bereits Bedingungen haben, die mit einem Tarifvertrag vergleichbar sind, und dass das Unternehmen konstruktiv an der Schlichtung teilgenommen hat.",
    "updates": [
-    "Beschäftigte und Gewerkschaftsmitglieder begannen nach dem Scheitern der Vermittlungsbemühungen einen Streik bei Silobreaker in Stockholm.",
-    "Streikende Ingenieure und Gewerkschaftsmitglieder versammelten sich vor dem Stockholmer Büro des Unternehmens, als die Arbeitskampfmaßnahme in ihre zweite Woche ging."
+    "Beschäftigte bei Silobreaker in Stockholm traten um 5:00 Uhr in den Streik, nachdem die Schlichtung gescheitert war.",
+    "Streikende versammelten sich mit Transparenten und Weihnachtsmützen vor dem Büro in der Götgatan.",
+    "Der Streik dauerte in seiner zweiten Woche an, was als erster Streik der schwedischen Ingenieure seit 40 Jahren vermerkt wurde."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   },
   "it": {
-   "title": "Lavoratori tech in sciopero alla Silobreaker a Stoccolma per un contratto collettivo",
-   "seoTitle": "Sciopero dei lavoratori tech di Silobreaker a Stoccolma",
+   "title": "Lavoratori tecnologici in sciopero alla Silobreaker di Stoccolma per il contratto collettivo",
+   "seoTitle": "Sciopero dei lavoratori tech della Silobreaker a Stoccolma",
    "tea": {
-    "why": "I dipendenti tech e i sindacati vogliono un contratto collettivo per garantire condizioni di lavoro stabili che il datore di lavoro non possa modificare unilateralmente.",
-    "want": "Un contratto collettivo firmato che garantisca influenza ai lavoratori, sicurezza e termini migliori.",
-    "changed": "9 dic.: Gli ingegneri in sciopero e i rappresentanti sindacali hanno continuato il loro presidio davanti all'ufficio dell'azienda in Götgatan per un'intera settimana."
+    "why": "I dipendenti vogliono un contratto collettivo per garantire migliori condizioni di lavoro, trasparenza e voce nelle decisioni aziendali.",
+    "want": "Un contratto collettivo firmato con la direzione.",
+    "changed": "10 dic.: Lo sciopero è entrato nella sua seconda settimana con i lavoratori che mantengono i picchetti fuori dall'ufficio di Stoccolma."
    },
-   "summary": "I dipendenti dell'azienda tecnologica Silobreaker di Stoccolma, sostenuti dai sindacati Unionen, Sveriges Ingenjörer e Naturvetarna, hanno avviato uno sciopero per chiedere un contratto collettivo formale. I negoziati e gli sforzi di mediazione si erano interrotti dopo mesi di colloqui senza un accordo. I rappresentanti sindacali e i lavoratori hanno dichiarato che un accordo è necessario per garantire condizioni sicure, codeterminazione e trasparenza riguardo ai termini di lavoro. L'azienda aveva precedentemente sostenuto che le sue attuali condizioni di impiego sono comparabili a un contratto collettivo e di aver partecipato in modo costruttivo alla mediazione.",
+   "summary": "I dipendenti dell'azienda tecnologica Silobreaker a Stoccolma hanno iniziato uno sciopero dopo mesi di negoziati falliti riguardo a un contratto collettivo. Organizzata da sindacati tra cui Sveriges Ingenjörer, Unionen e Naturvetarna, l'azione coinvolge circa una dozzina di lavoratori in presidio fuori dall'ufficio dell'azienda in Götgatan. I lavoratori in sciopero chiedono condizioni di impiego sicure, trasparenza e diritti di codeterminazione che non possano essere modificati unilateralmente dalla direzione. Silobreaker ha precedentemente dichiarato che le sue condizioni attuali sono comparabili a un contratto collettivo e di aver partecipato costruttivamente alla mediazione. Lo sciopero segna la prima volta in 40 anni che Sveriges Ingenjörer avvia un'azione di sciopero.",
    "demands": [
     "Firmare un contratto collettivo",
-    "Garantire condizioni di lavoro affidabili e inalterabili",
-    "Assicurare la codeterminazione e l'influenza sul posto di lavoro"
+    "Garantire condizioni di lavoro e maggiore trasparenza",
+    "Fornire influenza ai dipendenti e codeterminazione"
    ],
-   "response": "Silobreaker ha dichiarato in precedenza che i suoi dipendenti dispongono già di condizioni comparabili a un contratto collettivo e di essersi impegnata in modo costruttivo durante la mediazione.",
+   "response": "Silobreaker ha precedentemente dichiarato che i suoi dipendenti dispongono già di condizioni comparabili a un contratto collettivo e che l'azienda ha partecipato costruttivamente alla mediazione.",
    "updates": [
-    "I dipendenti e i membri del sindacato hanno iniziato uno sciopero alla Silobreaker a Stoccolma dopo il fallimento degli sforzi di mediazione.",
-    "Gli ingegneri in sciopero e i membri del sindacato si sono radunati fuori dall'ufficio di Stoccolma dell'azienda mentre l'azione sindacale entrava nella sua seconda settimana."
+    "I dipendenti della Silobreaker a Stoccolma sono entrati in sciopero alle 5:00 dopo il fallimento della mediazione.",
+    "I manifestanti in sciopero si sono radunati fuori dall'ufficio in Götgatan reggendo striscioni e indossando cappelli festivi.",
+    "Lo sciopero è continuato nella sua seconda settimana, segnalato come il primo sciopero degli Ingegneri di Svezia in 40 anni."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   },
   "pt": {
    "title": "Trabalhadores tecnológicos entram em greve na Silobreaker em Estocolmo por acordo coletivo",
-   "seoTitle": "Greve de trabalhadores da Silobreaker em Estocolmo",
+   "seoTitle": "Greve de trabalhadores tecnológicos da Silobreaker em Estocolmo",
    "tea": {
-    "why": "Trabalhadores tecnológicos e sindicatos pretendem um acordo coletivo para garantir condições de trabalho estáveis que a entidade patronal não possa alterar unilateralmente.",
-    "want": "Um acordo coletivo assinado que assegure influência aos trabalhadores, segurança e melhores termos.",
-    "changed": "9 de dez.: Engenheiros em greve e representantes sindicais continuaram o seu piquete em frente ao escritório da empresa na Götgatan durante uma semana inteira."
+    "why": "Os funcionários pretendem um acordo de negociação coletiva para assegurar melhores condições de trabalho, transparência e voz nas decisões da empresa.",
+    "want": "Um acordo coletivo de trabalho assinado com a gestão.",
+    "changed": "10 de dez.: A greve entrou na sua segunda semana com os trabalhadores a manterem piquetes de greve fora do escritório de Estocolmo."
    },
-   "summary": "Funcionários da empresa tecnológica Silobreaker em Estocolmo, apoiados pelos sindicatos Unionen, Sveriges Ingenjörer e Naturvetarna, iniciaram uma greve para exigir um acordo coletivo formal. As negociações e os esforços de mediação tinham fracassado após meses de conversações sem um acordo. Os representantes sindicais e os trabalhadores afirmaram que um acordo é necessário para garantir condições seguras, cogestão e transparência relativamente aos termos laborais. A empresa tinha sustentado anteriormente que os seus termos de emprego atuais são comparáveis a um acordo coletivo e que tinha participado construtivamente na mediação.",
+   "summary": "Os funcionários da empresa tecnológica Silobreaker em Estocolmo iniciaram uma greve após meses de negociações falhadas relativas a um acordo coletivo. Organizada por sindicatos incluindo Sveriges Ingenjörer, Unionen e Naturvetarna, a ação envolve cerca de uma dezena de trabalhadores em piquete em frente ao escritório da empresa na Götgatan. Os trabalhadores em greve exigem condições de emprego seguras, transparência e direitos de codeterminação que não possam ser unilateralmente alterados pela gestão. A Silobreaker declarou anteriormente que os seus termos existentes são comparáveis a um acordo coletivo e que participou construtivamente na mediação. A greve marca a primeira vez em 40 anos que a Sveriges Ingenjörer lança uma ação de greve.",
    "demands": [
-    "Assinar um acordo coletivo",
-    "Garantir condições de trabalho fiáveis e inalteráveis",
-    "Assegurar a cogestão e a influência no local de trabalho"
+    "Assinar um acordo coletivo de trabalho",
+    "Assegurar condições de trabalho e melhor transparência",
+    "Proporcionar influência aos funcionários e codeterminação"
    ],
-   "response": "A Silobreaker declarou anteriormente que os seus funcionários já dispõem de condições comparáveis a um acordo coletivo e que se envolveu construtivamente durante a mediação.",
+   "response": "A Silobreaker declarou anteriormente que os seus funcionários já dispõem de condições comparáveis a um acordo coletivo e que a empresa participou construtivamente na mediação.",
    "updates": [
-    "Funcionários e membros do sindicato iniciaram uma greve na Silobreaker em Estocolmo após o colapso dos esforços de mediação.",
-    "Engenheiros em greve e membros do sindicato reuniram-se fora do escritório da empresa em Estocolmo à medida que a ação industrial entrava na sua segunda semana."
+    "Os funcionários da Silobreaker em Estocolmo entraram em greve às 5:00 após o colapso da mediação.",
+    "Os grevistas reuniram-se fora do escritório na Götgatan segurando tarjas e usando chapéus festivos.",
+    "A greve prosseguiu para a sua segunda semana, assinalada como a primeira greve dos Engenheiros da Suécia em 40 anos."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   },
   "nl": {
-   "title": "Tech-werknemers staken bij Silobreaker in Stockholm voor collectieve overeenkomst",
+   "title": "Tech-werknemers staken bij Silobreaker in Stockholm voor collectieve arbeidsovereenkomst",
    "seoTitle": "Stockholm Silobreaker tech-werknemers staken",
    "tea": {
-    "why": "Tech-medewerkers en vakbonden willen een collectieve overeenkomst om stabiele arbeidsomstandigheden te waarborgen die de werkgever niet eenzijdig kan wijzigen.",
-    "want": "Een ondertekende collectieve overeenkomst die medezeggenschap, zekerheid en betere voorwaarden voor werknemers garandeert.",
-    "changed": "9 dec.: Stakende ingenieurs en vakbondsvertegenwoordigers zetten hun actiepost voor het bedrijfskantoor aan de Götgatan een hele week lang voort."
+    "why": "Werknemers willen een collectieve arbeidsovereenkomst om betere arbeidsvoorwaarden, transparantie en inspraak in bedrijfsbeslissingen veilig te stellen.",
+    "want": "Een getekende collectieve arbeidsovereenkomst met het management.",
+    "changed": "10 dec.: De staking ging zijn tweede week in terwijl werknemers piquetlijnen handhaafden buiten het kantoor in Stockholm."
    },
-   "summary": "Medewerkers van het techbedrijf Silobreaker in Stockholm, gesteund door de vakbonden Unionen, Sveriges Ingenjörer en Naturvetarna, begonnen een staking om een formele collectieve overeenkomst te eisen. Onderhandelingen en bemiddelingspogingen waren na maanden van overleg zonder akkoord vastgelopen. Vakbondsvertegenwoordigers en werknemers verklaarden dat een akkoord noodzakelijk is om veilige omstandigheden, medezeggenschap en transparantie over arbeidsvoorwaarden te garanderen. Het bedrijf had eerder volgehouden dat de huidige arbeidsvoorwaarden vergelijkbaar zijn met een collectieve overeenkomst en dat het constructief had deelgenomen aan de bemiddeling.",
+   "summary": "Werknemers bij het techbedrijf Silobreaker in Stockholm zijn een staking gestart na maanden van mislukte onderhandelingen over een collectieve overeenkomst. De actie, georganiseerd door vakbonden waaronder Sveriges Ingenjörer, Unionen en Naturvetarna, omvat ongeveer een dozijn werknemers die buiten het kantoor van het bedrijf aan de Götgatan demonstreren. De stakende werknemers eisen veilige tewerkstellingsvoorwaarden, transparantie en medezeggenschapsrechten die niet eenzijdig door het management kunnen worden gewijzigd. Silobreaker heeft eerder verklaard dat de bestaande voorwaarden vergelijkbaar zijn met een collectieve overeenkomst en dat het bedrijf constructief heeft deelgenomen aan de bemiddeling. De staking markeert de eerste keer in 40 jaar dat Sveriges Ingenjörer een stakingsactie start.",
    "demands": [
-    "Een collectieve overeenkomst tekenen",
-    "Betrouwbare en onveranderbare arbeidsomstandigheden waarborgen",
-    "Medezeggenschap en invloed op de werkplek verzekeren"
+    "Een collectieve arbeidsovereenkomst tekenen",
+    "Veilige arbeidsvoorwaarden en betere transparantie waarborgen",
+    "Werknemersinvloed en medezeggenschap verschaffen"
    ],
-   "response": "Silobreaker verklaarde eerder dat zijn werknemers al voorwaarden hebben die vergelijkbaar zijn met een collectieve overeenkomst en dat het zich constructief heeft opgesteld tijdens de bemiddeling.",
+   "response": "Silobreaker heeft eerder verklaard dat zijn werknemers al voorwaarden hebben die vergelijkbaar zijn met een collectieve overeenkomst en dat het bedrijf constructief heeft deelgenomen aan de bemiddeling.",
    "updates": [
-    "Werknemers en vakbondsleden begonnen een staking bij Silobreaker in Stockholm nadat de bemiddelingspogingen waren mislukt.",
-    "Stakende ingenieurs en vakbondsleden verzamelden zich buiten het kantoor van het bedrijf in Stockholm toen de staking zijn tweede week inging."
+    "Werknemers bij Silobreaker in Stockholm gingen om 5:00 uur in staking nadat de bemiddeling was mislukt.",
+    "Stakers verzamelden zich buiten het kantoor aan de Götgatan met spandoeken en feestelijke hoeden op.",
+    "De staking werd voortgezet in de tweede week, opgemerkt als de eerste staking door Ingenieurs van Zweden in 40 jaar."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Ungefär tio personer har trotsat decemberkylan och står samlade utanför Götgatan 18."
+   }
   }
  },
  "distinctFrom": [
@@ -262,5 +307,5 @@
   "e71df9edb30",
   "e0189091690"
  ],
- "summaryOf": "65bb2f509723"
+ "summaryOf": "9efe3e186a6f"
 }

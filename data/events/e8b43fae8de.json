@@ -13,7 +13,7 @@
   "citySlug": "berlin",
   "regionSlug": "state-of-berlin"
  },
- "scope": "nationwide",
+ "scope": "local",
  "causes": [
   "elections",
   "governance",
@@ -24,54 +24,47 @@
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters gathered following the election of AfD politician Ulrich Siegmund as state premier of Saxony-Anhalt.",
-  "want": "Demonstrators called for a ban on the AfD and demanded an end to political cooperation with the far right.",
-  "changed": "Dec 9: Organisers registered a follow-up demonstration for Saturday at the Brandenburg Gate expecting 5,000 people."
+  "why": "People protested following the election of the first far-right state premier from the AfD party in Saxony-Anhalt.",
+  "want": "Demonstrators demanded a ban on the AfD and criticized conservatives for enabling the far-right government.",
+  "changed": "Dec 8: Hundreds demonstrated in Berlin near the Reichstag and the CDU headquarters following the election outcome."
  },
- "summary": "Hundreds of people gathered in central Berlin on 8 December 2026 to protest the election of AfD politician Ulrich Siegmund as state premier of Saxony-Anhalt. Organised by groups including Omas gegen Rechts, Fridays for Future, Sea Watch, and Aufstehen gegen Rassismus, the rally began outside the Saxony-Anhalt state representation before marching to the CDU headquarters. Protesters carried banners calling for a ban on the AfD and criticising Christian Democrats. According to media estimates and police reports, attendance grew to over 1,000 people, exceeding the 150 registered participants. Police guarded the CDU building during the event. Organisers subsequently called for a larger follow-up demonstration.",
+ "summary": "Hundreds of people gathered in Berlin on Tuesday evening to protest the election of Ulrich Siegmund as the first far-right state premier in Saxony-Anhalt. Demonstrators assembled near the Reichstag building and later outside the headquarters of Chancellor Friedrich Merz's CDU party, carrying banners calling for a ban on the Alternative for Germany (AfD) party and criticizing conservatives. The protests were organized by networks including 'Omas gegen Rechts' ('Grandmothers against the Right'), Fridays for Future, Sea Watch, and the 'Aufstehen gegen Rassismus' alliance. While initially planned for a smaller attendance, turnout swelled significantly as crowds voiced shock and anger over the development.",
  "organizers": [
   "Omas gegen Rechts",
   "Fridays for Future",
   "Sea Watch",
   "Aufstehen gegen Rassismus",
-  "Top Berlin",
-  "Demokrateam"
+  "Top Berlin"
  ],
  "demands": [
   "Ban the AfD",
-  "Stop political cooperation with far-right politicians"
+  "End cooperation with the far-right",
+  "Protect democracy"
  ],
- "response": "Police deployed officers to protect the CDU headquarters during the demonstration and noted that actual attendance significantly surpassed the initial registration figure of 150 participants.",
+ "response": "No official government or police response regarding the protest demands was reported in the sources.",
  "numbers": {
   "crowd": {
    "value": 1000,
-   "text": "over 1,000 participants according to media and police reports",
+   "text": "Over 1,000 people gathered",
    "sources": [
-    2,
-    3
+    2
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-08",
-   "text": "Over 1,000 protesters demonstrated in Berlin outside the Saxony-Anhalt representation and CDU headquarters against the election of an AfD state premier.",
+   "text": "Hundreds of protesters demonstrated in Berlin near the Reichstag and CDU headquarters after the AfD state premier election.",
    "sources": [
     1,
-    2,
-    3
-   ]
-  },
-  {
-   "at": "2026-12-09",
-   "text": "Campact and Fridays for Future registered a follow-up rally at the Brandenburg Gate for Saturday, expecting up to 5,000 participants.",
-   "sources": [
-    3
+    2
    ]
   }
  ],
@@ -89,33 +82,23 @@
    "publisher": "taz.de",
    "title": "Demos gegen die Wahl von AfD-Siegmund: „Heute ist Ungeheuerliches geschehen“",
    "publishedAt": "2026-12-08T20:39:00.000Z"
-  },
-  {
-   "n": 3,
-   "url": "https://www.tagesspiegel.de/berlin/veranstalter-melden-5000-teilnehmer-an-grossere-demonstration-gegen-siegmund-wahl-am-brandenburger-tor-geplant-16385022.html",
-   "publisher": "tagesspiegel.de",
-   "title": "Veranstalter melden 5000 Teilnehmer an: Größere Demonstration gegen Siegmund-Wahl am Brandenburger Tor geplant",
-   "publishedAt": "2026-12-09T13:42:01.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
+ "confidence": 0.7,
+ "publishers": 2,
  "reports24h": 1,
- "reportsPrev24h": 5,
- "reports48h": 6,
+ "reportsPrev24h": 6,
+ "reports48h": 7,
  "firstSeenAt": "2026-12-08T17:55:51.646Z",
- "lastReportAt": "2026-12-09T13:42:01.000Z",
- "lastCheckedAt": "2026-12-10T08:58:55.000Z",
- "updatedAt": "2026-12-10T05:51:10.419Z",
- "responseSources": [
-  1,
-  2
- ],
+ "lastReportAt": "2026-12-10T12:32:11.000Z",
+ "lastCheckedAt": "2026-12-10T12:54:16.870Z",
+ "updatedAt": "2026-12-10T12:53:43.710Z",
+ "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-10T05:51:10.419Z",
- "summaryOf": "9b330e0ac72a",
+ "summarizedAt": "2026-12-10T12:53:43.710Z",
+ "summaryOf": "c163b53cdbe6",
  "publishedAt": "2026-12-08T21:56:50.175Z",
  "i18n": {
   "of": "61459d4948cd2af4",
