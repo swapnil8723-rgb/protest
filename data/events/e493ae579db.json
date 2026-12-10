@@ -16,23 +16,27 @@
  "scope": "local",
  "causes": [
   "labour",
-  "health"
+  "health",
+  "jobs"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-09",
- "status": "ongoing",
- "vibe": "cooling-down",
+ "status": "ended",
+ "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
- "isOngoing": true,
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence",
+  "sources-disagree"
+ ],
+ "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Healthcare workers are striking to demand improved working conditions and salary increases after negotiations with Osakidetza stalled.",
-  "want": "They demand salary improvements, a reduction in working hours, stabilization of temporary employment, and changes to the on-call system.",
-  "changed": "Dec 9: Healthcare workers in Vitoria and Álava began a one-day strike as part of a series of territorial actions across the Basque Country."
+  "why": "Healthcare workers protested to demand better working conditions, salary increases, and the reduction of temporary employment.",
+  "want": "They demanded a 20% purchasing power recovery, reduced work hours, the elimination of extra guard shifts, and job stabilization.",
+  "changed": "Dec 9: Healthcare staff in Álava walked out and marched through Vitoria, reporting over 50% turnout while the health department reported 9.37%."
  },
- "summary": "Healthcare workers in Vitoria and Álava are participating in a one-day strike on December 9, 2026, to demand better working conditions. Organised by unions including SATSE, ELA, LAB, CC OO, and UGT, the action is part of a broader series of protests across the Basque Country. Protesters are calling for salary increases to recover lost purchasing power, a reduction in annual working hours, and the stabilization of temporary staff. The Basque government has established minimum service requirements, mandating that hospitals operate with holiday staffing levels and primary care centers function as they would on a Saturday. While unions acknowledge some progress in recent negotiations regarding the 2027-2030 labor agreement, they maintain that current proposals from the health service are insufficient to address their core demands.",
+ "summary": "Healthcare employees represented by multiple labor unions held a strike and marched through the streets of Vitoria on December 9, 2026. The action was part of a series of regional protests targeting the Basque Health Service, known as Osakidetza, following failed negotiations regarding the 2027-2030 working conditions agreement. Protesters demanded higher salaries to recover lost purchasing power, a reduction in working hours, an end to the current system of mandatory guard shifts, and the stabilization of temporary positions. Unions reported a turnout of over 50%, whereas the Basque Department of Health stated that the morning shift participation was 9.37% and the afternoon shift reached 10.58%. Essential services were maintained under mandatory minimum service orders issued by the Basque Government.",
  "organizers": [
   "SATSE",
   "ELA",
@@ -41,20 +45,18 @@
   "UGT"
  ],
  "demands": [
-  "Salary improvements",
-  "Reduction of working hours",
-  "Stabilization of temporary employment",
-  "Reform of the on-call system"
+  "Improve salaries and recover 20% lost purchasing power",
+  "Reduce working hours",
+  "End the current system of separate guard shifts",
+  "Stabilize temporary employment and fill vacant positions"
  ],
- "response": "The Basque government's Department of Labor has set minimum service requirements, ensuring emergency care, hospital admissions, and essential medical procedures like dialysis and intensive care remain operational.",
+ "response": "The Basque Department of Health set mandatory minimum services for hospitals and primary care, and stated that strike participation was 9.37% for the morning shift and 10.58% for the afternoon shift, according to sources.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-09",
-   "text": "Healthcare workers in Vitoria and Álava began a 24-hour strike, with a demonstration scheduled to start at 12:00 near Santiago Hospital.",
+   "text": "Hundreds of people joined a demonstration marching through the center of Vitoria during the strike day.",
    "sources": [
-    1,
-    2,
     3
    ]
   }
@@ -76,22 +78,24 @@
   },
   {
    "n": 3,
-   "url": "https://nortexpres.com/huelga-sanidad-vitoria-desde-10-noche/",
+   "url": "https://nortexpres.com/quien-miente-datos-de-huelga-sanitaria-en-vitoria-y-alava/",
    "publisher": "nortexpres.com",
-   "title": "Huelga sanitaria en Vitoria desde las 10 de la noche - Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
-   "publishedAt": "2026-12-08T10:39:04.000Z"
+   "title": "¿Quién miente? Datos de huelga sanitaria en Vitoria y Álava - Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
+   "publishedAt": "2026-12-09T21:28:40.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.8,
+ "conflicts": [
+  "The Department of Health stated strike participation was 9.37% in the morning and 10.58% in the afternoon, while unions claimed it exceeded 50%."
+ ],
+ "confidence": 0.65,
  "publishers": 3,
- "reports24h": 0,
+ "reports24h": 1,
  "reportsPrev24h": 2,
- "reports48h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-07T21:57:17.518Z",
- "lastReportAt": "2026-12-08T10:39:04.000Z",
- "lastCheckedAt": "2026-12-09T21:57:22.870Z",
- "updatedAt": "2026-12-09T09:58:50.391Z",
+ "lastReportAt": "2026-12-09T21:28:40.000Z",
+ "lastCheckedAt": "2026-12-10T01:55:20.903Z",
+ "updatedAt": "2026-12-10T01:54:35.194Z",
  "searchedAt": "2026-12-09T05:50:54.527Z",
  "responseSources": [
   2,
@@ -99,143 +103,155 @@
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-09T09:58:50.391Z",
- "summaryOf": "afd130f77f89",
+ "summarizedAt": "2026-12-10T01:54:35.194Z",
+ "summaryOf": "dca767eebeec",
  "publishedAt": "2026-12-09T05:54:18.932Z",
  "i18n": {
-  "of": "06b246b3504afe49",
-  "at": "2026-12-09T10:02:07.726Z",
+  "of": "beea0e449c995b12",
+  "at": "2026-12-10T01:56:59.757Z",
   "tries": 1,
   "es": {
-   "title": "Trabajadores sanitarios de Osakidetza en huelga en Vitoria y Álava",
-   "seoTitle": "Huelga de trabajadores sanitarios en Vitoria",
+   "title": "Trabajadores sanitarios de Osakidetza se huelgan en Vitoria y Álava",
+   "seoTitle": "Huelga de sanitarios en Vitoria",
    "tea": {
-    "why": "Los trabajadores sanitarios están en huelga para exigir mejores condiciones laborales y aumentos salariales tras el estancamiento de las negociaciones con Osakidetza.",
-    "want": "Exigen mejoras salariales, una reducción de la jornada laboral, la estabilización del empleo temporal y cambios en el sistema de guardias.",
-    "changed": "9 de diciembre: Los trabajadores sanitarios de Vitoria y Álava comenzaron una huelga de un día como parte de una serie de acciones territoriales en el País Vasco."
+    "why": "Los trabajadores sanitarios protestaron para exigir mejores condiciones laborales, aumentos salariales y la reducción del empleo temporal.",
+    "want": "Exigieron una recuperación del poder adquisitivo del 20%, reducción de jornada, la eliminación de turnos de guardia adicionales y la estabilización del empleo.",
+    "changed": "9 de dic: El personal sanitario de Álava secundó un paro y desfiló por Vitoria, reportando una participación superior al 50% mientras el departamento de salud indicó un 9,37%."
    },
-   "summary": "Los trabajadores sanitarios de Vitoria y Álava participan en una huelga de un día el 9 de diciembre de 2026 para exigir mejores condiciones laborales. Organizada por sindicatos como SATSE, ELA, LAB, CC OO y UGT, la acción forma parte de una serie más amplia de protestas en el País Vasco. Los manifestantes piden aumentos salariales para recuperar el poder adquisitivo perdido, una reducción de la jornada laboral anual y la estabilización del personal temporal. El Gobierno Vasco ha establecido servicios mínimos, ordenando que los hospitales operen con niveles de personal de festivos y que los centros de atención primaria funcionen como lo harían un sábado. Aunque los sindicatos reconocen cierto progreso en las recientes negociaciones sobre el acuerdo laboral 2027-2030, sostienen que las propuestas actuales del servicio de salud son insuficientes para abordar sus demandas principales.",
+   "summary": "Empleados de la sanidad representados por múltiples sindicatos realizaron una huelga y marcharon por las calles de Vitoria el 9 de diciembre de 2026. La acción formó parte de una serie de protestas regionales dirigidas contra el Servicio Vasco de Salud, conocido como Osakidetza, tras el fracaso de las negociaciones sobre el acuerdo de condiciones laborales para 2027-2030. Los manifestantes exigieron salarios más altos para recuperar el poder adquisitivo perdido, una reducción de la jornada laboral, el fin del sistema actual de turnos de guardia obligatorios y la estabilización de los puestos temporales. Los sindicatos informaron de una participación superior al 50%, mientras que el Departamento de Salud Vasco declaró que la participación en el turno de mañana fue del 9,37% y en el turno de tarde alcanzó el 10,58%. Los servicios esenciales se mantuvieron bajo órdenes de servicios mínimos obligatorios emitidas por el Gobierno Vasco.",
    "demands": [
-    "Mejoras salariales",
-    "Reducción de la jornada laboral",
-    "Estabilización del empleo temporal",
-    "Reforma del sistema de guardias"
+    "Mejorar los salarios y recuperar el 20% del poder adquisitivo perdido",
+    "Reducir las horas de trabajo",
+    "Terminar con el sistema actual de turnos de guardia separados",
+    "Estabilizar el empleo temporal y cubrir las plazas vacantes"
    ],
-   "response": "El Departamento de Trabajo del Gobierno Vasco ha establecido servicios mínimos, asegurando que la atención de urgencias, los ingresos hospitalarios y los procedimientos médicos esenciales como la diálisis y los cuidados intensivos permanezcan operativos.",
+   "response": "El Departamento de Salud Vasco fijó servicios mínimos obligatorios para hospitales y atención primaria, y declaró que la participación en la huelga fue del 9,37% para el turno de mañana y del 10,58% para el turno de tarde, según fuentes.",
    "updates": [
-    "Los trabajadores sanitarios de Vitoria y Álava comenzaron una huelga de 24 horas, con una manifestación programada para comenzar a las 12:00 cerca del Hospital Santiago."
+    "Cientos de personas se sumaron a una manifestación que recorrió el centro de Vitoria durante la jornada de huelga."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "El Departamento de Salud indicó que la participación en la huelga fue del 9,37% por la mañana y del 10,58% por la tarde, mientras que los sindicatos afirmaron que superó el 50%."
+   ],
    "numbers": {}
   },
   "fr": {
    "title": "Grève des travailleurs de la santé d'Osakidetza à Vitoria et Álava",
    "seoTitle": "Grève des travailleurs de la santé à Vitoria",
    "tea": {
-    "why": "Les travailleurs de la santé sont en grève pour exiger de meilleures conditions de travail et des augmentations de salaire après le blocage des négociations avec Osakidetza.",
-    "want": "Ils exigent des améliorations salariales, une réduction du temps de travail, la stabilisation de l'emploi temporaire et des changements au système d'astreinte.",
-    "changed": "9 décembre : Les travailleurs de la santé de Vitoria et Álava ont entamé une grève d'une journée dans le cadre d'une série d'actions territoriales à travers le Pays basque."
+    "why": "Les travailleurs de la santé ont manifesté pour exiger de meilleures conditions de travail, des augmentations de salaire et la réduction de l'emploi temporaire.",
+    "want": "Ils ont exigé une récupération de 20 % du pouvoir d'achat, la réduction du temps de travail, la suppression des gardes supplémentaires et la stabilisation de l'emploi.",
+    "changed": "9 déc. : Le personnel de santé d'Álava a cessé le travail et a défilé à Vitoria, rapportant une participation de plus de 50 % tandis que le département de la santé en a rapporté 9,37 %."
    },
-   "summary": "Les travailleurs de la santé de Vitoria et Álava participent à une grève d'une journée le 9 décembre 2026 pour exiger de meilleures conditions de travail. Organisée par des syndicats dont SATSE, ELA, LAB, CC OO et UGT, l'action s'inscrit dans une série plus large de manifestations à travers le Pays basque. Les manifestants réclament des augmentations de salaire pour compenser la perte de pouvoir d'achat, une réduction du temps de travail annuel et la stabilisation du personnel temporaire. Le gouvernement basque a établi des services minimums, imposant aux hôpitaux de fonctionner avec des effectifs de jours fériés et aux centres de soins primaires de fonctionner comme un samedi. Bien que les syndicats reconnaissent certains progrès dans les récentes négociations concernant l'accord de travail 2027-2030, ils soutiennent que les propositions actuelles du service de santé sont insuffisantes pour répondre à leurs revendications principales.",
+   "summary": "Des employés de la santé représentés par de multiples syndicats ont mené une grève et ont défilé dans les rues de Vitoria le 9 décembre 2026. L'action faisait partie d'une série de protestations régionales ciblant le Service basque de santé, connu sous le nom d'Osakidetza, à la suite de négociations infructueuses concernant l'accord sur les conditions de travail pour 2027-2030. Les manifestants ont exigé des salaires plus élevés pour récupérer le pouvoir d'achat perdu, une réduction du temps de travail, la fin du système actuel de gardes obligatoires et la stabilisation des postes temporaires. Les syndicats ont signalé une participation de plus de 50 %, tandis que le Département basque de la santé a déclaré que la participation au service du matin était de 9,37 % et que celle de l'après-midi atteignait 10,58 %. Les services essentiels ont été maintenus en vertu d'ordres de services minimums obligatoires émis par le gouvernement basque.",
    "demands": [
-    "Améliorations salariales",
-    "Réduction du temps de travail",
-    "Stabilisation de l'emploi temporaire",
-    "Réforme du système d'astreinte"
+    "Améliorer les salaires et récupérer 20 % du pouvoir d'achat perdu",
+    "Réduire le temps de travail",
+    "Mettre fin au système actuel de gardes séparées",
+    "Stabiliser l'emploi temporaire et pourvoir les postes vacants"
    ],
-   "response": "Le département du Travail du gouvernement basque a fixé des services minimums, garantissant que les soins d'urgence, les admissions hospitalières et les procédures médicales essentielles comme la dialyse et les soins intensifs restent opérationnels.",
+   "response": "Le Département basque de la santé a fixé des services minimums obligatoires pour les hôpitaux et les soins de santé primaires, et a déclaré que la participation à la grève était de 9,37 % pour le service du matin et de 10,58 % pour le service de l'après-midi, selon des sources.",
    "updates": [
-    "Les travailleurs de la santé de Vitoria et Álava ont entamé une grève de 24 heures, avec une manifestation prévue à 12:00 près de l'hôpital Santiago."
+    "Des centaines de personnes se sont jointes à une manifestation défilant dans le centre de Vitoria pendant la journée de grève."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le Département de la santé a déclaré que la participation à la grève était de 9,37 % le matin et de 10,58 % l'après-midi, tandis que les syndicats ont affirmé qu'elle dépassait 50 %."
+   ],
    "numbers": {}
   },
   "de": {
-   "title": "Osakidetza-Gesundheitsbeschäftigte streiken in Vitoria und Álava",
-   "seoTitle": "Streik der Gesundheitsbeschäftigten in Vitoria",
+   "title": "Osakidetza-Gesundheitsarbeiter streiken in Vitoria und Álava",
+   "seoTitle": "Gesundheitsarbeiterstreik in Vitoria",
    "tea": {
-    "why": "Gesundheitsbeschäftigte streiken, um verbesserte Arbeitsbedingungen und Gehaltserhöhungen zu fordern, nachdem die Verhandlungen mit Osakidetza ins Stocken geraten sind.",
-    "want": "Sie fordern Gehaltsverbesserungen, eine Verkürzung der Arbeitszeit, die Stabilisierung von befristeten Arbeitsverhältnissen und Änderungen am Bereitschaftssystem.",
-    "changed": "9. Dezember: Gesundheitsbeschäftigte in Vitoria und Álava begannen einen eintägigen Streik als Teil einer Reihe von territorialen Aktionen im gesamten Baskenland."
+    "why": "Gesundheitsarbeiter protestierten, um bessere Arbeitsbedingungen, Gehaltserhöhungen und die Reduzierung befristeter Beschäftigung zu fordern.",
+    "want": "Sie forderten eine Kaufkraftwiederherstellung von 20 %, verkürzte Arbeitszeiten, die Abschaffung zusätzlicher Schichtdienste und Arbeitsplatzsicherung.",
+    "changed": "9. Dez.: Das Gesundheitspersonal in Álava legte die Arbeit nieder und marschierte durch Vitoria, wobei es eine Beteiligung von über 50 % meldete, während das Gesundheitsministerium 9,37 % angab."
    },
-   "summary": "Gesundheitsbeschäftigte in Vitoria und Álava beteiligen sich am 9. Dezember 2026 an einem eintägigen Streik, um bessere Arbeitsbedingungen zu fordern. Die von Gewerkschaften wie SATSE, ELA, LAB, CC OO und UGT organisierte Aktion ist Teil einer breiteren Protestserie im Baskenland. Die Demonstranten fordern Gehaltserhöhungen zum Ausgleich des Kaufkraftverlusts, eine Verkürzung der jährlichen Arbeitszeit und die Stabilisierung von befristetem Personal. Die baskische Regierung hat Mindestdienstleistungen festgelegt, die vorschreiben, dass Krankenhäuser mit Feiertagsbesetzung arbeiten und Primärversorgungszentren wie an einem Samstag funktionieren. Während die Gewerkschaften einige Fortschritte in den jüngsten Verhandlungen über den Arbeitsvertrag 2027-2030 anerkennen, halten sie die aktuellen Vorschläge des Gesundheitsdienstes für unzureichend, um ihre Kernforderungen zu erfüllen.",
+   "summary": "Gesundheitsangestellte, vertreten durch mehrere Gewerkschaften, hielten am 9. Dezember 2026 einen Streik ab und zogen durch die Straßen von Vitoria. Die Aktion war Teil einer Reihe regionaler Proteste gegen den baskischen Gesundheitsdienst, bekannt als Osakidetza, nach gescheiterten Verhandlungen über das Arbeitsbedingungenabkommen 2027-2030. Die Demonstranten forderten höhere Gehälter zur Wiedergewinnung verlorener Kaufkraft, eine Verkürzung der Arbeitszeiten, ein Ende des aktuellen Systems obligatorischer Bereitschaftsdienste sowie die Festanstellung befristeter Positionen. Gewerkschaften berichteten von einer Beteiligung von über 50 %, während das baskische Gesundheitsministerium angab, dass die Beteiligung in der Frühschicht 9,37 % betrug und in der Nachmittagsschicht 10,58 % erreichte. Essenzielle Dienste wurden im Rahmen von der baskischen Regierung erlassener Mindestdienstverfügungen aufrechterhalten.",
    "demands": [
-    "Gehaltsverbesserungen",
-    "Verkürzung der Arbeitszeit",
-    "Stabilisierung von befristeten Arbeitsverhältnissen",
-    "Reform des Bereitschaftssystems"
+    "Gehälter verbessern und 20 % verlorene Kaufkraft zurückgewinnen",
+    "Arbeitszeiten reduzieren",
+    "Das aktuelle System getrennter Bereitschaftsdienste beenden",
+    "Befristete Beschäftigung stabilisieren und offene Stellen besetzen"
    ],
-   "response": "Das Arbeitsministerium der baskischen Regierung hat Mindestdienstleistungen festgelegt, die sicherstellen, dass Notfallversorgung, Krankenhausaufnahmen und wesentliche medizinische Eingriffe wie Dialyse und Intensivpflege betriebsbereit bleiben.",
+   "response": "Das baskische Gesundheitsministerium legte obligatorische Mindestdienste für Krankenhäuser und die Grundversorgung fest und gab laut Quellen an, dass die Streikbeteiligung in der Frühschicht 9,37 % und in der Nachmittagsschicht 10,58 % betrug.",
    "updates": [
-    "Gesundheitsbeschäftigte in Vitoria und Álava begannen einen 24-Stunden-Streik, wobei eine Demonstration für 12:00 Uhr in der Nähe des Santiago-Krankenhauses geplant ist."
+    "Hunderte Menschen schlossen sich am Streiktag einer Demonstration an, die durch das Zentrum von Vitoria zog."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Das Gesundheitsministerium gab an, dass die Streikbeteiligung morgens 9,37 % und nachmittags 10,58 % betrug, während die Gewerkschaften angaben, sie habe 50 % überschritten."
+   ],
    "numbers": {}
   },
   "it": {
-   "title": "Sciopero dei lavoratori sanitari di Osakidetza a Vitoria e Álava",
+   "title": "Lavoratori sanitari di Osakidetza in sciopero a Vitoria e Álava",
    "seoTitle": "Sciopero dei lavoratori sanitari a Vitoria",
    "tea": {
-    "why": "I lavoratori sanitari sono in sciopero per chiedere migliori condizioni di lavoro e aumenti salariali dopo lo stallo delle trattative con Osakidetza.",
-    "want": "Chiedono miglioramenti salariali, una riduzione dell'orario di lavoro, la stabilizzazione dell'occupazione temporanea e modifiche al sistema di reperibilità.",
-    "changed": "9 dicembre: I lavoratori sanitari di Vitoria e Álava hanno iniziato uno sciopero di un giorno come parte di una serie di azioni territoriali in tutti i Paesi Baschi."
+    "why": "I lavoratori sanitari hanno protestato per chiedere migliori condizioni di lavoro, aumenti salariali e la riduzione del lavoro temporaneo.",
+    "want": "Hanno chiesto un recupero del potere d'acquisto del 20%, orari di lavoro ridotti, l'eliminazione dei turni di guardia extra e la stabilizzazione dell'occupazione.",
+    "changed": "9 dic: Il personale sanitario di Álava ha incrociato le braccia e ha sfilato per Vitoria, segnalando un'adesione superiore al 50% mentre il dipartimento della salute ha riportato il 9,37%."
    },
-   "summary": "I lavoratori sanitari di Vitoria e Álava partecipano a uno sciopero di un giorno il 9 dicembre 2026 per chiedere migliori condizioni di lavoro. Organizzata da sindacati tra cui SATSE, ELA, LAB, CC OO e UGT, l'azione fa parte di una serie più ampia di proteste nei Paesi Baschi. I manifestanti chiedono aumenti salariali per recuperare il potere d'acquisto perso, una riduzione dell'orario di lavoro annuale e la stabilizzazione del personale temporaneo. Il governo basco ha stabilito dei servizi minimi, imponendo agli ospedali di operare con i livelli di personale dei giorni festivi e ai centri di assistenza primaria di funzionare come farebbero di sabato. Sebbene i sindacati riconoscano alcuni progressi nelle recenti negoziazioni riguardanti il contratto di lavoro 2027-2030, sostengono che le attuali proposte del servizio sanitario siano insufficienti per affrontare le loro richieste principali.",
+   "summary": "I dipendenti della sanità rappresentati da molteplici sindacati hanno tenuto uno sciopero e hanno marciato per le strade di Vitoria il 9 dicembre 2026. L'azione faceva parte di una serie di proteste regionali mirate contro il Servizio Sanitario Basco, noto come Osakidetza, a seguito di negoziati falliti riguardo all'accordo sulle condizioni di lavoro 2027-2030. I manifestanti hanno chiesto salari più alti per recuperare il potere d'acquisto perso, una riduzione dell'orario di lavoro, la fine dell'attuale sistema di turni di guardia obbligatori e la stabilizzazione delle posizioni temporanee. I sindacati hanno riportato un'affluenza superiore al 50%, mentre il Dipartimento della Salute Basco ha dichiarato che la partecipazione al turno mattutino è stata del 9,37% e al turno pomeridiano ha raggiunto il 10,58%. I servizi essenziali sono stati mantenuti in base a ordini di servizi minimi obbligatori emessi dal Governo Basco.",
    "demands": [
-    "Miglioramenti salariali",
-    "Riduzione dell'orario di lavoro",
-    "Stabilizzazione dell'occupazione temporanea",
-    "Riforma del sistema di reperibilità"
+    "Migliorare i salari e recuperare il 20% del potere d'acquisto perso",
+    "Ridurre gli orari di lavoro",
+    "Porre fine all'attuale sistema di turni di guardia separati",
+    "Stabilizzare l'impiego temporaneo e coprire le posizioni vacanti"
    ],
-   "response": "Il Dipartimento del Lavoro del governo basco ha fissato dei servizi minimi, garantendo che l'assistenza d'urgenza, i ricoveri ospedalieri e le procedure mediche essenziali come la dialisi e la terapia intensiva rimangano operative.",
+   "response": "Il Dipartimento della Salute Basco ha stabilito servizi minimi obbligatori per gli ospedali e l'assistenza primaria, e ha dichiarato che la partecipazione allo sciopero è stata del 9,37% per il turno mattutino e del 10,58% per il turno pomeridiano, secondo le fonti.",
    "updates": [
-    "I lavoratori sanitari di Vitoria e Álava hanno iniziato uno sciopero di 24 ore, con una manifestazione programmata per le 12:00 vicino all'ospedale Santiago."
+    "Centinaia di persone si sono unite a una manifestazione che ha marciato attraverso il centro di Vitoria durante la giornata di sciopero."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Il Dipartimento della Salute ha dichiarato che la partecipazione allo sciopero è stata del 9,37% la mattina e del 10,58% il pomeriggio, mentre i sindacati hanno affermato che ha superato il 50%."
+   ],
    "numbers": {}
   },
   "pt": {
-   "title": "Trabalhadores da saúde da Osakidetza em greve em Vitoria e Álava",
-   "seoTitle": "Greve dos trabalhadores da saúde em Vitoria",
+   "title": "Trabalhadores de saúde da Osakidetza em greve em Vitória e Álava",
+   "seoTitle": "Greve dos trabalhadores de saúde em Vitória",
    "tea": {
-    "why": "Os trabalhadores da saúde estão em greve para exigir melhores condições de trabalho e aumentos salariais após o impasse nas negociações com a Osakidetza.",
-    "want": "Exigem melhorias salariais, uma redução do horário de trabalho, a estabilização do emprego temporário e alterações ao sistema de prevenção.",
-    "changed": "9 de dezembro: Os trabalhadores da saúde em Vitoria e Álava iniciaram uma greve de um dia como parte de uma série de ações territoriais em todo o País Basco."
+    "why": "Os trabalhadores da saúde protestaram para exigir melhores condições de trabalho, aumentos salariais e a redução do emprego temporário.",
+    "want": "Eles exigiram uma recuperação de 20% do poder de compra, horários de trabalho reduzidos, a eliminação de turnos de prevenção extra e a estabilização do emprego.",
+    "changed": "9 dez: O pessoal de saúde em Álava entrou em greve e marchou por Vitória, reportando uma adesão superior a 50%, enquanto o departamento de saúde reportou 9,37%."
    },
-   "summary": "Os trabalhadores da saúde em Vitoria e Álava participam numa greve de um dia a 9 de dezembro de 2026 para exigir melhores condições de trabalho. Organizada por sindicatos incluindo SATSE, ELA, LAB, CC OO e UGT, a ação faz parte de uma série mais vasta de protestos em todo o País Basco. Os manifestantes pedem aumentos salariais para recuperar o poder de compra perdido, uma redução do horário de trabalho anual e a estabilização do pessoal temporário. O governo basco estabeleceu serviços mínimos, determinando que os hospitais operem com níveis de pessoal de feriados e que os centros de cuidados primários funcionem como funcionariam num sábado. Embora os sindicatos reconheçam algum progresso nas recentes negociações sobre o acordo laboral 2027-2030, sustentam que as propostas atuais do serviço de saúde são insuficientes para responder às suas exigências principais.",
+   "summary": "Funcionários da saúde representados por múltiplos sindicatos realizaram uma greve e marcharam pelas ruas de Vitória a 9 de dezembro de 2026. A ação fez parte de uma série de protestos regionais direcionados ao Serviço Basco de Saúde, conhecido como Osakidetza, após negociações falhadas relativas ao acordo de condições de trabalho de 2027-2030. Os manifestantes exigiram salários mais altos para recuperar o poder de compra perdido, uma redução no horário de trabalho, o fim do atual sistema de turnos de prevenção obrigatórios e a estabilização de posições temporárias. Os sindicatos relataram uma adesão superior a 50%, enquanto o Departamento de Saúde Basco afirmou que a participação no turno da manhã foi de 9,37% e no turno da tarde atingiu 10,58%. Os serviços essenciais foram mantidos ao abrigo de ordens de serviços mínimos obrigatórios emitidas pelo Governo Basco.",
    "demands": [
-    "Melhorias salariais",
-    "Redução do horário de trabalho",
-    "Estabilização do emprego temporário",
-    "Reforma do sistema de prevenção"
+    "Melhorar os salários e recuperar 20% do poder de compra perdido",
+    "Reduzir as horas de trabalho",
+    "Terminar com o atual sistema de turnos de prevenção separados",
+    "Estabilizar o emprego temporário e preencher as vagas disponíveis"
    ],
-   "response": "O Departamento do Trabalho do governo basco estabeleceu serviços mínimos, garantindo que os cuidados de urgência, as admissões hospitalares e os procedimentos médicos essenciais como a diálise e os cuidados intensivos permaneçam operacionais.",
+   "response": "O Departamento de Saúde Basco estabeleceu serviços mínimos obrigatórios para hospitais e cuidados de saúde primários, e declarou que a participação na greve foi de 9,37% para o turno da manhã e de 10,58% para o turno da tarde, de acordo com fontes.",
    "updates": [
-    "Os trabalhadores da saúde em Vitoria e Álava iniciaram uma greve de 24 horas, com uma manifestação agendada para começar às 12:00 perto do Hospital Santiago."
+    "Centenas de pessoas juntaram-se a uma manifestação que marchou pelo centro de Vitória durante o dia de greve."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "O Departamento de Saúde declarou que a participação na greve foi de 9,37% de manhã e de 10,58% à tarde, enquanto os sindicatos alegaram que ultrapassou os 50%."
+   ],
    "numbers": {}
   },
   "nl": {
-   "title": "Zorgmedewerkers van Osakidetza staken in Vitoria en Álava",
-   "seoTitle": "Staking zorgmedewerkers in Vitoria",
+   "title": "Osakidetza-zorgmedewerkers staken in Vitoria en Álava",
+   "seoTitle": "Zorgstaking in Vitoria",
    "tea": {
-    "why": "Zorgmedewerkers staken om betere arbeidsvoorwaarden en salarisverhogingen te eisen nadat de onderhandelingen met Osakidetza waren vastgelopen.",
-    "want": "Ze eisen salarisverbeteringen, een vermindering van de werktijden, de stabilisatie van tijdelijke arbeid en wijzigingen in het oproepsysteem.",
-    "changed": "9 december: Zorgmedewerkers in Vitoria en Álava begonnen een eendaagse staking als onderdeel van een reeks territoriale acties in het Baskenland."
+    "why": "Zorgmedewerkers protesteerden om betere arbeidsvoorwaarden, loonsverhogingen en de vermindering van tijdelijk werk te eisen.",
+    "want": "Z તેઓ eisten een koopkrachtherstel van 20%, verkorte werktijden, de afschaffing van extra piketdiensten en een vaste aanstelling.",
+    "changed": "9 dec.: Zorgpersoneel in Álava legde het werk neer en trok door Vitoria, waarbij ze een opkomst van meer dan 50% meldden terwijl het ministerie van gezondheid 9,37% meldde."
    },
-   "summary": "Zorgmedewerkers in Vitoria en Álava nemen op 9 december 2026 deel aan een eendaagse staking om betere arbeidsvoorwaarden te eisen. De actie, georganiseerd door vakbonden waaronder SATSE, ELA, LAB, CC OO en UGT, maakt deel uit van een bredere reeks protesten in het Baskenland. De demonstranten roepen op tot salarisverhogingen om de verloren koopkracht te herstellen, een vermindering van de jaarlijkse werktijden en de stabilisatie van tijdelijk personeel. De Baskische regering heeft minimale dienstverlening vastgesteld, waarbij wordt verplicht dat ziekenhuizen werken met personeelsbezetting voor feestdagen en dat centra voor eerstelijnszorg functioneren zoals op een zaterdag. Hoewel de vakbonden enige vooruitgang erkennen in de recente onderhandelingen over de arbeidsvoorwaardenovereenkomst 2027-2030, stellen zij dat de huidige voorstellen van de gezondheidsdienst onvoldoende zijn om aan hun kernpunten te voldoen.",
+   "summary": "Zorgmedewerkers vertegenwoordigd door meerdere vakbonden hielden op 9 december 2026 een staking en marcheerden door de straten van Vitoria. De actie maakte deel uit van een reeks regionale protesten gericht tegen de Baskische gezondheidsdienst, bekend als Osakidetza, na mislukte onderhandelingen over het akkoord over de arbeidsvoorwaarden voor 2027-2030. Demonstranten eisten hogere lonen om verloren koopkracht te herstellen, verkorte werktijden, een einde aan het huidige systeem van verplichte piketdiensten en de stabilisatie van tijdelijke functies. Vakbonden rapporteerden een opkomst van meer dan 50%, terwijl het Baskische Ministerie van Gezondheid verklaarde dat de deelname aan de ochtenddienst 9,37% bedroeg en de middagdienst 10,58% bereikte. Essentiële diensten werden gehandhaafd onder bevelen voor verplichte minimumdiensten uitgevaardigd door de Baskische regering.",
    "demands": [
-    "Salarisverbeteringen",
-    "Vermindering van de werktijden",
-    "Stabilisatie van tijdelijke arbeid",
-    "Hervorming van het oproepsysteem"
+    "Salarissen verbeteren en 20% verloren koopkracht terugwinnen",
+    "Werktijden verkorten",
+    "Een einde maken aan het huidige systeem van afzonderlijke piketdiensten",
+    "Tijdelijk werk stabiliseren en openstaande vacatures vervullen"
    ],
-   "response": "Het departement van Arbeid van de Baskische regering heeft minimale dienstverlening vastgesteld, waardoor spoedeisende hulp, ziekenhuisopnames en essentiële medische procedures zoals dialyse en intensive care operationeel blijven.",
+   "response": "Het Baskische Ministerie van Gezondheid stelde verplichte minimumdiensten vast voor ziekenhuizen en de eerstelijnszorg, en verklaarde volgens bronnen dat de deelname aan de staking 9,37% bedroeg voor de ochtenddienst en 10,58% voor de middagdienst.",
    "updates": [
-    "Zorgmedewerkers in Vitoria en Álava begonnen een 24-uursstaking, met een demonstratie gepland om 12:00 uur nabij het Santiago-ziekenhuis."
+    "Honderden mensen sloten zich aan bij een demonstratie die tijdens de stakingsdag door het centrum van Vitoria trok."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Het Ministerie van Gezondheid verklaarde dat de stakingsdeelname 's ochtends 9,37% en 's middags 10,58% was, terwijl bonden beweerden dat dit hoger was dan 50%."
+   ],
    "numbers": {}
   }
  },

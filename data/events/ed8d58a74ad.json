@@ -13,66 +13,71 @@
   "citySlug": "genoa",
   "regionSlug": "liguria"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
-  "labour"
+  "labour",
+  "transport"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-07",
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "LC3 container drivers are striking over the failure to renew the second-level agreement regarding overtime and travel allowances.",
-  "want": "Protesters demand a renewed agreement on overtime and travel allowances with salary increases effective for 2026.",
-  "changed": "Dec 9: Uiltrasporti reported an 80% turnout for the first strike day, with phased walkouts continuing through December 12."
+  "why": "Container drivers protest over flat-rate overtime and travel allowances that reduce pension contributions.",
+  "want": "Drivers demand a salary increase for 2026 and a revised second-level agreement on overtime and travel.",
+  "changed": "Dec 9: Uiltrasporti reported 80 percent adherence on the first strike day and continued rolling two-hour stoppages."
  },
- "summary": "Container drivers employed by LC3 across the Genoa and La Spezia hubs launched a multi-day strike, organised by Uiltrasporti. Approximately 45 drivers are involved in the dispute over the failure to renew second-level agreements concerning overtime and travel allowances, which have remained unchanged since 2023. According to the union, the current lump-sum system relies heavily on travel allowances based on distance rather than hours worked, impacting future pensions. Following an initial suspension after management promised talks, the union renewed the strike call when responses failed to arrive. LC3 and the association Anita stated that national meetings are already scheduled with Cgil, Cisl, and Uil, though the regional union considers the timeline inadequate.",
+ "summary": "Container truck drivers employed by Logicompany 3 (LC3) at bases in Genoa and La Spezia launched a multi-day strike organized by Uiltrasporti Liguria. The labour dispute involves approximately 45 drivers who are contesting a flat-rate payment system for overtime and travel allowances linked mainly to kilometers driven rather than hours worked, which they argue reduces future pension contributions. The union stated that the first full-day strike on December 7 saw an 80 percent participation rate, with further rolling two-hour stoppages scheduled through December 11 and another full-day strike planned for December 12. According to Uiltrasporti, company management failed to deliver a promised response within 48 hours following a November 25 meeting. In response, LC3 and the employers' association Anita rejected claims that the company refuses dialogue, pointing to a scheduled meeting with national confederations on December 15.",
  "organizers": [
-  "Uiltrasporti",
   "Uiltrasporti Liguria"
  ],
  "demands": [
-  "Renew the second-level agreement on overtime and travel allowances",
-  "Provide salary increases effective for the entire year of 2026",
-  "Reform the lump-sum remuneration system based on hours worked rather than distance"
+  "Salary increase for 2026",
+  "Revision of flat-rate overtime and travel allowance systems"
  ],
- "response": "LC3 and the association Anita stated that a meeting is already scheduled with national union secretariats for December 15, describing the union's characterization as misleading, according to shippingitaly.it.",
+ "response": "LC3 and the employer association Anita stated that accusations of refusing dialogue were misleading and noted that a meeting had been scheduled with national confederations for December 15.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-07",
-   "text": "Uiltrasporti reported an 80% adherence rate among workers across Genoa and La Spezia for the first strike day.",
+   "text": "Drivers held the first full day of strikes across the Genoa and La Spezia bases.",
    "sources": [
     1,
-    2
+    2,
+    3
    ]
   },
   {
    "at": "2026-12-09",
-   "text": "Phased two-hour per shift stoppages began, scheduled to continue through December 11, with a full-day strike planned for December 12.",
+   "text": "Uiltrasporti reported an 80 percent turnout on the first strike day as rolling two-hour stoppages began.",
    "sources": [
-    1,
-    2
+    2,
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
+   "url": "https://traficmedia.ro/soferii-lc3-din-genova-si-la-spezia-sunt-chemati-la-greva-din-7-decembrie/",
+   "publisher": "traficmedia.ro",
+   "title": "Șoferii LC3 din Genova și La Spezia sunt chemați la grevă din 7 decembrie - Traficmedia",
+   "publishedAt": "2026-12-04T09:59:23.000Z"
+  },
+  {
+   "n": 2,
    "url": "https://www.shippingitaly.it/2026/12/09/sciopero-degli-autisti-container-lc3-adesione-all80-tra-genova-e-la-spezia/",
    "publisher": "shippingitaly.it",
    "title": "Sciopero degli autisti container LC3: \"Adesione all’80% tra Genova e La Spezia\"",
    "publishedAt": "2026-12-09T06:30:34.000Z"
   },
   {
-   "n": 2,
+   "n": 3,
    "url": "https://www.lavocedigenova.it/2026/12/09/leggi-notizia/argomenti/attualita-4/articolo/trasporto-container-prima-giornata-di-sciopero-alla-lc3-adesione-all80-tra-genova-e-la-spezia.html",
    "publisher": "lavocedigenova.it",
    "title": "Trasporto container, prima giornata di sciopero alla LC3: adesione all",
@@ -80,157 +85,151 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
+ "confidence": 0.8,
+ "publishers": 3,
  "reports24h": 2,
  "reportsPrev24h": 0,
  "reports48h": 2,
- "firstSeenAt": "2026-12-09T17:57:38.093Z",
+ "firstSeenAt": "2026-12-05T05:52:25.460Z",
  "lastReportAt": "2026-12-09T13:30:00.000Z",
- "lastCheckedAt": "2026-12-09T21:57:22.870Z",
- "updatedAt": "2026-12-09T21:57:22.210Z",
+ "lastCheckedAt": "2026-12-10T01:55:20.903Z",
+ "updatedAt": "2026-12-10T01:54:41.785Z",
  "searchedAt": "2026-12-09T21:50:48.806Z",
- "endedOn": "2026-12-12",
  "responseSources": [
-  1
+  1,
+  2
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-09T21:57:22.210Z",
- "summaryOf": "9213b8cc34b9",
+ "summarizedAt": "2026-12-10T01:54:41.785Z",
+ "summaryOf": "a346c04f559e",
  "publishedAt": "2026-12-09T21:57:22.870Z",
  "i18n": {
-  "of": "d81b43669c084114",
-  "at": "2026-12-09T21:58:04.434Z",
+  "of": "8f1c6759ebd2396e",
+  "at": "2026-12-10T01:56:13.236Z",
   "tries": 1,
   "es": {
-   "title": "Conductores de contenedores de LC3 se declaran en huelga por el salario y las condiciones en Génova y La Spezia",
+   "title": "Conductores de contenedores de LC3 se declaran en huelga por salarios y condiciones en Génova y La Spezia",
    "seoTitle": "Huelga de conductores de LC3 en Génova",
    "tea": {
-    "why": "Los conductores de contenedores de LC3 están en huelga debido a la falta de renovación del acuerdo de segundo nivel sobre las horas extras y las dietas de viaje.",
-    "want": "Los manifestantes exigen la renovación de un acuerdo sobre horas extras y dietas de viaje con aumentos salariales efectivos para 2026.",
-    "changed": "9 de dic.: Uiltrasporti informó de una participación del 80% en el primer día de huelga, con paros escalonados que continuarán hasta el 12 de diciembre."
+    "why": "Los conductores de contenedores protestan por el pago fijo de horas extras y dietas de viaje que reducen las cotizaciones a las pensiones.",
+    "want": "Los conductores exigen un aumento salarial para 2026 y un acuerdo de segundo nivel revisado sobre horas extras y viajes.",
+    "changed": "9 de dic.: Uiltrasporti informó de una adhesión del 80 por ciento en el primer día de huelga y continuos paros rotativos de dos horas."
    },
-   "summary": "Los conductores de contenedores empleados por LC3 en los centros de Génova y La Spezia iniciaron una huelga de varios días, organizada por Uiltrasporti. Aproximadamente 45 conductores participan en el conflicto por la falta de renovación de los acuerdos de segundo nivel relativos a las horas extras y las dietas de viaje, que no han cambiado desde 2023. Según el sindicato, el actual sistema de suma global depende en gran medida de las dietas de viaje basadas en la distancia en lugar de las horas trabajadas, lo que afecta a las futuras pensiones. Tras una suspensión inicial después de que la dirección prometiera negociaciones, el sindicato renovó la convocatoria de huelga al no llegar las respuestas. LC3 y la asociación Anita afirmaron que ya hay reuniones nacionales programadas con Cgil, Cisl y Uil, aunque el sindicato regional considera el calendario inadecuado.",
+   "summary": "Los conductores de camiones de contenedores empleados por Logicompany 3 (LC3) en las bases de Génova y La Spezia iniciaron una huelga de varios días organizada por Uiltrasporti Liguria. El conflicto laboral involucra a aproximadamente 45 conductores que impugnan un sistema de pago de tarifa fija para horas extras y dietas de viaje vinculado principalmente a los kilómetros recorridos en lugar de a las horas trabajadas, lo cual argumentan que reduce las futuras cotizaciones a las pensiones. El sindicato declaró que la primera huelga de jornada completa el 7 de diciembre registró una tasa de participación del 80 por ciento, con más paros rotativos de dos horas programados hasta el 11 de diciembre y otra huelga de jornada completa prevista para el 12 de diciembre. Según Uiltrasporti, la dirección de la empresa no entregó una respuesta prometida en un plazo de 48 horas tras una reunión celebrada el 25 de noviembre. En respuesta, LC3 y la asociación patronal Anita rechazaron las afirmaciones de que la empresa se niega al diálogo, señalando una reunión programada con las confederaciones nacionales para el 15 de diciembre.",
    "demands": [
-    "Renovar el acuerdo de segundo nivel sobre horas extras y dietas de viaje",
-    "Proporcionar aumentos salariales efectivos para todo el año 2026",
-    "Reformar el sistema de remuneración a suma alzada basándose en las horas trabajadas en lugar de la distancia"
+    "Aumento salarial para 2026",
+    "Revisión de los sistemas de tarifa fija para horas extras y dietas de viaje"
    ],
-   "response": "LC3 y la asociación Anita afirmaron que ya hay una reunión programada con las secretarías sindicales nacionales para el 15 de diciembre, calificando la caracterización del sindicato como engañosa, según shippingitaly.it.",
+   "response": "LC3 y la asociación patronal Anita afirmaron que las acusaciones de negarse al diálogo eran engañosas y señalaron que se había programado una reunión con las confederaciones nacionales para el 15 de diciembre.",
    "updates": [
-    "Uiltrasporti informó de una tasa de adhesión del 80% entre los trabajadores de Génova y La Spezia en el primer día de huelga.",
-    "Comenzaron paros escalonados de dos horas por turno, previstos para continuar hasta el 11 de diciembre, con una huelga de jornada completa prevista para el 12 de diciembre."
+    "Los conductores realizaron el primer día completo de huelga en las bases de Génova y La Spezia.",
+    "Uiltrasporti informó de una participación del 80 por ciento en el primer día de huelga al comenzar los paros rotativos de dos horas."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
-   "title": "Grève des conducteurs de conteneurs LC3 pour les salaires et les conditions à Gênes et La Spezia",
-   "seoTitle": "Grève des conducteurs LC3 à Gênes",
+   "title": "Grève des chauffeurs de conteneurs de LC3 pour les salaires et les conditions à Gênes et La Spezia",
+   "seoTitle": "Grève des chauffeurs LC3 à Gênes",
    "tea": {
-    "why": "Les conducteurs de conteneurs LC3 font grève en raison du non-renouvellement de l'accord de second niveau concernant les heures supplémentaires et les indemnités de déplacement.",
-    "want": "Les manifestants exigent le renouvellement d'un accord sur les heures supplémentaires et les indemnités de déplacement avec des augmentations salariales effectives pour 2026.",
-    "changed": "9 déc. : Uiltrasporti a signalé un taux de participation de 80 % pour le premier jour de grève, avec des débrayages échelonnés se poursuivant jusqu'au 12 décembre."
+    "why": "Les chauffeurs de conteneurs protestent contre les forfaits d'heures supplémentaires et d'indemnités de déplacement qui réduisent les cotisations de retraite.",
+    "want": "Les chauffeurs exigent une augmentation salariale pour 2026 et un accord de second niveau révisé sur les heures supplémentaires et les déplacements.",
+    "changed": "9 déc. : Uiltrasporti a signalé une participation de 80 pour cent lors de la première journée de grève et des arrêts de travail roulants de deux heures."
    },
-   "summary": "Les conducteurs de conteneurs employés par LC3 dans les plateformes de Gênes et La Spezia ont entamé une grève de plusieurs jours, organisée par Uiltrasporti. Environ 45 conducteurs sont impliqués dans le litige concernant le non-renouvellement des accords de second niveau relatifs aux heures supplémentaires et aux indemnités de déplacement, qui sont inchangés depuis 2023. Selon le syndicat, le système actuel de forfait repose largement sur des indemnités de déplacement basées sur la distance plutôt que sur les heures travaillées, ce qui pèse sur les futures pensions. Après une suspension initiale consécutive à la promesse de discussions par la direction, le syndicat a relancé l'appel à la grève faute de réponses. LC3 et l'association Anita ont déclaré que des réunions nationales étaient déjà prévues avec la Cgil, la Cisl et l'Uil, bien que le syndicat régional juge le calendrier insuffisant.",
+   "summary": "Les chauffeurs de camions de conteneurs employés par Logicompany 3 (LC3) sur les sites de Gênes et La Spezia ont lancé une grève de plusieurs jours organisée par Uiltrasporti Liguria. Le conflit du travail implique environ 45 chauffeurs qui contestent un système de paiement forfaitaire pour les heures supplémentaires et les indemnités de déplacement lié principalement aux kilomètres parcourus plutôt qu'aux heures travaillées, ce qui, selon eux, réduit les futures cotisations de retraite. Le syndicat a déclaré que la première journée complète de grève le 7 décembre a connu un taux de participation de 80 pour cent, avec d'autres arrêts de travail roulants de deux heures prévus jusqu'au 11 décembre et une autre journée complète de grève prévue le 12 décembre. Selon Uiltrasporti, la direction de l'entreprise n'a pas fourni de réponse promise dans les 48 heures suivant une réunion le 25 novembre. En réponse, LC3 et l'association patronale Anita ont rejeté les allégations selon lesquelles l'entreprise refuse le dialogue, en soulignant qu'une réunion était prévue avec les confédérations nationales le 15 décembre.",
    "demands": [
-    "Renouveler l'accord de second niveau sur les heures supplémentaires et les indemnités de déplacement",
-    "Accorder des augmentations salariales effectives pour toute l'année 2026",
-    "Réformer le système de rémunération forfaitaire en se basant sur les heures travaillées plutôt que sur la distance"
+    "Augmentation salariale pour 2026",
+    "Révision des systèmes forfaitaires d'heures supplémentaires et d'indemnités de déplacement"
    ],
-   "response": "LC3 et l'association Anita ont déclaré qu'une réunion était déjà programmée avec les secrétariats syndicaux nationaux pour le 15 décembre, qualifiant la description du syndicat de trompeuse, selon shippingitaly.it.",
+   "response": "LC3 et l'association patronale Anita ont déclaré que les accusations de refus de dialogue étaient trompeuses et ont noté qu'une réunion avait été programmée avec les confédérations nationales pour le 15 décembre.",
    "updates": [
-    "Uiltrasporti a signalé un taux d'adhésion de 80 % parmi les travailleurs à Gênes et La Spezia pour le premier jour de grève.",
-    "Des arrêts échelonnés de deux heures par équipe ont commencé, devant se poursuivre jusqu'au 11 décembre, avec une journée de grève complète prévue le 12 décembre."
+    "Les chauffeurs ont tenu la première journée complète de grève sur les sites de Gênes et La Spezia.",
+    "Uiltrasporti a signalé une participation de 80 pour cent lors de la première journée de grève alors que des arrêts de travail roulants de deux heures commençaient."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "LC3-Containerfahrer streiken in Genua und La Spezia für bessere Bezahlung und Bedingungen",
-   "seoTitle": "Streik der LC3-Fahrer in Genua",
+   "title": "LC3-Containerfahrer streiken in Genua und La Spezia für bessere Löhne und Bedingungen",
+   "seoTitle": "LC3-Containerfahrer streiken in Genua",
    "tea": {
-    "why": "LC3-Containerfahrer streiken wegen des ausbleibenden Abschlusses eines Zweitstufenvertrags zu Überstunden und Reisekostenzuschüssen.",
-    "want": "Demonstranten fordern einen erneuerten Vertrag zu Überstunden und Reisekostenzuschüssen mit Gehaltserhöhungen ab dem Jahr 2026.",
-    "changed": "9. Dez.: Uiltrasporti meldete eine Beteiligung von 80 % am ersten Streiktag, wobei gestaffelte Arbeitsniederlegungen bis zum 12. Dezember fortgesetzt werden."
+    "why": "Containerfahrer protestieren gegen Pauschalvergütungen für Überstunden und Reisekosten, die ihre Rentenbeiträge schmälern.",
+    "want": "Die Fahrer fordern eine Lohnerhöhung für das Jahr 2026 sowie einen überarbeiteten Zweitstufentarifvertrag für Überstunden und Reisen.",
+    "changed": "9. Dez.: Uiltrasporti meldete am ersten Streiktag eine Beteiligung von 80 Prozent und fortlaufende rollende zweistündige Arbeitsniederlegungen."
    },
-   "summary": "Containerfahrer, die bei LC3 an den Standorten Genua und La Spezia beschäftigt sind, begannen einen mehrtägigen Streik, organisiert von der Gewerkschaft Uiltrasporti. Etwa 45 Fahrer sind in den Streit um das Versäumnis verwickelt, die Zweitstufenverträge zu Überstunden und Reisekostenzuschüssen zu erneuern, die seit 2023 unverändert geblieben sind. Nach Angaben der Gewerkschaft stützt sich das aktuelle Pauschalsystem stark auf entfernungsbasierte statt auf stundenbasierte Reisekostenzuschüsse, was sich auf zukünftige Renten auswirkt. Nach einer initialen Aussetzung, nachdem das Management Gespräche versprochen hatte, erneuerte die Gewerkschaft den Streikaufruf, als Antworten ausblieben. LC3 und der Verband Anita gaben an, dass bereits nationale Treffen mit Cgil, Cisl und Uil angesetzt sind, wobei die regionale Gewerkschaft den Zeitplan als unzureichend erachtet.",
+   "summary": "Container-Lkw-Fahrer, die bei Logicompany 3 (LC3) an den Standorten in Genua und La Spezia beschäftigt sind, haben einen mehrtägigen Streik begonnen, der von Uiltrasporti Liguria organisiert wurde. Der Arbeitskampf betrifft schätzungsweise 45 Fahrer, die ein Pauschalzahlungssystem für Überstunden und Reisekosten anfechten, welches hauptsächlich an gefahrene Kilometer statt an geleistete Arbeitsstunden gekoppelt ist und ihrer Ansicht nach die zukünftigen Rentenbeiträge verringert. Die Gewerkschaft gab an, dass der erste ganztägige Streik am 7. Dezember eine Beteiligungsrate von 80 Prozent verzeichnete, wobei weitere rollende zweistündige Arbeitsniederlegungen bis zum 11. Dezember angesetzt sind und ein weiterer ganztägiger Streik für den 12. Dezember geplant ist. Laut Uiltrasporti hat das Unternehmensmanagement es versäumt, innerhalb von 48 Stunden nach einem Treffen am 25. November eine zugesagte Antwort zu liefern. Als Reaktion darauf wiesen LC3 und der Arbeitgeberverband Anita die Vorwürfe zurück, das Unternehmen verweigere den Dialog, und verwiesen auf ein für den 15. Dezember angesetztes Treffen mit den nationalen Dachverbänden.",
    "demands": [
-    "Erneuerung des Zweitstufenvertrags über Überstunden und Reisekostenzuschüsse",
-    "Gewährung von Gehaltserhöhungen für das gesamte Jahr 2026",
-    "Reform des Pauschalvergütungssystems basierend auf geleisteten Arbeitsstunden statt auf der zurückgelegten Strecke"
+    "Lohnerhöhung für 2026",
+    "Überarbeitung der Pauschalsysteme für Überstunden und Reisekosten"
    ],
-   "response": "LC3 und der Verband Anita erklärten laut shippingitaly.it, dass bereits ein Treffen mit den nationalen Gewerkschaftssekretariaten für den 15. Dezember angesetzt ist, und bezeichneten die Darstellung der Gewerkschaft als irreführend.",
+   "response": "LC3 und der Arbeitgeberverband Anita erklärten, die Vorwürfe einer Dialogverweigerung seien irreführend, und wiesen darauf hin, dass für den 15. Dezember ein Treffen mit den nationalen Dachverbänden vereinbart worden sei.",
    "updates": [
-    "Uiltrasporti meldete eine Beteiligungsquote von 80 % unter den Arbeitnehmern in Genua und La Spezia für den ersten Streiktag.",
-    "Gestaffelte zweistündige Arbeitsniederlegungen pro Schicht begannen und sollen bis zum 11. Dezember fortgesetzt werden, wobei für den 12. Dezember ein ganztägiger Streik geplant ist."
+    "Die Fahrer hielten den ersten vollen Streiktag an den Standorten Genua und La Spezia ab.",
+    "Uiltrasporti meldete eine Beteiligung von 80 Prozent am ersten Streiktag, als rollende zweistündige Arbeitsniederlegungen begannen."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
-   "title": "Autisti di container LC3 in sciopero per retribuzione e condizioni a Genova e La Spezia",
+   "title": "Sciopero dei conducenti di container LC3 per retribuzione e condizioni a Genova e La Spezia",
    "seoTitle": "Sciopero autisti LC3 a Genova",
    "tea": {
-    "why": "Gli autisti di container LC3 stanno scioperando per il mancato rinnovo dell'accordo di secondo livello riguardante straordinari e indennità di trasferta.",
-    "want": "I manifestanti chiedono un accordo rinnovato su straordinari e indennità di trasferta con aumenti salariali effettivi per il 2026.",
-    "changed": "9 dic: Uiltrasporti ha registrato un'adesione dell'80% per il primo giorno di sciopero, con astensioni articolate che continuano fino al 12 dicembre."
+    "why": "I conducenti di container protestano per gli straordinari forfettari e le indennità di trasferta che riducono i contributi previdenziali.",
+    "want": "Gli autisti chiedono un aumento salariale per il 2026 e un accordo di secondo livello rivisto su straordinari e trasferte.",
+    "changed": "9 dic: Uiltrasporti ha registrato l'80 percento di adesione nel primo giorno di sciopero e la continuazione di fermi a singhiozzo di due ore."
    },
-   "summary": "Gli autisti di container dipendenti di LC3 nei poli di Genova e La Spezia hanno avviato uno sciopero di più giorni, organizzato da Uiltrasporti. Circa 45 autisti sono coinvolti nella vertenza per il mancato rinnovo degli accordi di secondo livello relativi a straordinari e indennità di trasferta, rimasti invariati dal 2023. Secondo il sindacato, l'attuale sistema forfettario si basa ampiamente su indennità di trasferta legate alla distanza anziché alle ore lavorate, incidendo sulle future pensioni. A seguito di una sospensione iniziale dopo che la direzione aveva promesso un confronto, il sindacato ha ripreso la mobilitazione quando le risposte non sono arrivate. LC3 e l'associazione Anita hanno dichiarato che sono già in programma incontri nazionali con Cgil, Cisl e Uil, sebbene il sindacato territoriale consideri i tempi inadeguati.",
+   "summary": "I conducenti di camion portacontainer dipendenti di Logicompany 3 (LC3) presso le sedi di Genova e La Spezia hanno avviato uno sciopero di più giorni organizzato da Uiltrasporti Liguria. La controversia di lavoro coinvolge circa 45 autisti che contestano un sistema di pagamento a forfait per gli straordinari e le indennità di trasferta legato principalmente ai chilometri percorsi anziché alle ore lavorate, il che secondo loro riduce i futuri contributi pensionistici. Il sindacato ha dichiarato che il primo giorno intero di sciopero il 7 dicembre ha visto un tasso di partecipazione dell'80 percento, con ulteriori fermi a singhiozzo di due ore programmati fino all'11 dicembre e un altro sciopero di un'intera giornata previsto per il 12 dicembre. Secondo Uiltrasporti, la direzione aziendale non ha fornito una risposta promessa entro 48 ore da un incontro del 25 novembre. In risposta, LC3 e l'associazione datoriale Anita hanno respinto le accuse secondo cui l'azienda rifiuta il dialogo, indicando un incontro programmato con le confederazioni nazionali per il 15 dicembre.",
    "demands": [
-    "Rinnovare l'accordo di secondo livello su straordinari e indennità di trasferta",
-    "Prevedere aumenti salariali effettivi per l'intero anno 2026",
-    "Riformare il sistema di remunerazione forfettaria basandolo sulle ore lavorate anziché sulla distanza"
+    "Aumento salarial per il 2026",
+    "Revisione dei sistemi di straordinari forfettari e indennità di trasferta"
    ],
-   "response": "LC3 e l'associazione Anita hanno dichiarato che è già fissato un incontro con le segreterie sindacali nazionali per il 15 dicembre, definendo fuorviante la rappresentazione del sindacato, secondo quanto riportato da shippingitaly.it.",
+   "response": "LC3 e l'associazione datoriale Anita hanno dichiarato che le accuse di rifiutare il dialogo erano fuorvianti e hanno notato che era stato programmato un incontro con le confederazioni nazionali per il 15 dicembre.",
    "updates": [
-    "Uiltrasporti ha segnalato un tasso di adesione dell'80% tra i lavoratori di Genova e La Spezia per il primo giorno di sciopero.",
-    "Sono iniziati stop di due ore per turno, previsti fino all'11 dicembre, con uno sciopero di un'intera giornata pianificato per il 12 dicembre."
+    "Gli autisti hanno tenuto la prima intera giornata di sciopero nelle sedi di Genova e La Spezia.",
+    "Uiltrasporti ha riportato un'adesione dell'80 percento nel primo giorno di sciopero mentre sono iniziati i fermi a singhiozzo di due ore."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "pt": {
-   "title": "Motoristas de contentores da LC3 em greve por salário e condições em Génova e La Spezia",
-   "seoTitle": "Greve de motoristas da LC3 em Génova",
+   "title": "Motoristas de contentores da LC3 entram em greve por salários e condições em Génova e La Spezia",
+   "seoTitle": "Greve dos motoristas da LC3 em Génova",
    "tea": {
-    "why": "Os motoristas de contentores da LC3 estão em greve devido ao falhanço na renovação do acordo de segundo nivel relativo a horas extraordinárias e subsídios de deslocação.",
-    "want": "Os manifestantes exigem um acordo renovado sobre horas extraordinárias e subsídios de deslocação com aumentos salariais efetivos para 2026.",
-    "changed": "9 de dez.: A Uiltrasporti reportou uma adesão de 80% no primeiro dia de greve, com paralisações faseadas a continuar até 12 de dezembro."
+    "why": "Os motoristas de contentores protestam contra o pagamento fixo de horas extraordinárias e subsídios de viagem que reduzem os descontos para as pensões.",
+    "want": "Os motoristas exigem um aumento salarial para 2026 e um acordo de segundo nível revisto sobre horas extraordinárias e viagens.",
+    "changed": "9 de dez.: A Uiltrasporti relatou uma adesão de 80 por cento no primeiro dia de greve e paralisações rotativas contínuas de duas horas."
    },
-   "summary": "Motoristas de contentores empregados pela LC3 nos polos de Génova e La Spezia iniciaram uma greve de vários dias, organizada pela Uiltrasporti. Aproximadamente 45 motoristas estão envolvidos no diferendo sobre o incumprimento da renovação dos acordos de segundo nivel relativos a horas extraordinárias e subsídios de deslocação, que se mantêm inalterados desde 2023. Segundo o sindicato, o atual sistema de montante fixo depende fortemente de subsídios de deslocação baseados na distância e não nas horas trabalhadas, o que afeta as pensões futuras. Após uma suspensão inicial depois de a gestão ter prometido conversações, o sindicato renovou a convocatória de greve quando as respostas não chegaram. A LC3 e a associação Anita afirmaram que já estão agendadas reuniões nacionais com a Cgil, Cisl e Uil, embora o sindicato regional considere o calendário inadequado.",
+   "summary": "Os motoristas de camiões de contentores empregados pela Logicompany 3 (LC3) nas bases de Génova e La Spezia iniciaram uma greve de vários dias organizada pela Uiltrasporti Liguria. O litígio laboral envolve aproximadamente 45 motoristas que contestam um sistema de pagamento de tarifa fixa para horas extraordinárias e subsídios de viagem ligado principalmente aos quilómetros percorridos em vez das horas trabalhadas, o que argumentam reduzir as futuras contribuições para a reforma. O sindicato afirmou que a primeira greve de dia inteiro a 7 de dezembro registou uma taxa de participação de 80 por cento, com novas paralisações rotativas de duas horas agendadas até 11 de dezembro e outra greve de dia inteiro planeada para 12 de dezembro. Segundo a Uiltrasporti, a administração da empresa não apresentou uma resposta prometida no prazo de 48 horas após uma reunião a 25 de novembro. Em resposta, a LC3 e a associação patronal Anita rejeitaram as alegações de que a empresa recusa o diálogo, apontando para uma reunião agendada com as confederações nacionais para 15 de dezembro.",
    "demands": [
-    "Renovar o acordo de segundo nivel sobre horas extraordinárias e subsídios de deslocação",
-    "Garantir aumentos salariais efetivos para todo o ano de 2026",
-    "Reformar o sistema de remuneração por montante fixo com base nas horas trabalhadas em vez da distância"
+    "Aumento salarial para 2026",
+    "Revisão dos sistemas de tarifa fixa para horas extraordinárias e subsídios de viagem"
    ],
-   "response": "A LC3 e a associação Anita afirmaram que já está agendada uma reunião com as secretarias sindicais nacionais para 15 de dezembro, descrevendo a caracterização do sindicato como enganosa, segundo o shippingitaly.it.",
+   "response": "A LC3 e a associação patronal Anita afirmaram que as acusações de recusa de diálogo eram enganosas e assinalaram que tinha sido agendada uma reunião com as confederações nacionais para 15 de dezembro.",
    "updates": [
-    "A Uiltrasporti reportou uma taxa de adesão de 80% entre os trabalhadores em Génova e La Spezia no primeiro dia de greve.",
-    "Iniciaram-se paralisações faseadas de duas horas por turno, previstas para continuar até 11 de dezembro, com uma greve de um dia inteiro planeada para 12 de dezembro."
+    "Os motoristas realizaram o primeiro dia completo de greve nas bases de Génova e La Spezia.",
+    "A Uiltrasporti relatou uma participação de 80 por cento no primeiro dia de greve com o início das paralisações rotativas de duas horas."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "LC3-containervrachtwagenchauffeurs staken om loon en arbeidsvoorwaarden in Genua en La Spezia",
-   "seoTitle": "Staking LC3-chauffeurs in Genua",
+   "title": "LC3-containerchauffeurs staken over loon en arbeidsvoorwaarden in Genua en La Spezia",
+   "seoTitle": "LC3-containerchauffeurs staken in Genua",
    "tea": {
-    "why": "LC3-containervrachtwagenchauffeurs staken vanwege het uitblijven van de vernieuwing van de tweedelijns-cao met betrekking tot overuren en reiskostenvergoedingen.",
-    "want": "Demonstranten eisen een vernieuwde overeenkomst over overuren en reiskostenvergoedingen met loonsverhogingen die ingaan voor het hele jaar 2026.",
-    "changed": "9 dec.: Uiltrasporti meldde een opkomst van 80% op de eerste stakingdag, waarbij gefaseerde werkneerleggingen doorlopen tot 12 december."
+    "why": "Containerchauffeurs protesteren tegen vaste overwerkvergoedingen en reistoeslagen die de pensioenbijdragen verlagen.",
+    "want": "Chauffeurs eisen een loonsverhoging voor 2026 en een herziene tweedelijns cao over overwerk en reizen.",
+    "changed": "9 dec.: Uiltrasporti meldde een deelname van 80 procent op de eerste stakingsdag en voortdurende rollende tweeurenduoppots."
    },
-   "summary": "Containervrachtwagenchauffeurs in loondienst bij LC3 in de hubs van Genua en La Spezia zijn een meerdaagse staking gestart, georganiseerd door Uiltrasporti. Ongeveer 45 chauffeurs zijn betrokken bij het conflict over het niet vernieuwen van de tweedelijns-overeenkomsten inzake overuren en reiskostenvergoedingen, die sinds 2023 ongewijzigd zijn gebleven. Volgens de vakbond leunt het huidige forfaitaire systeem zwaar op reiskostenvergoedingen op basis van afgelegde afstand in plaats van gewerkte uren, wat van invloed is op toekomstige pensioenen. Na een oorspronkelijke opschorting nadat het management gesprekken had beloofd, blies de vakbond de staking nieuw leven in toen reacties uitbleven. LC3 en de vereniging Anita verklaarden dat er al nationale bijeenkomsten zijn gepland met Cgil, Cisl en Uil, hoewel de regionale vakbond de tijdslijn ontoereikend acht.",
+   "summary": "Containervrachtwagenchauffeurs in dienst bij Logicompany 3 (LC3) op de bases in Genua en La Spezia zijn een meerdaagse staking begonnen die is georganiseerd door Uiltrasporti Liguria. Het arbeidsconflict betreft ongeveer 45 chauffeurs die een forfaitair betalingssysteem betwisten voor overwerk en reistoeslagen dat hoofdzakelijk is gekoppeld aan gereden kilometers in plaats van gewerkte uren, wat volgens hen de toekomstige pensioenbijdragen vermindert. De vakbond verklaarde dat de eerste volledige stakingsdag op 7 december een deelnamegraad van 80 procent kende, waarbij verdere rollende tweeurenduoppots gepland zijn tot en met 11 december en een nieuwe volledige stakingsdag gepland staat voor 12 december. Volgens Uiltrasporti liet het bedrijfsmanagement na om binnen 48 uur na een bijeenkomst op 25 november een beloofde reactie te geven. In reactie daarop verwierpen LC3 en werkgeversvereniging Anita de beweringen dat het bedrijf weigert te onderhandelen, waarbij ze wezen op een geplande bijeenkomst met nationale confederaties op 15 december.",
    "demands": [
-    "Vernieuw de tweedelijns-overeenkomst over overuren en reiskostenvergoedingen",
-    "Zorg voor loonsverhogingen die ingaan voor het gehele jaar 2026",
-    "Hervorm het forfaitaire beloningssysteem op basis van gewerkte uren in plaats van afstand"
+    "Loonsverhoging voor 2026",
+    "Herziening van forfaitaire systemen voor overwerk en reistoeslagen"
    ],
-   "response": "LC3 en de vereniging Anita verklaarden dat er op 15 december al een bijeenkomst is gepland met de nationale vakbondssecretariaten, en noemden de voorstelling van zaken door de vakbond misleidend, aldus shippingitaly.it.",
+   "response": "LC3 en werkgeversvereniging Anita verklaarden dat beschuldigingen van het weigeren van dialoog misleidend waren en merkten op dat er een bijeenkomst was gepland met nationale confederaties voor 15 december.",
    "updates": [
-    "Uiltrasporti meldde een deelnamegraad van 80% onder werknemers in Genua en La Spezia voor de eerste stakingdag.",
-    "Gefaseerde werkneerleggingen van twee uur per dienst zijn van start gegaan en zullen naar verwachting doorduren tot 11 december, met een volledige dagstaking gepland voor 12 december."
+    "Chauffeurs hielden de eerste volledige stakingsdag op de bases in Genua en La Spezia.",
+    "Uiltrasporti meldde een opkomst van 80 procent op de eerste stakingsdag toen de rollende tweeurenduoppots begonnen."
    ],
    "conflicts": [],
    "numbers": {}
