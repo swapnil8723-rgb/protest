@@ -20,85 +20,282 @@
   "justice"
  ],
  "kind": "one-day",
- "startedOn": "2026-12-12",
+ "startedOn": "2026-12-11",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence",
-  "sources-disagree"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
- "published": false,
+ "published": true,
  "tea": {
-  "why": "Protesters expressed anger over the killing of a Canadian Sikh activist and allegations of Indian government interference in Canada.",
-  "want": "Demonstrators demanded accountability for the killing of Hardeep Singh Nijjar and opposed the Indian prime minister's visit.",
-  "changed": "Dec 12: Sikh activists demonstrated outside the Rogers Centre in Toronto during a rally held by Indian Prime Minister Narendra Modi."
+  "why": "Sikh activists protested against Indian Prime Minister Narendra Modi's visit to Canada and the normalisation of bilateral relations.",
+  "want": "Protesters demanded accountability over the killing of Hardeep Singh Nijjar and opposed closer economic and political ties with India.",
+  "changed": "Dec 11, 2026: Sikh protesters gathered outside the Rogers Centre in Toronto while PM Modi held a rally inside."
  },
- "summary": "On December 12, 2026, Sikh activists and pro-Khalistan demonstrators gathered outside the Rogers Centre in downtown Toronto to protest a visit by Indian Prime Minister Narendra Modi. The protest coincided with a diaspora rally inside the stadium organised by the Canada India Friendship Foundation. Demonstrators carried yellow Khalistan flags, placards, and images of Hardeep Singh Nijjar, the Canadian Sikh activist shot dead in British Columbia in June 2023, while also displaying a life-sized image of Modi in a makeshift prison cell. Tensions arose as anti-India protesters and pro-India supporters exchanged insults across the street. A heavy police presence, involving Toronto police working with the RCMP, Ontario Provincial Police, and Peel Regional Police, maintained a designated protest zone at Roundhouse Park, shut down local roads including Bremner Boulevard, and deployed officers to keep rival groups separated until the crowds dispersed.",
+ "summary": "On December 11, 2026, Sikh activists and pro-Khalistan demonstrators held protests outside the Rogers Centre in downtown Toronto to coincide with a high-profile visit and rally by Indian Prime Minister Narendra Modi. Demonstrators waved yellow flags, displayed posters of slain Canadian Sikh activist Hardeep Singh Nijjar, and criticized the Canadian government for normalising relations with India. The protests were largely peaceful, though tense exchanges occurred across the street between demonstrators and Modi supporters, prompting police intervention to keep the groups separated. Two protesters also briefly displayed flags and raised separatist slogans inside the venue during the event. Authorities deployed a heavy police presence and closed surrounding roads.",
  "organizers": [
-  "Canada India Friendship Foundation"
+  "Sikh Federation of Canada",
+  "Sikhs for Justice"
  ],
  "demands": [
-  "Justice for Hardeep Singh Nijjar",
-  "End to alleged Indian government interference in Canada"
+  "Accountability regarding the killing of Hardeep Singh Nijjar",
+  "Opposition to Canada normalising relations with India",
+  "Protesting Indian government involvement in violence on Canadian soil"
  ],
- "response": "Police deployed a heavy presence, closed downtown roads around the Rogers Centre, set up a designated protest zone at Roundhouse Park, and kept rival groups separated. According to Reuters, around 100 demonstrators gathered, while Al Jazeera described hundreds taking part.",
+ "response": "Police maintained a heavy presence, closed surrounding roads, and intervened to separate demonstrators and supporters after verbal confrontations. According to Al Jazeera and Reuters, crowds eventually dispersed.",
  "numbers": {
   "crowd": {
    "value": 100,
    "text": "Reuters reported that around 100, mostly Sikh, demonstrators gathered outside the stadium, while Al Jazeera described…",
    "sources": [
-    2
+    2,
+    4
    ]
   }
  },
  "updates": [
   {
-   "at": "2026-12-12",
-   "text": "Sikh activists and pro-Khalistan demonstrators protested outside the Rogers Centre in Toronto during a rally by Indian Prime Minister Narendra Modi.",
+   "at": "2026-12-11",
+   "text": "Pro-Khalistan demonstrators began gathering outside the Rogers Centre around noon ahead of Prime Minister Modi's rally.",
    "sources": [
-    1,
-    2
+    2,
+    3
+   ]
+  },
+  {
+   "at": "2026-12-11",
+   "text": "Police closed roads around the Rogers Centre and set up a designated protest zone at Roundhouse Park.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "at": "2026-12-11",
+   "text": "Tensions rose and police intervened after some demonstrators crossed the street, leading to heated exchanges between groups.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "at": "2026-12-11",
+   "text": "Two protesters displayed Khalistani flags and slogans inside the stadium during Prime Minister Modi's address.",
+   "sources": [
+    4
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
+   "url": "https://www.thehindu.com/news/national/pm-modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/article71803828.ece",
+   "publisher": "thehindu.com",
+   "title": "PM Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests",
+   "publishedAt": "2026-12-11T11:49:35.000Z"
+  },
+  {
+   "n": 2,
+   "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+   "publisher": "aljazeera.com",
+   "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+   "publishedAt": "2026-12-11T21:57:05.000Z"
+  },
+  {
+   "n": 3,
    "url": "https://www.ctvnews.ca/edmonton/toronto/article/rally-for-indian-pm-modi-at-rogers-centre-prompts-downtown-toronto-road-closures/",
    "publisher": "ctvnews.ca",
    "title": "Rally for Indian PM Modi at Rogers Centre prompts downtown Toronto road closures",
    "publishedAt": "2026-12-12T01:34:00.735Z"
   },
   {
-   "n": 2,
+   "n": 4,
    "url": "https://wenewsenglish.com/indian-prime-minister-narendra-modis-toronto-rally-overshadowed-by-khalistan-protests/",
    "publisher": "wenewsenglish.com",
    "title": "Indian Prime Minister Narendra Modi’s Toronto Rally Overshadowed By Khalistan Protests",
    "publishedAt": "2026-12-12T08:28:52.000Z"
   }
  ],
- "conflicts": [
-  "Reuters reported around 100 demonstrators gathered, while Al Jazeera described hundreds of people taking part."
- ],
- "confidence": 0.55,
- "publishers": 2,
- "reports24h": 3,
- "reportsPrev24h": 0,
- "reports48h": 3,
- "firstSeenAt": "2026-12-12T12:54:32.565Z",
+ "conflicts": [],
+ "confidence": 0.91,
+ "publishers": 4,
+ "reports24h": 5,
+ "reportsPrev24h": 1,
+ "reports48h": 6,
+ "firstSeenAt": "2026-12-11T12:53:32.600Z",
  "lastReportAt": "2026-12-12T08:28:52.000Z",
- "lastCheckedAt": "2026-12-12T12:55:53.214Z",
- "updatedAt": "2026-12-12T12:55:52.935Z",
- "endedOn": "2026-12-12",
+ "lastCheckedAt": "2026-12-12T16:55:04.971Z",
+ "updatedAt": "2026-12-12T16:53:57.291Z",
+ "endedOn": "2026-12-11",
  "responseSources": [
-  1,
-  2
+  2,
+  3,
+  4
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-12T12:55:52.935Z",
- "summaryOf": "72984a6eb9f3"
+ "summarizedAt": "2026-12-12T16:53:57.291Z",
+ "summaryOf": "28e2b8367745",
+ "publishedAt": "2026-12-12T16:55:04.971Z",
+ "i18n": {
+  "of": "24069e69860c3c75",
+  "at": "2026-12-12T16:57:09.846Z",
+  "tries": 1,
+  "es": {
+   "title": "Activistas sijs protestan contra la visita del primer ministro indio Modi frente al Rogers Centre",
+   "seoTitle": "Protesta sij en Toronto contra el primer ministro Modi",
+   "tea": {
+    "why": "Activistas sijs protestaron contra la visita del primer ministro indio Narendra Modi a Canadá y la normalización de las relaciones bilaterales.",
+    "want": "Los manifestantes exigieron rendición de cuentas por el asesinato de Hardeep Singh Nijjar y se opusieron a estrechar los lazos económicos y políticos con la India.",
+    "changed": "11 de diciembre de 2026: manifestantes sijs se reunieron frente al Rogers Centre en Toronto mientras el primer ministro Modi celebraba un mitin en el interior."
+   },
+   "summary": "El 11 de diciembre de 2026, activistas sijs y manifestantes pro-Khalistan realizaron protestas frente al Rogers Centre en el centro de Toronto para coincidir con una visita y un mitin de alto perfil del primer ministro indio Narendra Modi. Los manifestantes ondearon banderas amarillas, mostraron carteles del activista sij canadiense asesinado Hardeep Singh Nijjar y criticaron al gobierno canadiense por normalizar las relaciones con la India. Las protestas fueron en gran medida pacíficas, aunque se produjeron intercambios tensos al otro lado de la calle entre los manifestantes y los partidarios de Modi, lo que provocó la intervención de la policía para mantener a los grupos separados. Dos manifestantes también mostraron brevemente banderas y corearon consignas separatistas dentro del recinto durante el evento. Las autoridades desplegaron una fuerte presencia policial y cerraron las carreteras circundantes.",
+   "demands": [
+    "Rendición de cuentas sobre el asesinato de Hardeep Singh Nijjar",
+    "Oposición a que Canadá normalice las relaciones con la India",
+    "Protesta contra la implicación del gobierno indio en actos de violencia en suelo canadiense"
+   ],
+   "response": "La policía mantuvo una fuerte presencia, cerró las carreteras circundantes e intervino para separar a los manifestantes y a los partidarios tras los enfrentamientos verbales. Según Al Jazeera y Reuters, las multitudes finalmente se dispersaron.",
+   "updates": [
+    "Los manifestantes pro-Khalistan comenzaron a reunirse frente al Rogers Centre alrededor del mediodía antes del mitin del primer ministro Modi.",
+    "La policía cerró las carreteras alrededor del Rogers Centre y estableció una zona de protesta designada en Roundhouse Park.",
+    "Las tensiones aumentaron y la policía intervino después de que algunos manifestantes cruzaran la calle, lo que dio lugar a intercambios acalorados entre los grupos.",
+    "Dos manifestantes mostraron banderas y consignas de Khalistan dentro del estadio durante el discurso del primer ministro Modi."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "Reuters informó que alrededor de 100 manifestantes, en su mayoría sijs, se reunieron fuera del estadio, mientras que Al Jazeera describió..."
+   }
+  },
+  "fr": {
+   "title": "Des militants sikhs manifestent contre la visite du Premier ministre indien Modi devant le Rogers Centre",
+   "seoTitle": "Manifestation sikh à Toronto contre le PM Modi",
+   "tea": {
+    "why": "Des militants sikhs ont manifesté contre la visite du Premier ministre indien Narendra Modi au Canada et la normalisation des relations bilatérales.",
+    "want": "Les manifestants ont exigé des comptes sur le meurtre de Hardeep Singh Nijjar et se sont opposés au renforcement des liens économiques et politiques avec l'Inde.",
+    "changed": "11 décembre 2026 : des manifestants sikhs se sont rassemblés devant le Rogers Centre à Toronto pendant que le Premier ministre Modi tenait un rassemblement à l'intérieur."
+   },
+   "summary": "Le 11 décembre 2026, des militants sikhs et des manifestants pro-Khalistan ont organisé des manifestations devant le Rogers Centre dans le centre-ville de Toronto pour coïncider avec une visite et un rassemblement très médiatisés du Premier ministre indien Narendra Modi. Les manifestants ont agité des drapeaux jaunes, affiché des portraits de l'activiste sikh canadien assassiné Hardeep Singh Nijjar et critiqué le gouvernement canadien pour la normalisation des relations avec l'Inde. Les manifestations ont été largement pacifiques, bien que des échanges tendus aient eu lieu de l'autre côté de la rue entre les manifestants et les partisans de Modi, ce qui a nécessité l'intervention de la police pour séparer les groupes. Deux manifestants ont également brièvement déployé des drapeaux et scandé des slogans séparatistes à l'intérieur du site pendant l'événement. Les autorités ont déployé une forte présence policière et fermé les routes environnantes.",
+   "demands": [
+    "Responsabilité concernant le meurtre de Hardeep Singh Nijjar",
+    "Opposition à la normalisation des relations entre le Canada et l'Inde",
+    "Protestation contre l'implication du gouvernement indien dans des actes de violence sur le sol canadien"
+   ],
+   "response": "La police a maintenu une forte présence, fermé les routes environnantes et est intervenue pour séparer les manifestants et les partisans après des confrontations verbales. Selon Al Jazeera et Reuters, les foules se sont finalement dispersées.",
+   "updates": [
+    "Les manifestants pro-Khalistan ont commencé à se rassembler devant le Rogers Centre vers midi avant le rassemblement du Premier ministre Modi.",
+    "La police a fermé les routes autour du Rogers Centre et a mis en place une zone de manifestation désignée à Roundhouse Park.",
+    "Les tensions sont montées et la police est intervenue après que certains manifestants ont traversé la rue, menant à des échanges houleux entre les groupes.",
+    "Deux manifestants ont déployé des drapeaux et des slogans khalistanais à l'intérieur du stade pendant le discours du Premier ministre Modi."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "Reuters a rapporté qu'environ 100 manifestants, principalement sikhs, s'étaient rassemblés devant le stade, tandis qu'Al Jazeera a décrit..."
+   }
+  },
+  "de": {
+   "title": "Sikh-Aktivisten protestieren gegen den Besuch des indischen Premierministers Modi vor dem Rogers Centre",
+   "seoTitle": "Sikh-Protest in Toronto gegen Premierminister Modi",
+   "tea": {
+    "why": "Sikh-Aktivisten protestierten gegen den Besuch des indischen Premierministers Narendra Modi in Kanada und die Normalisierung der bilateralen Beziehungen.",
+    "want": "Die Demonstranten forderten Rechenschaft über die Tötung von Hardeep Singh Nijjar und lehnten engere wirtschaftliche und politische Beziehungen zu Indien ab.",
+    "changed": "11. Dezember 2026: Sikh-Demonstranten versammelten sich vor dem Rogers Centre in Toronto, während Premierminister Modi im Inneren eine Kundgebung abhielt."
+   },
+   "summary": "Am 11. Dezember 2026 hielten Sikh-Aktivisten und Pro-Khalistan-Demonstranten Proteste vor dem Rogers Centre in der Innenstadt von Toronto ab, die mit einem hochkarätigen Besuch und einer Kundgebung des indischen Premierministers Narendra Modi zusammenfielen. Die Demonstranten schwenkten gelbe Flaggen, zeigten Plakate des getöteten kanadischen Sikh-Aktivisten Hardeep Singh Nijjar und kritisierten die kanadische Regierung für die Normalisierung der Beziehungen zu Indien. Die Proteste verliefen weitgehend friedlich, obwohl es auf der anderen Straßenseite zu spannungsgeladenen Wortgefechten zwischen Demonstranten und Modi-Anhängern kam, was ein Eingreifen der Polizei erforderte, um die Gruppen zu trennen. Zwei Demonstranten zeigten während der Veranstaltung kurzzeitig Flaggen und riefen separatistische Parolen im Stadion. Die Behörden zeigten eine starke Polizeipräsenz und sperrten die umliegenden Straßen.",
+   "demands": [
+    "Rechenschaftspflicht bezüglich der Tötung von Hardeep Singh Nijjar",
+    "Widerstand gegen die Normalisierung der Beziehungen Kanadas zu Indien",
+    "Protest gegen die Verwicklung der indischen Regierung in Gewalt auf kanadischem Boden"
+   ],
+   "response": "Die Polizei hielt eine starke Präsenz aufrecht, sperrte umliegende Straßen und griff nach verbalen Konfrontationen ein, um Demonstranten und Anhänger zu trennen. Laut Al Jazeera und Reuters lösten sich die Menschenmengen schließlich auf.",
+   "updates": [
+    "Pro-Khalistan-Demonstranten begannen sich gegen Mittag vor dem Rogers Centre vor der Kundgebung von Premierminister Modi zu versammeln.",
+    "Die Polizei sperrte Straßen rund um das Rogers Centre und richtete eine ausgewiesene Protestzone im Roundhouse Park ein.",
+    "Die Spannungen nahmen zu und die Polizei griff ein, nachdem einige Demonstranten die Straße überquert hatten, was zu hitzigen Wortgefechten zwischen den Gruppen führte.",
+    "Zwei Demonstranten zeigten während der Rede von Premierminister Modi Khalistan-Flaggen und Parolen im Stadion."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "Reuters berichtete, dass sich etwa 100, hauptsächlich Sikh-Demonstranten vor dem Stadion versammelten, während Al Jazeera beschrieb..."
+   }
+  },
+  "it": {
+   "title": "Attivisti sikh protestano contro la visita del primo ministro indiano Modi fuori dal Rogers Centre",
+   "seoTitle": "Protesta sikh a Toronto contro il primo ministro Modi",
+   "tea": {
+    "why": "Gli attivisti sikh hanno protestato contro la visita del primo ministro indiano Narendra Modi in Canada e la normalizzazione delle relazioni bilaterali.",
+    "want": "I manifestanti hanno chiesto giustizia per l'uccisione di Hardeep Singh Nijjar e si sono opposti a legami economici e politici più stretti con l'India.",
+    "changed": "11 dicembre 2026: i manifestanti sikh si sono radunati fuori dal Rogers Centre a Toronto mentre il primo ministro Modi teneva un comizio all'interno."
+   },
+   "summary": "L'11 dicembre 2026, attivisti sikh e manifestanti pro-Khalistan hanno tenuto proteste fuori dal Rogers Centre nel centro di Toronto in concomitanza con una visita e un comizio di alto profilo del primo ministro indiano Narendra Modi. I manifestanti hanno sventolato bandiere gialle, esposto poster dell'attivista sikh canadese ucciso Hardeep Singh Nijjar e criticato il governo canadese per la normalizzazione delle relazioni con l'India. Le proteste sono state in gran parte pacifiche, sebbene si siano verificati scambi tesi dall'altra parte della strada tra i manifestanti e i sostenitori di Modi, spingendo la polizia a intervenire per mantenere separati i gruppi. Due manifestanti hanno anche mostrato brevemente bandiere e scandito slogan separatisti all'interno della sede durante l'evento. Le autorità hanno schierato una forte presenza di polizia e chiuso le strade circostanti.",
+   "demands": [
+    "Responsabilità riguardo all'uccisione di Hardeep Singh Nijjar",
+    "Opposizione alla normalizzazione delle relazioni tra Canada e India",
+    "Protesta contro il coinvolgimento del governo indiano in atti di violenza sul suolo canadese"
+   ],
+   "response": "La polizia ha mantenuto una forte presenza, chiuso le strade circostanti ed è intervenuta per separare i manifestanti e i sostenitori dopo i confronti verbali. Secondo Al Jazeera e Reuters, la folla si è infine dispersa.",
+   "updates": [
+    "I manifestanti pro-Khalistan hanno iniziato a radunarsi fuori dal Rogers Centre verso mezzogiorno prima del comizio del primo ministro Modi.",
+    "La polizia ha chiuso le strade intorno al Rogers Centre e ha allestito una zona di protesta designata a Roundhouse Park.",
+    "La tensione è salita e la polizia è intervenuta dopo che alcuni manifestanti hanno attraversato la strada, portando a scambi accesi tra i gruppi.",
+    "Due manifestanti hanno mostrato bandiere e slogan khalistani all'interno dello stadio durante il discorso del primo ministro Modi."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "Reuters ha riferito che circa 100 manifestanti, per lo più sikh, si sono radunati fuori dallo stadio, mentre Al Jazeera ha descritto..."
+   }
+  },
+  "pt": {
+   "title": "Ativistas sikhs protestam contra a visita do primeiro-ministro indiano Modi fora do Rogers Centre",
+   "seoTitle": "Protesto sikh em Toronto contra o primeiro-ministro Modi",
+   "tea": {
+    "why": "Ativistas sikhs protestaram contra a visita do primeiro-ministro indiano Narendra Modi ao Canadá e a normalização das relações bilaterais.",
+    "want": "Os manifestantes exigiram responsabilidade pelo assassinato de Hardeep Singh Nijjar e opuseram-se a laços económicos e políticos mais estreitos com a Índia.",
+    "changed": "11 de dezembro de 2026: manifestantes sikhs reuniram-se fora do Rogers Centre em Toronto enquanto o primeiro-ministro Modi realizava um comício no interior."
+   },
+   "summary": "A 11 de dezembro de 2026, ativistas sikhs e manifestantes pró-Khalistan realizaram protestos fora do Rogers Centre no centro de Toronto para coincidir com uma visita e um comício de alto nível do primeiro-ministro indiano Narendra Modi. Os manifestantes agitaram bandeiras amarelas, exibiram cartazes do ativista sikh canadiano assassinado Hardeep Singh Nijjar e criticaram o governo canadiano pela normalização das relações com a Índia. Os protestos foram em grande parte pacíficos, embora tenham ocorrido trocas tensas do outro lado da rua entre os manifestantes e os apoiantes de Modi, levando a polícia a intervir para manter os grupos separados. Dois manifestantes também exibiram brevemente bandeiras e gritaram slogans separatistas dentro do local durante o evento. As autoridades destacaram uma forte presença policial e fecharam as estradas circundantes.",
+   "demands": [
+    "Responsabilidade relativamente ao assassinato de Hardeep Singh Nijjar",
+    "Oposição à normalização das relações do Canadá com a Índia",
+    "Protesto contra o envolvimento do governo indiano em atos de violência em solo canadiano"
+   ],
+   "response": "A polícia manteve uma forte presença, fechou as estradas circundantes e interveio para separar os manifestantes e os apoiantes após confrontos verbais. Segundo a Al Jazeera e a Reuters, as multidões acabaram por se dispersar.",
+   "updates": [
+    "Os manifestantes pró-Khalistan começaram a reunir-se fora do Rogers Centre por volta do meio-dia antes do comício do primeiro-ministro Modi.",
+    "A polícia fechou as estradas em redor do Rogers Centre e estabeleceu uma zona de protesto designada no Roundhouse Park.",
+    "As tensões aumentaram e a polícia interveio depois de alguns manifestantes terem atravessado a rua, levando a trocas acaloradas entre os grupos.",
+    "Dois manifestantes exibiram bandeiras e slogans khalistanis dentro do estádio durante o discurso do primeiro-ministro Modi."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "A Reuters informou que cerca de 100 manifestantes, na sua maioria sikhs, se reuniram fora do estádio, enquanto a Al Jazeera descreveu..."
+   }
+  },
+  "nl": {
+   "title": "Sikh-activisten protesteren tegen bezoek van Indiase premier Modi buiten Rogers Centre",
+   "seoTitle": "Sikh-protest in Toronto tegen premier Modi",
+   "tea": {
+    "why": "Sikh-activisten protesteerden tegen het bezoek van de Indiase premier Narendra Modi aan Canada en de normalisering van de bilaterale betrekkingen.",
+    "want": "De demonstranten eisten verantwoording over de moord op Hardeep Singh Nijjar en verzetten zich tegen nauwere economische en politieke banden met India.",
+    "changed": "11 december 2026: Sikh-demonstranten verzamelden zich buiten het Rogers Centre in Toronto terwijl premier Modi binnen een bijeenkomst hield."
+   },
+   "summary": "Op 11 december 2026 hielden Sikh-activisten en pro-Khalistan-demonstranten protesten buiten het Rogers Centre in het centrum van Toronto, samenvallend met een spraakmakend bezoek en een bijeenkomst van de Indiase premier Narendra Modi. De demonstranten zwaaiden met gele vlaggen, toonden posters van de vermoorde Canadese Sikh-activist Hardeep Singh Nijjar en bekritiseerden de Canadese regering voor het normaliseren van de betrekkingen met India. De protesten verliepen grotendeels vreedzaam, hoewel er aan de overkant van de straat gespannen uitwisselingen plaatsvonden tussen demonstranten en aanhangers van Modi, wat leidde tot politie-ingrijpen om de groepen gescheiden te houden. Twee demonstranten toonden tijdens het evenement ook kort vlaggen en riepen separatistische slogans in het stadion. De autoriteiten zetten een zware politieaanwezigheid in en sloten omliggende wegen af.",
+   "demands": [
+    "Verantwoording met betrekking tot de moord op Hardeep Singh Nijjar",
+    "Verzet tegen de normalisering van de betrekkingen tussen Canada en India",
+    "Protest tegen de betrokkenheid van de Indiase regering bij geweld op Canadese bodem"
+   ],
+   "response": "De politie handhaafde een zware aanwezigheid, sloot omliggende wegen af en greep in om demonstranten en aanhangers te scheiden na verbale confrontaties. Volgens Al Jazeera en Reuters verspreidden de menigten zich uiteindelijk.",
+   "updates": [
+    "Pro-Khalistan-demonstranten begonnen zich rond het middaguur buiten het Rogers Centre te verzamelen voorafgaand aan de bijeenkomst van premier Modi.",
+    "De politie sloot wegen rond het Rogers Centre en stelde een aangewezen protestzone in bij Roundhouse Park.",
+    "De spanningen liepen op en de politie greep in nadat sommige demonstranten de straat overstaken, wat leidde tot verhitte uitwisselingen tussen de groepen.",
+    "Twee demonstranten toonden Khalistani-vlaggen en slogans in het stadion tijdens de toespraak van premier Modi."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "crowd": "Reuters meldde dat ongeveer 100, voornamelijk Sikh-demonstranten zich buiten het stadion verzamelden, terwijl Al Jazeera beschreef..."
+   }
+  }
+ }
 }
