@@ -13,7 +13,7 @@
   "citySlug": "rome",
   "regionSlug": "lazio"
  },
- "scope": "multi-city",
+ "scope": "local",
  "causes": [
   "labour",
   "transport"
@@ -23,48 +23,66 @@
  "status": "scheduled",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Airport ground handling and security personnel called a strike over working conditions and labor disputes.",
-  "want": "Better working conditions and labor rights for ground handling and security personnel.",
-  "changed": "Dec 12: According to reports, the union FAST-Confsal and Filcams Cgil announced upcoming strikes for December 14 at Rome and Pisa airports."
+  "why": "Airport ground and security staff announced a strike to protest working conditions and disputes.",
+  "want": "Better working conditions and improved labor terms.",
+  "changed": "Dec 11: The FAST-Confsal union confirmed a 24-hour strike for ground handling staff and an 8-hour stoppage for security personnel."
  },
- "summary": "Airport ground handling and security personnel in Rome and Pisa have announced industrial action scheduled for December 14, 2026. The strikes, organized by the trade unions FAST-Confsal and Filcams Cgil, will impact operations at Rome's Fiumicino and Ciampino airports as well as Pisa airport. Aviation Services ground staff plan to walk out for 24 hours, while ADR Security personnel handling passenger screenings in Rome will stop work for eight hours. In Pisa, Securpol security employees plan a four-hour stoppage. The actions are expected to cause delays, cancellations, and long queues, though Italian regulations protect specific time bands and essential connections during the disruption.",
+ "summary": "Airport ground handling and security personnel at Rome Fiumicino, Rome Ciampino, and Pisa airports have announced strike actions for December 14, 2026. Organized by unions including FAST-Confsal and Filcams Cgil, the industrial action involves a 24-hour stoppage by Aviation Services ground staff in Rome, an 8-hour strike by ADR Security personnel handling security checks in Rome, and a 4-hour walkout by Securpol staff in Pisa. The protests are expected to cause flight delays and cancellations, though protected time windows and essential island connections remain in place according to regulatory rules.",
  "organizers": [
   "FAST-Confsal",
   "Filcams Cgil"
  ],
  "demands": [
   "Improved working conditions",
-  "Fair labor agreements"
+  "Fair labor agreements for ground and security staff"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {},
  "updates": [
   {
-   "at": "2026-12-12",
-   "text": "Trade unions FAST-Confsal and Filcams Cgil announced strikes for December 14 affecting airports in Rome and Pisa.",
+   "at": "2026-12-11",
+   "text": "The FAST-Confsal union confirmed the 24-hour strike for ground handling staff and 8-hour strike for security staff in Rome.",
    "sources": [
-    1,
+    1
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "The Polish Ministry of Foreign Affairs issued a travel warning regarding the scheduled strikes at Roman airports.",
+   "sources": [
     2
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "Media reports detailed the inclusion of Pisa airport alongside Rome due to a 4-hour stoppage called by Filcams Cgil.",
+   "sources": [
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
+   "url": "https://www.missionline.it/sciopero-aerei-dicembre-2026-voli-garantiti-enac-rimborsi/",
+   "publisher": "missionline.it",
+   "title": "Sciopero aerei dicembre 2026: confermato lo stop a Roma il 14 dicembre e Bologna il 15-16. Fasce ENAC e rimborsi | Missionline",
+   "publishedAt": "2026-12-11T15:21:54.000Z"
+  },
+  {
+   "n": 2,
    "url": "https://bezprawnik.pl/strajk-wlochy-loty/",
    "publisher": "bezprawnik.pl",
    "title": "Obsługa naziemna lotnisk w Rzymie zapowiedziała strajk na 14 grudnia. Za odwołany lot Ryanair i Wizz Air mogą nie zapłacić 250 euro",
    "publishedAt": "2026-12-12T11:55:00.000Z"
   },
   {
-   "n": 2,
+   "n": 3,
    "url": "https://www.ilgiornaledipantelleria.it/sciopero-aerei-del-14-dicembre-stop-a-fiumicino-ciampino-e-pisa-cosa-sapere-sui-voli-garantiti/",
    "publisher": "ilgiornaledipantelleria.it",
    "title": "Sciopero aerei del 14 dicembre: stop a Fiumicino, Ciampino e Pisa. Cosa sapere sui voli garantiti",
@@ -72,147 +90,161 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
+ "confidence": 0.8,
+ "publishers": 3,
  "reports24h": 2,
- "reportsPrev24h": 0,
- "reports48h": 2,
+ "reportsPrev24h": 1,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-12T20:52:30.325Z",
  "lastReportAt": "2026-12-12T18:19:32.000Z",
- "lastCheckedAt": "2026-12-13T04:54:23.409Z",
- "updatedAt": "2026-12-13T04:54:17.163Z",
+ "lastCheckedAt": "2026-12-13T08:49:55.477Z",
+ "updatedAt": "2026-12-13T08:48:56.238Z",
  "distinctFrom": [
   "e1c768d159e",
-  "e777f8e5480"
+  "e777f8e5480",
+  "e4d67176705",
+  "ee0948e89f5"
  ],
  "searchedAt": "2026-12-13T00:50:46.759Z",
  "endedOn": "2026-12-14",
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-13T04:54:17.163Z",
- "summaryOf": "2b1977872171",
+ "summarizedAt": "2026-12-13T08:48:56.238Z",
+ "summaryOf": "e008dd321ea3",
  "publishedAt": "2026-12-13T04:54:23.409Z",
  "i18n": {
-  "of": "3011d04725dd6f8a",
-  "at": "2026-12-13T04:55:58.379Z",
+  "of": "532ab9e28296fb39",
+  "at": "2026-12-13T08:52:03.775Z",
   "tries": 1,
   "es": {
-   "title": "El personal de tierra y seguridad aeroportuaria anuncia huelga en Roma y Pisa",
+   "title": "Personal de tierra y seguridad de aeropuertos anuncia huelga en Roma y Pisa",
    "seoTitle": "Huelga en aeropuertos de Roma y Pisa",
    "tea": {
-    "why": "El personal de asistencia en tierra y seguridad aeroportuaria convocó una huelga debido a las condiciones laborales y conflictos sindicales.",
-    "want": "Meores condiciones de trabajo y derechos laborales para el personal de asistencia en tierra y seguridad.",
-    "changed": "12 de dic: Según los informes, el sindicato FAST-Confsal y Filcams Cgil anunciaron próximas huelgas para el 14 de diciembre en los aeropuertos de Roma y Pisa."
+    "why": "El personal de tierra y seguridad de los aeropuertos anunció una huelga para protestar por las condiciones laborales y los conflictos.",
+    "want": "Mejores condiciones de trabajo y mejores términos laborales.",
+    "changed": "11 de diciembre: El sindicato FAST-Confsal confirmó una huelga de 24 horas para el personal de asistencia en tierra y un paro de 8 horas para el personal de seguridad."
    },
-   "summary": "El personal de asistencia en tierra y seguridad aeroportuaria en Roma y Pisa ha anunciado una acción de protesta prevista para el 14 de diciembre de 2026. Las huelgas, organizadas por los sindicatos FAST-Confsal y Filcams Cgil, afectarán las operaciones en los aeropuertos romanos de Fiumicino y Ciampino, así como en el aeropuerto de Pisa. El personal de tierra de Aviation Services planea un paro de 24 horas, mientras que el personal de seguridad de ADR encargado de los controles de pasajeros en Roma interrumpirá sus labores durante ocho horas. En Pisa, los empleados de seguridad de Securpol prevén un parón de cuatro horas. Se espera que las acciones provoquen retrasos, cancelaciones y largas filas, aunque la normativa italiana protege franjas horarias específicas y las conexiones esenciales durante la interrupción.",
+   "summary": "El personal de asistencia en tierra y de seguridad en los aeropuertos de Roma Fiumicino, Roma Ciampino y Pisa ha anunciado acciones de huelga para el 14 de diciembre de 2026. Organizada por sindicatos como FAST-Confsal y Filcams Cgil, la protesta incluye un paro de 24 horas del personal de tierra de Aviation Services en Roma, una huelga de 8 horas del personal de ADR Security encargado de los controles de seguridad en Roma, y un paro de 4 horas del personal de Securpol en Pisa. Se espera que las protestas causen retrasos y cancelaciones de vuelos, aunque se mantendrán las franjas horarias protegidas y las conexiones esenciales con las islas según las normas reglamentarias.",
    "demands": [
     "Mejores condiciones de trabajo",
-    "Acuerdos laborales justos"
+    "Acuerdos laborales justos para el personal de tierra y seguridad"
    ],
    "response": "No se ha informado de ninguna respuesta oficial en las fuentes.",
    "updates": [
-    "Los sindicatos FAST-Confsal y Filcams Cgil anunciaron huelgas para el 14 de diciembre que afectan a los aeropuertos de Roma y Pisa."
+    "El sindicato FAST-Confsal confirmó la huelga de 24 horas para el personal de asistencia en tierra y la huelga de 8 horas para el personal de seguridad en Roma.",
+    "El Ministerio de Asuntos Exteriores de Polonia emitió una advertencia de viaje sobre las huelgas programadas en los aeropuertos romanos.",
+    "Los informes de los medios detallaron la inclusión del aeropuerto de Pisa junto con Roma debido a un paro de 4 horas convocado por Filcams Cgil."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
    "title": "Le personnel au sol et de sécurité des aéroports annonce une grève à Rome et Pise",
-   "seoTitle": "Grève des aéroports de Rome et Pise",
+   "seoTitle": "Grève du personnel des aéroports de Rome et Pise",
    "tea": {
-    "why": "Le personnel de l'assistance en escale et de la sécurité aéroporturière a appelé à la grève en raison des conditions de travail et de conflits sociaux.",
-    "want": "De meilleures conditions de travail et des droits syndicaux pour le personnel au sol et de sécurité.",
-    "changed": "12 déc. : Selon les rapports, le syndicat FAST-Confsal et Filcams Cgil ont annoncé des grèves à venir pour le 14 décembre dans les aéroports de Rome et de Pise."
+    "why": "Le personnel au sol et de sécurité des aéroports a annoncé une grève pour protester contre les conditions de travail et les différends.",
+    "want": "De meilleures conditions de travail et des termes sociaux améliorés.",
+    "changed": "11 déc. : Le syndicat FAST-Confsal a confirmé une grève de 24 heures pour le personnel d'assistance en escale et un arrêt de 8 heures pour le personnel de sécurité."
    },
-   "summary": "Le personnel de l'assistance en escale et de la sécurité aéroporturière à Rome et à Pise a annoncé un mouvement de grève prévu pour le 14 décembre 2026. Les grèves, organisées par les syndicats FAST-Confsal et Filcams Cgil, perturberont les opérations dans les aéroports romains de Fiumicino et Ciampino ainsi qu'à l'aéroport de Pise. Le personnel au sol d'Aviation Services prévoit un arrêt de travail de 24 heures, tandis que le personnel de sécurité d'ADR chargé du contrôle des passagers à Rome cessera le travail pendant huit heures. À Pise, les employés de sécurité de Securpol prévoient un arrêt de quatre heures. Ces actions devraient entraîner des retards, des annulations et de longues files d'attente, bien que la réglementation italienne protège des créneaux horaires spécifiques et les liaisons essentielles pendant la perturbation.",
+   "summary": "Le personnel d'assistance en escale et de sécurité des aéroports de Rome Fiumicino, Rome Ciampino et Pise a annoncé des actions de grève pour le 14 décembre 2026. Organisée par des syndicats dont FAST-Confsal et Filcams Cgil, l'action syndicale comprend un arrêt de 24 heures du personnel au sol d'Aviation Services à Rome, une grève de 8 heures du personnel d'ADR Security assurant les contrôles de sécurité à Rome, et un débrayage de 4 heures du personnel de Securpol à Pise. Les protestations devraient entraîner des retards et des annulations de vols, bien que des fenêtres horaires protégées et des liaisons essentielles vers les îles soient maintenues conformément aux règles réglementaires.",
    "demands": [
     "Amélioration des conditions de travail",
-    "Accords de travail équitables"
+    "Accords de travail équitables pour le personnel au sol et de sécurité"
    ],
    "response": "Aucune réponse officielle signalée dans les sources.",
    "updates": [
-    "Les syndicats FAST-Confsal et Filcams Cgil ont annoncé des grèves pour le 14 décembre affectant les aéroports de Rome et de Pise."
+    "Le syndicat FAST-Confsal a confirmé la grève de 24 heures pour le personnel au sol et la grève de 8 heures pour le personnel de sécurité à Rome.",
+    "Le ministère polonais des Affaires étrangères a émis un avertissement aux voyageurs concernant les grèves prévues dans les aéroports romains.",
+    "Des reportages médiatiques ont détaillé l'inclusion de l'aéroport de Pise aux côtés de Rome en raison d'un arrêt de 4 heures appelé par Filcams Cgil."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
    "title": "Flughafen-Boden- und Sicherheitspersonal kündigt Streik in Rom und Pisa an",
-   "seoTitle": "Streik an Flughäfen in Rom und Pisa",
+   "seoTitle": "Streik des Flughafenpersonals in Rom und Pisa",
    "tea": {
-    "why": "Flughafen-Bodenabfertigungs- und Sicherheitspersonal rief wegen der Arbeitsbedingungen und Arbeitskonflikte zu einem Streik auf.",
-    "want": "Bessere Arbeitsbedingungen und Arbeitsrechte für Bodenabfertigungs- und Sicherheitspersonal.",
-    "changed": "12. Dez.: Berichten zufolge kündigten die Gewerkschaften FAST-Confsal und Filcams Cgil kommende Streiks für den 14. Dezember an den Flughäfen Rom und Pisa an."
+    "why": "Boden- und Sicherheitspersonal an Flughäfen hat einen Streik angekündigt, um gegen Arbeitsbedingungen und Streitigkeiten zu protestieren.",
+    "want": "Bessere Arbeitsbedingungen und verbesserte arbeitsrechtliche Bestimmungen.",
+    "changed": "11. Dez.: Die Gewerkschaft FAST-Confsal bestätigte einen 24-stündigen Streik für das Bodenabfertigungspersonal und einen 8-stündigen Arbeitskampf für das Sicherheitspersonal."
    },
-   "summary": "Flughafen-Bodenabfertigungs- und Sicherheitspersonal in Rom und Pisa hat Arbeitskampfmaßnahmen für den 14. Dezember 2026 angekündigt. Die von den Gewerkschaften FAST-Confsal und Filcams Cgil organisierten Streiks werden den Betrieb an den römischen Flughäfen Fiumicino und Ciampino sowie am Flughafen Pisa beeinträchtigen. Das Bodenpersonal von Aviation Services plant einen 24-stündigen Ausstand, während das ADR-Sicherheitspersonal, das die Fluggastkontrollen in Rom durchführt, die Arbeit für acht Stunden einstellen wird. In Pisa planen Securpol-Sicherheitsmitarbeiter eine vierstündige Arbeitsniederlegung. Es wird erwartet, dass die Maßnahmen zu Verspätungen, Annullierungen und langen Warteschlangen führen, obwohl die italienischen Vorschriften bestimmte Zeitfenster und wesentliche Verbindungen während der Störung schützen.",
+   "summary": "Bodenabfertigungs- und Sicherheitspersonal an den Flughäfen Rom Fiumicino, Rom Ciampino und Pisa hat Streikmaßnahmen für den 14. Dezember 2026 angekündigt. Organisiert von Gewerkschaften wie FAST-Confsal und Filcams Cgil, umfasst die Arbeitskampfmaßnahme einen 24-stündigen Ausstand des Bodenpersonals von Aviation Services in Rom, einen 8-stündigen Streik des Sicherheits- und Kontrollpersonals von ADR Security in Rom sowie einen 4-stündigen Ausstand des Securpol-Personals in Pisa. Es wird erwartet, dass die Proteste zu Flugverspätungen und -annullierungen führen, wobei geschützte Zeitfenster und wesentliche Inselverbindungen gemäß den regulatorischen Vorschriften bestehen bleiben.",
    "demands": [
     "Verbesserte Arbeitsbedingungen",
-    "Faire Arbeitsvereinbarungen"
+    "Fairer Arbeitsvertrag für Boden- und Sicherheitspersonal"
    ],
    "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
    "updates": [
-    "Die Gewerkschaften FAST-Confsal und Filcams Cgil kündigten Streiks für den 14. Dezember an, die Flughäfen in Rom und Pisa betreffen."
+    "Die Gewerkschaft FAST-Confsal bestätigte den 24-stündigen Streik für das Bodenpersonal und den 8-stündigen Streik für das Sicherheitspersonal in Rom.",
+    "Das polnische Außenministerium sprach eine Reisewarnung bezüglich der geplanten Streiks auf den römischen Flughäfen aus.",
+    "Medienberichte detaillierten die Einbeziehung des Flughafens Pisa neben Rom aufgrund eines von Filcams Cgil ausgerufenen 4-stündigen Ausstands."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
    "title": "Personale di terra e di sicurezza aeroportuale annuncia sciopero a Roma e Pisa",
-   "seoTitle": "Sciopero aeroporti di Roma e Pisa",
+   "seoTitle": "Sciopero del personale aeroportuale a Roma e Pisa",
    "tea": {
-    "why": "Il personale dei servizi di terra e di sicurezza aeroportuale ha proclamato uno sciopero a causa delle condizioni di lavoro e di controversie sindacali.",
-    "want": "Migliori condizioni di lavoro e diritti sindacali per il personale di terra e di sicurezza.",
-    "changed": "12 dic: secondo quanto riferito, il sindacato FAST-Confsal e Filcams Cgil hanno annunciato prossimi scioperi per il 14 dicembre negli aeroporti di Roma e Pisa."
+    "why": "Il personale di terra e di sicurezza aeroportuale ha annunciato uno sciopero per protestare contro le condizioni di lavoro e le controversie.",
+    "want": "Migliori condizioni di lavoro e termini contrattuali migliorati.",
+    "changed": "11 dic: Il sindacato FAST-Confsal ha confermato uno sciopero di 24 ore per il personale di terra e uno stop di 8 ore per il personale di sicurezza."
    },
-   "summary": "Il personale dei servizi di terra e di sicurezza aeroportuale a Roma e Pisa ha annunciato un'azione di sciopero prevista per il 14 dicembre 2026. Gli scioperi, organizzati dai sindacati FAST-Confsal e Filcams Cgil, influiranno sulle operazioni negli aeroporti romani di Fiumicino e Ciampino, nonché all'aeroporto di Pisa. Il personale di terra di Aviation Services prevede di incrociare le braccia per 24 ore, mentre il personale di sicurezza di ADR che gestisce i controlli passeggeri a Roma interromperà il lavoro per otto ore. A Pisa, i dipendenti della sicurezza di Securpol pianificano uno stop di quattro ore. Si prevede che le azioni provocheranno ritardi, cancellazioni e lunghe code, sebbene le normative italiane proteggano specifiche fasce orarie e i collegamenti essenziali durante l'interruzione.",
+   "summary": "Il personale di terra e di sicurezza degli aeroporti di Roma Fiumicino, Roma Ciampino e Pisa ha annunciato azioni di sciopero per il 14 dicembre 2026. Organizzata da sindacati tra cui FAST-Confsal e Filcams Cgil, l'agitazione sindacale prevede uno stop di 24 ore del personale di terra di Aviation Services a Roma, uno sciopero di 8 ore del personale di ADR Security addetto ai controlli di sicurezza a Roma e un'astensione di 4 ore del personale Securpol a Pisa. Le proteste dovrebbero causare ritardi e cancellazioni dei voli, sebbene le fasce orarie protette e i collegamenti essenziali con le isole rimangano garantiti secondo le norme regolamentari.",
    "demands": [
     "Migliori condizioni di lavoro",
-    "Accordi di lavoro equi"
+    "Accordi di lavoro equi per il personale di terra e di sicurezza"
    ],
-   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
+   "response": "Nessuna risposta ufficiale segnalata nelle fonti.",
    "updates": [
-    "I sindacati FAST-Confsal e Filcams Cgil hanno annunciato scioperi per il 14 dicembre che interessano gli aeroporti di Roma e Pisa."
+    "Il sindacato FAST-Confsal ha confermato lo sciopero di 24 ore per il personale di terra e lo sciopero di 8 ore per il personale di sicurezza a Roma.",
+    "Il Ministero degli Affari Esteri polacco ha emesso un avviso di viaggio in merito agli scioperi programmati negli aeroporti romani.",
+    "I rapporti dei media hanno dettagliato l'inclusione dell'aeroporto di Pisa insieme a Roma a causa di uno stop di 4 ore proclamato da Filcams Cgil."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "pt": {
-   "title": "Pessoal de terra e segurança aeroportuária anuncia greve em Roma e Pisa",
-   "seoTitle": "Greve em aeroportos de Roma e Pisa",
+   "title": "Pessoal de terra e segurança de aeroportos anuncia greve em Roma e Pisa",
+   "seoTitle": "Greve do pessoal aeroportuário em Roma e Pisa",
    "tea": {
-    "why": "O pessoal de assistência em terra e segurança aeroportuária convocou uma greve devido a condições de trabalho e litígios laborais.",
-    "want": "Melhores condições de trabalho e direitos laborais para o pessoal de assistência em terra e segurança.",
-    "changed": "12 de dez: Segundo relatos, o sindicato FAST-Confsal e a Filcams Cgil anunciaram greves para o dia 14 de dezembro nos aeroportos de Roma e Pisa."
+    "why": "O pessoal de terra e segurança dos aeroportos anunciou uma greve para protestar contra as condições de trabalho e litígios.",
+    "want": "Melhores condições de trabalho e termos laborais melhorados.",
+    "changed": "11 de dez.: O sindicato FAST-Confsal confirmou uma greve de 24 horas para o pessoal de assistência em terra e uma paralisação de 8 horas para o pessoal de segurança."
    },
-   "summary": "O pessoal de assistência em terra e segurança aeroportuária em Roma e Pisa anunciou uma ação de greve agendada para 14 de dezembro de 2026. As greves, organizadas pelos sindicatos FAST-Confsal e Filcams Cgil, afetarão as operações nos aeroportos romanos de Fiumicino e Ciampino, bem como no aeroporto de Pisa. O pessoal de terra da Aviation Services planeia uma paralisação de 24 horas, enquanto o pessoal de segurança da ADR responsável pelo rastreio de passageiros em Roma parará de trabalhar durante oito horas. Em Pisa, os funcionários de segurança da Securpol planeiam uma paralisação de quatro horas. Espera-se que as ações causem atrasos, cancelamentos e longas filas, embora os regulamentos italianos protejam faixas horárias específicas e ligações essenciais durante a perturbação.",
+   "summary": "O pessoal de assistência em terra e segurança nos aeroportos de Roma Fiumicino, Roma Ciampino e Pisa anunciou ações de greve para 14 de dezembro de 2026. Organizada por sindicatos incluindo FAST-Confsal e Filcams Cgil, a ação sindical envolve uma paralisação de 24 horas pelo pessoal de terra da Aviation Services em Roma, uma greve de 8 horas pelo pessoal da ADR Security responsável pelos controlos de segurança em Roma, e uma paralisação de 4 horas pelo pessoal da Securpol em Pisa. Espera-se que os protestos causem atrasos e cancelamentos de voos, embora as janelas horárias protegidas e as ligações essenciais às ilhas permaneçam em vigor de acordo com as regras regulamentares.",
    "demands": [
-    "Melhores condições de trabalho",
-    "Acordos laborais justos"
+    "Condições de trabalho melhoradas",
+    "Acordos laborais justos para o pessoal de terra e segurança"
    ],
    "response": "Nenhuma resposta oficial relatada nas fontes.",
    "updates": [
-    "Os sindicatos FAST-Confsal e Filcams Cgil anunciaram greves para o dia 14 de dezembro que afetam os aeroportos em Roma e Pisa."
+    "O sindicato FAST-Confsal confirmou a greve de 24 horas para o pessoal de assistência em terra e a greve de 8 horas para o pessoal de segurança em Roma.",
+    "O Ministério dos Negócios Estrangeiros da Polónia emitiu um aviso de viagem relativo às greves agendadas nos aeroportos romanos.",
+    "Notícias dos meios de comunicação detalharam a inclusão do aeroporto de Pisa a par de Roma devido a uma paralisação de 4 horas convocada pela Filcams Cgil."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Grond- en beveiligingspersoneel luchthaven kondigt staking aan in Rome en Pisa",
+   "title": "Luchthaven-grond- en beveiligingspersoneel kondigt staking aan in Rome en Pisa",
    "seoTitle": "Staking luchthavenpersoneel Rome en Pisa",
    "tea": {
-    "why": "Grondafhandelings- en beveiligingspersoneel op de luchthaven riep op tot een staking vanwege de arbeidsomstandigheden en arbeidsgeschillen.",
-    "want": "Beter arbeidsomstandigheden en arbeidsrechten voor grondafhandelings- en beveiligingspersoneel.",
-    "changed": "12 dec.: Volgens berichten hebben vakbond FAST-Confsal en Filcams Cgil toekomstige stakingsacties aangekondigd voor 14 december op de luchthavens van Rome en Pisa."
+    "why": "Grond- en beveiligingspersoneel op luchthavens heeft een staking aangekondigd om te protesteren tegen de arbeidsomstandigheden en geschillen.",
+    "want": "Beter arbeidsomstandigheden en verbeterde arbeidsvoorwaarden.",
+    "changed": "11 dec.: Vakbond FAST-Confsal bevestigde een 24-uursstaking voor grondafhandelingspersoneel en een werkonderbreking van 8 uur voor beveiligingspersoneel."
    },
-   "summary": "Grondafhandelings- en beveiligingspersoneel op de luchthavens in Rome en Pisa heeft een staking aangekondigd die gepland staat voor 14 december 2026. De stakingen, georganiseerd door vakbonden FAST-Confsal en Filcams Cgil, zullen van invloed zijn op de vluchtuitvoering op de Romeinse luchthavens Fiumicino en Ciampino en op de luchthaven van Pisa. Grondpersoneel van Aviation Services is van plan het werk 24 uur neer te leggen, terwijl ADR-beveiligingspersoneel dat de passagierscontroles in Rome uitvoert gedurende acht uur stopt met werken. In Pisa plannen Securpol-beveiligingsmedewerkers een werkonderbreking van vier uur. De acties zullen naar verwachting leiden tot vertragingen, annuleringen en lange wachtrijen, hoewel de Italiaanse regelgeving specifieke tijdvensters en essentiële verbindingen beschermt tijdens de verstoring.",
+   "summary": "Grondafhandelings- en beveiligingspersoneel op de luchthavens Rome Fiumicino, Rome Ciampino en Pisa hebben stakingsacties aangekondigd voor 14 december 2026. De actie, georganiseerd door vakbonden waaronder FAST-Confsal en Filcams Cgil, omvat een 24-uursstaking door grondpersoneel van Aviation Services in Rome, een staking van 8 uur door ADR Security-personeel dat veiligheidscontroles uitvoert in Rome, en een werkonderbreking van 4 uur door Securpol-personeel in Pisa. Naar verwachting zullen de protesten vluchtvertragingen en -annuleringen veroorzaken, hoewel beschermde tijdvensters en essentiële eilandverbindingen van kracht blijven volgens de wettelijke regels.",
    "demands": [
     "Verbeterde arbeidsomstandigheden",
-    "Eerlijke arbeidsvoorwaarden"
+    "Eerlijke arbeidsovereenkomsten voor grond- en beveiligingspersoneel"
    ],
    "response": "Geen officiële reactie gemeld in de bronnen.",
    "updates": [
-    "Vakbonden FAST-Confsal en Filcams Cgil kondigden stakingen aan voor 14 december die van invloed zijn op luchthavens in Rome en Pisa."
+    "Vakbond FAST-Confsal bevestigde de 24-uursstaking voor grondafhandelingspersoneel en de staking van 8 uur voor beveiligingspersoneel in Rome.",
+    "Het Poolse Ministerie van Buitenlandse Zaken heeft een reisadvies uitgegeven met betrekking tot de geplande stakingen op de Romeinse luchthavens.",
+    "Mediberichten vermeldden de opname van de luchthaven van Pisa naast Rome vanwege een werkonderbreking van 4 uur uitgeroepen door Filcams Cgil."
    ],
    "conflicts": [],
    "numbers": {}

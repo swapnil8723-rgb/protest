@@ -2,8 +2,8 @@
  "id": "eb5fdbfcf25",
  "slug": "magdeburg-anti-afd-protests-dec-2026",
  "stage": "live",
- "title": "Protests across Germany against AfD state government in Saxony-Anhalt",
- "seoTitle": "Magdeburg protests against AfD government",
+ "title": "Nationwide protests in Germany against AfD state government in Saxony-Anhalt",
+ "seoTitle": "Germany rallies against AfD state government",
  "place": {
   "city": "Magdeburg",
   "region": "Saxony-Anhalt",
@@ -13,7 +13,7 @@
   "citySlug": "magdeburg",
   "regionSlug": "saxony-anhalt"
  },
- "scope": "multi-city",
+ "scope": "nationwide",
  "causes": [
   "elections",
   "governance",
@@ -26,33 +26,62 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "low-confidence"
+  "sources-disagree"
  ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the election of Ulrich Siegmund of the AfD as the state premier of Saxony-Anhalt, the first far-right state leader since 1945.",
-  "want": "They demand a ban on the AfD party and that democratic parties refuse any cooperation with the far-right.",
-  "changed": "Dec 12: Thousands rallied across Germany, including in Magdeburg, to protest the formation of the new state government."
+  "why": "Protesters rallied after AfD politician Ulrich Siegmund was elected state premier of Saxony-Anhalt.",
+  "want": "Demonstrators demanded a ban on the AfD and called on democratic parties to reject any cooperation with the far right.",
+  "changed": "Dec 12: Around 130,000 people protested in over 40 cities across Germany."
  },
- "summary": "On December 12, 2026, thousands of people participated in demonstrations across Germany to protest the election of Ulrich Siegmund from the far-right Alternative for Germany (AfD) party as the state premier of Saxony-Anhalt. The protests, which took place in multiple cities including Magdeburg, Hamburg, Berlin, and Munich, were organised by groups such as Campact. Participants expressed concern over the AfD's influence and demanded that the party be banned and that other political parties cease all cooperation with them. Organisers reported over 130,000 participants nationwide. Police described the events as largely peaceful. The protests followed the formation of the new state government earlier in the week, which occurred after Siegmund was elected with support from outside his party's official seat count in the state parliament.",
+ "summary": "On December 12, 2026, around 130,000 people demonstrated in more than 40 cities across Germany, according to campaign organisation Campact. Demonstrations took place in cities including Berlin, Hamburg, Munich, Düsseldorf, Leipzig, Dresden, and Magdeburg following the election of AfD politician Ulrich Siegmund as state premier of Saxony-Anhalt. Organisers, including Campact, Fridays for Future, and Gen Z regelt, called for political resistance to the AfD government and urged all democratic parties to exclude cooperation with the party. Protesters and civic groups demanded that federal authorities initiate proceedings to examine a ban on the AfD. Police reported that the demonstrations were largely peaceful, with over 20,000 attendees in Hamburg and about 8,000 in Berlin, though organisers reported higher numbers in several locations. Chancellor Friedrich Merz expressed reservations about party ban proceedings, citing pending court decisions regarding the party's classification.",
  "organizers": [
-  "Campact"
+  "Campact",
+  "Fridays for Future",
+  "Gen Z regelt",
+  "Zeit zum Handeln",
+  "PRÜF",
+  "Omas gegen Rechts"
  ],
  "demands": [
-  "Ban the AfD party",
-  "End cooperation with the far-right",
-  "Protect democratic institutions"
+  "Initiate legal proceedings to examine a ban on the AfD",
+  "Refuse all cooperation between democratic parties and the AfD",
+  "Resist the AfD state government in Saxony-Anhalt"
  ],
- "response": "No official response reported in the sources.",
- "numbers": {},
+ "response": "Police stated the protests were mostly peaceful. Chancellor Friedrich Merz expressed caution regarding a party ban, noting pending legal challenges over the intelligence agency's classification of the AfD's Saxony-Anhalt branch.",
+ "numbers": {
+  "crowd": {
+   "value": 130000,
+   "text": "about 130,000 people across more than 40 cities according to organisers Campact",
+   "sources": [
+    2,
+    3,
+    4,
+    6
+   ]
+  }
+ },
  "updates": [
   {
-   "at": "2026-12-12",
-   "text": "Thousands of protesters gathered in cities across Germany, including Magdeburg, to oppose the new AfD-led government in Saxony-Anhalt.",
+   "at": "2026-12-08",
+   "text": "AfD politician Ulrich Siegmund was elected state premier of Saxony-Anhalt.",
    "sources": [
     1,
-    2
+    4,
+    6
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "Around 130,000 people protested across Germany in over 40 cities against the AfD state government.",
+   "sources": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
    ]
   }
  ],
@@ -66,158 +95,236 @@
   },
   {
    "n": 2,
+   "url": "https://www.dw.com/uk/u-nimeccini-protestuvali-proti-prihodu-do-vladi-adn-u-saksoniiangalt/a-80210244",
+   "publisher": "dw.com",
+   "title": "\"Всі разом проти фашизму\": на протестах у Німеччині вимагають почати процедуру заборони АдН",
+   "publishedAt": "2026-12-12T19:01:50.336Z"
+  },
+  {
+   "n": 3,
    "url": "https://telex.hu/kulfold/2026/12/12/nemetorszag-afd-elleni-tuntetesek-130-ezer-ember-nagyvarosok-hamburg-berlin-friedrich-merz",
    "publisher": "telex.hu",
    "title": "Németország-szerte 130 ezren tüntettek az AfD ellen, a párt betiltását követelik",
    "publishedAt": "2026-12-12T21:42:22.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.khaama.com/germany-afd-protests-saxony-anhalt/",
+   "publisher": "khaama.com",
+   "title": "Germany AfD Protests Draw Tens of Thousands After State Win",
+   "publishedAt": "2026-12-13T07:16:49.000Z"
+  },
+  {
+   "n": 5,
+   "url": "https://ru.euronews.com/2026/12/13/afd-protests-ban-the-party",
+   "publisher": "ru.euronews.com",
+   "title": "В Германии прошли массовые протесты против АдГ: участники требуют рассмотреть вопрос о запрете партии",
+   "publishedAt": "2026-12-13T07:34:19.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://www.rudaw.net/turkish/categories/dnya/1289087/almanya-da-a%C5%9F%C4%B1r%C4%B1-sa%C4%9Fa-kar%C5%9F%C4%B1-dev-protesto-on-binlerce-ki%C5%9Fi-sokaklara-d%C3%B6k%C3%BCld%C3%BC",
+   "publisher": "rudaw.net",
+   "title": "Almanya’da aşırı sağa karşı dev protesto: On binlerce kişi sokaklara döküldü",
+   "publishedAt": "2026-12-13T09:48:00.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 2,
+ "conflicts": [
+  "In Berlin, police estimated 8,000 attendees while organisers reported 30,000.",
+  "In Düsseldorf, police reported 4,000 attendees while Campact reported 10,000.",
+  "In Munich, police estimated 5,000 to 6,000 attendees while Campact reported 11,000."
+ ],
+ "confidence": 0.8,
+ "publishers": 6,
+ "reports24h": 6,
  "reportsPrev24h": 0,
- "reports48h": 2,
+ "reports48h": 6,
  "firstSeenAt": "2026-12-12T20:52:42.764Z",
- "lastReportAt": "2026-12-12T21:42:22.000Z",
- "lastCheckedAt": "2026-12-13T04:54:23.409Z",
- "updatedAt": "2026-12-13T00:53:41.936Z",
+ "lastReportAt": "2026-12-13T08:49:55.477Z",
+ "lastCheckedAt": "2026-12-13T08:49:55.477Z",
+ "updatedAt": "2026-12-13T08:47:54.602Z",
  "endedOn": "2026-12-12",
- "responseSources": [],
+ "responseSources": [
+  1,
+  3,
+  4
+ ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-13T00:53:41.936Z",
- "summaryOf": "6d437793af8a",
+ "summarizedAt": "2026-12-13T08:47:54.602Z",
+ "summaryOf": "3de2ea07ebdb",
  "publishedAt": "2026-12-13T00:53:55.355Z",
  "i18n": {
-  "of": "48042891a67f010c",
-  "at": "2026-12-13T00:54:46.051Z",
+  "of": "55ceb414b37ddee9",
+  "at": "2026-12-13T08:50:42.669Z",
   "tries": 1,
   "es": {
-   "title": "Protestas en Alemania contra el gobierno estatal de AfD en Sajonia-Anhalt",
-   "seoTitle": "Protestas en Magdeburgo contra el gobierno de AfD",
+   "title": "Protestas a nivel nacional en Alemania contra el gobierno estatal de la AfD en Sajonia-Anhalt",
+   "seoTitle": "Alemania se manifiesta contra gobierno estatal de la AfD",
    "tea": {
-    "why": "Los manifestantes se oponen a la elección de Ulrich Siegmund, de AfD, como primer ministro del estado de Sajonia-Anhalt, el primer líder estatal de extrema derecha desde 1945.",
-    "want": "Exigen la prohibición del partido AfD y que los partidos democráticos rechacen cualquier cooperación con la extrema derecha.",
-    "changed": "12 de dic: Miles de personas se manifestaron en toda Alemania, incluida Magdeburgo, para protestar por la formación del nuevo gobierno estatal."
+    "why": "Los manifestantes se congregaron después de que el político de la AfD Ulrich Siegmund fuera elegido primer ministro del estado de Sajonia-Anhalt.",
+    "want": "Los manifestantes exigieron la prohibición de la AfD y pidieron a los partidos democráticos que rechacen cualquier cooperación con la extrema derecha.",
+    "changed": "12 de dic.: Alrededor de 130.000 personas protestaron en más de 40 ciudades de toda Alemania."
    },
-   "summary": "El 12 de diciembre de 2026, miles de personas participaron en manifestaciones en toda Alemania para protestar por la elección de Ulrich Siegmund, del partido de extrema derecha Alternativa para Alemania (AfD), como primer ministro del estado de Sajonia-Anhalt. Las protestas, que tuvieron lugar en varias ciudades, incluidas Magdeburgo, Hamburgo, Berlín y Múnich, fueron organizadas por grupos como Campact. Los participantes expresaron su preocupación por la influencia de AfD y exigieron que el partido sea prohibido y que otros partidos políticos cesen toda cooperación con ellos. Los organizadores informaron de más de 130 000 participantes en todo el país. La policía describió los eventos como mayoritariamente pacíficos. Las protestas siguieron a la formación del nuevo gobierno estatal a principios de semana, que ocurrió después de que Siegmund fuera elegido con apoyo externo al recuento oficial de escaños de su partido en el parlamento estatal.",
+   "summary": "El 12 de diciembre de 2026, alrededor de 130.000 personas se manifestaron en más de 40 ciudades de toda Alemania, según la organización de campaña Campact. Las manifestaciones tuvieron lugar en ciudades como Berlín, Hamburgo, Múnich, Düsseldorf, Leipzig, Dresde y Magdeburgo tras la elección del político de la AfD Ulrich Siegmund como primer ministro del estado de Sajonia-Anhalt. Los organizadores, entre los que se encuentran Campact, Fridays for Future y Gen Z regelt, pidieron resistencia política contra el gobierno de la AfD e instaron a todos los partidos democráticos a excluir la cooperación con el partido. Los manifestantes y los grupos cívicos exigieron que las autoridades federales inicien procedimientos para examinar la prohibición de la AfD. La policía informó de que las manifestaciones fueron mayoritariamente pacíficas, con más de 20.000 asistentes en Hamburgo y unos 8.000 en Berlín, aunque los organizadores informaron de cifras más elevadas en varios lugares. El canciller Friedrich Merz expresó reservas sobre los procedimientos de prohibición de partidos, alegando decisiones judiciales pendientes sobre la clasificación del partido.",
    "demands": [
-    "Prohibir el partido AfD",
-    "Terminar la cooperación con la extrema derecha",
-    "Proteger las instituciones democráticas"
+    "Iniciar procedimientos legales para examinar la prohibición de la AfD",
+    "Rechazar toda cooperación entre los partidos democráticos y la AfD",
+    "Resistir al gobierno estatal de la AfD en Sajonia-Anhalt"
    ],
-   "response": "No se informó de ninguna respuesta oficial en las fuentes.",
+   "response": "La policía declaró que las protestas fueron mayoritariamente pacíficas. El canciller Friedrich Merz expresó cautela respecto a la prohibición del partido, señalando los recursos legales pendientes sobre la clasificación de la rama de la AfD en Sajonia-Anhalt por parte de los servicios de inteligencia.",
    "updates": [
-    "Miles de manifestantes se reunieron en ciudades de toda Alemania, incluida Magdeburgo, para oponerse al nuevo gobierno liderado por AfD en Sajonia-Anhalt."
+    "El político de la AfD Ulrich Siegmund fue elegido primer ministro del estado de Sajonia-Anhalt.",
+    "Alrededor de 130.000 personas protestaron en toda Alemania en más de 40 ciudades contra el gobierno estatal de la AfD."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "En Berlín, la policía estimó 8.000 asistentes mientras que los organizadores informaron de 30.000.",
+    "En Düsseldorf, la policía informó de 4.000 asistentes mientras que Campact informó de 10.000.",
+    "En Múnich, la policía estimó entre 5.000 y 6.000 asistentes mientras que Campact informó de 11.000."
+   ],
+   "numbers": {
+    "crowd": "alrededor de 130.000 personas en más de 40 ciudades según los organizadores Campact"
+   }
   },
   "fr": {
-   "title": "Manifestations en Allemagne contre le gouvernement régional AfD en Saxe-Anhalt",
-   "seoTitle": "Manifestations à Magdebourg contre le gouvernement AfD",
+   "title": "Manifestations nationales en Allemagne contre le gouvernement d'État de l'AfD en Saxe-Anhalt",
+   "seoTitle": "L'Allemagne manifeste contre le gouvernement d'État de l'AfD",
    "tea": {
-    "why": "Les manifestants s'opposent à l'élection d'Ulrich Siegmund de l'AfD au poste de ministre-président de Saxe-Anhalt, le premier dirigeant régional d'extrême droite depuis 1945.",
-    "want": "Ils exigent l'interdiction du parti AfD et que les partis démocratiques refusent toute coopération avec l'extrême droite.",
-    "changed": "12 déc. : Des milliers de personnes ont manifesté à travers l'Allemagne, notamment à Magdebourg, pour protester contre la formation du nouveau gouvernement régional."
+    "why": "Des manifestants se sont rassembles après l'élection du politicien de l'AfD Ulrich Siegmund comme premier ministre de l'État de Saxe-Anhalt.",
+    "want": "Les manifestants ont exigé l'interdiction de l'AfD et ont appelé les partis démocratiques à rejeter toute cooperation avec l'extrême droite.",
+    "changed": "12 déc. : Environ 130 000 personnes ont manifesté dans plus de 40 villes à travers l'Allemagne."
    },
-   "summary": "Le 12 décembre 2026, des milliers de personnes ont participé à des manifestations à travers l'Allemagne pour protester contre l'élection d'Ulrich Siegmund, du parti d'extrême droite Alternative pour l'Allemagne (AfD), au poste de ministre-président de Saxe-Anhalt. Les manifestations, qui ont eu lieu dans plusieurs villes dont Magdebourg, Hambourg, Berlin et Munich, ont été organisées par des groupes tels que Campact. Les participants ont exprimé leur inquiétude face à l'influence de l'AfD et ont exigé que le parti soit interdit et que les autres partis politiques cessent toute coopération avec eux. Les organisateurs ont fait état de plus de 130 000 participants à l'échelle nationale. La police a décrit les événements comme largement pacifiques. Les manifestations ont fait suite à la formation du nouveau gouvernement régional plus tôt dans la semaine, qui a eu lieu après que Siegmund a été élu avec un soutien extérieur au nombre de sièges officiel de son parti au parlement régional.",
+   "summary": "Le 12 décembre 2026, environ 130 000 personnes ont manifesté dans plus de 40 villes à travers l'Allemagne, selon l'organisation de campagne Campact. Des manifestations ont eu lieu dans des villes telles que Berlin, Hambourg, Munich, Düsseldorf, Leipzig, Dresde et Magdebourg à la suite de l'élection du politicien de l'AfD Ulrich Siegmund au poste de premier ministre de l'État de Saxe-Anhalt. Des organisateurs, dont Campact, Fridays for Future et Gen Z regelt, ont appelé à la résistance politique contre le gouvernement de l'AfD et ont instamment demandé à tous les partis démocratiques d'exclure toute coopération avec ce parti. Des manifestants et des groupes civiques ont exigé que les autorités fédérales entament des procédures pour examiner l'interdiction de l'AfD. La police a indiqué que les manifestations s'étaient déroulées dans le calme pour l'essentiel, avec plus de 20 000 participants à Hambourg et environ 8 000 à Berlin, bien que les organisateurs aient fait état de chiffres plus élevés dans plusieurs endroits. Le chancelier Friedrich Merz a exprimé des réserves quant à une procédure d'interdiction de parti, invoquant des décisions de justice en suspens concernant la classification du parti.",
    "demands": [
-    "Interdire le parti AfD",
-    "Mettre fin à la coopération avec l'extrême droite",
-    "Protéger les institutions démocratiques"
+    "Entamer des procédures juridiques pour examiner l'interdiction de l'AfD",
+    "Refuser toute cooperation entre les partis démocratiques et l'AfD",
+    "Résister au gouvernement d'État de l'AfD en Saxe-Anhalt"
    ],
-   "response": "Aucune réponse officielle signalée dans les sources.",
+   "response": "La police a déclaré que les protestations étaient pour la plupart pacifiques. Le chancelier Friedrich Merz a exprimé sa prudence concernant l'interdiction d'un parti, notant des contestations juridiques en suspens sur la classification de la branche de l'AfD en Saxe-Anhalt par l'agence de renseignement.",
    "updates": [
-    "Des milliers de manifestants se sont rassemblés dans des villes à travers l'Allemagne, dont Magdebourg, pour s'opposer au nouveau gouvernement dirigé par l'AfD en Saxe-Anhalt."
+    "Le politicien de l'AfD Ulrich Siegmund a été élu premier ministre de l'État de Saxe-Anhalt.",
+    "Environ 130 000 personnes ont manifesté à travers l'Allemagne dans plus de 40 villes contre le gouvernement d'État de l'AfD."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "À Berlin, la police a estimé à 8 000 le nombre de participants tandis que les organisateurs en ont rapporté 30 000.",
+    "À Düsseldorf, la police a signalé 4 000 participants tandis que Campact en a rapporté 10 000.",
+    "À Munich, la police a estimé entre 5 000 et 6 000 participants tandis que Campact en a rapporté 11 000."
+   ],
+   "numbers": {
+    "crowd": "environ 130 000 personnes dans plus de 40 villes selon les organisateurs Campact"
+   }
   },
   "de": {
-   "title": "Proteste in Deutschland gegen AfD-Landesregierung in Sachsen-Anhalt",
-   "seoTitle": "Magdeburg Proteste gegen AfD-Regierung",
+   "title": "Landesweite Proteste in Deutschland gegen AfD-Landesregierung in Sachsen-Anhalt",
+   "seoTitle": "Deutschland demonstriert gegen AfD-Landesregierung",
    "tea": {
-    "why": "Demonstranten wenden sich gegen die Wahl von Ulrich Siegmund von der AfD zum Ministerpräsidenten von Sachsen-Anhalt, dem ersten rechtsextremen Regierungschef seit 1945.",
-    "want": "Sie fordern ein Verbot der AfD und dass demokratische Parteien jegliche Zusammenarbeit mit der extremen Rechten verweigern.",
-    "changed": "12. Dez.: Tausende demonstrierten in ganz Deutschland, unter anderem in Magdeburg, gegen die Bildung der neuen Landesregierung."
+    "why": "Demonstranten versammelten sich, nachdem der AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt worden war.",
+    "want": "Demonstranten forderten ein Verbot der AfD und riefen demokratische Parteien dazu auf, jegliche Zusammenarbeit mit der extremen Rechten abzulehnen.",
+    "changed": "12. Dez.: Rund 130.000 Menschen protestierten in über 40 Städten in ganz Deutschland."
    },
-   "summary": "Am 12. Dezember 2026 beteiligten sich Tausende Menschen an Demonstrationen in ganz Deutschland, um gegen die Wahl von Ulrich Siegmund von der rechtsextremen Partei Alternative für Deutschland (AfD) zum Ministerpräsidenten von Sachsen-Anhalt zu protestieren. Die Proteste, die in mehreren Städten wie Magdeburg, Hamburg, Berlin und München stattfanden, wurden von Gruppen wie Campact organisiert. Die Teilnehmer äußerten ihre Besorgnis über den Einfluss der AfD und forderten ein Verbot der Partei sowie das Ende jeglicher Zusammenarbeit anderer politischer Parteien mit ihr. Die Organisatoren meldeten über 130 000 Teilnehmer bundesweit. Die Polizei bezeichnete die Veranstaltungen als weitgehend friedlich. Die Proteste folgten auf die Bildung der neuen Landesregierung Anfang der Woche, die zustande kam, nachdem Siegmund mit Unterstützung außerhalb der offiziellen Sitzzahl seiner Partei im Landtag gewählt wurde.",
+   "summary": "Am 12. Dezember 2026 demonstrierten nach Angaben der Kampagnenorganisation Campact rund 130.000 Menschen in mehr als 40 Städten in ganz Deutschland. Nach der Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt fanden Kundgebungen in Städten wie Berlin, Hamburg, München, Düsseldorf, Leipzig, Dresden und Magdeburg statt. Organisatoren, darunter Campact, Fridays for Future und Gen Z regelt, riefen zum politischen Widerstand gegen die AfD-Regierung auf und forderten alle demokratischen Parteien auf, eine Zusammenarbeit mit der Partei auszuschließen. Demonstrierende und zivilgesellschaftliche Gruppen forderten, dass die Bundesbehörden Verfahren zur Prüfung eines AfD-Verbots einleiten. Die Polizei berichtete, dass die Kundgebungen größtenteils friedlich verliefen, mit über 20.000 Teilnehmern in Hamburg und etwa 8.000 in Berlin, wobei Organisatoren an mehreren Orten höhere Zahlen meldeten. Bundeskanzler Friedrich Merz äußerte Vorbehalte gegen ein Parteiverbotsverfahren und verwies auf noch ausstehende Gerichtsentscheidungen zur Einstufung der Partei.",
    "demands": [
-    "Verbot der AfD",
-    "Ende der Zusammenarbeit mit der extremen Rechten",
-    "Schutz demokratischer Institutionen"
+    "Einleitung rechtlicher Schritte zur Prüfung eines AfD-Verbots",
+    "Ablehnung jeglicher Zusammenarbeit zwischen demokratischen Parteien und der AfD",
+    "Widerstand gegen die AfD-Landesregierung in Sachsen-Anhalt"
    ],
-   "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
+   "response": "Die Polizei gab an, die Proteste seien größtenteils friedlich verlaufen. Bundeskanzler Friedrich Merz äußerte sich zurückhaltend bezüglich eines Parteiverbots und verwies auf anhängige Gerichtsverfahren zur Einstufung des Landesverbands der AfD in Sachsen-Anhalt durch den Verfassungsschutz.",
    "updates": [
-    "Tausende Demonstranten versammelten sich in Städten in ganz Deutschland, darunter Magdeburg, um gegen die neue AfD-geführte Regierung in Sachsen-Anhalt zu protestieren."
+    "Der AfD-Politiker Ulrich Siegmund wurde zum Ministerpräsidenten von Sachsen-Anhalt gewählt.",
+    "Rund 130.000 Menschen protestierten deutschlandweit in über 40 Städten gegen die AfD-Landesregierung."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "In Berlin schätzte die Polizei die Teilnehmerzahl auf 8.000, während die Organisatoren 30.000 angaben.",
+    "In Düsseldorf meldete die Polizei 4.000 Teilnehmer, während Campact 10.000 angab.",
+    "In München schätzte die Polizei die Teilnehmerzahl auf 5.000 bis 6.000, während Campact 11.000 angab."
+   ],
+   "numbers": {
+    "crowd": "etwa 130.000 Menschen in mehr als 40 Städten laut den Organisatoren Campact"
+   }
   },
   "it": {
-   "title": "Proteste in Germania contro il governo statale dell'AfD in Sassonia-Anhalt",
-   "seoTitle": "Proteste a Magdeburgo contro il governo AfD",
+   "title": "Proteste in tutta la Germania contro il governo statale di Afd in Sassonia-Anhalt",
+   "seoTitle": "La Germania manifesta contro il governo statale di AfD",
    "tea": {
-    "why": "I manifestanti si oppongono all'elezione di Ulrich Siegmund dell'AfD a primo ministro dello stato della Sassonia-Anhalt, il primo leader statale di estrema destra dal 1945.",
-    "want": "Chiedono la messa al bando del partito AfD e che i partiti democratici rifiutino qualsiasi cooperazione con l'estrema destra.",
-    "changed": "12 dic: Migliaia di persone hanno manifestato in tutta la Germania, inclusa Magdeburgo, per protestare contro la formazione del nuovo governo statale."
+    "why": "I manifestanti sono scesi in piazza dopo che il politico di AfD Ulrich Siegmund è stato eletto premier dello stato della Sassonia-Anhalt.",
+    "want": "I manifestanti hanno chiesto la messa al bando di AfD e hanno esortato i partiti democratici a rifiutare qualsiasi cooperazione con l'estrema destra.",
+    "changed": "12 dic: Circa 130.000 persone hanno protestato in oltre 40 città in tutta la Germania."
    },
-   "summary": "Il 12 dicembre 2026, migliaia di persone hanno partecipato a manifestazioni in tutta la Germania per protestare contro l'elezione di Ulrich Siegmund del partito di estrema destra Alternativa per la Germania (AfD) a primo ministro dello stato della Sassonia-Anhalt. Le proteste, che hanno avuto luogo in diverse città tra cui Magdeburgo, Amburgo, Berlino e Monaco, sono state organizzate da gruppi come Campact. I partecipanti hanno espresso preoccupazione per l'influenza dell'AfD e hanno chiesto che il partito venga bandito e che gli altri partiti politici cessino ogni cooperazione con loro. Gli organizzatori hanno riferito di oltre 130 000 partecipanti a livello nazionale. La polizia ha descritto gli eventi come in gran parte pacifici. Le proteste hanno fatto seguito alla formazione del nuovo governo statale all'inizio della settimana, avvenuta dopo che Siegmund è stato eletto con il sostegno esterno al conteggio ufficiale dei seggi del suo partito nel parlamento statale.",
+   "summary": "Il 12 dicembre 2026, circa 130.000 persone hanno manifestato in più di 40 città in tutta la Germania, secondo l'organizzazione di campagne Campact. Le manifestazioni si sono svolte in città tra cui Berlino, Amburgo, Monaco di Baviera, Düsseldorf, Lipsia, Dresda e Magdeburgo in seguito all'elezione del politico di AfD Ulrich Siegmund a premier dello stato della Sassonia-Anhalt. Gli organizzatori, tra cui Campact, Fridays for Future e Gen Z regelt, hanno chiesto resistenza politica contro il governo di AfD e hanno esortato tutti i partiti democratici a escludere la cooperazione con il partito. Manifestanti e gruppi civici hanno chiesto che le autorità federali avviino procedimenti per esaminare la messa al bando di AfD. La polizia ha riferito che le manifestazioni si sono svolte in gran parte in modo pacifico, con oltre 20.000 partecipanti ad Amburgo e circa 8.000 a Berlino, sebbene gli organizzatori abbiano riportato numeri più alti in diversi luoghi. Il cancelliere Friedrich Merz ha espresso riserve sui procedimenti di messa al bando del partito, citando decisioni giudiziarie pendenti in merito alla classificazione del partito.",
    "demands": [
-    "Bandire il partito AfD",
-    "Porre fine alla cooperazione con l'estrema destra",
-    "Proteggere le istituzioni democratiche"
+    "Avviare procedimenti legali per esaminare la messa al bando di AfD",
+    "Rifiutare qualsiasi cooperazione tra i partiti democratici e AfD",
+    "Resistere al governo statale di AfD in Sassonia-Anhalt"
    ],
-   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
+   "response": "La polizia ha dichiarato che le proteste sono state per lo più pacifiche. Il cancelliere Friedrich Merz ha espresso cautela riguardo alla messa al bando del partito, citando le sfide legali pendenti sulla classificazione della sezione di AfD in Sassonia-Anhalt da parte dell'agenzia di intelligence.",
    "updates": [
-    "Migliaia di manifestanti si sono riuniti in città di tutta la Germania, inclusa Magdeburgo, per opporsi al nuovo governo guidato dall'AfD in Sassonia-Anhalt."
+    "Il politico di AfD Ulrich Siegmund è stato eletto premier dello stato della Sassonia-Anhalt.",
+    "Circa 130.000 persone hanno protestato in Germania in oltre 40 città contro il governo statale di AfD."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "A Berlino la polizia ha stimato 8.000 partecipanti mentre gli organizzatori ne hanno riportati 30.000.",
+    "A Düsseldorf la polizia ha riportato 4.000 partecipanti mentre Campact ne ha riportati 10.000.",
+    "A Monaco di Baviera la polizia ha stimato tra 5.000 e 6.000 partecipanti mentre Campact ne ha riportati 11.000."
+   ],
+   "numbers": {
+    "crowd": "circa 130.000 persone in più di 40 città secondo gli organizzatori Campact"
+   }
   },
   "pt": {
-   "title": "Protestos na Alemanha contra o governo estadual da AfD na Saxónia-Anhalt",
-   "seoTitle": "Protestos em Magdeburgo contra o governo da AfD",
+   "title": "Protestos a nível nacional na Alemanha contra o governo estadual do AfD na Saxônia-Anhalt",
+   "seoTitle": "Alemanha manifesta-se contra governo estadual do AfD",
    "tea": {
-    "why": "Os manifestantes opõem-se à eleição de Ulrich Siegmund da AfD como primeiro-ministro do estado da Saxónia-Anhalt, o primeiro líder estadual de extrema-direita desde 1945.",
-    "want": "Exigem a proibição do partido AfD e que os partidos democráticos recusem qualquer cooperação com a extrema-direita.",
-    "changed": "12 de dez: Milhares de pessoas manifestaram-se por toda a Alemanha, incluindo em Magdeburgo, para protestar contra a formação do novo governo estadual."
+    "why": "Manifestantes reuniram-se após o político do AfD Ulrich Siegmund ter sido eleito primeiro-ministro do estado da Saxônia-Anhalt.",
+    "want": "Os manifestantes exigiram a proibição do AfD e apelaram aos partidos democráticos para rejeitarem qualquer cooperação com a extrema-direita.",
+    "changed": "12 de dez.: Cerca de 130.000 pessoas protestaram em mais de 40 cidades em toda a Alemanha."
    },
-   "summary": "No dia 12 de dezembro de 2026, milhares de pessoas participaram em manifestações por toda a Alemanha para protestar contra a eleição de Ulrich Siegmund, do partido de extrema-direita Alternativa para a Alemanha (AfD), como primeiro-ministro do estado da Saxónia-Anhalt. Os protestos, que ocorreram em várias cidades, incluindo Magdeburgo, Hamburgo, Berlim e Munique, foram organizados por grupos como a Campact. Os participantes expressaram preocupação com a influência da AfD e exigiram que o partido fosse proibido e que outros partidos políticos cessassem toda a cooperação com eles. Os organizadores relataram mais de 130 000 participantes a nível nacional. A polícia descreveu os eventos como maioritariamente pacíficos. Os protestos seguiram-se à formação do novo governo estadual no início da semana, que ocorreu após Siegmund ter sido eleito com apoio externo à contagem oficial de assentos do seu partido no parlamento estadual.",
+   "summary": "Em 12 de dezembro de 2026, cerca de 130.000 pessoas manifestaram-se em mais de 40 cidades em toda a Alemanha, de acordo com a organização de campanhas Campact. As manifestações ocorreram em cidades incluindo Berlim, Hamburgo, Munique, Düsseldorf, Leipzig, Dresden e Magdeburgo na sequência da eleição do político do AfD Ulrich Siegmund como primeiro-ministro do estado da Saxônia-Anhalt. Os organizadores, incluindo Campact, Fridays for Future e Gen Z regelt, apelaram à resistência política contra o governo do AfD e instaram todos os partidos democráticos a excluírem a cooperação com o partido. Manifestantes e grupos cívicos exigiram que as autoridades federais iniciassem processos para examinar a proibição do AfD. A polícia relatou que as manifestações decorreram maioritariamente de forma pacífica, com mais de 20.000 participantes em Hamburgo e cerca de 8.000 em Berlim, embora os organizadores tenham relatado números mais elevados em vários locais. O chanceler Friedrich Merz expressou reservas quanto aos procedimentos de proibição do partido, citando decisões judiciais pendentes relativas à classificação do partido.",
    "demands": [
-    "Proibir o partido AfD",
-    "Terminar a cooperação com a extrema-direita",
-    "Proteger as instituições democráticas"
+    "Iniciar processos legais para examinar a proibição do AfD",
+    "Recusar toda a cooperação entre partidos democráticos e o AfD",
+    "Resistir ao governo estadual do AfD na Saxônia-Anhalt"
    ],
-   "response": "Nenhuma resposta oficial relatada nas fontes.",
+   "response": "A polícia afirmou que os protestos foram na sua maioria pacíficos. O chanceler Friedrich Merz expressou cautela relativamente à proibição do partido, apontando para contestações legais pendentes sobre a classificação do ramo do AfD na Saxônia-Anhalt por parte da agência de informações.",
    "updates": [
-    "Milhares de manifestantes reuniram-se em cidades por toda a Alemanha, incluindo Magdeburgo, para se oporem ao novo governo liderado pela AfD na Saxónia-Anhalt."
+    "O político do AfD Ulrich Siegmund foi eleito primeiro-ministro do estado da Saxônia-Anhalt.",
+    "Cerca de 130.000 pessoas protestaram por toda a Alemanha em mais de 40 cidades contra o governo estadual do AfD."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "Em Berlim, a polícia estimou 8.000 participantes enquanto os organizadores relataram 30.000.",
+    "Em Düsseldorf, a polícia relatou 4.000 participantes enquanto a Campact relatou 10.000.",
+    "Em Munique, a polícia estimou entre 5.000 e 6.000 participantes enquanto a Campact relatou 11.000."
+   ],
+   "numbers": {
+    "crowd": "cerca de 130.000 pessoas em mais de 40 cidades, segundo os organizadores Campact"
+   }
   },
   "nl": {
-   "title": "Protesten in Duitsland tegen AfD-deelstaatregering in Saksen-Anhalt",
-   "seoTitle": "Maagdenburg protesten tegen AfD-regering",
+   "title": "Landelijke protesten in Duitsland tegen deelstaatregering van AfD in Saksen-Anhalt",
+   "seoTitle": "Duitsland demonstreert tegen deelstaatregering van AfD",
    "tea": {
-    "why": "Betogers verzetten zich tegen de verkiezing van Ulrich Siegmund van de AfD tot minister-president van de deelstaat Saksen-Anhalt, de eerste extreemrechtse regeringsleider sinds 1945.",
-    "want": "Zij eisen een verbod op de AfD-partij en dat democratische partijen elke samenwerking met extreemrechts weigeren.",
-    "changed": "12 dec: Duizenden mensen demonstreerden in heel Duitsland, waaronder in Maagdenburg, tegen de vorming van de nieuwe deelstaatregering."
+    "why": "Demonstranten kwamen bijeen nadat AfD-politicus Ulrich Siegmund was gekozen tot minister-president van de deelstaat Saksen-Anhalt.",
+    "want": "Demonstranten eisten een verbod op de AfD en riepen democratische partijen op om elke samenwerking met uiterst rechts te weigeren.",
+    "changed": "12 dec.: Ongeveer 130.000 mensen protesteerden in meer dan 40 steden in heel Duitsland."
    },
-   "summary": "Op 12 december 2026 namen duizenden mensen deel aan demonstraties in heel Duitsland om te protesteren tegen de verkiezing van Ulrich Siegmund van de extreemrechtse partij Alternative für Deutschland (AfD) tot minister-president van de deelstaat Saksen-Anhalt. De protesten, die plaatsvonden in meerdere steden waaronder Maagdenburg, Hamburg, Berlijn en München, werden georganiseerd door groepen zoals Campact. Deelnemers uitten hun bezorgdheid over de invloed van de AfD en eisten dat de partij verboden zou worden en dat andere politieke partijen elke samenwerking met hen zouden staken. Organisatoren meldden meer dan 130 000 deelnemers landelijk. De politie omschreef de gebeurtenissen als grotendeels vreedzaam. De protesten volgden op de vorming van de nieuwe deelstaatregering eerder in de week, die plaatsvond nadat Siegmund was gekozen met steun van buiten het officiële zetelaantal van zijn partij in het deelstaatparlement.",
+   "summary": "Op 12 december 2026 demonstreerden ongeveer 130.000 mensen in meer dan 40 steden in heel Duitsland, volgens campagneorganisatie Campact. Demonstraties vonden plaats in steden waaronder Berlijn, Hamburg, München, Düsseldorf, Leipzig, Dresden en Maagdenburg na de verkiezing van AfD-politicus Ulrich Siegmund tot minister-president van de deelstaat Saksen-Anhalt. Organisatoren, waaronder Campact, Fridays for Future en Gen Z regelt, riepen op tot politiek verzet tegen de AfD-regering en drongen er bij alle democratische partijen op aan om samenwerking met de partij uit te sluiten. Demonstranten en maatschappelijke groeperingen eisten dat de federale autoriteiten procedures zouden starten om een verbod op de AfD te onderzoeken. De politie meldde dat de demonstraties grotendeels vredig verliepen, met meer dan 20.000 deelnemers in Hamburg en ongeveer 8.000 in Berlijn, hoewel organisatoren op verschillende locaties hogere aantallen meldden. Bondskanselier Friedrich Merz uitte haar/zijn reserveringen over partijverbodprocedures, onder verwijzing naar lopende rechterlijke beslissingen over de classificatie van de partij.",
    "demands": [
-    "Verbied de AfD-partij",
-    "Beëindig de samenwerking met extreemrechts",
-    "Bescherm democratische instituties"
+    "Juridische procedures starten om een verbod op de AfD te onderzoeken",
+    "Alle samenwerking tussen democratische partijen en de AfD weigeren",
+    "Verzet bieden tegen de deelstaatregering van de AfD in Saksen-Anhalt"
    ],
-   "response": "Geen officiële reactie gemeld in de bronnen.",
+   "response": "De politie verklaarde dat de protesten grotendeels vredig waren. Bondskanselier Friedrich Merz uitte terughoudendheid met betrekking tot een verbod op de partij, en wees op lopende juridische procedures over de classificatie van de afdeling van de AfD in Saksen-Anhalt door de inlichtingendienst.",
    "updates": [
-    "Duizenden betogers verzamelden zich in steden in heel Duitsland, waaronder Maagdenburg, om zich te verzetten tegen de nieuwe door de AfD geleide regering in Saksen-Anhalt."
+    "AfD-politicus Ulrich Siegmund werd verkozen tot minister-president van de deelstaat Saksen-Anhalt.",
+    "Ongeveer 130.000 mensen protesteerden in heel Duitsland in meer dan 40 steden tegen de deelstaatregering van de AfD."
    ],
-   "conflicts": [],
-   "numbers": {}
+   "conflicts": [
+    "In Berlijn schatte de politie het aantal aanwezigen op 8.000, terwijl de organisatoren 30.000 meldden.",
+    "In Düsseldorf meldde de politie 4.000 aanwezigen, terwijl Campact 10.000 meldde.",
+    "In München schatte de politie het aantal aanwezigen op 5.000 tot 6.000, terwijl Campact 11.000 meldde."
+   ],
+   "numbers": {
+    "crowd": "ongeveer 130.000 mensen in meer dan 40 steden volgens organisatoren Campact"
+   }
   }
  }
 }
