@@ -13,7 +13,7 @@
   "citySlug": "hamburg",
   "regionSlug": "hamburg"
  },
- "scope": "multi-city",
+ "scope": "local",
  "causes": [
   "governance",
   "anti-government"
@@ -25,26 +25,35 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "low-confidence"
+  "low-confidence",
+  "sources-disagree"
  ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters are demonstrating against the far-right party AfD following the election of an AfD minister-president in Saxony-Anhalt.",
-  "want": "The protesters are expressing opposition to the AfD's political influence and recent governance in Saxony-Anhalt.",
-  "changed": "Dec 12: Tens of thousands of people participated in protests across Germany, with the largest demonstrations reported in Hamburg."
+  "why": "Protesters opposed the election of an AfD politician as minister-president in Saxony-Anhalt.",
+  "want": "Participants demanded a ban on the AfD and greater political courage against right-wing extremism.",
+  "changed": "Dec 12: Thousands demonstrated in Hamburg following the election of the first right-wing extremist minister-president."
  },
- "summary": "On December 12, 2026, tens of thousands of people across Germany participated in demonstrations against the far-right party Alternative for Germany (AfD). The protests were triggered by the election of Ulrich Siegmund as the first AfD minister-president in the state of Saxony-Anhalt. According to organizers, over 100,000 people participated in the nationwide protests, with the largest turnout occurring in Hamburg. Demonstrators expressed concerns regarding the party's political agenda and recent actions, such as the move by the new state government in Saxony-Anhalt to terminate agreements with the public broadcaster MDR. While protesters gathered in multiple cities, including Munich, to voice their dissent, Federal Chancellor Friedrich Merz denied allegations that members of his party, the CDU, assisted the AfD in securing power in Saxony-Anhalt.",
- "organizers": [],
- "demands": [
-  "Opposition to AfD governance",
-  "Protest against far-right political influence"
+ "summary": "Thousands of people took to the streets in Hamburg on Saturday to protest against right-wing extremism and the AfD. The demonstration was organized by the initiative \"Zeit zum Handeln\" in response to the election of AfD politician Ulrich Siegmund as minister-president in Saxony-Anhalt. Protesters marched through the inner city carrying placards demanding a ban on the AfD and calling to stop right-wing extremism. Supporting groups included Fridays for Future, Campact, the German Trade Union Confederation, and several theaters. According to police, around 25,000 people attended, while organizers reported 30,000 participants. A separate parallel rally was held by \"Gen Z regelt\" in Altona.",
+ "organizers": [
+  "Zeit zum Handeln",
+  "Gen Z regelt",
+  "Fridays for Future",
+  "Campact",
+  "PRÜF",
+  "Deutscher Gewerkschaftsbund"
  ],
- "response": "Federal Chancellor Friedrich Merz denied that members of the CDU helped the AfD gain power in Saxony-Anhalt, according to Politico.",
+ "demands": [
+  "Ban the AfD",
+  "Stop right-wing extremism",
+  "Show political courage"
+ ],
+ "response": "No official restrictive police response was reported, and the protest ended without major incidents according to NDR.",
  "numbers": {
   "crowd": {
-   "value": 100000,
-   "text": "Organizers claimed over 100,000 participants took part in the nationwide protests.",
+   "value": 30000,
+   "text": "Der Veranstalter sprach von 30.000 Teilnehmenden.",
    "sources": [
     2
    ]
@@ -53,14 +62,14 @@
  "updates": [
   {
    "at": "2026-12-11",
-   "text": "Up to 20,000 people were expected to attend the demonstration in Hamburg following the election of Ulrich Siegmund.",
+   "text": "Reports estimated up to 20,000 people were expected for the demonstration in Hamburg following the Siegmund election.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-12",
-   "text": "Tens of thousands of people protested against the AfD across Germany, with the largest gathering reported in Hamburg.",
+   "text": "Thousands participated in the protest march through central Hamburg, with organizers claiming 30,000 attendees and police estimating 25,000.",
    "sources": [
     2
    ]
@@ -76,172 +85,203 @@
   },
   {
    "n": 2,
+   "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-20000-menschen-bei-demo-gegen-afd-in-hamburger-innenstadt,anti-afd-demo-126.html",
+   "publisher": "ndr.de",
+   "title": "Mehr als 20.000 Menschen bei Demo gegen AfD in Hamburger Innenstadt - Parallel auch \"Gen Z regelt\"-Demo",
+   "publishedAt": "2026-12-12T16:44:40.311Z"
+  },
+  {
+   "n": 3,
    "url": "https://omni.se/tiotusentals-pa-tysklands-gator-i-protest-mot-afd/a/vkAvdB",
    "publisher": "omni.se",
    "title": "Tiotusentals på Tysklands gator i protest mot AFD",
    "publishedAt": "2026-12-12T19:52:49.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 1,
- "reportsPrev24h": 1,
- "reports48h": 2,
- "firstSeenAt": "2026-12-11T16:53:25.499Z",
+ "conflicts": [
+  "Police stated about 25,000 attended the main protest, while organizers put the figure at 30,000."
+ ],
+ "confidence": 0.65,
+ "publishers": 3,
+ "reports24h": 2,
+ "reportsPrev24h": 2,
+ "reports48h": 4,
+ "firstSeenAt": "2026-12-11T12:53:32.601Z",
  "lastReportAt": "2026-12-12T19:52:49.000Z",
- "lastCheckedAt": "2026-12-13T00:53:55.355Z",
- "updatedAt": "2026-12-13T00:53:48.726Z",
+ "lastCheckedAt": "2026-12-13T04:54:23.409Z",
+ "updatedAt": "2026-12-13T04:53:57.246Z",
  "endedOn": "2026-12-12",
  "responseSources": [
   2
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-13T00:53:48.726Z",
- "summaryOf": "f52bd08a60e8",
+ "summarizedAt": "2026-12-13T04:53:57.246Z",
+ "summaryOf": "725463106a06",
  "publishedAt": "2026-12-13T00:53:55.355Z",
  "i18n": {
-  "of": "969f64caf7e7eda7",
-  "at": "2026-12-13T00:54:58.422Z",
+  "of": "6a9a222e7a2052b3",
+  "at": "2026-12-13T04:56:12.783Z",
   "tries": 1,
   "es": {
-   "title": "Manifestaciones en Hamburgo contra el AfD",
-   "seoTitle": "Protestas en Hamburgo contra el AfD",
+   "title": "Manifestaciones en Hamburgo contra la AfD",
+   "seoTitle": "Protestas en Hamburgo contra AfD",
    "tea": {
-    "why": "Los manifestantes se manifiestan contra el partido de extrema derecha AfD tras la elección de un ministro presidente del AfD en Sajonia-Anhalt.",
-    "want": "Los manifestantes expresan su oposición a la influencia política del AfD y a su reciente gobierno en Sajonia-Anhalt.",
-    "changed": "12 de dic.: Decenas de miles de personas participaron en protestas en toda Alemania, con las mayores manifestaciones registradas en Hamburgo."
+    "why": "Los manifestantes se opusieron a la elección de un político de la AfD como ministro presidente en Sajonia-Anhalt.",
+    "want": "Los participantes exigieron la prohibición de la AfD y mayor valor político contra el extremismo de derechas.",
+    "changed": "12 de diciembre: Miles de personas se manifestaron en Hamburgo tras la elección del primer ministro presidente de extrema derecha."
    },
-   "summary": "El 12 de diciembre de 2026, decenas de miles de personas en toda Alemania participaron en manifestaciones contra el partido de extrema derecha Alternativa para Alemania (AfD). Las protestas fueron provocadas por la elección de Ulrich Siegmund como el primer ministro presidente del AfD en el estado de Sajonia-Anhalt. Según los organizadores, más de 100.000 personas participaron en las protestas a nivel nacional, con la mayor afluencia en Hamburgo. Los manifestantes expresaron su preocupación por la agenda política del partido y sus acciones recientes, como la decisión del nuevo gobierno estatal en Sajonia-Anhalt de rescindir los acuerdos con la cadena pública MDR. Mientras los manifestantes se reunían en varias ciudades, incluida Múnich, para expresar su disidencia, el canciller federal Friedrich Merz negó las acusaciones de que miembros de su partido, la CDU, ayudaron al AfD a obtener el poder en Sajonia-Anhalt.",
+   "summary": "Miles de personas salieron a la calle en Hamburgo el sábado para protestar contra el extremismo de derechas y la AfD. La manifestación fue organizada por la iniciativa \"Zeit zum Handeln\" en respuesta a la elección del político de la AfD Ulrich Siegmund como ministro presidente en Sajonia-Anhalt. Los manifestantes marcharon por el centro de la ciudad portando pancartas en las que exigían la prohibición de la AfD y pedían detener el extremismo de derechas. Entre los grupos de apoyo figuraban Fridays for Future, Campact, la Confederación Alemana de Sindicatos y varios teatros. Según la policía, asistieron unas 25.000 personas, mientras que los organizadores informaron de 30.000 participantes. En Altona se celebró una concentración paralela independiente organizada por \"Gen Z regelt\".",
    "demands": [
-    "Oposición al gobierno del AfD",
-    "Protesta contra la influencia política de extrema derecha"
+    "Prohibir la AfD",
+    "Detener el extremismo de derechas",
+    "Mostrar valor político"
    ],
-   "response": "El canciller federal Friedrich Merz negó que miembros de la CDU ayudaran al AfD a obtener el poder en Sajonia-Anhalt, según Politico.",
+   "response": "No se informó de ninguna respuesta policial restrictiva oficial y la protesta terminó sin incidentes mayores según la NDR.",
    "updates": [
-    "Se esperaba que hasta 20.000 personas asistieran a la manifestación en Hamburgo tras la elección de Ulrich Siegmund.",
-    "Decenas de miles de personas protestaron contra el AfD en toda Alemania, con la mayor concentración registrada en Hamburgo."
+    "Los informes estimaban que hasta 20.000 personas se esperaban para la manifestación en Hamburgo tras la elección de Siegmund.",
+    "Miles participaron en la marcha de protesta por el centro de Hamburgo, con organizadores que afirmaban 30.000 asistentes y la policía que estimaba 25.000."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La policía declaró que unas 25.000 personas asistieron a la protesta principal, mientras que los organizadores cifraron el número en 30.000."
+   ],
    "numbers": {
-    "crowd": "Los organizadores afirmaron que más de 100.000 participantes tomaron parte en las protestas a nivel nacional."
+    "crowd": "Los organizadores hablaron de 30.000 participantes."
    }
   },
   "fr": {
    "title": "Manifestations à Hambourg contre l'AfD",
-   "seoTitle": "Protestations à Hambourg contre l'AfD",
+   "seoTitle": "Manifestations à Hambourg contre l'AfD",
    "tea": {
-    "why": "Les manifestants protestent contre le parti d'extrême droite AfD suite à l'élection d'un ministre-président AfD en Saxe-Anhalt.",
-    "want": "Les manifestants expriment leur opposition à l'influence politique de l'AfD et à sa gouvernance récente en Saxe-Anhalt.",
-    "changed": "12 déc. : Des dizaines de milliers de personnes ont participé à des manifestations à travers l'Allemagne, les plus importantes ayant été signalées à Hambourg."
+    "why": "Les manifestants se sont opposés à l'élection d'un homme politique de l'AfD au poste de ministre-président en Saxe-Anhalt.",
+    "want": "Les participants ont exigé l'interdiction de l'AfD et un plus grand courage politique contre l'extrémisme de droite.",
+    "changed": "12 déc. : Des milliers de personnes ont manifesté à Hambourg à la suite de l'élection du premier ministre-président d'extrême droite."
    },
-   "summary": "Le 12 décembre 2026, des dizaines de milliers de personnes à travers l'Allemagne ont participé à des manifestations contre le parti d'extrême droite Alternative pour l'Allemagne (AfD). Les protestations ont été déclenchées par l'élection d'Ulrich Siegmund en tant que premier ministre-président AfD dans l'État de Saxe-Anhalt. Selon les organisateurs, plus de 100 000 personnes ont participé aux manifestations nationales, avec la plus forte affluence à Hambourg. Les manifestants ont exprimé leurs préoccupations concernant l'agenda politique du parti et ses actions récentes, telles que la décision du nouveau gouvernement de l'État de Saxe-Anhalt de mettre fin aux accords avec le diffuseur public MDR. Alors que les manifestants se rassemblaient dans plusieurs villes, dont Munich, pour exprimer leur désaccord, le chancelier fédéral Friedrich Merz a nié les allégations selon lesquelles des membres de son parti, la CDU, auraient aidé l'AfD à accéder au pouvoir en Saxe-Anhalt.",
+   "summary": "Des milliers de personnes sont descendues dans les rues de Hambourg samedi pour protester contre l'extrémisme de droite et l'AfD. La manifestation a été organisée par l'initiative « Zeit zum Handeln » en réaction à l'élection du politicien de l'AfD Ulrich Siegmund au poste de ministre-président en Saxe-Anhalt. Les manifestants ont défilé dans le centre-ville en portant des pancartes exigeant l'interdiction de l'AfD et appelant à stopper l'extrémisme de droite. Parmi les groupes de soutien figuraient Fridays for Future, Campact, la Confédération des syndicats allemands et plusieurs théâtres. Selon la police, environ 25 000 personnes y ont assisté, tandis que les organisateurs ont fait état de 30 000 participants. Un rassemblement parallèle distinct a été tenu par « Gen Z regelt » à Altona.",
    "demands": [
-    "Opposition à la gouvernance de l'AfD",
-    "Protestation contre l'influence politique d'extrême droite"
+    "Interdire l'AfD",
+    "Stopper l'extrémisme de droite",
+    "Faire preuve de courage politique"
    ],
-   "response": "Le chancelier fédéral Friedrich Merz a nié que des membres de la CDU aient aidé l'AfD à accéder au pouvoir en Saxe-Anhalt, selon Politico.",
+   "response": "Aucune réponse policière restrictive officielle n'a été signalée, et la manifestation s'est terminée sans incident majeur selon la NDR.",
    "updates": [
-    "Jusqu'à 20 000 personnes étaient attendues à la manifestation de Hambourg suite à l'élection d'Ulrich Siegmund.",
-    "Des dizaines de milliers de personnes ont manifesté contre l'AfD à travers l'Allemagne, le plus grand rassemblement ayant été signalé à Hambourg."
+    "Des rapports estimaient que jusqu'à 20 000 personnes étaient attendues pour la manifestation à Hambourg à la suite de l'élection de Siegmund.",
+    "Des milliers de personnes ont participé à la marche de protestation à travers le centre de Hambourg, les organisateurs affirmant qu'il y avait 30 000 participants et la police estimant le nombre à 25 000."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La police a déclaré qu'environ 25 000 personnes avaient assisté à la manifestation principale, tandis que les organisateurs ont avancé le chiffre de 30 000."
+   ],
    "numbers": {
-    "crowd": "Les organisateurs ont affirmé que plus de 100 000 participants ont pris part aux manifestations nationales."
+    "crowd": "L'organisateur a parlé de 30 000 participants."
    }
   },
   "de": {
    "title": "Demonstrationen in Hamburg gegen die AfD",
-   "seoTitle": "Hamburger Proteste gegen die AfD",
+   "seoTitle": "Hamburg-Proteste gegen AfD",
    "tea": {
-    "why": "Demonstranten protestieren gegen die rechtsextreme Partei AfD nach der Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt.",
-    "want": "Die Demonstranten äußern ihren Widerstand gegen den politischen Einfluss der AfD und deren jüngste Regierungsführung in Sachsen-Anhalt.",
-    "changed": "12. Dez.: Zehntausende Menschen beteiligten sich an Protesten in ganz Deutschland, wobei die größten Demonstrationen aus Hamburg gemeldet wurden."
+    "why": "Demonstrierende wandten sich gegen die Wahl eines AfD-Politikers zum Ministerpräsidenten in Sachsen-Anhalt.",
+    "want": "Teilnehmende forderten ein Verbot der AfD und mehr politischen Mut gegen Rechtsextremismus.",
+    "changed": "12. Dez.: Tausende demonstrierten in Hamburg nach der Wahl des ersten rechtsextremen Ministerpräsidenten."
    },
-   "summary": "Am 12. Dezember 2026 beteiligten sich zehntausende Menschen in ganz Deutschland an Demonstrationen gegen die rechtsextreme Partei Alternative für Deutschland (AfD). Die Proteste wurden durch die Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten im Bundesland Sachsen-Anhalt ausgelöst. Nach Angaben der Organisatoren nahmen über 100.000 Menschen an den landesweiten Protesten teil, wobei die größte Teilnehmerzahl in Hamburg verzeichnet wurde. Die Demonstranten äußerten Bedenken hinsichtlich der politischen Agenda der Partei und jüngster Maßnahmen, wie etwa dem Vorhaben der neuen Landesregierung in Sachsen-Anhalt, Verträge mit dem öffentlich-rechtlichen Sender MDR zu kündigen. Während sich Demonstranten in mehreren Städten, darunter München, versammelten, um ihren Widerspruch zu äußern, wies Bundeskanzler Friedrich Merz Vorwürfe zurück, wonach Mitglieder seiner Partei, der CDU, der AfD bei der Machtübernahme in Sachsen-Anhalt geholfen hätten.",
+   "summary": "Tausende Menschen sind am Samstag in Hamburg auf die Straße gegangen, um gegen Rechtsextremismus und die AfD zu demonstrieren. Die Kundgebung wurde von der Initiative „Zeit zum Handeln“ als Reaktion auf die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt organisiert. Demonstrierende zogen durch die Innenstadt und trugen Plakate, auf denen ein Verbot der AfD und ein Stopp des Rechtsextremismus gefordert wurden. Zu den unterstützenden Gruppen zählten Fridays for Future, Campact, der Deutsche Gewerkschaftsbund sowie mehrere Theater. Nach Polizeiangaben nahmen rund 25.000 Menschen teil, während die Veranstalter 30.000 Teilnehmende meldeten. Eine separate parallele Kundgebung wurde von „Gen Z regelt“ in Altona abgehalten.",
    "demands": [
-    "Widerstand gegen die AfD-Regierungsführung",
-    "Protest gegen rechtsextremen politischen Einfluss"
+    "AfD verbieten",
+    "Rechtsextremismus stoppen",
+    "Politischen Mut zeigen"
    ],
-   "response": "Bundeskanzler Friedrich Merz bestritt laut Politico, dass Mitglieder der CDU der AfD zur Macht in Sachsen-Anhalt verholfen hätten.",
+   "response": "Es wurde über keine offiziellen einschränkenden Polizeimaßnahmen berichtet, und die Proteste endeten laut NDR ohne größere Zwischenfälle.",
    "updates": [
-    "Bis zu 20.000 Menschen wurden nach der Wahl von Ulrich Siegmund zur Demonstration in Hamburg erwartet.",
-    "Zehntausende Menschen protestierten in ganz Deutschland gegen die AfD, wobei die größte Versammlung aus Hamburg gemeldet wurde."
+    "Berichten zufolge wurden für die Demonstration in Hamburg nach der Wahl Siegmunds bis zu 20.000 Menschen erwartet.",
+    "Tausende beteiligten sich an dem Protestmarsch durch das zentrumsnahe Hamburg, wobei Veranstalter 30.000 und die Polizei 25.000 Teilnehmende angaben."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Polizei gab an, etwa 25.000 seien zur Hauptkundgebung gekommen, während Veranstalter die Zahl auf 30.000 bezifferten."
+   ],
    "numbers": {
-    "crowd": "Die Organisatoren behaupteten, dass über 100.000 Teilnehmer an den landesweiten Protesten teilnahmen."
+    "crowd": "Der Veranstalter sprach von 30.000 Teilnehmenden."
    }
   },
   "it": {
    "title": "Manifestazioni ad Amburgo contro l'AfD",
    "seoTitle": "Proteste ad Amburgo contro l'AfD",
    "tea": {
-    "why": "I manifestanti protestano contro il partito di estrema destra AfD in seguito all'elezione di un ministro presidente dell'AfD in Sassonia-Anhalt.",
-    "want": "I manifestanti esprimono opposizione all'influenza politica dell'AfD e alla sua recente governance in Sassonia-Anhalt.",
-    "changed": "12 dic.: Decine di migliaia di persone hanno partecipato alle proteste in tutta la Germania, con le manifestazioni più grandi segnalate ad Amburgo."
+    "why": "I manifestanti si sono opposti all'elezione di un politico dell'AfD a ministro-presidente in Sassonia-Anhalt.",
+    "want": "I partecipanti hanno chiesto la messa al bando dell'AfD e maggiore coraggio politico contro l'estremismo di destra.",
+    "changed": "12 dic: Migliaia di persone hanno manifestato ad Amburgo in seguito all'elezione del primo ministro-presidente di estrema destra."
    },
-   "summary": "Il 12 dicembre 2026, decine di migliaia di persone in tutta la Germania hanno partecipato a manifestazioni contro il partito di estrema destra Alternativa per la Germania (AfD). Le proteste sono state innescate dall'elezione di Ulrich Siegmund come primo ministro presidente dell'AfD nello stato della Sassonia-Anhalt. Secondo gli organizzatori, oltre 100.000 persone hanno partecipato alle proteste a livello nazionale, con la maggiore affluenza registrata ad Amburgo. I manifestanti hanno espresso preoccupazioni riguardo all'agenda politica del partito e alle azioni recenti, come la mossa del nuovo governo statale in Sassonia-Anhalt di rescindere gli accordi con l'emittente pubblica MDR. Mentre i manifestanti si riunivano in diverse città, inclusa Monaco, per esprimere il loro dissenso, il cancelliere federale Friedrich Merz ha negato le accuse secondo cui membri del suo partito, la CDU, avrebbero aiutato l'AfD a ottenere il potere in Sassonia-Anhalt.",
+   "summary": "Migliaia di persone sono scese in piazza ad Amburgo sabato per protestare contro l'estremismo di destra e l'AfD. La manifestazione è stata organizzata dall'iniziativa \"Zeit zum Handeln\" in risposta all'elezione del politico dell'AfD Ulrich Siegmund a ministro-presidente in Sassonia-Anhalt. I manifestanti hanno sfilato nel centro della città portando cartelli che chiedevano la messa al bando dell'AfD e di fermare l'estremismo di destra. Tra i gruppi a sostegno vi erano Fridays for Future, Campact, la Confederazione tedesca dei sindacati e diversi teatri. Secondo la polizia, hanno partecipato circa 25.000 persone, mentre gli organismi organizzatori hanno riportato 30.000 partecipanti. Un corteo parallelo separato è stato tenuto da \"Gen Z regelt\" ad Altona.",
    "demands": [
-    "Opposizione alla governance dell'AfD",
-    "Protesta contro l'influenza politica di estrema destra"
+    "Messa al bando dell'AfD",
+    "Fermare l'estremismo di destra",
+    "Mostrare coraggio politico"
    ],
-   "response": "Il cancelliere federale Friedrich Merz ha negato che membri della CDU abbiano aiutato l'AfD a ottenere il potere in Sassonia-Anhalt, secondo Politico.",
+   "response": "Non è stata segnalata alcuna risposta restrittiva ufficiale della polizia e la protesta si è conclusa senza incidenti rilevanti secondo la NDR.",
    "updates": [
-    "Si prevedeva che fino a 20.000 persone avrebbero partecipato alla manifestazione di Amburgo in seguito all'elezione di Ulrich Siegmund.",
-    "Decine di migliaia di persone hanno protestato contro l'AfD in tutta la Germania, con il raduno più grande segnalato ad Amburgo."
+    "Le stime dei rapporti indicavano che fino a 20.000 persone erano attese alla manifestazione ad Amburgo dopo l'elezione di Siegmund.",
+    "Migliaia di persone hanno partecipato alla marcia di protesta attraverso il centro di Amburgo, con gli organizzatori che hanno dichiarato 30.000 partecipanti e la polizia che ha stimato 25.000."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La polizia ha dichiarato che circa 25.000 persone hanno partecipato alla protesta principale, mentre gli organizzatori hanno indicato la cifra di 30.000."
+   ],
    "numbers": {
-    "crowd": "Gli organizzatori hanno sostenuto che oltre 100.000 partecipanti hanno preso parte alle proteste a livello nazionale."
+    "crowd": "Gli organizzatori hanno parlato di 30.000 partecipanti."
    }
   },
   "pt": {
-   "title": "Manifestações em Hamburgo contra o AfD",
-   "seoTitle": "Protestos em Hamburgo contra o AfD",
+   "title": "Manifestações em Hamburgo contra a AfD",
+   "seoTitle": "Protestos em Hamburgo contra a AfD",
    "tea": {
-    "why": "Os manifestantes estão a protestar contra o partido de extrema-direita AfD após a eleição de um ministro-presidente do AfD na Saxónia-Anhalt.",
-    "want": "Os manifestantes estão a expressar oposição à influência política do AfD e à sua recente governação na Saxónia-Anhalt.",
-    "changed": "12 de dez.: Dezenas de milhares de pessoas participaram em protestos por toda a Alemanha, com as maiores manifestações relatadas em Hamburgo."
+    "why": "Os manifestantes opuseram-se à eleição de um político da AfD como ministro-presidente na Saxónia-Anhalt.",
+    "want": "Os participantes exigiram a proibição da AfD e maior coragem política contra o extremismo de direita.",
+    "changed": "12 de dez.: Milhares manifestaram-se em Hamburgo na sequência da eleição do primeiro ministro-presidente de extrema-direita."
    },
-   "summary": "No dia 12 de dezembro de 2026, dezenas de milhares de pessoas por toda a Alemanha participaram em manifestações contra o partido de extrema-direita Alternativa para a Alemanha (AfD). Os protestos foram desencadeados pela eleição de Ulrich Siegmund como o primeiro ministro-presidente do AfD no estado da Saxónia-Anhalt. Segundo os organizadores, mais de 100.000 pessoas participaram nos protestos a nível nacional, com a maior afluência a ocorrer em Hamburgo. Os manifestantes expressaram preocupações relativamente à agenda política do partido e a ações recentes, como a decisão do novo governo estadual na Saxónia-Anhalt de rescindir acordos com a estação pública MDR. Enquanto os manifestantes se reuniam em várias cidades, incluindo Munique, para expressar o seu desacordo, o chanceler federal Friedrich Merz negou as alegações de que membros do seu partido, a CDU, ajudaram o AfD a conquistar o poder na Saxónia-Anhalt.",
+   "summary": "Milhares de pessoas saíram à rua em Hamburgo no sábado para protestar contra o extremismo de direita e a AfD. A manifestação foi organizada pela iniciativa \"Zeit zum Handeln\" em resposta à eleição do político da AfD Ulrich Siegmund como ministro-presidente na Saxónia-Anhalt. Os manifestantes marcharam pelo centro da cidade transportando cartazes a exigir a proibição da AfD e a apelar ao fim do extremismo de direita. Os grupos de apoio incluíram os Fridays for Future, a Campact, a Confederação Sindical Alemã e vários teatros. Segundo a polícia, cerca de 25.000 pessoas estiveram presentes, enquanto os organizadores relataram 30.000 participantes. Um comício paralelo separado foi realizado pelo grupo \"Gen Z regelt\" em Altona.",
    "demands": [
-    "Oposição à governação do AfD",
-    "Protesto contra a influência política de extrema-direita"
+    "Proibir a AfD",
+    "Parar o extremismo de direita",
+    "Mostrar coragem política"
    ],
-   "response": "O chanceler federal Friedrich Merz negou que membros da CDU ajudaram o AfD a conquistar o poder na Saxónia-Anhalt, segundo o Politico.",
+   "response": "Não foi relatada nenhuma resposta policial restritiva oficial e o protesto terminou sem incidentes de maior, segundo a NDR.",
    "updates": [
-    "Esperava-se que até 20.000 pessoas comparecessem à manifestação em Hamburgo após a eleição de Ulrich Siegmund.",
-    "Dezenas de milhares de pessoas protestaram contra o AfD por toda a Alemanha, com a maior concentração relatada em Hamburgo."
+    "Relatórios estimavam que até 20.000 pessoas eram esperadas para a manifestação em Hamburgo após a eleição de Siegmund.",
+    "Milhares participaram na marcha de protesto pelo centro de Hamburgo, com os organizadores a alegar 30.000 participantes e a polícia a estimar 25.000."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "A polícia afirmou que cerca de 25.000 pessoas assistiram ao protesto principal, enquanto os organizadores apontaram o número para 30.000."
+   ],
    "numbers": {
-    "crowd": "Os organizadores afirmaram que mais de 100.000 participantes tomaram parte nos protestos a nível nacional."
+    "crowd": "O organizador falou em 30.000 participantes."
    }
   },
   "nl": {
    "title": "Demonstraties in Hamburg tegen de AfD",
    "seoTitle": "Protesten in Hamburg tegen AfD",
    "tea": {
-    "why": "Demonstranten protesteren tegen de extreemrechtse partij AfD na de verkiezing van een AfD-minister-president in Saksen-Anhalt.",
-    "want": "De demonstranten uiten hun verzet tegen de politieke invloed van de AfD en het recente bestuur in Saksen-Anhalt.",
-    "changed": "12 dec.: Tienduizenden mensen namen deel aan protesten in heel Duitsland, waarbij de grootste demonstraties werden gemeld in Hamburg."
+    "why": "Demonstranten verzetten zich tegen de verkiezing van een AfD-politicus tot minister-president in Saksen-Anhalt.",
+    "want": "Deelnemers eisten een verbod op de AfD en meer politieke moed tegen rechts-extremisme.",
+    "changed": "12 dec.: Duizenden demonstreerden in Hamburg na de verkiezing van de eerste rechts-extremistische minister-president."
    },
-   "summary": "Op 12 december 2026 namen tienduizenden mensen in heel Duitsland deel aan demonstraties tegen de extreemrechtse partij Alternative für Deutschland (AfD). De protesten werden uitgelokt door de verkiezing van Ulrich Siegmund als de eerste AfD-minister-president in de deelstaat Saksen-Anhalt. Volgens de organisatoren namen meer dan 100.000 mensen deel aan de landelijke protesten, met de grootste opkomst in Hamburg. Demonstranten uitten hun zorgen over de politieke agenda van de partij en recente acties, zoals het besluit van de nieuwe deelstaatregering in Saksen-Anhalt om overeenkomsten met de publieke omroep MDR te beëindigen. Terwijl demonstranten in meerdere steden, waaronder München, samenkwamen om hun ongenoegen te uiten, ontkende bondskanselier Friedrich Merz beschuldigingen dat leden van zijn partij, de CDU, de AfD hadden geholpen bij het verkrijgen van de macht in Saksen-Anhalt.",
+   "summary": "Duizenden mensen gingen zaterdag de straat op in Hamburg om te protesteren tegen rechts-extremisme en de AfD. De demonstratie werd georganiseerd door het initiatief \"Zeit zum Handeln\" als reactie op de verkiezing van AfD-politicus Ulrich Siegmund tot minister-president in Saksen-Anhalt. Demonstranten trokken door de binnenstad met spandoeken waarop een verbod op de AfD werd geeist en werd opgeroepen om een stop te zetten aan het rechts-extremisme. Ondersteunende groepen waren onder meer Fridays for Future, Campact, de Duitse Vakbondsconfederatie en verschillende theaters. Volgens de politie waren er ongeveer 25.000 mensen aanwezig, terwijl organisatoren melding maakten van 30.000 deelnemers. Een afzonderlijke parallelle bijeenkomst werd gehouden door \"Gen Z regelt\" in Altona.",
    "demands": [
-    "Verzet tegen het bestuur van de AfD",
-    "Protest tegen extreemrechtse politieke invloed"
+    "Verbod op de AfD",
+    "Stop rechts-extremisme",
+    "Toon politieke moed"
    ],
-   "response": "Bondskanselier Friedrich Merz ontkende volgens Politico dat leden van de CDU de AfD hebben geholpen bij het verkrijgen van de macht in Saksen-Anhalt.",
+   "response": "Er werd geen officiële beperkende politiereactie gemeld en het protest eindigde zonder grote incidenten volgens de NDR.",
    "updates": [
-    "Er werden tot 20.000 mensen verwacht bij de demonstratie in Hamburg na de verkiezing van Ulrich Siegmund.",
-    "Tienduizenden mensen protesteerden tegen de AfD in heel Duitsland, waarbij de grootste bijeenkomst werd gemeld in Hamburg."
+    "Rapporten schatten dat er tot 20.000 mensen werden verwacht voor de demonstratie in Hamburg na de verkiezing van Siegmund.",
+    "Duizenden namen deel aan de protestmars door centraal Hamburg, waarbij organisatoren beweerden dat er 30.000 aanwezigen waren en de politie 25.000 schatte."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "De politie verklaarde dat ongeveer 25.000 mensen het hoofdprotest bijwoonden, terwijl organisatoren het aantal op 30.000 zetten."
+   ],
    "numbers": {
-    "crowd": "De organisatoren claimden dat meer dan 100.000 deelnemers meededen aan de landelijke protesten."
+    "crowd": "De organisator sprak van 30.000 deelnemers."
    }
   }
- }
+ },
+ "distinctFrom": [
+  "e79ebdf4599",
+  "eb22f9ed1eb"
+ ]
 }

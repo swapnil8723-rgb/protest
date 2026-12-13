@@ -15,39 +15,33 @@
  },
  "scope": "local",
  "causes": [
-  "governance",
-  "police"
+  "police",
+  "governance"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-12",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters gathered to demonstrate against a political convoy and demanded that the TMC leader and his entourage leave the police station.",
-  "want": "Protesters demanded that TMC leaders leave the police station premises after a convoy attack incident.",
-  "changed": "Dec 12: Abhishek Banerjee left the Thakurpukur police station area for his residence around 7.45 pm."
+  "why": "Protesters gathered and attacked a political convoy and demonstrated after disputes involving a Trinamool Congress MP and police action.",
+  "want": "According to reports, protesters blocked roads and demonstrated amid political tensions.",
+  "changed": "Dec 12, 2026: Kolkata police registered cases against former chief minister Mamata Banerjee and other TMC leaders following protests."
  },
- "summary": "On December 12, 2026, tensions erupted outside the Thakurpukur police station in south Kolkata as Trinamool Congress national general secretary Abhishek Banerjee arrived to lodge a complaint regarding an earlier attack on his convoy at Joka. A crowd gathered along Diamond Harbour Road to demonstrate, raising slogans and demanding the politician and his entourage leave the station premises. Supporters of the TMC leader alleged that police were refusing to register an FIR over the incident, while the TMC blamed local BJP workers for organizing the disturbances. The demonstration caused traffic congestion before the leader departed for his residence in the evening.",
+ "summary": "On December 12, 2026, tensions flared in Kolkata, West Bengal, after a convoy carrying Trinamool Congress MP Abhishek Banerjee was attacked in the Joka area near Thakurpukur while he traveled to appear for police questioning. According to reports, people gathered on Diamond Harbour Road, blocking the path and hurling bricks, stones, and sticks at the vehicles, resulting in injuries to aides and damage to cars. A protester was also reportedly injured after being struck by a vehicle in the convoy. The incident triggered widespread political fallout, drawing former chief minister Mamata Banerjee out to stage a sit-in and protest against police restrictions and alleged government intimidation. State police subsequently registered a case against Mamata Banerjee and other party leaders for unlawful assembly, obstructing roads, and public nuisance.",
  "organizers": [
-  "Trinamool Congress",
-  "Bharatiya Janata Party"
+  "Trinamool Congress"
  ],
- "demands": [
-  "Demand that TMC leaders leave the police station premises",
-  "Register an FIR regarding the convoy attack"
- ],
- "response": "According to the sources, police engaged with the parties involved, detained some individuals, and blocked roads to control movement during the confrontations.",
+ "demands": [],
+ "response": "According to reports, police blocked former chief minister Mamata Banerjee's movement, leading to a sit-in, and later registered a case against her and other TMC leaders under sections of the Motor Vehicles Act and BNS for unlawful assembly, obstructing roads, and public nuisance.",
  "numbers": {
   "injuries": {
-   "value": 3,
-   "text": "three of his aides were injured",
+   "value": 4,
+   "text": "Three of his aides were injured while three vehicles in his convoy were severely damaged... A vehicle in the convoy…",
    "sources": [
     2
    ]
@@ -56,34 +50,36 @@
  "updates": [
   {
    "at": "2026-12-12",
-   "text": "A convoy attack occurred in Joka, leading to injuries and vehicle damage.",
+   "text": "A convoy carrying Trinamool Congress MP Abhishek Banerjee was attacked by people gathered on Diamond Harbour Road in Joka.",
+   "sources": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "Former chief minister Mamata Banerjee left her residence to visit the area and staged a sit-in after being stopped by police.",
    "sources": [
     1,
     2
    ]
   },
   {
-   "at": "2026-12-12",
-   "text": "Protesters gathered outside Thakurpukur police station demanding TMC leaders leave.",
+   "at": "2026-12-13",
+   "text": "Kolkata police registered a case against Mamata Banerjee and other TMC leaders for unlawful assembly and public nuisance.",
    "sources": [
-    1
-   ]
-  },
-  {
-   "at": "2026-12-12",
-   "text": "Abhishek Banerjee left the police station area for his Kolkata residence around 7.45 pm.",
-   "sources": [
-    1
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.hindustantimes.com/india-news/fresh-tensions-erupt-as-abhishek-banerjee-reaches-thakurpukur-police-station-over-joka-convoy-attack-101797094862770.html",
-   "publisher": "hindustantimes.com",
-   "title": "Fresh tensions erupt as Abhishek Banerjee reaches Thakurpukur police station over Joka convoy attack",
-   "publishedAt": "2026-12-12T17:17:01.000Z"
+   "url": "https://timesofindia.indiatimes.com/india/watch-tmcs-kunal-ghosh-pelted-with-eggs-amid-chor-chor-chants-at-mamatas-sit-in/articleshow/136680671.cms",
+   "publisher": "timesofindia.indiatimes.com",
+   "title": "Watch: TMC's Kunal Ghosh pelted with eggs amid 'chor chor' chants at Mamata's sit-in",
+   "publishedAt": "2026-12-12T12:52:00.000Z"
   },
   {
    "n": 2,
@@ -91,174 +87,164 @@
    "publisher": "deccanchronicle.com",
    "title": "Irate Mob Attacks Abhishek Convoy, Hits 3 Aides, 3 Cars",
    "publishedAt": "2026-12-12T18:08:21.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.hindustantimes.com/india-news/mamata-booked-over-west-bengal-protest-101797127547367.html",
+   "publisher": "hindustantimes.com",
+   "title": "Mamata Banerjee, TMC leaders booked after protest over Abhishek Banerjee convoy attack",
+   "publishedAt": "2026-12-13T02:13:59.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.75,
- "publishers": 2,
- "reports24h": 3,
+ "confidence": 0.85,
+ "publishers": 3,
+ "reports24h": 4,
  "reportsPrev24h": 0,
- "reports48h": 3,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-12T16:51:50.903Z",
- "lastReportAt": "2026-12-12T18:08:21.000Z",
- "lastCheckedAt": "2026-12-13T00:53:55.355Z",
- "updatedAt": "2026-12-12T20:54:44.791Z",
+ "lastReportAt": "2026-12-13T02:13:59.000Z",
+ "lastCheckedAt": "2026-12-13T04:54:23.409Z",
+ "updatedAt": "2026-12-13T04:53:31.287Z",
  "endedOn": "2026-12-12",
  "responseSources": [
   1,
-  2
+  2,
+  3
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-12T20:54:44.791Z",
- "summaryOf": "60730fe6688e",
+ "summarizedAt": "2026-12-13T04:53:31.287Z",
+ "summaryOf": "d52fdb6542ca",
  "publishedAt": "2026-12-12T20:54:51.731Z",
  "i18n": {
-  "of": "d92d4d5f57718452",
-  "at": "2026-12-12T20:56:08.587Z",
+  "of": "94ea5cbb4a99ed89",
+  "at": "2026-12-13T04:55:22.804Z",
   "tries": 1,
   "es": {
-   "title": "Manifestantes se reúnen frente a la comisaría de Thakurpukur por un ataque a un convoy",
-   "seoTitle": "Protesta en Calcuta por ataque a convoy",
+   "title": "Manifestantes se reúnen frente a la comisaría de Thakurpukur por ataque a caravana",
+   "seoTitle": "Protesta en Calcuta por ataque a caravana",
    "tea": {
-    "why": "Los manifestantes se reunieron para protestar contra un convoy político y exigieron que el líder del TMC y su séquito abandonaran la comisaría.",
-    "want": "Los manifestantes exigieron que los líderes del TMC abandonaran las instalaciones de la comisaría tras un incidente de ataque a un convoy.",
-    "changed": "12 de dic.: Abhishek Banerjee abandonó la zona de la comisaría de Thakurpukur rumbo a su residencia alrededor de las 19.45 h."
+    "why": "Los manifestantes se reunieron, atacaron una caravana política y se manifestaron tras disputas relacionadas con un diputado del Congreso Trinamool y la actuación policial.",
+    "want": "Según los informes, los manifestantes bloquearon carreteras y se manifestaron en medio de tensiones políticas.",
+    "changed": "12 de dic. de 2026: La policía de Calcuta abrió diligencias contra la exministra principal Mamata Banerjee y otros líderes del TMC tras las protestas."
    },
-   "summary": "El 12 de diciembre de 2026, estallaron tensiones frente a la comisaría de Thakurpukur, en el sur de Calcuta, cuando el secretario general nacional del Trinamool Congress, Abhishek Banerjee, llegó para presentar una denuncia sobre un ataque anterior a su convoy en Joka. Una multitud se congregó a lo largo de Diamond Harbour Road para manifestarse, corear consignas y exigir que el político y su séquito abandonaran las instalaciones de la comisaría. Los partidarios del líder del TMC alegaron que la policía se negaba a registrar una denuncia oficial sobre el incidente, mientras que el TMC culpó a los trabajadores locales del BJP de organizar los disturbios. La manifestación provocó congestión de tráfico antes de que el líder partiera hacia su residencia por la noche.",
-   "demands": [
-    "Exigir que los líderes del TMC abandonen las instalaciones de la comisaría",
-    "Registrar una denuncia oficial sobre el ataque al convoy"
-   ],
-   "response": "Según las fuentes, la policía dialogó con las partes implicadas, detuvo a algunos individuos y cortó carreteras para controlar el movimiento durante los enfrentamientos.",
+   "summary": "El 12 de diciembre de 2026, la tensión aumentó en Calcuta, Bengala Occidental, después de que una caravana que transportaba al diputado del Congreso Trinamool Abhishek Banerjee fuera atacada en la zona de Joka, cerca de Thakurpukur, mientras se desplazaba para comparecer ante un interrogatorio policial. Según los informes, la gente se congregó en Diamond Harbour Road, bloqueando el paso y lanzando ladrillos, piedras y palos contra los vehículos, lo que causó heridas a ayudantes y daños en los automóviles. Al parecer, un manifestante también resultó herido tras ser atropellado por un vehículo de la caravana. El incidente desencadenó una amplia repercusión política, lo que llevó a la exministra principal Mamata Banerjee a organizar una sentada y protestar contra las restricciones policiales y la supuesta intimidación gubernamental. Posteriormente, la policía estatal registró un caso contra Mamata Banerjee y otros líderes del partido por reunión ilícita, obstrucción de vías públicas y molestias públicas.",
+   "demands": [],
+   "response": "Según los informes, la policía bloqueó el desplazamiento de la exministra principal Mamata Banerjee, lo que provocó una sentada, y más tarde abrió diligencias contra ella y otros líderes del TMC en virtud de artículos de la Ley de Vehículos de Motor y del BNS por reunión ilícita, obstrucción de vías públicas y molestias públicas.",
    "updates": [
-    "Se produjo un ataque a un convoy en Joka, lo que provocó lesiones y daños en vehículos.",
-    "Los manifestantes se reunieron frente a la comisaría de Thakurpukur exigiendo que los líderes del TMC se marcharan.",
-    "Abhishek Banerjee abandonó la zona de la comisaría hacia su residencia en Calcuta alrededor de las 19.45 h."
+    "Una caravana que transportaba al diputado del Congreso Trinamool Abhishek Banerjee fue atacada por personas congregadas en Diamond Harbour Road en Joka.",
+    "La exministra principal Mamata Banerjee salió de su residencia para visitar la zona y organizó una sentada tras ser detenida por la policía.",
+    "La policía de Calcuta abrió diligencias contra Mamata Banerjee y otros líderes del TMC por reunión ilícita y molestias públicas."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "tres de sus ayudantes resultaron heridos"
+    "injuries": "Tres de sus ayudantes resultaron heridos, mientras que tres vehículos de su caravana sufrieron daños graves... Un vehículo de la caravana..."
    }
   },
   "fr": {
-   "title": "Des manifestants se rassemblent devant le poste de police de Thakurpukur suite à une attaque de convoi",
-   "seoTitle": "Manifestation à Calcutta suite à une attaque de convoi",
+   "title": "Des manifestants se rassemblent devant le commissariat de Thakurpukur suite à une attaque de convoi",
+   "seoTitle": "Manifestation à Calcutta suite à l'attaque d'un convoi",
    "tea": {
-    "why": "Des manifestants se sont rassemblés pour protester contre un convoi politique et ont exigé que le dirigeant du TMC et son entourage quittent le poste de police.",
-    "want": "Les manifestants ont exigé que les dirigeants du TMC quittent les locaux du poste de police après une attaque de convoi.",
-    "changed": "12 déc. : Abhishek Banerjee a quitté la zone du poste de police de Thakurpukur pour regagner sa résidence vers 19 h 45."
+    "why": "Des manifestants se sont rassemblés, ont attaqué un convoi politique et ont manifesté à la suite de différends impliquant un député du Congrès Trinamool et l'action de la police.",
+    "want": "Selon des rapports, des manifestants ont bloqué des routes et ont manifesté dans un contexte de tensions politiques.",
+    "changed": "12 déc. 2026 : La police de Calcutta a enregistré des plaintes contre l'ancienne ministre en chef Mamata Banerjee et d'autres dirigeants du TMC à la suite des manifestations."
    },
-   "summary": "Le 12 décembre 2026, des tensions ont éclaté devant le poste de police de Thakurpukur, dans le sud de Calcutta, alors que le secrétaire général national du Trinamool Congress, Abhishek Banerjee, arrivait pour déposer une plainte concernant une attaque précédente contre son convoi à Joka. Une foule s'est rassemblée le long de Diamond Harbour Road pour manifester, lancer des slogans et exiger que l'homme politique et son entourage quittent les locaux du poste. Des partisans du dirigeant du TMC ont affirmé que la police refusait d'enregistrer une plainte officielle concernant l'incident, tandis que le TMC a accusé des militants locaux du BJP d'avoir organisé les troubles. La manifestation a provoqué des embouteillages avant que le dirigeant ne parte pour sa résidence dans la soirée.",
-   "demands": [
-    "Exiger que les dirigeants du TMC quittent les locaux du poste de police",
-    "Enregistrer une plainte officielle concernant l'attaque du convoi"
-   ],
-   "response": "Selon des sources, la police a dialogué avec les parties impliquées, interpellé des individus et bloqué des routes pour contrôler les déplacements lors des affrontements.",
+   "summary": "Le 12 décembre 2026, des tensions ont éclaté à Calcutta, au Bengale-Occidental, après qu'un convoi transportant le député du Congrès Trinamool Abhishek Banerjee a été attaqué dans la zone de Joka, près de Thakurpukur, alors qu'il se rendait à une convocation de la police. Selon des rapports, des personnes se sont rassemblées sur Diamond Harbour Road, bloquant la voie et lançant des briques, des pierres et des bâtons sur les véhicules, ce qui a entraîné des blessures pour des assistants et des dommages aux voitures. Un manifestant aurait également été blessé après avoir été heurté par un véhicule du convoi. L'incident a déclenché des retombées politiques généralisées, poussant l'ancienne ministre en chef Mamata Banerjee à organiser un sit-in et à manifester contre les restrictions policières et la prétendue intimidation du gouvernement. Par la suite, la police de l'État a enregistré une plainte contre Mamata Banerjee et d'autres dirigeants du parti pour rassemblement illégal, obstruction des routes et nuisance publique.",
+   "demands": [],
+   "response": "Selon des rapports, la police a bloqué les déplacements de l'ancienne ministre en chef Mamata Banerjee, ce qui a conduit à un sit-in, puis a enregistré une plainte contre elle et d'autres dirigeants du TMC en vertu d'articles de la loi sur les véhicules à moteur et du BNS pour rassemblement illégal, obstruction des routes et nuisance publique.",
    "updates": [
-    "Une attaque de convoi s'est produite à Joka, entraînant des blessures et des dégâts matériels.",
-    "Des manifestants se sont rassemblés devant le poste de police de Thakurpukur pour exiger le départ des dirigeants du TMC.",
-    "Abhishek Banerjee a quitté la zone du poste de police pour regagner sa résidence à Calcutta vers 19 h 45."
+    "Un convoi transportant le député du Congrès Trinamool Abhishek Banerjee a été attaqué par des personnes rassemblées sur Diamond Harbour Road à Joka.",
+    "L'ancienne ministre en chef Mamata Banerjee a quitté sa résidence pour se rendre dans la zone et a organisé un sit-in après avoir été arrêtée par la police.",
+    "La police de Calcutta a enregistré une plainte contre Mamata Banerjee et d'autres dirigeants du TMC pour rassemblement illégal et nuisance publique."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "trois de ses collaborateurs ont été blessés"
+    "injuries": "Trois de ses assistants ont été blessés tandis que trois véhicules de son convoi ont été gravement endommagés... Un véhicule du convoi..."
    }
   },
   "de": {
-   "title": "Demonstranten versammeln sich vor Polizeistation in Thakurpukur nach Konvoi-Angriff",
-   "seoTitle": "Protest in Kolkata wegen Konvoi-Angriffs",
+   "title": "Demonstranten versammeln sich vor Polizeiwache in Thakurpukur nach Konvoi-Angriff",
+   "seoTitle": "Kolkata-Protest nach Angriff auf Konvoi",
    "tea": {
-    "why": "Demonstranten versammelten sich, um gegen einen politischen Konvoi zu protestieren und forderten, dass der TMC-Führer und sein Gefolge die Polizeistation verlassen.",
-    "want": "Demonstranten forderten, dass TMC-Führer nach einem Konvoi-Vorfall das Gelände der Polizeistation verlassen.",
-    "changed": "12. Dez.: Abhishek Banerjee verließ das Gebiet der Polizeistation Thakurpukur gegen 19.45 Uhr in Richtung seiner Residenz."
+    "why": "Demonstranten versammelten sich, griffen einen politischen Konvoi an und demonstrierten nach Streitigkeiten im Zusammenhang mit einem Abgeordneten des Trinamool Congress und Polizeimaßnahmen.",
+    "want": "Berichten zufolge blockierten Demonstranten Straßen und demonstrierten inmitten politischer Spannungen.",
+    "changed": "12. Dez. 2026: Die Polizei von Kolkata leitete nach Protesten Verfahren gegen die ehemalige Ministerpräsidentin Mamata Banerjee und andere TMC-Führer ein."
    },
-   "summary": "Am 12. Dezember 2026 kam es vor der Polizeistation Thakurpukur im Süden von Kolkata zu Spannungen, als der Bundessekretär des Trinamool Congress, Abhishek Banerjee, eintraf, um eine Beschwerde über einen zuvor stattgefundenen Angriff auf seinen Konvoi in Joka einzureichen. Eine Menge versammelte sich entlang der Diamond Harbour Road, um zu demonstrieren, Parolen zu rufen und zu fordern, dass der Politiker und sein Gefolge das Stationsgelände verlassen. Anhänger des TMC-Führers behaupteten, die Polizei weigere sich, eine Anzeige zu dem Vorfall aufzunehmen, während der TMC lokale BJP-Aktivisten beschuldigte, die Unruhen organisiert zu haben. Die Demonstration verursachte Verkehrbehinderungen, bevor der Politiker am Abend zu seiner Residenz aufbrach.",
-   "demands": [
-    "Fordern, dass TMC-Führer das Gelände der Polizeistation verlassen",
-    "Eine Anzeige bezüglich des Konvoi-Angriffs aufnehmen"
-   ],
-   "response": "Quellen zufolge trat die Polizei mit den beteiligten Parteien in Kontakt, nahm einige Personen in Gewahrsam und sperrte Straßen ab, um die Bewegungen während der Konfrontationen zu kontrollieren.",
+   "summary": "Am 12. Dezember 2026 kam es in Kolkata im Bundesstaat Westbengalen zu Spannungen, nachdem ein Konvoi mit dem Abgeordneten des Trinamool Congress Abhishek Banerjee im Gebiet Joka nahe Thakurpukur angegriffen wurde, während er zu einer polizeilichen Befragung unterwegs war. Berichten zufolge versammelten sich Menschen auf der Diamond Harbour Road, blockierten den Weg und warfen Ziegel, Steine und Stöcke auf die Fahrzeuge, was zu Verletzungen bei Begleitern und Beschädigungen an Autos führte. Ein Demonstrant wurde Berichten zufolge zudem verletzt, nachdem er von einem Fahrzeug im Konvoi erfasst worden war. Der Vorfall löste weitreichende politische Folgen aus und veranlasste die ehemalige Ministerpräsidentin Mamata Banerjee zu einem Sitzstreik und Protest gegen Polizeibeschränkungen und vermeintliche Regierungs einschüchterung. Die Staatspolizei leitete daraufhin ein Verfahren gegen Mamata Banerjee und andere ParteiFührer wegen illegaler Versammlung, Behinderung von Straßen und öffentlicher Belästigung ein.",
+   "demands": [],
+   "response": "Berichten zufolge blockierte die Polizei die Fortbewegung der ehemaligen Ministerpräsidentin Mamata Banerjee, was zu einem Sitzstreik führte, und leitete später ein Verfahren gegen sie und andere TMC-Führer nach Paragraphen des Kraftfahrzeuggesetzes und des BNS wegen illegaler Versammlung, Behinderung von Straßen und öffentlicher Belästigung ein.",
    "updates": [
-    "In Joka kam es zu einem Konvoi-Angriff, der zu Verletzten und Fahrzeugschäden führte.",
-    "Demonstranten versammelten sich vor der Polizeistation Thakurpukur und forderten den Abzug von TMC-Führern.",
-    "Abhishek Banerjee verließ das Polizeistationsgebiet gegen 19.45 Uhr in Richtung seiner Residenz in Kolkata."
+    "Ein Konvoi mit dem Abgeordneten des Trinamool Congress Abhishek Banerjee wurde von Menschen angegriffen, die sich auf der Diamond Harbour Road in Joka versammelt hatten.",
+    "Die ehemalige Ministerpräsidentin Mamata Banerjee verließ ihre Residenz, um das Gebiet aufzusuchen, und hielt einen Sitzstreik ab, nachdem sie von der Polizei aufgehalten worden war.",
+    "Die Polizei von Kolkata leitete ein Verfahren gegen Mamata Banerjee und andere TMC-Führer wegen illegaler Versammlung und öffentlicher Belästigung ein."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "drei seiner Begleiter wurden verletzt"
+    "injuries": "Drei seiner Begleiter wurden verletzt, während drei Fahrzeuge in seinem Konvoi schwer beschädigt wurden... Ein Fahrzeug im Konvoi..."
    }
   },
   "it": {
-   "title": "Manifestanti si radunano fuori dalla stazione di polizia di Thakurpukur per un attacco a un convoglio",
+   "title": "Manifestanti si radunano fuori dalla stazione di polizia di Thakurpukur per l'attacco a un convoglio",
    "seoTitle": "Protesta a Calcutta per l'attacco a un convoglio",
    "tea": {
-    "why": "I manifestanti si sono radunati per protestare contro un convoglio politico e hanno chiesto che il leader del TMC e il suo seguito lasciassero la stazione di polizia.",
-    "want": "I manifestanti hanno chiesto che i leader del TMC lasciassero i locali della stazione di polizia in seguito a un incidente con l'attacco a un convoglio.",
-    "changed": "12 dic.: Abhishek Banerjee ha lasciato l'area della stazione di polizia di Thakurpukur per dirigersi verso la sua residenza intorno alle 19.45."
+    "why": "I manifestanti si sono radunati e hanno attaccato un convoglio politico, manifestando in seguito a dispute che hanno coinvolto un deputato del Congresso Trinamool e l'azione della polizia.",
+    "want": "Secondo le notizie, i manifestanti hanno bloccato le strade e manifestato tra tensioni politiche.",
+    "changed": "12 dic 2026: La polizia di Calcutta ha registrato procedimenti contro l'ex primo ministro Mamata Banerjee e altri leader del TMC in seguito alle proteste."
    },
-   "summary": "Il 12 dicembre 2026 sono scoppiate tensioni fuori dalla stazione di polizia di Thakurpukur, nella Calcutta meridionale, quando il segretario generale nazionale del Trinamool Congress, Abhishek Banerjee, è arrivato per sporgere denuncia in merito a un precedente attacco al suo convoglio a Joka. Una folla si è radunata lungo la Diamond Harbour Road per manifestare, scandire slogan e chiedere che il politico e il suo seguito lasciassero i locali della stazione. I sostenitori del leader del TMC hanno affermato che la polizia si rifiutava di registrare una denuncia formale sull'incidente, mentre il TMC ha accusato i lavoratori locali del BJP di aver organizzato i disordini. La manifestazione ha causato congestione del traffico prima che il leader partisse per la sua residenza in serata.",
-   "demands": [
-    "Chiedere che i leader del TMC lascino i locali della stazione di polizia",
-    "Registrare una denuncia in merito all'attacco al convoglio"
-   ],
-   "response": "Secondo le fonti, la polizia ha dialogato con le parti coinvolte, trattenuto alcune persone e bloccato le strade per controllare i movimenti durante gli scontri.",
+   "summary": "Il 12 dicembre 2026, la tensione è salita a Calcutta, nel Bengala Occidentale, dopo che un convoglio che trasportava il deputato del Congresso Trinamool Abhishek Banerjee è stato attaccato nell'area di Joka, vicino a Thakurpukur, mentre si recava a un interrogatorio di polizia. Secondo le notizie, le persone si sono radunate sulla Diamond Harbour Road, bloccando il percorso e lanciando mattoni, pietre e bastoni contro i veicoli, provocando il ferimento di collaboratori e danni alle auto. Secondo quanto riferito, un manifestante è anche rimasto ferito dopo essere stato investito da un veicolo del convoglio. L'incidente ha innescato diffuse ricadute politiche, spingendo l'ex primo ministro Mamata Banerjee a inscenare un sit-in e a protestare contro le restrizioni della polizia e la presunta intimidazione governativa. La polizia di stato ha successivamente registrato un caso contro Mamata Banerjee e altri leader del partito per assembramento illegale, ostruzione delle strade e disturbo della quiete pubblica.",
+   "demands": [],
+   "response": "Secondo le notizie, la polizia ha bloccato gli spostamenti dell'ex primo ministro Mamata Banerjee, portando a un sit-in, e ha successivamente registrato un caso contro di lei e altri leader del TMC ai sensi di sezioni del Codice della Strada e del BNS per assembramento illegale, ostruzione delle strade e disturbo della quiete pubblica.",
    "updates": [
-    "Si è verificato un attacco a un convoglio a Joka, che ha causato feriti e danni ai veicoli.",
-    "I manifestanti si sono radunati fuori dalla stazione di polizia di Thakurpukur chiedendo che i leader del TMC se ne vadano.",
-    "Abhishek Banerjee ha lasciato l'area della stazione di polizia per la sua residenza a Calcutta intorno alle 19.45."
+    "Un convoglio che trasportava il deputato del Congresso Trinamool Abhishek Banerjee è stato attaccato da persone radunate sulla Diamond Harbour Road a Joka.",
+    "L'ex primo ministro Mamata Banerjee ha lasciato la sua residenza per visitare l'area e ha inscenato un sit-in dopo essere stata fermata dalla polizia.",
+    "La polizia di Calcutta ha registrato un caso contro Mamata Banerjee e altri leader del TMC per assembramento illegale e disturbo della quiete pubblica."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "tre dei suoi collaboratori sono rimasti feriti"
+    "injuries": "Tre dei suoi collaboratori sono rimasti feriti mentre tre veicoli del suo convoglio sono stati gravemente danneggiati... Un veicolo nel convoglio..."
    }
   },
   "pt": {
-   "title": "Manifestantes reúnem-se junto à esquadra de polícia de Thakurpukur devido a ataque a comitiva",
-   "seoTitle": "Protesto em Calcutá contra ataque a comitiva",
+   "title": "Manifestantes reúnem-se junto à esquadra de polícia de Thakurpukur devido a ataque a caravana",
+   "seoTitle": "Protesto em Calcutá contra ataque a caravana",
    "tea": {
-    "why": "Os manifestantes reuniram-se para protestar contra uma comitiva política e exigiram que o líder do TMC e a respetiva comitiva abandonassem a esquadra de polícia.",
-    "want": "Os manifestantes exigiram que os líderes do TMC abandonassem as instalações da esquadra de polícia após um incidente de ataque a uma comitiva.",
-    "changed": "12 dez.: Abhishek Banerjee deixou a zona da esquadra de polícia de Thakurpukur em direção à sua residência por volta das 19h45."
+    "why": "Manifestantes reuniram-se e atacaram uma caravana política e manifestaram-se após disputas envolvendo um deputado do Congresso Trinamool e a atuação policial.",
+    "want": "Segundo relatos, manifestantes bloquearam estradas e manifestaram-se em ambiente de tensões políticas.",
+    "changed": "12 de dez. de 2026: A polícia de Calcutá registou processos contra a ex-ministra principal Mamata Banerjee e outros líderes do TMC na sequência dos protestos."
    },
-   "summary": "A 12 de dezembro de 2026, irromperam tensões junto à esquadra de polícia de Thakurpukur, no sul de Calcutá, quando o secretário-geral nacional do Trinamool Congress, Abhishek Banerjee, chegou para apresentar uma queixa relativa a um ataque anterior à sua comitiva em Joka. Uma multidão reuniu-se ao longo da Diamond Harbour Road para manifestar, entoar palavras de ordem e exigir que o político e a sua comitiva abandonassem as instalações da esquadra. Apoiantes do líder do TMC alegaram que a polícia se recusava a registar uma denúncia sobre o incidente, enquanto o TMC culpou trabalhadores locais do BJP por organizarem os distúrbios. A manifestação causou congestionamento no trânsito antes de o líder partir para a sua residência ao cair da noite.",
-   "demands": [
-    "Exigir que os líderes do TMC abandonem as instalações da esquadra de polícia",
-    "Registar uma denúncia relativa ao ataque à comitiva"
-   ],
-   "response": "Segundo fontes, a polícia dialogou com as partes envolvidas, deteve alguns indivíduos e cortou estradas para controlar a circulação durante os confrontos.",
+   "summary": "A 12 de dezembro de 2026, a tensão aumentou em Calcutá, Bengala Ocidental, depois de uma caravana que transportava o deputado do Congresso Trinamool Abhishek Banerjee ter sido atacada na zona de Joka, perto de Thakurpukur, enquanto se deslocava para comparecer a um interrogatório policial. Segundo relatos, pessoas reuniram-se na Diamond Harbour Road, bloqueando o caminho e arremessando tijolos, pedras e paus contra os veículos, o que resultou em ferimentos em assessores e danos em automóveis. Um manifestante também terá ficado ferido após ser atropelado por um veículo da caravana. O incidente desencadeou repercussões políticas generalizadas, levando a ex-ministra principal Mamata Banerjee a realizar um protesto sentado contra as restrições policiais e a alegada intimidação governamental. A polícia estadual registou posteriormente um processo contra Mamata Banerjee e outros líderes do partido por reunião ilícita, obstrução de estradas e perturbação pública.",
+   "demands": [],
+   "response": "Segundo relatos, a polícia bloqueou a deslocação da ex-ministra principal Mamata Banerjee, levando a um protesto sentado, e mais tarde registou um processo contra ela e outros líderes do TMC ao abrigo de secções da Lei de Veículos a Motor e do BNS por reunião ilícita, obstrução de estradas e perturbação pública.",
    "updates": [
-    "Ocorreu um ataque a uma comitiva em Joka, resultando em feridos e danos em veículos.",
-    "Manifestantes reuniram-se junto à esquadra de polícia de Thakurpukur exigindo a saída dos líderes do TMC.",
-    "Abhishek Banerjee deixou a área da esquadra de polícia para a sua residência em Calcutá por volta das 19h45."
+    "Uma caravana que transportava o deputado do Congresso Trinamool Abhishek Banerjee foi atacada por pessoas reunidas na Diamond Harbour Road em Joka.",
+    "A ex-ministra principal Mamata Banerjee saiu da sua residência para visitar a zona e realizou um protesto sentado após ser travada pela polícia.",
+    "A polícia de Calcutá registou um processo contra Mamata Banerjee e outros líderes do TMC por reunião ilícita e perturbação pública."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "três dos seus assessores ficaram feridos"
+    "injuries": "Três dos seus assessores ficaram feridos, enquanto três veículos da sua caravana sofreram danos graves... Um veículo na caravana..."
    }
   },
   "nl": {
    "title": "Demonstranten verzamelen zich bij politiebureau Thakurpukur om aanval op konvooi",
-   "seoTitle": "Protest in Kolkata om aanval op konvooi",
+   "seoTitle": "Protest in Kolkata tegen aanval op konvooi",
    "tea": {
-    "why": "Demonstranten verzamelden zich om te protesteren tegen een politiek konvooi en eisten dat de TMC-leider en zijn gevolg het politiebureau zouden verlaten.",
-    "want": "Demonstranten eisten dat TMC-leiders het terrein van het politiebureau zouden verlaten na een incident met een konvooi-aanval.",
-    "changed": "12 dec.: Abhishek Banerjee verliet het gebied rond het politiebureau van Thakurpukur rond 19.45 uur richting zijn woning."
+    "why": "Demonstranten verzamelden zich, vielen een politiek konvooi aan en demonstreerden na geschillen waarbij een Trinamool Congress-parlementslid en politieoptreden waren betrokken.",
+    "want": "Volgens berichten blokkeerden demonstranten wegen en demonstreerden zij te midden van politieke spanningen.",
+    "changed": "12 dec. 2026: De politie van Kolkata heeft zaken geregistreerd tegen oud-regeringsleider Mamata Banerjee en andere TMC-leiders naar aanleiding van de protesten."
    },
-   "summary": "Op 12 december 2026 ontstonden spanningen buiten het politiebureau van Thakurpukur in het zuiden van Kolkata toen de nationaal secretaris-generaal van het Trinamool Congress, Abhishek Banerjee, arriveerde om een klacht in te dienen over een eerdere aanval op zijn konvooi in Joka. Een menigte verzamelde zich langs Diamond Harbour Road om te demonstreren, leuzen te roepen en te eisen dat de politicus en zijn entourage het bureauverlaten. Aanhangers van de TMC-leider beweerden dat de politie weigerde een aangifte te registreren over het incident, terwijl de TMC lokale BJP-arbeiders de schuld gaf van het organiseren van de ongeregeldheden. De demonstratie veroorzaakte verkeersopstoppingen voordat de leider in de avond naar zijn woning vertrok.",
-   "demands": [
-    "Eisen dat TMC-leiders het terrein van het politiebureau verlaten",
-    "Een aangifte registreren over de aanval op het konvooi"
-   ],
-   "response": "Volgens bronnen ging de politie in gesprek met de betrokken partijen, hield ze enkele personen vast en zette ze wegen af om de bewegingen tijdens de confrontaties te beheersen.",
+   "summary": "Op 12 december 2026 laaiden de spanningen op in Kolkata, West-Bengalen, nadat een konvooi met daarin Trinamool Congress-parlementslid Abhishek Banerjee werd aangevallen in het gebied Joka bij Thakurpukur terwijl hij onderweg was om zich te melden voor een politie-interrogatie. Volgens berichten verzamelden mensen zich op Diamond Harbour Road, blokkeerden de weg en gooiden met stenen, keien en stokken naar de voertuigen, wat leidde tot verwondingen bij assistenten en schade aan auto's. Een demonstrant raakte naar verluidt ook gewond nadat hij werd aangereden door een voertuig in het konvooi. Het incident leidde tot brede politieke gevolgen, waardoor oud-regeringsleider Mamata Banerjee ertoe werd gebracht een sit-in te houden en te protesteren tegen politiebepperkingen en vermeende overheidsintimidering. De staatspolitie registreerde vervolgens een zaak tegen Mamata Banerjee en andere partijleiders wegen onwettige samenscholing, het blokkeren van wegen en openbare hinder.",
+   "demands": [],
+   "response": "Volgens berichten blokkeerde de politie de bewegingsvrijheid van oud-regeringsleider Mamata Banerjee, wat leidde tot een sit-in, en registreerde later een zaak tegen haar en andere TMC-leiders op basis van artikelen van de Motor Vehicles Act en de BNS wegens onwettige samenscholing, het blokkeren van wegen en openbare hinder.",
    "updates": [
-    "Er vond een aanval op een konvooi plaats in Joka, wat leidde tot verwondingen en voertuigschade.",
-    "Demonstranten verzamelden zich bij het politiebureau van Thakurpukur met de eis dat TMC-leiders zouden vertrekken.",
-    "Abhishek Banerjee verliet het gebied rond het politiebureau rond 19.45 uur voor zijn woning in Kolkata."
+    "Een konvooi met Trinamool Congress-parlementslid Abhishek Banerjee werd aangevallen door mensen die zich hadden verzameld op Diamond Harbour Road in Joka.",
+    "Oud-regeringsleider Mamata Banerjee verliet haar woning om het gebied te bezoeken en hield een sit-in nadat hun doorgang was versperd door de politie.",
+    "De politie van Kolkata registreerde een zaak tegen Mamata Banerjee en andere TMC-leiders wegens onwettige samenscholing en openbare hinder."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "drie van zijn assistenten raakten gewond"
+    "injuries": "Drie van zijn assistenten raakten gewond terwijl drie voertuigen in zijn konvooi zwaar beschadigd raakten... Een voertuig in het konvooi..."
    }
   }
  }
