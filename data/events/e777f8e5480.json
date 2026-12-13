@@ -2,8 +2,8 @@
  "id": "e777f8e5480",
  "slug": "rome-italian-general-strike-dec-2026",
  "stage": "live",
- "title": "USB leads nationwide protest in Rome against Meloni government",
- "seoTitle": "Rome protest against Meloni government",
+ "title": "Protesters march in Rome against Meloni government and cost of living",
+ "seoTitle": "Rome march against Meloni government",
  "place": {
   "city": "Rome",
   "region": "Lazio",
@@ -13,11 +13,11 @@
   "citySlug": "rome",
   "regionSlug": "lazio"
  },
- "scope": "nationwide",
+ "scope": "local",
  "causes": [
-  "governance",
   "anti-government",
-  "prices"
+  "prices",
+  "war-peace"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-12",
@@ -29,73 +29,111 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters opposed government policies, the high cost of living, military spending, and restrictions on strike rights.",
-  "want": "Demonstrators demanded the resignation of Prime Minister Meloni's government and changes to social and budget policies.",
-  "changed": "Dec 12: USB organized a nationwide demonstration in Rome demanding the resignation of Prime Minister Giorgia Meloni."
+  "why": "Protesters opposed the government of Prime Minister Giorgia Meloni, rising costs of living, military spending, and rearmament.",
+  "want": "They demanded higher wages and pensions, a minimum wage, increased public spending on healthcare and education, and an end to military spending.",
+  "changed": "Dec 12: Police used water cannons and batons to disperse protesters near the Colosseum following clashes."
  },
- "summary": "The Unione Sindacale di Base (USB) organized a nationwide protest in Rome on December 12, 2026, targeting the policies of Prime Minister Giorgia Meloni's administration. Protesters gathered in Piazza della Repubblica and marched through the city carrying placards featuring images of government ministers and opposition leaders. The demonstration followed calls by USB during earlier December trade union actions. Protesters voiced opposition to the high cost of living, military expenditures, and restrictions on the right to strike, while demanding the resignation of the government. No official response from government or police figures was reported in the available sources.",
+ "summary": "On December 12, 2026, a large demonstration took place in Rome, organised by the trade union USB and various student collectives. Participants marched from Piazza della Repubblica towards San Giovanni Square to protest against the policies of Prime Minister Giorgia Meloni, the rising cost of living, and military rearmament. Student groups also joined the march, highlighting issues with school infrastructure and funding. During the event, clashes occurred between police and groups of protesters near the Colosseum and the Ministry of Economy and Finance. Authorities deployed water cannons, tear gas, and batons to disperse the crowds after objects, including flares and fireworks, were thrown at police lines. According to reports, eight police officers were injured, and two individuals were arrested during the confrontations.",
  "organizers": [
-  "Unione Sindacale di Base"
+  "USB",
+  "Osa",
+  "student collectives"
  ],
  "demands": [
-  "Resignation of Prime Minister Giorgia Meloni's government",
-  "Lowering the cost of living",
-  "Halting military spending and rearmament",
-  "Restoration of the right to strike"
+  "Higher wages and pensions",
+  "Implementation of a minimum wage",
+  "Increased public investment in healthcare and education",
+  "End to military spending and rearmament"
  ],
- "response": "No official response reported in the sources.",
- "numbers": {},
+ "response": "Police used water cannons, tear gas, and batons to disperse protesters after clashes broke out. Authorities reported eight police officers were injured and two people were arrested. 22 protesters were identified by police following the incidents.",
+ "numbers": {
+  "crowd": {
+   "value": 100000,
+   "text": "Organisers expected a participation of 100,000 people.",
+   "sources": [
+    1
+   ]
+  },
+  "arrests": {
+   "value": 2,
+   "text": "Two people were arrested.",
+   "sources": [
+    4
+   ]
+  },
+  "injuries": {
+   "value": 8,
+   "text": "Eight police officers were injured.",
+   "sources": [
+    4
+   ]
+  }
+ },
  "updates": [
   {
-   "at": "2026-12-03",
-   "text": "USB calls for a nationwide demonstration in Rome on December 12 demanding the resignation of Prime Minister Meloni's government.",
+   "at": "2026-12-12",
+   "text": "Protesters gathered at Piazza della Repubblica and marched toward San Giovanni Square.",
    "sources": [
-    1,
-    2
+    3
    ]
   },
   {
    "at": "2026-12-12",
-   "text": "USB leads a nationwide protest march in Rome from Piazza della Repubblica against government policies.",
+   "text": "Clashes occurred near the Ministry of Economy and Finance and the Colosseum between police and protesters.",
    "sources": [
-    1,
-    3
+    3,
+    4
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "Police used water cannons and batons to disperse the crowd; eight officers were reported injured and two people arrested.",
+   "sources": [
+    2,
+    4
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.usb.it/leggi-notizia/domani-sciopero-24-ore-dei-trasporti-usb-contro-il-carovita-e-la-guerra-per-ripristinare-il-diritto-di-sciopero-verso-il-12-dicembre-manifestazione-nazionale-a-roma-1322.html",
-   "publisher": "usb.it",
-   "title": "Domani sciopero 24 ore dei trasporti USB. Contro il carovita e la guerra, per ripristinare il diritto di sciopero: verso il 12 dicembre Manifestazione Nazionale a Roma",
-   "publishedAt": "2026-12-03T00:00:00.000Z"
+   "url": "https://www.romatoday.it/politica/cortei-studenti-roma-12-dicembre-dove.html",
+   "publisher": "romatoday.it",
+   "title": "Da Ostia al centro, gli studenti tornano in piazza: le tappe delle manifestazioni del 12 dicembre a Roma",
+   "publishedAt": "2026-12-11T14:45:00.000Z"
   },
   {
    "n": 2,
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/sciopero-di-24-ore-dei-sindacati-di-base-da-stasera-al-via-per-i-treni_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
-   "publisher": "ansa.it",
-   "title": "Sciopero di 24 ore dei sindacati di base, da stasera al via per i treni - Notizie - Ansa.it",
-   "publishedAt": "2026-12-03T11:01:00.000Z"
+   "url": "https://n1info.rs/svet/policija-u-rimu-upotrebila-vodeni-top-za-rasterivanje-demonstranata-u-blizini-koloseuma/",
+   "publisher": "n1info.rs",
+   "title": "Policija u Rimu upotrebila vodeni top za rasterivanje demonstranata u blizini Koloseuma",
+   "publishedAt": "2026-12-12T19:54:31.589Z"
   },
   {
    "n": 3,
-   "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420340-v-rime-aktsiya-protesta",
-   "publisher": "vedomosti.ru",
-   "title": "В Риме прошла общенациональная акция протеста против правительства Мелони",
-   "publishedAt": "2026-12-12T16:40:27.000Z"
+   "url": "https://www.aa.com.tr/tr/dunya/romadaki-hayat-pahaliligi-ve-hukumeti-protesto-gosterisinde-olaylar-cikti/4156974",
+   "publisher": "aa.com.tr",
+   "title": "Roma'daki hayat pahalılığı ve hükümeti protesto gösterisinde olaylar çıktı",
+   "publishedAt": "2026-12-12T20:09:58.763Z"
+  },
+  {
+   "n": 4,
+   "url": "https://www.derstandard.at/story/3000000353900/krawalle-bei-demo-in-rom-acht-polizisten-verletzt-zwei-festnahmen",
+   "publisher": "derstandard.at",
+   "title": "Krawalle bei Demo in Rom: Acht Polizisten verletzt, zwei Festnahmen",
+   "publishedAt": "2026-12-12T20:49:47.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 10,
- "reportsPrev24h": 2,
- "reports48h": 12,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 19,
+ "reportsPrev24h": 1,
+ "reports48h": 20,
  "firstSeenAt": "2026-11-24T22:54:11.541Z",
- "lastReportAt": "2026-12-12T20:49:47.000Z",
- "lastCheckedAt": "2026-12-12T20:54:51.731Z",
- "updatedAt": "2026-12-12T20:51:35.655Z",
+ "lastReportAt": "2026-12-13T00:44:17.000Z",
+ "lastCheckedAt": "2026-12-13T00:53:55.355Z",
+ "updatedAt": "2026-12-13T00:51:39.261Z",
  "distinctFrom": [
   "e2e38ea9699",
   "e11c03c55df",
@@ -104,155 +142,191 @@
   "eac37f4ae83",
   "e7e1db9034b",
   "efdccc944bb",
-  "ec05bddb532"
+  "ec05bddb532",
+  "eaa8e1ce706"
  ],
- "responseSources": [],
+ "responseSources": [
+  2,
+  3,
+  4
+ ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-12T20:51:35.655Z",
+ "summarizedAt": "2026-12-13T00:51:39.261Z",
  "publishedAt": "2026-11-24T23:02:49.060Z",
  "i18n": {
-  "of": "c17e5c18e2ce83eb",
-  "at": "2026-12-12T20:55:41.569Z",
+  "of": "3e26f017268262d8",
+  "at": "2026-12-13T00:54:21.239Z",
   "tries": 1,
   "es": {
-   "title": "USB encabeza protesta nacional en Roma contra el gobierno de Meloni",
-   "seoTitle": "Protesta en Roma contra gobierno de Meloni",
+   "title": "Manifestantes marchan en Roma contra el gobierno de Meloni y el coste de la vida",
+   "seoTitle": "Marcha en Roma contra el gobierno de Meloni",
    "tea": {
-    "why": "Los manifestantes se opusieron a las políticas gubernamentales, al alto costo de vida, al gasto militar y a las restricciones al derecho de huelga.",
-    "want": "Los manifestantes exigieron la dimisión del gobierno de la primera ministra Meloni y cambios en las políticas sociales y presupuestarias.",
-    "changed": "12 de dic.: USB organizó una manifestación nacional en Roma exigiendo la dimisión de la primera ministra Giorgia Meloni."
+    "why": "Los manifestantes se opusieron al gobierno de la primera ministra Giorgia Meloni, al aumento del coste de la vida, al gasto militar y al rearme.",
+    "want": "Exigieron salarios y pensiones más altos, un salario mínimo, un aumento del gasto público en sanidad y educación, y el fin del gasto militar.",
+    "changed": "12 de dic: La policía utilizó cañones de agua y porras para dispersar a los manifestantes cerca del Coliseo tras los enfrentamientos."
    },
-   "summary": "La Unione Sindacale di Base (USB) organizó una protesta nacional en Roma el 12 de diciembre de 2026, dirigida contra las políticas de la administración de la primera ministra Giorgia Meloni. Los manifestantes se congregaron en la Piazza della Repubblica y marcharon por la ciudad portando pancartas con imágenes de ministros del gobierno y líderes de la oposición. La manifestación siguió a los llamamientos realizados por la USB durante acciones sindicales previas en diciembre. Los manifestantes expresaron su oposición al alto costo de vida, al gasto militar y a las restricciones al derecho de huelga, al tiempo que exigían la dimisión del gobierno. No se informó de ninguna respuesta oficial por parte de figuras del gobierno o de la policía en las fuentes disponibles.",
+   "summary": "El 12 de diciembre de 2026, tuvo lugar una gran manifestación en Roma, organizada por el sindicato USB y varios colectivos estudiantiles. Los participantes marcharon desde la Piazza della Repubblica hacia la plaza de San Giovanni para protestar contra las políticas de la primera ministra Giorgia Meloni, el aumento del coste de la vida y el rearme militar. Grupos de estudiantes también se unieron a la marcha, destacando problemas con la infraestructura y la financiación escolar. Durante el evento, se produjeron enfrentamientos entre la policía y grupos de manifestantes cerca del Coliseo y del Ministerio de Economía y Finanzas. Las autoridades desplegaron cañones de agua, gases lacrimógenos y porras para dispersar a las multitudes después de que se lanzaran objetos, incluyendo bengalas y fuegos artificiales, contra las líneas policiales. Según los informes, ocho agentes de policía resultaron heridos y dos personas fueron detenidas durante los enfrentamientos.",
    "demands": [
-    "Dimisión del gobierno de la primera ministra Giorgia Meloni",
-    "Reducción del costo de vida",
-    "Cese del gasto militar y del rearme",
-    "Restauración del derecho de huelga"
+    "Salarios y pensiones más altos",
+    "Implementación de un salario mínimo",
+    "Mayor inversión pública en sanidad y educación",
+    "Fin del gasto militar y del rearme"
    ],
-   "response": "No se informó de ninguna respuesta oficial en las fuentes.",
+   "response": "La policía utilizó cañones de agua, gases lacrimógenos y porras para dispersar a los manifestantes tras el estallido de enfrentamientos. Las autoridades informaron de que ocho agentes de policía resultaron heridos y dos personas fueron detenidas. 22 manifestantes fueron identificados por la policía tras los incidentes.",
    "updates": [
-    "USB convoca una manifestación nacional en Roma el 12 de diciembre para exigir la dimisión del gobierno de la primera ministra Meloni.",
-    "USB encabeza una marcha de protesta nacional en Roma desde la Piazza della Repubblica contra las políticas gubernamentales."
+    "Los manifestantes se reunieron en la Piazza della Repubblica y marcharon hacia la plaza de San Giovanni.",
+    "Se produjeron enfrentamientos cerca del Ministerio de Economía y Finanzas y del Coliseo entre la policía y los manifestantes.",
+    "La policía utilizó cañones de agua y porras para dispersar a la multitud; se informó de ocho agentes heridos y dos personas detenidas."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Los organizadores esperaban una participación de 100.000 personas.",
+    "arrests": "Dos personas fueron detenidas.",
+    "injuries": "Ocho agentes de policía resultaron heridos."
+   }
   },
   "fr": {
-   "title": "L'USB mène une manifestation nationale à Rome contre le gouvernement Meloni",
-   "seoTitle": "Manifestation à Rome contre le gouvernement Meloni",
+   "title": "Des manifestants défilent à Rome contre le gouvernement Meloni et le coût de la vie",
+   "seoTitle": "Marche à Rome contre le gouvernement Meloni",
    "tea": {
-    "why": "Les manifestants se sont opposés aux politiques gouvernementales, à la cherté de la vie, aux dépenses militaires et aux restrictions du droit de grève.",
-    "want": "Les manifestants ont exigé la démission du gouvernement de la première ministre Meloni et des changements dans les politiques sociales et budgétaires.",
-    "changed": "12 déc. : L'USB a organisé une manifestation nationale à Rome exigeant la démission de la première ministre Giorgia Meloni."
+    "why": "Les manifestants se sont opposés au gouvernement de la Première ministre Giorgia Meloni, à la hausse du coût de la vie, aux dépenses militaires et au réarmement.",
+    "want": "Ils ont exigé des salaires et des pensions plus élevés, un salaire minimum, une augmentation des dépenses publiques pour la santé et l'éducation, ainsi que la fin des dépenses militaires.",
+    "changed": "12 déc. : La police a utilisé des canons à eau et des matraques pour disperser les manifestants près du Colisée à la suite d'affrontements."
    },
-   "summary": "L'Unione Sindacale di Base (USB) a organisé une manifestation nationale à Rome le 12 décembre 2026, ciblant les politiques de l'administration de la première ministre Giorgia Meloni. Les manifestants se sont rassemblés sur la Piazza della Repubblica et ont défilé à travers la ville en portant des pancartes représentant des ministres du gouvernement et des dirigeants de l'opposition. Cette manifestation fait suite aux appels lancés par l'USB lors d'actions syndicales menées au début du mois de décembre. Les manifestants ont exprimé leur opposition à la cherté de la vie, aux dépenses militaires et aux restrictions du droit de grève, tout en exigeant la démission du gouvernement. Aucune réponse officielle de personnalités du gouvernement ou de la police n'a été signalée dans les sources disponibles.",
+   "summary": "Le 12 décembre 2026, une grande manifestation a eu lieu à Rome, organisée par le syndicat USB et divers collectifs étudiants. Les participants ont défilé de la Piazza della Repubblica vers la place San Giovanni pour protester contre les politiques de la Première ministre Giorgia Meloni, la hausse du coût de la vie et le réarmement militaire. Des groupes d'étudiants se sont également joints à la marche, soulignant des problèmes liés aux infrastructures scolaires et au financement. Au cours de l'événement, des affrontements ont eu lieu entre la police et des groupes de manifestants près du Colisée et du ministère de l'Économie et des Finances. Les autorités ont déployé des canons à eau, des gaz lacrymogènes et des matraques pour disperser la foule après que des objets, notamment des fusées éclairantes et des feux d'artifice, ont été lancés sur les lignes de police. Selon les rapports, huit policiers ont été blessés et deux personnes ont été arrêtées lors des confrontations.",
    "demands": [
-    "Démission du gouvernement de la première ministre Giorgia Meloni",
-    "Baisse du coût de la vie",
-    "Arrêt des dépenses militaires et du réarmement",
-    "Rétablissement du droit de grève"
+    "Salaires et pensions plus élevés",
+    "Mise en œuvre d'un salaire minimum",
+    "Augmentation des investissements publics dans la santé et l'éducation",
+    "Fin des dépenses militaires et du réarmement"
    ],
-   "response": "Aucune réponse officielle signalée dans les sources.",
+   "response": "La police a utilisé des canons à eau, des gaz lacrymogènes et des matraques pour disperser les manifestants après le déclenchement d'affrontements. Les autorités ont signalé que huit policiers ont été blessés et deux personnes arrêtées. 22 manifestants ont été identifiés par la police à la suite des incidents.",
    "updates": [
-    "L'USB appelle à une manifestation nationale à Rome le 12 décembre pour exiger la démission du gouvernement de la première ministre Meloni.",
-    "L'USB mène un défilé de protestation national à Rome depuis la Piazza della Repubblica contre les politiques gouvernementales."
+    "Les manifestants se sont rassemblés sur la Piazza della Repubblica et ont défilé vers la place San Giovanni.",
+    "Des affrontements ont eu lieu près du ministère de l'Économie et des Finances et du Colisée entre la police et les manifestants.",
+    "La police a utilisé des canons à eau et des matraques pour disperser la foule ; huit agents ont été signalés blessés et deux personnes arrêtées."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Les organisateurs attendaient une participation de 100 000 personnes.",
+    "arrests": "Deux personnes ont été arrêtées.",
+    "injuries": "Huit policiers ont été blessés."
+   }
   },
   "de": {
-   "title": "USB führt bundesweiten Protest in Rom gegen die Regierung Meloni an",
-   "seoTitle": "Protest in Rom gegen Regierung Meloni",
+   "title": "Demonstranten marschieren in Rom gegen die Regierung Meloni und die Lebenshaltungskosten",
+   "seoTitle": "Marsch in Rom gegen die Regierung Meloni",
    "tea": {
-    "why": "Demonstranten wandten sich gegen die Regierungspolitik, die hohen Lebenshaltungskosten, die Militärausgaben und Einschränkungen des Streikrechts.",
-    "want": "Demonstranten forderten den Rücktritt der Regierung von Premierministerin Meloni sowie Änderungen der Sozial- und Haushaltspolitik.",
-    "changed": "12. Dez.: USB organisierte eine bundesweite Demonstration in Rom und forderte den Rücktritt von Premierministerin Giorgia Meloni."
+    "why": "Die Demonstranten wandten sich gegen die Regierung von Premierministerin Giorgia Meloni, die steigenden Lebenshaltungskosten, Militärausgaben und die Aufrüstung.",
+    "want": "Sie forderten höhere Löhne und Renten, einen Mindestlohn, erhöhte öffentliche Ausgaben für Gesundheitswesen und Bildung sowie ein Ende der Militärausgaben.",
+    "changed": "12. Dez.: Die Polizei setzte Wasserwerfer und Schlagstöcke ein, um Demonstranten nach Zusammenstößen in der Nähe des Kolosseums zu zerstreuen."
    },
-   "summary": "Die Unione Sindacale di Base (USB) organisierte am 12. Dezember 2026 einen bundesweiten Protest in Rom, der sich gegen die Politik der Regierung von Premierministerin Giorgia Meloni richtete. Demonstranten versammelten sich auf der Piazza della Repubblica und zogen durch die Stadt, während sie Plakate mit Bildern von Regierungsministern und Oppositionsführern trugen. Die Demonstration folgte auf Aufrufe der USB während früherer gewerkschaftlicher Aktionen im Dezember. Demonstranten sprachen sich gegen die hohen Lebenshaltungskosten, Militärausgaben und Einschränkungen des Streikrechts aus und forderten gleichzeitig den Rücktritt der Regierung. In den verfügbaren Quellen wurde keine offizielle Reaktion von Regierungs- oder Polizeivertretern gemeldet.",
+   "summary": "Am 12. Dezember 2026 fand in Rom eine große Demonstration statt, die von der Gewerkschaft USB und verschiedenen studentischen Kollektiven organisiert wurde. Die Teilnehmer marschierten von der Piazza della Repubblica in Richtung Piazza San Giovanni, um gegen die Politik von Premierministerin Giorgia Meloni, die steigenden Lebenshaltungskosten und die militärische Aufrüstung zu protestieren. Studentengruppen schlossen sich dem Marsch an und wiesen auf Probleme bei der Schulinfrastruktur und Finanzierung hin. Während der Veranstaltung kam es zu Zusammenstößen zwischen der Polizei und Gruppen von Demonstranten in der Nähe des Kolosseums und des Ministeriums für Wirtschaft und Finanzen. Die Behörden setzten Wasserwerfer, Tränengas und Schlagstöcke ein, um die Menschenmengen zu zerstreuen, nachdem Gegenstände, darunter Leuchtkugeln und Feuerwerkskörper, auf die Polizeiketten geworfen worden waren. Berichten zufolge wurden acht Polizeibeamte verletzt und zwei Personen während der Konfrontationen festgenommen.",
    "demands": [
-    "Rücktritt der Regierung von Premierministerin Giorgia Meloni",
-    "Senkung der Lebenshaltungskosten",
-    "Stopp von Militärausgaben und Aufrüstung",
-    "Wiederherstellung des Streikrechts"
+    "Höhere Löhne und Renten",
+    "Einführung eines Mindestlohns",
+    "Erhöhte öffentliche Investitionen in Gesundheitswesen und Bildung",
+    "Ende der Militärausgaben und der Aufrüstung"
    ],
-   "response": "Keine offizielle Reaktion in den Quellen gemeldet.",
+   "response": "Die Polizei setzte Wasserwerfer, Tränengas und Schlagstöcke ein, um Demonstranten nach dem Ausbruch von Zusammenstößen zu zerstreuen. Die Behörden meldeten, dass acht Polizeibeamte verletzt und zwei Personen festgenommen wurden. 22 Demonstranten wurden nach den Vorfällen von der Polizei identifiziert.",
    "updates": [
-    "USB ruft zu einer bundesweiten Demonstration in Rom am 12. Dezember auf und fordert den Rücktritt der Regierung von Premierministerin Meloni.",
-    "USB führt einen bundesweiten Protestmarsch in Rom von der Piazza della Repubblica gegen die Regierungspolitik an."
+    "Die Demonstranten versammelten sich auf der Piazza della Repubblica und marschierten in Richtung Piazza San Giovanni.",
+    "In der Nähe des Ministeriums für Wirtschaft und Finanzen sowie des Kolosseums kam es zu Zusammenstößen zwischen Polizei und Demonstranten.",
+    "Die Polizei setzte Wasserwerfer und Schlagstöcke ein, um die Menge zu zerstreuen; acht Beamte wurden als verletzt gemeldet und zwei Personen festgenommen."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Die Organisatoren erwarteten eine Teilnahme von 100.000 Menschen.",
+    "arrests": "Zwei Personen wurden festgenommen.",
+    "injuries": "Acht Polizeibeamte wurden verletzt."
+   }
   },
   "it": {
-   "title": "L'USB guida una protesta nazionale a Roma contro il governo Meloni",
-   "seoTitle": "Protesta a Roma contro il governo Meloni",
+   "title": "Manifestanti marciano a Roma contro il governo Meloni e il costo della vita",
+   "seoTitle": "Marcia a Roma contro il governo Meloni",
    "tea": {
-    "why": "I manifestanti si sono opposti alle politiche governative, al caro vita, alla spesa militare e alle restrizioni del diritto di sciopero.",
-    "want": "I dimostranti hanno chiesto le dimissioni del governo della prima ministra Meloni e modifiche alle politiche sociali e di bilancio.",
-    "changed": "12 dic.: L'USB ha organizzato una manifestazione nazionale a Roma chiedendo le dimissioni della prima ministra Giorgia Meloni."
+    "why": "I manifestanti si sono opposti al governo della Presidente del Consiglio Giorgia Meloni, all'aumento del costo della vita, alle spese militari e al riarmo.",
+    "want": "Hanno chiesto salari e pensioni più alti, un salario minimo, un aumento della spesa pubblica per la sanità e l'istruzione, e la fine delle spese militari.",
+    "changed": "12 dic: La polizia ha usato idranti e manganelli per disperdere i manifestanti vicino al Colosseo in seguito agli scontri."
    },
-   "summary": "L'Unione Sindacale di Base (USB) ha organizzato una protesta nazionale a Roma il 12 dicembre 2026, prendendo di mira le politiche dell'amministrazione della prima ministra Giorgia Meloni. I manifestanti si sono radunati in Piazza della Repubblica e hanno sfilato per la città portando cartelli con immagini di ministri del governo e leader dell'opposizione. La manifestazione è seguita agli appelli lanciati dall'USB durante precedenti azioni sindacali di dicembre. I manifestanti hanno espresso opposizione al caro vita, alle spese militari e alle restrizioni del diritto di sciopero, chiedendo al contempo le dimissioni del governo. Nelle fonti disponibili non è stata riportata alcuna risposta ufficiale da parte di esponenti del governo o della polizia.",
+   "summary": "Il 12 dicembre 2026, una grande manifestazione ha avuto luogo a Roma, organizzata dal sindacato USB e da vari collettivi studenteschi. I partecipanti hanno marciato da Piazza della Repubblica verso Piazza San Giovanni per protestare contro le politiche della Presidente del Consiglio Giorgia Meloni, l'aumento del costo della vita e il riarmo militare. Anche gruppi di studenti si sono uniti al corteo, evidenziando problemi legati alle infrastrutture scolastiche e ai finanziamenti. Durante l'evento, si sono verificati scontri tra la polizia e gruppi di manifestanti vicino al Colosseo e al Ministero dell'Economia e delle Finanze. Le autorità hanno impiegato idranti, gas lacrimogeni e manganelli per disperdere la folla dopo che oggetti, inclusi bengala e fuochi d'artificio, sono stati lanciati contro gli schieramenti di polizia. Secondo i rapporti, otto agenti di polizia sono rimasti feriti e due persone sono state arrestate durante gli scontri.",
    "demands": [
-    "Dimissioni del governo della prima ministra Giorgia Meloni",
-    "Abbassamento del costo della vita",
-    "Arresto della spesa militare e del riarmo",
-    "Ripristino del diritto di sciopero"
+    "Salari e pensioni più alti",
+    "Implementazione di un salario minimo",
+    "Maggiore investimento pubblico in sanità e istruzione",
+    "Fine delle spese militari e del riarmo"
    ],
-   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
+   "response": "La polizia ha usato idranti, gas lacrimogeni e manganelli per disperdere i manifestanti dopo lo scoppio degli scontri. Le autorità hanno riferito che otto agenti di polizia sono rimasti feriti e due persone sono state arrestate. 22 manifestanti sono stati identificati dalla polizia in seguito agli incidenti.",
    "updates": [
-    "L'USB indice una manifestazione nazionale a Roma per il 12 dicembre chiedendo le dimissioni del governo della prima ministra Meloni.",
-    "L'USB guida un corteo di protesta nazionale a Roma da Piazza della Repubblica contro le politiche governative."
+    "I manifestanti si sono radunati a Piazza della Repubblica e hanno marciato verso Piazza San Giovanni.",
+    "Si sono verificati scontri vicino al Ministero dell'Economia e delle Finanze e al Colosseo tra polizia e manifestanti.",
+    "La polizia ha usato idranti e manganelli per disperdere la folla; otto agenti sono stati segnalati come feriti e due persone arrestate."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Gli organizzatori prevedevano una partecipazione di 100.000 persone.",
+    "arrests": "Due persone sono state arrestate.",
+    "injuries": "Otto agenti di polizia sono rimasti feriti."
+   }
   },
   "pt": {
-   "title": "USB lidera protesto nacional em Roma contra o governo Meloni",
-   "seoTitle": "Protesto em Roma contra o governo Meloni",
+   "title": "Manifestantes marcham em Roma contra o governo Meloni e o custo de vida",
+   "seoTitle": "Marcha em Roma contra o governo Meloni",
    "tea": {
-    "why": "Os manifestantes opuseram-se às políticas governamentais, ao elevado custo de vida, à despesa militar e às restrições ao direito à greve.",
-    "want": "Os manifestantes exigiram a demissão do governo da primeira-ministra Meloni e alterações às políticas sociais e orçamentais.",
-    "changed": "12 de dez.: A USB organizou uma manifestação nacional em Roma exigindo a demissão da primeira-ministra Giorgia Meloni."
+    "why": "Os manifestantes opuseram-se ao governo da primeira-ministra Giorgia Meloni, ao aumento do custo de vida, às despesas militares e ao rearmamento.",
+    "want": "Exigiram salários e pensões mais elevados, um salário mínimo, um aumento da despesa pública na saúde e na educação, e o fim das despesas militares.",
+    "changed": "12 de dez: A polícia utilizou canhões de água e bastões para dispersar os manifestantes perto do Coliseu após confrontos."
    },
-   "summary": "A Unione Sindacale di Base (USB) organizou um protesto nacional em Roma a 12 de dezembro de 2026, visando as políticas da administração da primeira-ministra Giorgia Meloni. Os manifestantes reuniram-se na Piazza della Repubblica e marcharam pela cidade transportando cartazes com imagens de ministros do governo e líderes da oposição. A manifestação seguiu-se a apelos da USB durante ações sindicais anteriores em dezembro. Os manifestantes manifestaram oposição ao elevado custo de vida, às despesas militares e às restrições ao direito à greve, exigindo simultaneamente a demissão do governo. Nenhuma resposta oficial de figuras do governo ou da polícia foi noticiada nas fontes disponíveis.",
+   "summary": "No dia 12 de dezembro de 2026, realizou-se uma grande manifestação em Roma, organizada pelo sindicato USB e vários coletivos estudantis. Os participantes marcharam da Piazza della Repubblica em direção à praça San Giovanni para protestar contra as políticas da primeira-ministra Giorgia Meloni, o aumento do custo de vida e o rearmamento militar. Grupos de estudantes também se juntaram à marcha, destacando problemas com as infraestruturas escolares e o financiamento. Durante o evento, ocorreram confrontos entre a polícia e grupos de manifestantes perto do Coliseu e do Ministério da Economia e Finanças. As autoridades destacaram canhões de água, gás lacrimogéneo e bastões para dispersar as multidões depois de objetos, incluindo tochas e fogo de artifício, terem sido atirados contra as linhas policiais. Segundo relatos, oito agentes da polícia ficaram feridos e duas pessoas foram detidas durante os confrontos.",
    "demands": [
-    "Demissão do governo da primeira-ministra Giorgia Meloni",
-    "Baixa do custo de vida",
-    "Fim da despesa militar e do rearmamento",
-    "Restauração do direito à greve"
+    "Salários e pensões mais elevados",
+    "Implementação de um salário mínimo",
+    "Maior investimento público na saúde e na educação",
+    "Fim das despesas militares e do rearmamento"
    ],
-   "response": "Nenhuma resposta oficial noticiada nas fontes.",
+   "response": "A polícia utilizou canhões de água, gás lacrimogéneo e bastões para dispersar os manifestantes após o início dos confrontos. As autoridades informaram que oito agentes da polícia ficaram feridos e duas pessoas foram detidas. 22 manifestantes foram identificados pela polícia após os incidentes.",
    "updates": [
-    "A USB convoca uma manifestação nacional em Roma a 12 de dezembro exigindo a demissão do governo da primeira-ministra Meloni.",
-    "A USB lidera uma marcha de protesto nacional em Roma a partir da Piazza della Repubblica contra as políticas governamentales."
+    "Os manifestantes reuniram-se na Piazza della Repubblica e marcharam em direção à praça San Giovanni.",
+    "Ocorreram confrontos perto do Ministério da Economia e Finanças e do Coliseu entre a polícia e os manifestantes.",
+    "A polícia utilizou canhões de água e bastões para dispersar a multidão; oito agentes foram reportados como feridos e duas pessoas detidas."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Os organizadores esperavam uma participação de 100.000 pessoas.",
+    "arrests": "Duas pessoas foram detidas.",
+    "injuries": "Oito agentes da polícia ficaram feridos."
+   }
   },
   "nl": {
-   "title": "USB leidt landelijk protest in Rome tegen regering-Meloni",
-   "seoTitle": "Protest in Rome tegen regering-Meloni",
+   "title": "Demonstranten marcheren in Rome tegen de regering-Meloni en de kosten van levensonderhoud",
+   "seoTitle": "Mars in Rome tegen de regering-Meloni",
    "tea": {
-    "why": "Demonstranten verzetten zich tegen het overheidsbeleid, de hoge kosten van levensonderhoud, militaire uitgaven en beperkingen van het stakingsrecht.",
-    "want": "Demonstranten eisten het aftreden van de regering van premier Meloni en wijzigingen in het sociale en begrotingsbeleid.",
-    "changed": "12 dec.: USB organiseerde een landelijke demonstratie in Rome en eiste het aftreden van premier Giorgia Meloni."
+    "why": "De demonstranten keerden zich tegen de regering van premier Giorgia Meloni, de stijgende kosten van levensonderhoud, militaire uitgaven en herbewapening.",
+    "want": "Zij eisten hogere lonen en pensioenen, een minimumloon, hogere overheidsuitgaven voor gezondheidszorg en onderwijs, en een einde aan de militaire uitgaven.",
+    "changed": "12 dec: De politie gebruikte waterkanonnen en wapenstokken om demonstranten nabij het Colosseum uiteen te drijven na confrontaties."
    },
-   "summary": "De Unione Sindacale di Base (USB) organiseerde op 12 december 2026 een landelijk protest in Rome, gericht tegen het beleid van het bestuur van premier Giorgia Meloni. Demonstranten verzamelden zich op het Piazza della Repubblica en trokken door de stad met borden met daarop afbeeldingen van ministers en oppositieleiders. De demonstratie volgde op oproepen van USB tijdens eerdere vakbondsacties in december. Demonstranten uitten hun verzet tegen de hoge kosten van levensonderhoud, militaire uitgaven en beperkingen van het stakingsrecht, en eisten tevens het aftreden van de regering. In de beschikbare bronnen werd geen officiële reactie van regerings- of politiefunctionarissen gemeld.",
+   "summary": "Op 12 december 2026 vond in Rome een grote demonstratie plaats, georganiseerd door de vakbond USB en diverse studentencollectieven. De deelnemers marcheerden vanaf het Piazza della Repubblica richting het Piazza San Giovanni om te protesteren tegen het beleid van premier Giorgia Meloni, de stijgende kosten van levensonderhoud en de militaire herbewapening. Ook studentengroepen sloten zich aan bij de mars en wezen op problemen met de schoolinfrastructuur en financiering. Tijdens het evenement vonden confrontaties plaats tussen de politie en groepen demonstranten nabij het Colosseum en het Ministerie van Economie en Financiën. De autoriteiten zetten waterkanonnen, traangas en wapenstokken in om de menigte uiteen te drijven nadat voorwerpen, waaronder fakkels en vuurwerk, naar de politielinies waren gegooid. Volgens berichten raakten acht politieagenten gewond en werden twee personen gearresteerd tijdens de confrontaties.",
    "demands": [
-    "Aftreden van de regering van premier Giorgia Meloni",
-    "Verlaging van de kosten van levensonderhoud",
-    "Stopzetten van militaire uitgaven en bewapening",
-    "Herstel van het stakingsrecht"
+    "Hogere lonen en pensioenen",
+    "Invoering van een minimumloon",
+    "Hogere overheidsinvesteringen in gezondheidszorg en onderwijs",
+    "Einde aan militaire uitgaven en herbewapening"
    ],
-   "response": "Geen officiële reactie gemeld in de bronnen.",
+   "response": "De politie gebruikte waterkanonnen, traangas en wapenstokken om demonstranten uiteen te drijven nadat er confrontaties waren uitgebroken. De autoriteiten meldden dat acht politieagenten gewond raakten en twee personen werden gearresteerd. 22 demonstranten werden na de incidenten door de politie geïdentificeerd.",
    "updates": [
-    "USB roept op tot een landelijke demonstratie in Rome op 12 december waarin wordt geëist dat het kabinet van premier Meloni aftreedt.",
-    "USB leidt een landelijke protestmars in Rome vanaf het Piazza della Repubblica tegen het overheidsbeleid."
+    "De demonstranten verzamelden zich op het Piazza della Repubblica en marcheerden richting het Piazza San Giovanni.",
+    "Er vonden confrontaties plaats nabij het Ministerie van Economie en Financiën en het Colosseum tussen politie en demonstranten.",
+    "De politie gebruikte waterkanonnen en wapenstokken om de menigte uiteen te drijven; acht agenten raakten gewond en twee personen werden gearresteerd."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "De organisatoren verwachtten een opkomst van 100.000 mensen.",
+    "arrests": "Twee personen werden gearresteerd.",
+    "injuries": "Acht politieagenten raakten gewond."
+   }
   }
  },
- "endedOn": "2026-12-12"
+ "endedOn": "2026-12-12",
+ "summaryOf": "fb4dea41268e"
 }
