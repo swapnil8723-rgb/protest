@@ -20,39 +20,46 @@
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-12",
- "status": "ongoing",
- "vibe": "cooling-down",
+ "status": "ended",
+ "vibe": "wrapped-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "top-10"
- ],
- "isOngoing": true,
+ "review": "auto",
+ "reviewReasons": [],
+ "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters say the housing crisis is a national emergency and criticise the government for refusing to implement proposed solutions.",
-  "want": "They demand the repeal of the tenancy law, legal caps on residential rents, and an end to fiscal perks for real estate funds.",
-  "changed": "Dec 14: Police identified five protesters following a confrontation during an overnight encampment attempt in Lisbon."
+  "why": "Protesters say the housing crisis is a national emergency and criticise the Government for ignoring demands and approving a budget that cuts public housing…",
+  "want": "They demand the repeal of the current Tenancy Law, legal caps on residential rents, and the withdrawal of the proposed urban lease regime revision.",
+  "changed": "Dec 14: Police ended the protest at Praça do Municipio, identifying five individuals and removing around ten tents."
  },
- "summary": "Thousands of people demonstrated across nearly 20 cities in Portugal for housing rights, criticising the government's housing policies and the state budget. In Lisbon, organised by platforms such as Casa para Viver, activists marched and later attempted to set up an overnight encampment in front of the municipality building. The local authority blocked access to the square with security barriers and police presence. Municipal police and public security forces removed and seized tents after protesters ignored warnings. Tensions rose around midnight as some participants tried to push past barriers, leading to smoke devices being used and five individuals being identified by police.",
+ "summary": "Thousands of people demonstrated across nearly 20 cities in Portugal as part of a national day of action organised by the Casa para Viver platform, alongside movements like Porta a Porta, 1.º Esquerdo, and Vida Justa, to demand urgent solutions to the housing crisis. In Lisbon, marchers walked from Praça Luís de Camões to Largo José Saramago, criticising the government's housing policies and budget cuts. Following the march, activists set up an overnight encampment and demonstration near Praça do Municipio, where tensions arose around midnight when some participants attempted to push security barriers. Police intervened with pyrotechnics, identified five protesters, and cleared the tents by early morning.",
  "organizers": [
   "Plataforma Casa para Viver",
-  "Acampada de Lisboa",
   "Porta a Porta",
   "1.º Esquerdo",
-  "Vida Justa"
+  "Vida Justa",
+  "Acampada de Lisboa"
  ],
  "demands": [
   "Repeal the current Tenancy Law",
   "Introduce legal caps on residential rents",
-  "End fiscal benefits for real estate funds",
-  "Increase public investment in housing"
+  "Withdraw the proposed urban lease regime revision",
+  "Increase public investment in housing rather than cutting it"
  ],
- "response": "According to sources, municipal and national police forces used force to remove and seize tents set up by protesters in Lisbon, establishing a security perimeter around the municipal square. Five individuals were identified by police following confrontations.",
+ "response": "According to police, officers intervened after participants used pyrotechnics and pushed security barriers, leading to the end of the demonstration and the removal of tents. Five protesters were identified and one was fined for concealing their face.",
  "numbers": {
+  "crowd": {
+   "value": 1000,
+   "text": "thousands of people",
+   "sources": [
+    3,
+    4,
+    6
+   ]
+  },
   "arrests": {
    "value": 5,
-   "text": "cinco manifestantes identificados",
+   "text": "five demonstrators identified and retained",
    "sources": [
     5
    ]
@@ -61,38 +68,33 @@
  "updates": [
   {
    "at": "2026-12-08",
-   "text": "The Acampada de Lisboa movement announced plans to set up tents following a popular assembly.",
+   "text": "The Acampada de Lisboa movement announced plans to set up tents in the capital on 12 December following a popular assembly.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-11",
-   "text": "Organisers announced national demonstrations across 18 cities, criticising the state budget's cuts to housing investment.",
+   "text": "Organisers from the Casa para Viver platform announced a national day of action across 18 cities to protest housing conditions.",
    "sources": [
     2
    ]
   },
   {
    "at": "2026-12-12",
-   "text": "Thousands marched in Lisbon and other cities demanding rent regulations and criticizing government housing policies.",
+   "text": "Thousands marched in Lisbon from Praça Luís de Camões to Largo José Saramago demanding policy changes.",
    "sources": [
     3,
-    4
-   ]
-  },
-  {
-   "at": "2026-12-13",
-   "text": "Municipal police and riot officers cleared and seized tents in front of the Lisbon municipality building.",
-   "sources": [
-    4
+    4,
+    6
    ]
   },
   {
    "at": "2026-12-14",
-   "text": "Police identified five demonstrators after tensions flared near security barriers, while politicians announced formal complaints.",
+   "text": "Police intervened around midnight at Praça do Município after barriers were pushed, identifying five people and clearing tents.",
    "sources": [
-    5
+    5,
+    6
    ]
   }
  ],
@@ -113,17 +115,17 @@
   },
   {
    "n": 3,
+   "url": "https://www.abrilabril.pt/nacional/sem-respostas-na-habitacao-manifestantes-prometem-voltar-rua-em-2027",
+   "publisher": "abrilabril.pt",
+   "title": "Sem respostas na habitação, manifestantes prometem voltar à rua em 2027",
+   "publishedAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+   "n": 4,
    "url": "https://www.esquerda.net/artigo/manifestacoes-continuam-exigir-respostas-para-crise-da-habitacao/99709",
    "publisher": "esquerda.net",
    "title": "Manifestações continuam a exigir respostas para a crise da habitação",
    "publishedAt": "2026-12-12T17:00:37.000Z"
-  },
-  {
-   "n": 4,
-   "url": "https://mag.sapo.pt/artigo/sem-respostas-na-habitacao-manifestantes-prometem-voltar-as-ruas-em-2027-6b1db94b7663c142d74d6b92",
-   "publisher": "mag.sapo.pt",
-   "title": "Sem respostas na habitação, manifestantes prometem voltar às ruas em 2027",
-   "publishedAt": "2026-12-12T21:12:18.000Z"
   },
   {
    "n": 5,
@@ -131,203 +133,211 @@
    "publisher": "rr.pt",
    "title": "Protesto em Lisboa: cinco manifestantes identificados e processo segue para o Ministério Público - Renascença",
    "publishedAt": "2026-12-14T00:23:23.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://www.rmf24.pl/fakty/swiat/news-goraco-na-ulicach-lizbony-protest-nagle-przerodzil-sie-w-sta,nIdn,1030147",
+   "publisher": "rmf24.pl",
+   "title": "Gorąco na ulicach Lizbony. Protest nagle przerodził się w starcia z policją",
+   "publishedAt": "2026-12-14T05:50:00.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.9,
- "publishers": 5,
- "reports24h": 1,
+ "publishers": 6,
+ "reports24h": 2,
  "reportsPrev24h": 2,
- "reports48h": 3,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-08T17:53:51.563Z",
- "lastReportAt": "2026-12-14T00:23:23.000Z",
- "lastCheckedAt": "2026-12-14T03:54:31.930Z",
- "updatedAt": "2026-12-14T03:53:46.517Z",
+ "lastReportAt": "2026-12-14T05:50:00.000Z",
+ "lastCheckedAt": "2026-12-14T07:55:36.352Z",
+ "updatedAt": "2026-12-14T07:53:11.067Z",
  "distinctFrom": [
   "eb5f478edc0",
   "e9470089808"
  ],
  "searchedAt": "2026-12-13T12:50:55.481Z",
  "responseSources": [
-  4,
-  5
+  5,
+  6
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-14T03:53:46.517Z",
- "summaryOf": "1e7987a69ba7",
+ "summarizedAt": "2026-12-14T07:53:11.067Z",
+ "summaryOf": "d363755d9df1",
  "publishedAt": "2026-12-13T12:54:49.324Z",
  "i18n": {
-  "of": "e8ea69bbe7a460cb",
-  "at": "2026-12-14T03:54:58.279Z",
+  "of": "972284e725febb2c",
+  "at": "2026-12-14T07:57:07.358Z",
   "tries": 1,
   "es": {
-   "title": "Manifestantes protestan por el derecho a la vivienda en todo Portugal",
-   "seoTitle": "Protesta por la vivienda en Lisboa",
+   "title": "Manifestantes se manifiestan por el derecho a la vivienda en Portugal",
+   "seoTitle": "Protesta por el derecho a la vivienda en Lisboa",
    "tea": {
-    "why": "Los manifestantes afirman que la crisis de la vivienda es una emergencia nacional y critican al gobierno por negarse a aplicar las soluciones propuestas.",
-    "want": "Exigen la derogación de la ley de arrendamientos, límites legales a los alquileres residenciales y el fin de los beneficios fiscales para los fondos inmobiliarios.",
-    "changed": "14 de dic.: La policía identificó a cinco manifestantes tras un enfrentamiento durante un intento de acampada nocturna en Lisboa."
+    "why": "Los manifestantes afirman que la crisis de la vivienda es una emergencia nacional y critican al Gobierno por ignorar sus demandas y aprobar un presupuesto que recorta la vivienda pública…",
+    "want": "Exigen la derogación de la actual Ley de Arrendamientos, topes legales a los alquileres residenciales y la retirada de la propuesta de revisión del régimen de arrendamiento urbano.",
+    "changed": "14 de diciembre: La policía puso fin a la protesta en la Praça do Município, identificando a cinco personas y retirando cerca de diez tiendas de campaña."
    },
-   "summary": "Miles de personas se manifestaron en cerca de 20 ciudades de Portugal en favor del derecho a la vivienda, criticando las políticas de vivienda del gobierno y los presupuestos del Estado. En Lisboa, organizados por plataformas como Casa para Viver, los activistas marcharon y posteriormente intentaron montar un campamento nocturno frente al edificio del ayuntamiento. La autoridad local bloqueó el acceso a la plaza con vallas de seguridad y presencia policial. La policía municipal y las fuerzas de seguridad pública retiraron y requisaron tiendas de campaña después de que los manifestantes ignoraran las advertencias. La tensión aumentó alrededor de la medianoche cuando algunos participantes intentaron superar las vallas, lo que dio lugar al uso de dispositivos de humo y a la identificación de cinco personas por parte de la policía.",
+   "summary": "Miles de personas se manifestaron en cerca de 20 ciudades de Portugal como parte de una jornada nacional de acción organizada por la plataforma Casa para Viver, junto a movimientos como Porta a Porta, 1.º Esquerdo y Vida Justa, para exigir soluciones urgentes a la crisis de la vivienda. En Lisboa, los manifestantes marcharon desde la Praça Luís de Camões hasta el Largo José Saramago, criticando las políticas de vivienda y los recortes presupuestarios del gobierno. Tras la marcha, los activistas instalaron un campamento y una manifestación nocturna cerca de la Praça do Município, donde surgieron tensiones alrededor de la medianoche cuando algunos participantes intentaron empujar las barreras de seguridad. La policía intervino con pirotecnia, identificó a cinco manifestantes y retiró las tiendas de campaña a primera hora de la mañana.",
    "demands": [
     "Derogar la actual Ley de Arrendamientos",
-    "Introducir límites legales a los alquileres residenciales",
-    "Eliminar los beneficios fiscales para los fondos inmobiliarios",
-    "Aumentar la inversión pública en vivienda"
+    "Introducir topes legales a los alquileres residenciales",
+    "Retirar la propuesta de revisión del régimen de arrendamiento urbano",
+    "Aumentar la inversión pública en vivienda en lugar de recortarla"
    ],
-   "response": "Según fuentes, las fuerzas de policía municipal y nacional emplearon la fuerza para retirar y requisar las tiendas de campaña instaladas por los manifestantes en Lisboa, estableciendo un perímetro de seguridad alrededor de la plaza municipal. Cinco personas fueron identificadas por la policía tras los enfrentamientos.",
+   "response": "Según la policía, los agentes intervinieron después de que los participantes utilizaran pirotecnia y empujaran las barreras de seguridad, lo que llevó al fin de la manifestación y a la retirada de las tiendas de campaña. Cinco manifestantes fueron identificados y uno fue multado por ocultar su rostro.",
    "updates": [
-    "El movimiento Acampada de Lisboa anunció planes para montar tiendas de campaña tras una asamblea popular.",
-    "Los organizadores anunciaron manifestaciones nacionales en 18 ciudades, criticando los recortes a la inversión en vivienda en los presupuestos del Estado.",
-    "Miles de personas marcharon en Lisboa y otras ciudades para exigir la regulación de los alquileres y criticar las políticas de vivienda del gobierno.",
-    "La policía municipal y los antidisturbios despejaron y requisaron tiendas de campaña frente al edificio del ayuntamiento de Lisboa.",
-    "La policía identificó a cinco manifestantes tras la escalada de tensión cerca de las vallas de seguridad, mientras los políticos anunciaron denuncias formales."
+    "El movimiento Acampada de Lisboa anunció planes para instalar tiendas de campaña en la capital el 12 de diciembre tras una asamblea popular.",
+    "Los organizadores de la plataforma Casa para Viver anunciaron una jornada nacional de acción en 18 ciudades para protestar por las condiciones de la vivienda.",
+    "Miles de personas marcharon en Lisboa desde la Praça Luís de Camões hasta el Largo José Saramago exigiendo cambios políticos.",
+    "La policía intervino alrededor de la medianoche en la Praça do Município después de que se empujaran las barreras, identificando a cinco personas y retirando las tiendas de campaña."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinco manifestantes identificados"
+    "crowd": "miles de personas",
+    "arrests": "cinco manifestantes identificados y retenidos"
    }
   },
   "fr": {
-   "title": "Des manifestants protestent pour le droit au logement à travers tout le Portugal",
-   "seoTitle": "Protestation pour le logement à Lisbonne",
+   "title": "Des manifestants réclament le droit au logement à travers le Portugal",
+   "seoTitle": "Manifestation pour le droit au logement à Lisbonne",
    "tea": {
-    "why": "Les manifestants affirment que la crise du logement est une urgence nationale et critiquent le gouvernement pour son refus de mettre en œuvre les solutions proposées.",
-    "want": "Ils exigent l'abrogation de la loi sur les baux, des plafonds légaux sur les loyers résidentiels et la fin des avantages fiscaux pour les fonds immobiliers.",
-    "changed": "14 déc. : La police a identifié cinq manifestants à la suite d'un affrontement lors d'une tentative de campement nocturne à Lisbonne."
+    "why": "Les manifestants affirment que la crise du logement est une urgence nationale et critiquent le gouvernement pour avoir ignoré leurs revendications et approuvé un budget qui réduit le logement public…",
+    "want": "Ils exigent l'abrogation de la loi actuelle sur les baux, des plafonds légaux sur les loyers résidentiels et le retrait de la proposition de révision du régime de location urbaine.",
+    "changed": "14 décembre : La police a mis fin à la manifestation sur la Praça do Município, identifiant cinq individus et retirant environ dix tentes."
    },
-   "summary": "Des milliers de personnes ont manifesté dans près de 20 villes du Portugal pour le droit au logement, critiquant les politiques du logement du gouvernement et le budget de l'État. À Lisbonne, organisés par des plateformes telles que Casa para Viver, des militants ont défilé avant de tenter d'installer un campement nocturne devant le bâtiment de la municipalité. L'autorité locale a bloqué l'accès à la place avec des barrières de sécurité et une présence policière. La police municipale et les forces de sécurité publique ont retiré et saisi des tentes après que les manifestants ont ignoré les avertissements. Les tensions sont montées vers minuit lorsque certains participants ont tenté de franchir les barrières, entraînant l'utilisation de fumigènes et l'identification de cinq personnes par la police.",
+   "summary": "Des milliers de personnes ont manifesté dans près de 20 villes au Portugal dans le cadre d'une journée d'action nationale organisée par la plateforme Casa para Viver, aux côtés de mouvements comme Porta a Porta, 1.º Esquerdo et Vida Justa, pour exiger des solutions urgentes à la crise du logement. À Lisbonne, les marcheurs ont défilé de la Praça Luís de Camões au Largo José Saramago, critiquant les politiques du logement et les coupes budgétaires du gouvernement. Après la marche, des militants ont installé un campement et une manifestation nocturne près de la Praça do Município, où des tensions sont apparues vers minuit lorsque certains participants ont tenté de pousser les barrières de sécurité. La police est intervenue avec des engins pyrotechniques, a identifié cinq manifestants et a dégagé les tentes au petit matin.",
    "demands": [
     "Abroger la loi actuelle sur les baux",
     "Introduire des plafonds légaux sur les loyers résidentiels",
-    "Mettre fin aux avantages fiscaux pour les fonds immobiliers",
-    "Augmenter l'investissement public dans le logement"
+    "Retirer la proposition de révision du régime de location urbaine",
+    "Augmenter l'investissement public dans le logement plutôt que de le réduire"
    ],
-   "response": "Selon des sources, les forces de police municipale et nationale ont eu recours à la force pour enlever et saisir les tentes dressées par les manifestants à Lisbonne, établissant un périmètre de sécurité autour de la place municipale. Cinq personnes ont été identifiées par la police à la suite d'affrontements.",
+   "response": "Selon la police, les agents sont intervenus après que des participants ont utilisé des engins pyrotechniques et poussé des barrières de sécurité, ce qui a conduit à la fin de la manifestation et au retrait des tentes. Cinq manifestants ont été identifiés et l'un d'eux a été condamné à une amende pour avoir dissimulé son visage.",
    "updates": [
-    "Le mouvement Acampada de Lisboa a annoncé son intention d'installer des tentes à la suite d'une assemblée populaire.",
-    "Les organisateurs ont annoncé des manifestations nationales dans 18 villes, critiquant les coupes budgétaires de l'État dans l'investissement pour le logement.",
-    "Des milliers de personnes ont défilé à Lisbonne et dans d'autres villes pour exiger une réglementation des loyers et critiquer les politiques de logement du gouvernement.",
-    "La police municipale et les forces anti-émeute ont dégagé et saisi des tentes devant le bâtiment de la municipalité de Lisbonne.",
-    "La police a identifié cinq manifestants après des tensions près des barrières de sécurité, tandis que des personnalités politiques ont annoncé des dépôts de plainte formels."
+    "Le mouvement Acampada de Lisboa a annoncé son intention d'installer des tentes dans la capitale le 12 décembre à la suite d'une assemblée populaire.",
+    "Les organisateurs de la plateforme Casa para Viver ont annoncé une journée d'action nationale dans 18 villes pour protester contre les conditions de logement.",
+    "Des milliers de personnes ont défilé à Lisbonne de la Praça Luís de Camões au Largo José Saramago pour exiger des changements politiques.",
+    "La police est intervenue vers minuit sur la Praça do Município après que des barrières ont été poussées, identifiant cinq personnes et dégageant les tentes."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinq manifestantes identificados"
+    "crowd": "des milliers de personnes",
+    "arrests": "cinq manifestants identifiés et retenus"
    }
   },
   "de": {
-   "title": "Demonstranten protestieren in ganz Portugal für das Recht auf Wohnen",
-   "seoTitle": "Wohnungsrechts-Protest in Lissabon",
+   "title": "Demonstranten protestieren in ganz Portugal für das Recht auf Wohnraum",
+   "seoTitle": "Protest für Wohnrechte in Lissabon",
    "tea": {
-    "why": "Demonstranten erklären, dass die Wohnungsnot ein nationaler Notstand ist, und kritisieren die Regierung dafür, sich der Umsetzung vorgeschlagener Lösungen zu verweigern.",
-    "want": "Sie fordern die Aufhebung des Mietgesetzes, gesetzliche Obergrenzen für Wohnungsmieten und ein Ende der steuerlichen Vergünstigungen für Immobilienfonds.",
-    "changed": "14. Dez.: Die Polizei identifizierte fünf Demonstranten nach einer Konfrontation während eines nächtlichen Zeltlagerversuchs in Lissabon."
+    "why": "Die Demonstranten erklären, die Wohnungskrise sei ein nationaler Notstand, und kritisieren die Regierung dafür, dass sie Forderungen ignoriert und einen Haushalt verabschiedet hat, der den sozialen Wohnungsbau kürzt…",
+    "want": "Sie fordern die Aufhebung des aktuellen Mietgesetzes, gesetzliche Mietpreisobergrenzen für Wohnraum und die Rücknahme der geplanten Überarbeitung des städtischen Mietrechts.",
+    "changed": "14. Dezember: Die Polizei beendete den Protest auf der Praça do Município, identifizierte fünf Personen und entfernte etwa zehn Zelte."
    },
-   "summary": "Tausende Menschen demonstrierten in fast 20 Städten in ganz Portugal für das Recht auf Wohnen und kritisierten die Wohnungsbaupolitik der Regierung sowie den Staatshaushalt. In Lissabon marschierten Aktivisten, organisiert von Plattformen wie Casa para Viver, und versuchten später, vor dem Rathaus ein nächtliches Zeltlager aufzubauen. Die Kommunalbehörde sperrte den Zugang zum Platz mit Sicherheitsabsperrungen und Polizeipräsenz ab. Stadtpolizei und öffentliche Sicherheitskräfte räumten und beschlagnahmten Zelte, nachdem Demonstranten Warnungen ignoriert hatten. Gegen Mitternacht stiegen die Spannungen, als einige Teilnehmer versuchten, die Absperrungen zu durchbrechen, was zum Einsatz von Rauchkörpern und zur Identifizierung von fünf Personen durch die Polizei führte.",
+   "summary": "Tausende Menschen demonstrierten in fast 20 Städten in Portugal im Rahmen eines nationalen Aktionstages, der von der Plattform Casa para Viver zusammen mit Bewegungen wie Porta a Porta, 1.º Esquerdo und Vida Justa organisiert wurde, um dringende Lösungen für die Wohnungskrise zu fordern. In Lissabon marschierten die Teilnehmer von der Praça Luís de Camões zum Largo José Saramago und kritisierten die Wohnungspolitik und die Haushaltskürzungen der Regierung. Nach dem Marsch errichteten Aktivisten ein nächtliches Lager und eine Demonstration in der Nähe der Praça do Município, wo es gegen Mitternacht zu Spannungen kam, als einige Teilnehmer versuchten, Sicherheitsbarrieren wegzudrücken. Die Polizei intervenierte mit Pyrotechnik, identifizierte fünf Demonstranten und räumte die Zelte am frühen Morgen.",
    "demands": [
-    "Das aktuelle Mietgesetz aufheben",
-    "Gesetzliche Obergrenzen für Wohnungsmieten einführen",
-    "Steuerliche Vorteile für Immobilienfonds beenden",
-    "Die öffentlichen Investitionen in den Wohnungsbau erhöhen"
+    "Aufhebung des aktuellen Mietgesetzes",
+    "Einführung gesetzlicher Mietpreisobergrenzen für Wohnraum",
+    "Rücknahme der geplanten Überarbeitung des städtischen Mietrechts",
+    "Erhöhung der öffentlichen Investitionen in Wohnraum statt Kürzungen"
    ],
-   "response": "Quellen zufolge setzten die Stadt- und Landespolizei Gewalt ein, um von Demonstranten in Lissabon aufgestellte Zelte zu räumen und zu beschlagnahmen, und errichteten einen Sicherheitsperimeter um den Stadtplatz. Nach Konfrontationen wurden fünf Personen von der Polizei identifiziert.",
+   "response": "Nach Angaben der Polizei griffen die Beamten ein, nachdem Teilnehmer Pyrotechnik verwendet und Sicherheitsbarrieren weggedrückt hatten, was zum Ende der Demonstration und zur Entfernung der Zelte führte. Fünf Demonstranten wurden identifiziert und einer wurde wegen Vermummung mit einer Geldstrafe belegt.",
    "updates": [
-    "Die Bewegung Acampada de Lisboa kündigte Pläne an, nach einer Volksversammlung Zelte aufzustellen.",
-    "Organisatoren kündigten landesweite Demonstrationen in 18 Städten an und kritisierten die Kürzungen des Staatshaushalts bei den Wohnungsbauinvestitionen.",
-    "Tausende marschierten in Lissabon und anderen Städten, um Mietregulierungen zu fordern und die Wohnungsbaupolitik der Regierung zu kritisieren.",
-    "Stadtpolizei und Bereitschaftspolizei räumten und beschlagnahmten Zelte vor dem Rathaus von Lissabon.",
-    "Die Polizei identifizierte fünf Demonstranten, nachdem es in der Nähe von Sicherheitsabsperrungen zu Spannungen gekommen war, während Politiker offizielle Beschwerden ankündigten."
+    "Die Bewegung Acampada de Lisboa kündigte nach einer Volksversammlung Pläne an, am 12. Dezember Zelte in der Hauptstadt aufzustellen.",
+    "Die Organisatoren der Plattform Casa para Viver kündigten einen nationalen Aktionstag in 18 Städten an, um gegen die Wohnbedingungen zu protestieren.",
+    "Tausende marschierten in Lissabon von der Praça Luís de Camões zum Largo José Saramago und forderten politische Veränderungen.",
+    "Die Polizei intervenierte gegen Mitternacht auf der Praça do Município, nachdem Barrieren weggedrückt worden waren, identifizierte fünf Personen und räumte die Zelte."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinco manifestantes identificados"
+    "crowd": "Tausende Menschen",
+    "arrests": "fünf Demonstranten identifiziert und festgehalten"
    }
   },
   "it": {
    "title": "Manifestanti protestano per il diritto alla casa in tutto il Portogallo",
    "seoTitle": "Protesta per il diritto alla casa a Lisbona",
    "tea": {
-    "why": "I manifestanti affermano che la crisi abitativa è un'emergenza nazionale e criticano il governo per essersi rifiutato di attuare le soluzioni proposte.",
-    "want": "Chiedono l'abrogazione della legge sugli affitti, tetti legali sui canoni residenziali e la fine delle agevolazioni fiscali per i fondi immobiliari.",
-    "changed": "14 dic.: La polizia ha identificato cinque manifestanti in seguito a un confronto durante un tentativo di accampamento notturno a Lisbona."
+    "why": "I manifestanti affermano che la crisi abitativa è un'emergenza nazionale e criticano il governo per aver ignorato le richieste e approvato un bilancio che taglia l'edilizia pubblica…",
+    "want": "Chiedono l'abrogazione dell'attuale legge sugli affitti, tetti legali agli affitti residenziali e il ritiro della proposta di revisione del regime di locazione urbana.",
+    "changed": "14 dicembre: La polizia ha posto fine alla protesta in Praça do Município, identificando cinque individui e rimuovendo circa dieci tende."
    },
-   "summary": "Migliaia di persone hanno manifestato in quasi 20 città del Portogallo per il diritto alla casa, criticando le politiche abitative del governo e il bilancio dello Stato. A Lisbona, organizzati da piattaforme come Casa para Viver, gli attivisti hanno sfilato e hanno poi tentato di allestire un accampamento notturno davanti all'edificio del municipio. L'autorità locale ha bloccato l'accesso alla piazza con barriere di sicurezza e presenza della polizia. La polizia municipale e le forze di sicurezza pubblica hanno rimosso e sequestrato le tende dopo che i manifestanti hanno ignorato gli avvertimenti. La tensione è salita intorno alla mezzanotte quando alcuni partecipanti hanno cercato di superare le barriere, portando all'uso di dispositivi fumogeni e all'identificazione di cinque persone da parte della polizia.",
+   "summary": "Migliaia di persone hanno manifestato in quasi 20 città del Portogallo come parte di una giornata nazionale di azione organizzata dalla piattaforma Casa para Viver, insieme a movimenti come Porta a Porta, 1.º Esquerdo e Vida Justa, per richiedere soluzioni urgenti alla crisi abitativa. A Lisbona, i manifestanti hanno marciato da Praça Luís de Camões a Largo José Saramago, criticando le politiche abitative e i tagli al bilancio del governo. Dopo la marcia, gli attivisti hanno allestito un accampamento e una manifestazione notturna vicino a Praça do Município, dove sono sorte tensioni intorno a mezzanotte quando alcuni partecipanti hanno tentato di spingere le barriere di sicurezza. La polizia è intervenuta con materiale pirotecnico, ha identificato cinque manifestanti e ha rimosso le tende al mattino presto.",
    "demands": [
     "Abrogare l'attuale legge sugli affitti",
-    "Introdurre tetti legali sui canoni di locazione residenziale",
-    "Porre fine ai benefici fiscali per i fondi immobiliari",
-    "Aumentare gli investimenti pubblici nell'edilizia residenziale"
+    "Introdurre tetti legali agli affitti residenziali",
+    "Ritirare la proposta di revisione del regime di locazione urbana",
+    "Aumentare gli investimenti pubblici nell'edilizia abitativa invece di tagliarli"
    ],
-   "response": "Secondo fonti, le forze di polizia municipale e nazionale hanno usato la forza per rimuovere e sequestrare le tende montate dai manifestanti a Lisbona, stabilendo un perimetro di sicurezza attorno alla piazza municipale. Cinque individui sono stati identificati dalla polizia a seguito degli scontri.",
+   "response": "Secondo la polizia, gli agenti sono intervenuti dopo che i partecipanti hanno utilizzato materiale pirotecnico e spinto le barriere di sicurezza, portando alla fine della manifestazione e alla rimozione delle tende. Cinque manifestanti sono stati identificati e uno è stato multato per aver nascosto il proprio volto.",
    "updates": [
-    "Il movimento Acampada de Lisboa ha annunciato l'intenzione di montare tende in seguito a un'assemblea popolare.",
-    "Gli organizzatori hanno annunciato manifestazioni nazionali in 18 città, criticando i tagli agli investimenti per la casa previsti dal bilancio statale.",
-    "Migliaia di persone hanno sfilato a Lisbona e in altre città chiedendo la regolamentazione degli affitti e criticando le politiche abitative del governo.",
-    "La polizia municipale e gli agenti antisommossa hanno sgomberato e sequestrato le tende di fronte al municipio di Lisbona.",
-    "La polizia ha identificato cinque manifestanti dopo che la tensione è divampata vicino alle barriere di sicurezza, mentre i politici hanno annunciato denunce formali."
+    "Il movimento Acampada de Lisboa ha annunciato piani per allestire tende nella capitale il 12 dicembre in seguito a un'assemblea popolare.",
+    "Gli organizzatori della piattaforma Casa para Viver hanno annunciato una giornata nazionale di azione in 18 città per protestare contro le condizioni abitative.",
+    "Migliaia di persone hanno marciato a Lisbona da Praça Luís de Camões a Largo José Saramago chiedendo cambiamenti politici.",
+    "La polizia è intervenuta intorno a mezzanotte in Praça do Município dopo che le barriere sono state spinte, identificando cinque persone e rimuovendo le tende."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinco manifestantes identificados"
+    "crowd": "migliaia di persone",
+    "arrests": "cinque manifestanti identificati e trattenuti"
    }
   },
   "pt": {
    "title": "Manifestantes protestam pelo direito à habitação em todo o Portugal",
    "seoTitle": "Protesto pelo direito à habitação em Lisboa",
    "tea": {
-    "why": "Manifestantes afirmam que a crise da habitação é uma emergência nacional e criticam o governo por recusar implementar as soluções propostas.",
-    "want": "Exigem a revogação da lei das rendas, limites legais às rendas residenciais e o fim dos benefícios fiscais para os fundos imobiliários.",
-    "changed": "14 de dez.: A polícia identificou cinco manifestantes na sequência de um confronto durante uma tentativa de acampamento noturno em Lisboa."
+    "why": "Os manifestantes afirmam que a crise da habitação é uma emergência nacional e criticam o Governo por ignorar reivindicações e aprovar um orçamento que corta na habitação pública…",
+    "want": "Exigem a revogação da atual Lei das Rendas, tetos legais nas rendas residenciais e a retirada da proposta de revisão do regime de arrendamento urbano.",
+    "changed": "14 de dezembro: A polícia terminou o protesto na Praça do Município, identificando cinco indivíduos e removendo cerca de dez tendas."
    },
-   "summary": "Milhares de pessoas manifestaram-se por quase 20 cidades em Portugal em prol do direito à habitação, criticando as políticas de habitação do governo e o orçamento de Estado. Em Lisboa, organizados por plataformas como a Casa para Viver, os ativistas marcharam e tentaram posteriormente montar um acampamento noturno em frente ao edifício da câmara municipal. A autoridade local bloqueou o acesso à praça com barreiras de segurança e presença policial. A polícia municipal e as forças de segurança pública removeram e apreenderam tendas depois de os manifestantes ignorarem os avisos. A tensão subiu por volta da meia-noite quando alguns participantes tentaram ultrapassar as barreiras, levando ao uso de engenhos fumígenos e à identificação de cinco indivíduos pela polícia.",
+   "summary": "Milhares de pessoas manifestaram-se em quase 20 cidades em Portugal como parte de um dia nacional de ação organizado pela plataforma Casa para Viver, juntamente com movimentos como Porta a Porta, 1.º Esquerdo e Vida Justa, para exigir soluções urgentes para a crise da habitação. Em Lisboa, os manifestantes marcharam da Praça Luís de Camões até ao Largo José Saramago, criticando as políticas de habitação e os cortes orçamentais do governo. Após a marcha, ativistas montaram um acampamento e uma manifestação noturna perto da Praça do Município, onde surgiram tensões por volta da meia-noite quando alguns participantes tentaram empurrar as barreiras de segurança. A polícia interveio com pirotecnia, identificou cinco manifestantes e limpou as tendas ao início da manhã.",
    "demands": [
     "Revogar a atual Lei das Rendas",
-    "Introduzir tetos legais para as rendas residenciais",
-    "Terminar com os benefícios fiscais para os fundos imobiliários",
-    "Aumentar o investimento público na habitação"
+    "Introduzir tetos legais nas rendas residenciais",
+    "Retirar a proposta de revisão do regime de arrendamento urbano",
+    "Aumentar o investimento público na habitação em vez de o cortar"
    ],
-   "response": "Segundo fontes, as forças de polícia municipal e nacional usaram a força para remover e apreender tendas montadas por manifestantes em Lisboa, estabelecendo um perímetro de segurança em redor da praça municipal. Cinco indivíduos foram identificados pela polícia na sequência de confrontos.",
+   "response": "Segundo a polícia, os agentes intervieram depois de os participantes terem usado pirotecnia e empurrado barreiras de segurança, levando ao fim da manifestação e à remoção das tendas. Cinco manifestantes foram identificados e um foi multado por ocultar o rosto.",
    "updates": [
-    "O movimento Acampada de Lisboa anunciou planos para montar tendas após uma assembleia popular.",
-    "Os organizadores anunciaram manifestações nacionais em 18 cidades, criticando os cortes do orçamento de Estado no investimento em habitação.",
-    "Milhares marcharam em Lisboa e noutras cidades exigindo regulação das rendas e criticando as políticas habitacionais do governo.",
-    "A polícia municipal e elementos de choque desmantelaram e apreenderam tendas em frente ao edifício da câmara municipal de Lisboa.",
-    "A polícia identificou cinco manifestantes após os ânimos se exaltarem perto das barreiras de segurança, enquanto políticos anunciaram queixas formais."
+    "O movimento Acampada de Lisboa anunciou planos para montar tendas na capital a 12 de dezembro após uma assembleia popular.",
+    "Os organizadores da plataforma Casa para Viver anunciaram um dia nacional de ação em 18 cidades para protestar contra as condições de habitação.",
+    "Milhares marcharam em Lisboa da Praça Luís de Camões até ao Largo José Saramago exigindo mudanças políticas.",
+    "A polícia interveio por volta da meia-noite na Praça do Município depois de as barreiras terem sido empurradas, identificando cinco pessoas e limpando as tendas."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinco manifestantes identificados"
+    "crowd": "milhares de pessoas",
+    "arrests": "cinco manifestantes identificados e retidos"
    }
   },
   "nl": {
-   "title": "Demonstranten protesteren in heel Portugal voor woonrecht",
-   "seoTitle": "Woonrechtprotest in Lissabon",
+   "title": "Betogers demonstreren voor woonrecht in heel Portugal",
+   "seoTitle": "Protest voor woonrecht in Lissabon",
    "tea": {
-    "why": "Demonstranten stellen dat de wooncrisis een nationale noodtoestand is en bekritiseren de regering omdat die weigert voorgestelde oplossingen door te voeren.",
-    "want": "Ze eisen de intrekking van de huurwet, wettelijke maxima voor woninghuren en een stop op belastingvoordelen voor vastgoedfondsen.",
-    "changed": "14 dec.: De politie heeft vijf demonstranten geïdentificeerd na een confrontatie tijdens een poging tot een nachtelijk kampement in Lissabon."
+    "why": "Betogers stellen dat de wooncrisis een nationale noodtoestand is en bekritiseren de regering omdat zij eisen negeert en een begroting goedkeurt die bezuinigt op sociale woningbouw…",
+    "want": "Zij eisen de intrekking van de huidige huurwet, wettelijke plafonds voor woonhuren en de intrekking van de voorgestelde herziening van het stedelijke huurregime.",
+    "changed": "14 december: De politie beëindigde het protest op het Praça do Município, identificeerde vijf personen en verwijderde ongeveer tien tenten."
    },
-   "summary": "Duizenden mensen demonstreerden in bijna 20 steden in Portugal voor het woonrecht en bekritiseerden het woonbeleid van de regering en de staatsbegroting. In Lissabon marcheerden activisten, georganiseerd door platforms zoals Casa para Viver, en probeerden vervolgens een nachtelijk kampement op te zetten voor het stadhuis. De lokale autoriteit blokkeerde de toegang tot het pleinen met veiligheidshekken en politiepresentie. Gemeentelijke politie en openbare veiligheidstroepen verwijderden en namen tenten in beslag nadat demonstranten waarschuwingen negeerden. Rond middernacht liepen de spanningen op toen sommige deelnemers probeerden door de barrières te duwen, wat leidde tot het gebruik van rookbommen en de identificatie van vijf personen door de politie.",
+   "summary": "Duizenden mensen demonstreerden in bijna 20 steden in Portugal als onderdeel van een nationale actiedag georganiseerd door het platform Casa para Viver, samen met bewegingen zoals Porta a Porta, 1.º Esquerdo en Vida Justa, om dringende oplossingen voor de wooncrisis te eisen. In Lissabon marcheerden betogers van het Praça Luís de Camões naar het Largo José Saramago, waarbij zij het woonbeleid en de bezuinigingen van de regering bekritiseerden. Na de mars zetten activisten een overnachtingskamp en demonstratie op bij het Praça do Município, waar rond middernacht spanningen ontstonden toen sommige deelnemers probeerden veiligheidsbarrières weg te duwen. De politie greep in met pyrotechniek, identificeerde vijf betogers en ruimde de tenten in de vroege ochtend op.",
    "demands": [
     "De huidige huurwet intrekken",
-    "Wettelijke maxima invoeren voor woninghuren",
-    "Een einde maken aan fiscale voordelen voor vastgoedfondsen",
-    "De overheidsinvesteringen in huisvesting verhogen"
+    "Wettelijke plafonds voor woonhuren invoeren",
+    "De voorgestelde herziening van het stedelijke huurregime intrekken",
+    "Publieke investeringen in woningen verhogen in plaats van verlagen"
    ],
-   "response": "Volgens bronnen gebruikten gemeentelijke en nationale politietroepen geweld om door demonstranten opgezette tenten in Lissabon te verwijderen en in beslag te nemen, waarbij ze een veiligheidsperimeter instellen rond het stadsplein. Vijf personen werden door de politie geïdentificeerd na confrontaties.",
+   "response": "Volgens de politie grepen agenten in nadat deelnemers pyrotechniek hadden gebruikt en veiligheidsbarrières hadden weggeduwd, wat leidde tot het einde van de demonstratie en de verwijdering van de tenten. Vijf betogers werden geïdentificeerd en één kreeg een boete voor het verbergen van het gezicht.",
    "updates": [
-    "De beweging Acampada de Lisboa kondigde plannen aan om tenten op te zetten na een volksvergadering.",
-    "Organisatoren kondigden landelijke demonstraties aan in 18 steden en bekritiseerden de bezuinigingen op woninginvesteringen in de staatsbegroting.",
-    "Duizenden marcheerden in Lissabon en andere steden om huurregulering te eisen en het regeringswoonbeleid te bekritiseren.",
-    "Gemeentelijke politie en mobiele eenheid ruimden en namen tenten in beslag voor het stadhuis van Lissabon.",
-    "De politie the identificeerde vijf demonstranten nadat de spanningen opliepen bij veiligheidshekken, terwijl politici formele klachten aankondigden."
+    "De beweging Acampada de Lisboa kondigde plannen aan om op 12 december tenten op te zetten in de hoofdstad na een volksvergadering.",
+    "Organisatoren van het platform Casa para Viver kondigden een nationale actiedag aan in 18 steden om te protesteren tegen de woonomstandigheden.",
+    "Duizenden marcheerden in Lissabon van het Praça Luís de Camões naar het Largo José Saramago om beleidswijzigingen te eisen.",
+    "De politie greep rond middernacht in op het Praça do Município nadat barrières waren weggeduwd, identificeerde vijf personen en ruimde de tenten op."
    ],
    "conflicts": [],
    "numbers": {
-    "arrests": "cinco manifestantes identificados"
+    "crowd": "duizenden mensen",
+    "arrests": "vijf demonstranten geïdentificeerd en vastgehouden"
    }
   }
- }
+ },
+ "endedOn": "2026-12-14"
 }
