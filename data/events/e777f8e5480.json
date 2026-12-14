@@ -3,7 +3,7 @@
  "slug": "rome-italian-general-strike-dec-2026",
  "stage": "live",
  "title": "Thousands march in Rome against cost of living and Meloni government",
- "seoTitle": "Rome march against cost of living",
+ "seoTitle": "Rome march against Meloni government",
  "place": {
   "city": "Rome",
   "region": "Lazio",
@@ -13,52 +13,58 @@
   "citySlug": "rome",
   "regionSlug": "lazio"
  },
- "scope": "local",
+ "scope": "nationwide",
  "causes": [
   "prices",
-  "anti-government",
-  "jobs"
+  "housing",
+  "anti-government"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-12",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence",
+  "sources-disagree"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters opposed rising living costs, low wages, military spending, and government economic policies.",
-  "want": "They demanded the resignation of Prime Minister Giorgia Meloni and increased funding for public services, education, and healthcare.",
-  "changed": "Dec 12: Police used water cannons and batons to disperse protesters near the Colosseum following clashes."
+  "why": "Protesters expressed dissatisfaction with rising living costs, low wages, housing shortages, and government military spending.",
+  "want": "Demands included the resignation of the Meloni government, higher wages and pensions, and increased social, health, and education funding.",
+  "changed": "Dec 12: Clashes occurred between police and protesters near the Colosseum, resulting in injuries and detentions."
  },
- "summary": "On December 12, 2026, a large demonstration took place in Rome, organised by the Unione Sindacale di Base (USB) alongside student groups and social movements. Participants marched from Piazza della Repubblica to Piazza San Giovanni to protest against the rising cost of living, military expenditure, and the policies of Prime Minister Giorgia Meloni’s government. While the march began peacefully, tensions escalated when groups broke away from the main procession, leading to clashes with police near Termini station and the Colosseum. Protesters threw smoke bombs, flares, and bottles, while police responded with water cannons and batons. Reports indicate that eight police officers were injured and several protesters were detained. Organisers criticised the police response as excessive, while the government maintained its stance on current policies.",
+ "summary": "On December 12, 2026, a large-scale protest took place in Rome, organised by the Unione Sindacale di Base (USB) and various student groups. Approximately 100,000 participants marched from Piazza della Repubblica to San Giovanni to demand the resignation of Prime Minister Giorgia Meloni and call for economic reforms, including rent controls and increased public spending on health and education. While the march began peacefully, tensions escalated near the Colosseum and Termini station when some groups separated from the main procession, leading to clashes with police. Demonstrators threw bottles, stones, and pyrotechnics, while security forces deployed batons and water cannons. Reports on the number of detentions vary, with some sources citing two and others 22. Eight police officers were reported injured during the confrontations.",
  "organizers": [
-  "Unione Sindacale di Base",
-  "student groups"
+  "Unione Sindacale di Base (USB)"
  ],
  "demands": [
   "Resignation of the Meloni government",
-  "Lower cost of living",
-  "Higher wages",
-  "Increased public service funding",
-  "Reduced military spending"
+  "Higher wages and pensions",
+  "Rent controls",
+  "Increased funding for health and education",
+  "Reduction in military spending"
  ],
- "response": "Police used water cannons, shields, and batons to disperse protesters. Prime Minister Giorgia Meloni expressed pride in her political community and emphasised the importance of dialogue.",
+ "response": "The Questura implemented a security operation to monitor the march. Police used batons and water cannons to disperse groups throwing objects at security cordons. Prime Minister Meloni expressed pride in her political community during a separate event.",
  "numbers": {
   "crowd": {
    "value": 100000,
-   "text": "around 100,000",
+   "text": "around 100,000 people",
    "sources": [
+    1,
+    2,
     3,
     6
    ]
   },
   "arrests": {
    "value": 22,
-   "text": "22 protesters",
+   "text": "several sources reported two arrests, while another source reported 22 detentions",
    "sources": [
+    2,
+    5,
     6
    ]
   },
@@ -73,35 +79,44 @@
  "updates": [
   {
    "at": "2026-12-12",
-   "text": "Protesters marched from Piazza della Repubblica toward Piazza San Giovanni.",
+   "text": "Protesters gathered at Piazza della Repubblica for a march organised by USB and student groups.",
    "sources": [
-    2
+    1,
+    6
    ]
   },
   {
    "at": "2026-12-12",
-   "text": "Clashes occurred near Termini station and the Colosseum involving smoke bombs and police water cannons.",
+   "text": "Clashes broke out near the Colosseum and Termini station as some protesters threw objects at police.",
    "sources": [
     3,
-    5,
     6
+   ]
+  },
+  {
+   "at": "2026-12-12",
+   "text": "Police deployed water cannons and batons to disperse the crowd.",
+   "sources": [
+    3,
+    4,
+    5
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.romatoday.it/politica/cortei-studenti-roma-12-dicembre-dove.html",
-   "publisher": "romatoday.it",
-   "title": "Da Ostia al centro, gli studenti tornano in piazza: le tappe delle manifestazioni del 12 dicembre a Roma",
-   "publishedAt": "2026-12-11T14:45:00.000Z"
+   "url": "https://canaledieci.it/2026/12/12/il-corteo-a-roma-ferma-il-centro-strade-chiuse-e-divieti-fino-a-san-giovanni/",
+   "publisher": "canaledieci.it",
+   "title": "Il corteo a Roma ferma il centro: sabato di shopping con strade chiuse e divieti fino a San Giovanni",
+   "publishedAt": "2026-12-12T08:06:06.000Z"
   },
   {
    "n": 2,
-   "url": "https://sana.sy/en/international/2367708/",
-   "publisher": "sana.sy",
-   "title": "Protest in Rome against cost of living and military spending sees tensions with police",
-   "publishedAt": "2026-12-12T18:04:00.000Z"
+   "url": "https://www.bfm.ru/amp/news/626757",
+   "publisher": "bfm.ru",
+   "title": "В Риме прошла общенациональная акция протеста",
+   "publishedAt": "2026-12-12T19:32:44.000Z"
   },
   {
    "n": 3,
@@ -139,16 +154,18 @@
    "publishedAt": "2026-12-13T00:44:17.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
+ "conflicts": [
+  "Sources differ on the number of detentions, with some reporting two and others 22."
+ ],
+ "confidence": 0.75,
  "publishers": 7,
- "reports24h": 12,
- "reportsPrev24h": 17,
+ "reports24h": 5,
+ "reportsPrev24h": 24,
  "reports48h": 29,
  "firstSeenAt": "2026-11-24T22:54:11.541Z",
  "lastReportAt": "2026-12-13T07:53:32.000Z",
- "lastCheckedAt": "2026-12-13T20:54:18.364Z",
- "updatedAt": "2026-12-13T20:51:49.205Z",
+ "lastCheckedAt": "2026-12-14T00:53:52.216Z",
+ "updatedAt": "2026-12-14T00:51:45.744Z",
  "distinctFrom": [
   "e2e38ea9699",
   "e11c03c55df",
@@ -161,188 +178,207 @@
   "eaa8e1ce706"
  ],
  "responseSources": [
+  1,
+  2,
   3,
-  4,
   5,
   6
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-13T20:51:49.205Z",
+ "summarizedAt": "2026-12-14T00:51:45.744Z",
  "publishedAt": "2026-11-24T23:02:49.060Z",
  "i18n": {
-  "of": "38d881e03a094255",
-  "at": "2026-12-13T20:55:52.225Z",
+  "of": "eb871233214cfc36",
+  "at": "2026-12-14T00:55:04.001Z",
   "tries": 1,
   "es": {
-   "title": "Miles marchan en Roma contra el costo de vida y el gobierno de Meloni",
-   "seoTitle": "Marcha en Roma contra el costo de vida",
+   "title": "Miles marchan en Roma contra el coste de la vida y el gobierno de Meloni",
+   "seoTitle": "Marcha en Roma contra el gobierno de Meloni",
    "tea": {
-    "why": "Los manifestantes se opusieron al aumento del costo de vida, los bajos salarios, el gasto militar y las políticas económicas del gobierno.",
-    "want": "Exigieron la dimisión de la primera ministra Giorgia Meloni y un aumento de la financiación para los servicios públicos, la educación y la sanidad.",
-    "changed": "12 de diciembre: La policía utilizó cañones de agua y porras para dispersar a los manifestantes cerca del Coliseo tras los enfrentamientos."
+    "why": "Los manifestantes expresaron su descontento con el aumento del coste de la vida, los bajos salarios, la escasez de vivienda y el gasto militar del gobierno.",
+    "want": "Las demandas incluyeron la dimisión del gobierno de Meloni, salarios y pensiones más altos, y un aumento de la financiación social, sanitaria y educativa.",
+    "changed": "12 de diciembre: Se produjeron enfrentamientos entre la policía y los manifestantes cerca del Coliseo, lo que resultó en heridos y detenciones."
    },
-   "summary": "El 12 de diciembre de 2026 tuvo lugar una gran manifestación en Roma, organizada por la Unione Sindacale di Base (USB) junto con grupos estudiantiles y movimientos sociales. Los participantes marcharon desde la Piazza della Repubblica hasta la Piazza San Giovanni para protestar contra el aumento del costo de vida, el gasto militar y las políticas del gobierno de la primera ministra Giorgia Meloni. Aunque la marcha comenzó de forma pacífica, la tensión aumentó cuando algunos grupos se separaron de la procesión principal, lo que dio lugar a enfrentamientos con la policía cerca de la estación de Termini y el Coliseo. Los manifestantes lanzaron bombas de humo, bengalas y botellas, mientras que la policía respondió con cañones de agua y porras. Los informes indican que ocho agentes de policía resultaron heridos y varios manifestantes fueron detenidos. Los organizadores criticaron la respuesta policial por considerarla excesiva, mientras que el gobierno mantuvo su postura sobre las políticas actuales.",
+   "summary": "El 12 de diciembre de 2026, tuvo lugar una protesta a gran escala en Roma, organizada por la Unione Sindacale di Base (USB) y varios grupos estudiantiles. Aproximadamente 100.000 participantes marcharon desde la Piazza della Repubblica hasta San Giovanni para exigir la dimisión de la primera ministra Giorgia Meloni y pedir reformas económicas, incluyendo controles de alquileres y un mayor gasto público en salud y educación. Aunque la marcha comenzó de forma pacífica, la tensión aumentó cerca del Coliseo y la estación de Termini cuando algunos grupos se separaron de la procesión principal, lo que dio lugar a enfrentamientos con la policía. Los manifestantes lanzaron botellas, piedras y pirotecnia, mientras que las fuerzas de seguridad desplegaron porras y cañones de agua. Los informes sobre el número de detenciones varían, con algunas fuentes citando dos y otras 22. Se informó de ocho agentes de policía heridos durante los enfrentamientos.",
    "demands": [
     "Dimisión del gobierno de Meloni",
-    "Menor costo de vida",
-    "Salarios más altos",
-    "Aumento de la financiación de los servicios públicos",
+    "Salarios y pensiones más altos",
+    "Controles de alquileres",
+    "Aumento de la financiación para salud y educación",
     "Reducción del gasto militar"
    ],
-   "response": "La policía utilizó cañones de agua, escudos y porras para dispersar a los manifestantes. La primera ministra Giorgia Meloni expresó su orgullo por su comunidad política y destacó la importancia del diálogo.",
+   "response": "La Questura implementó una operación de seguridad para vigilar la marcha. La policía utilizó porras y cañones de agua para dispersar a los grupos que lanzaban objetos contra los cordones de seguridad. La primera ministra Meloni expresó su orgullo por su comunidad política durante un evento separado.",
    "updates": [
-    "Los manifestantes marcharon desde la Piazza della Repubblica hacia la Piazza San Giovanni.",
-    "Se produjeron enfrentamientos cerca de la estación de Termini y el Coliseo con el uso de bombas de humo y cañones de agua de la policía."
+    "Los manifestantes se reunieron en la Piazza della Repubblica para una marcha organizada por la USB y grupos estudiantiles.",
+    "Se produjeron enfrentamientos cerca del Coliseo y la estación de Termini cuando algunos manifestantes lanzaron objetos a la policía.",
+    "La policía desplegó cañones de agua y porras para dispersar a la multitud."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Las fuentes difieren sobre el número de detenciones, con algunas informando de dos y otras de 22."
+   ],
    "numbers": {
-    "crowd": "alrededor de 100.000",
-    "arrests": "22 manifestantes",
+    "crowd": "alrededor de 100.000 personas",
+    "arrests": "varias fuentes informaron de dos arrestos, mientras que otra fuente informó de 22 detenciones",
     "injuries": "ocho agentes de policía y un manifestante"
    }
   },
   "fr": {
    "title": "Des milliers de personnes manifestent à Rome contre le coût de la vie et le gouvernement Meloni",
-   "seoTitle": "Manifestation à Rome contre le coût de la vie",
+   "seoTitle": "Manifestation à Rome contre le gouvernement Meloni",
    "tea": {
-    "why": "Les manifestants se sont opposés à la hausse du coût de la vie, aux bas salaires, aux dépenses militaires et aux politiques économiques du gouvernement.",
-    "want": "Ils ont exigé la démission de la Première ministre Giorgia Meloni et une augmentation du financement des services publics, de l'éducation et de la santé.",
-    "changed": "12 décembre : La police a utilisé des canons à eau et des matraques pour disperser les manifestants près du Colisée à la suite d'affrontements."
+    "why": "Les manifestants ont exprimé leur mécontentement face à la hausse du coût de la vie, aux bas salaires, à la pénurie de logements et aux dépenses militaires du gouvernement.",
+    "want": "Les revendications incluaient la démission du gouvernement Meloni, des salaires et des retraites plus élevés, ainsi qu'une augmentation du financement social, de la santé et de l'éducation.",
+    "changed": "12 décembre : Des affrontements ont eu lieu entre la police et les manifestants près du Colisée, entraînant des blessés et des interpellations."
    },
-   "summary": "Le 12 décembre 2026, une importante manifestation a eu lieu à Rome, organisée par l'Unione Sindacale di Base (USB) aux côtés de groupes d'étudiants et de mouvements sociaux. Les participants ont marché de la Piazza della Repubblica à la Piazza San Giovanni pour protester contre la hausse du coût de la vie, les dépenses militaires et les politiques du gouvernement de la Première ministre Giorgia Meloni. Bien que la marche ait commencé pacifiquement, les tensions se sont intensifiées lorsque des groupes se sont détachés du cortège principal, entraînant des affrontements avec la police près de la gare Termini et du Colisée. Les manifestants ont lancé des fumigènes, des fusées éclairantes et des bouteilles, tandis que la police a répondu avec des canons à eau et des matraques. Les rapports indiquent que huit policiers ont été blessés et plusieurs manifestants ont été interpellés. Les organisateurs ont critiqué la réponse de la police, la jugeant excessive, tandis que le gouvernement a maintenu sa position sur les politiques actuelles.",
+   "summary": "Le 12 décembre 2026, une manifestation de grande ampleur a eu lieu à Rome, organisée par l'Unione Sindacale di Base (USB) et divers groupes étudiants. Environ 100 000 participants ont défilé de la Piazza della Repubblica à San Giovanni pour exiger la démission de la Première ministre Giorgia Meloni et réclamer des réformes économiques, notamment un encadrement des loyers et une augmentation des dépenses publiques pour la santé et l'éducation. Bien que la marche ait débuté pacifiquement, les tensions se sont intensifiées près du Colisée et de la gare Termini lorsque certains groupes se sont séparés du cortège principal, menant à des affrontements avec la police. Les manifestants ont lancé des bouteilles, des pierres et des engins pyrotechniques, tandis que les forces de sécurité ont déployé des matraques et des canons à eau. Les rapports sur le nombre d'interpellations varient, certaines sources citant deux personnes et d'autres 22. Huit policiers ont été signalés blessés lors des confrontations.",
    "demands": [
     "Démission du gouvernement Meloni",
-    "Baisse du coût de la vie",
-    "Salaires plus élevés",
-    "Augmentation du financement des services publics",
+    "Salaires et retraites plus élevés",
+    "Encadrement des loyers",
+    "Augmentation du financement pour la santé et l'éducation",
     "Réduction des dépenses militaires"
    ],
-   "response": "La police a utilisé des canons à eau, des boucliers et des matraques pour disperser les manifestants. La Première ministre Giorgia Meloni a exprimé sa fierté envers sa communauté politique et a souligné l'importance du dialogue.",
+   "response": "La Questura a mis en place une opération de sécurité pour surveiller la marche. La police a utilisé des matraques et des canons à eau pour disperser les groupes lançant des objets sur les cordons de sécurité. La Première ministre Meloni a exprimé sa fierté envers sa communauté politique lors d'un événement séparé.",
    "updates": [
-    "Les manifestants ont marché de la Piazza della Repubblica vers la Piazza San Giovanni.",
-    "Des affrontements ont eu lieu près de la gare Termini et du Colisée, impliquant des fumigènes et des canons à eau de la police."
+    "Les manifestants se sont rassemblés sur la Piazza della Repubblica pour une marche organisée par l'USB et des groupes étudiants.",
+    "Des affrontements ont éclaté près du Colisée et de la gare Termini alors que certains manifestants lançaient des objets sur la police.",
+    "La police a déployé des canons à eau et des matraques pour disperser la foule."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Les sources divergent sur le nombre d'interpellations, certaines rapportant deux personnes et d'autres 22."
+   ],
    "numbers": {
-    "crowd": "environ 100 000",
-    "arrests": "22 manifestants",
+    "crowd": "environ 100 000 personnes",
+    "arrests": "plusieurs sources ont rapporté deux arrestations, tandis qu'une autre source a rapporté 22 interpellations",
     "injuries": "huit policiers et un manifestant"
    }
   },
   "de": {
    "title": "Tausende demonstrieren in Rom gegen Lebenshaltungskosten und Meloni-Regierung",
-   "seoTitle": "Rom-Marsch gegen Lebenshaltungskosten",
+   "seoTitle": "Rom-Marsch gegen Meloni-Regierung",
    "tea": {
-    "why": "Die Demonstranten wandten sich gegen steigende Lebenshaltungskosten, niedrige Löhne, Militärausgaben und die Wirtschaftspolitik der Regierung.",
-    "want": "Sie forderten den Rücktritt der Ministerpräsidentin Giorgia Meloni und eine Aufstockung der Mittel für öffentliche Dienste, Bildung und Gesundheitswesen.",
-    "changed": "12. Dezember: Die Polizei setzte Wasserwerfer und Schlagstöcke ein, um Demonstranten nach Zusammenstößen in der Nähe des Kolosseums zu zerstreuen."
+    "why": "Die Demonstranten äußerten ihre Unzufriedenheit über steigende Lebenshaltungskosten, niedrige Löhne, Wohnungsmangel und die Militärausgaben der Regierung.",
+    "want": "Zu den Forderungen gehörten der Rücktritt der Regierung Meloni, höhere Löhne und Renten sowie eine Erhöhung der Mittel für Soziales, Gesundheit und Bildung.",
+    "changed": "12. Dezember: In der Nähe des Kolosseums kam es zu Zusammenstößen zwischen Polizei und Demonstranten, die zu Verletzungen und Festnahmen führten."
    },
-   "summary": "Am 12. Dezember 2026 fand in Rom eine große Demonstration statt, die von der Unione Sindacale di Base (USB) gemeinsam mit Studentengruppen und sozialen Bewegungen organisiert wurde. Die Teilnehmer marschierten von der Piazza della Repubblica zur Piazza San Giovanni, um gegen die steigenden Lebenshaltungskosten, die Militärausgaben und die Politik der Regierung von Ministerpräsidentin Giorgia Meloni zu protestieren. Obwohl der Marsch friedlich begann, eskalierten die Spannungen, als sich Gruppen vom Hauptzug trennten, was zu Zusammenstößen mit der Polizei in der Nähe des Bahnhofs Termini und des Kolosseums führte. Demonstranten warfen Rauchbomben, Leuchtkugeln und Flaschen, während die Polizei mit Wasserwerfern und Schlagstöcken reagierte. Berichten zufolge wurden acht Polizeibeamte verletzt und mehrere Demonstranten festgenommen. Die Organisatoren kritisierten die Reaktion der Polizei als überzogen, während die Regierung an ihrer Haltung zur aktuellen Politik festhielt.",
+   "summary": "Am 12. Dezember 2026 fand in Rom eine groß angelegte Demonstration statt, die von der Unione Sindacale di Base (USB) und verschiedenen Studentengruppen organisiert wurde. Etwa 100.000 Teilnehmer marschierten von der Piazza della Repubblica zum San Giovanni, um den Rücktritt der Ministerpräsidentin Giorgia Meloni zu fordern und wirtschaftliche Reformen zu verlangen, darunter Mietpreisbremsen und höhere öffentliche Ausgaben für Gesundheit und Bildung. Obwohl der Marsch friedlich begann, eskalierten die Spannungen in der Nähe des Kolosseums und des Bahnhofs Termini, als sich einige Gruppen vom Hauptzug trennten, was zu Zusammenstößen mit der Polizei führte. Demonstranten warfen Flaschen, Steine und Pyrotechnik, während die Sicherheitskräfte Schlagstöcke und Wasserwerfer einsetzten. Die Berichte über die Anzahl der Festnahmen variieren; einige Quellen nennen zwei, andere 22. Acht Polizeibeamte wurden bei den Konfrontationen verletzt.",
    "demands": [
     "Rücktritt der Regierung Meloni",
-    "Niedrigere Lebenshaltungskosten",
-    "Höhere Löhne",
-    "Erhöhte Finanzierung öffentlicher Dienste",
-    "Reduzierte Militärausgaben"
+    "Höhere Löhne und Renten",
+    "Mietpreisbremsen",
+    "Erhöhung der Mittel für Gesundheit und Bildung",
+    "Kürzung der Militärausgaben"
    ],
-   "response": "Die Polizei setzte Wasserwerfer, Schilde und Schlagstöcke ein, um die Demonstranten zu zerstreuen. Ministerpräsidentin Giorgia Meloni drückte ihren Stolz auf ihre politische Gemeinschaft aus und betonte die Bedeutung des Dialogs.",
+   "response": "Die Questura führte eine Sicherheitsoperation durch, um den Marsch zu überwachen. Die Polizei setzte Schlagstöcke und Wasserwerfer ein, um Gruppen zu zerstreuen, die Gegenstände auf Sicherheitsabsperrungen warfen. Ministerpräsidentin Meloni äußerte bei einer separaten Veranstaltung ihren Stolz auf ihre politische Gemeinschaft.",
    "updates": [
-    "Die Demonstranten marschierten von der Piazza della Repubblica in Richtung Piazza San Giovanni.",
-    "In der Nähe des Bahnhofs Termini und des Kolosseums kam es zu Zusammenstößen unter Einsatz von Rauchbomben und polizeilichen Wasserwerfern."
+    "Demonstranten versammelten sich auf der Piazza della Repubblica zu einem von der USB und Studentengruppen organisierten Marsch.",
+    "In der Nähe des Kolosseums und des Bahnhofs Termini kam es zu Zusammenstößen, als einige Demonstranten Gegenstände auf die Polizei warfen.",
+    "Die Polizei setzte Wasserwerfer und Schlagstöcke ein, um die Menge zu zerstreuen."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Quellen unterscheiden sich in der Anzahl der Festnahmen, wobei einige von zwei und andere von 22 berichten."
+   ],
    "numbers": {
-    "crowd": "etwa 100.000",
-    "arrests": "22 Demonstranten",
+    "crowd": "etwa 100.000 Menschen",
+    "arrests": "mehrere Quellen berichteten von zwei Festnahmen, während eine andere Quelle 22 Festnahmen meldete",
     "injuries": "acht Polizeibeamte und ein Demonstrant"
    }
   },
   "it": {
    "title": "Migliaia in marcia a Roma contro il costo della vita e il governo Meloni",
-   "seoTitle": "Marcia a Roma contro il costo della vita",
+   "seoTitle": "Marcia a Roma contro il governo Meloni",
    "tea": {
-    "why": "I manifestanti si sono opposti all'aumento del costo della vita, ai bassi salari, alle spese militari e alle politiche economiche del governo.",
-    "want": "Hanno chiesto le dimissioni della Presidente del Consiglio Giorgia Meloni e un aumento dei finanziamenti per i servizi pubblici, l'istruzione e la sanità.",
-    "changed": "12 dicembre: La polizia ha utilizzato idranti e manganelli per disperdere i manifestanti vicino al Colosseo in seguito agli scontri."
+    "why": "I manifestanti hanno espresso insoddisfazione per l'aumento del costo della vita, i bassi salari, la carenza di alloggi e le spese militari del governo.",
+    "want": "Le richieste includevano le dimissioni del governo Meloni, salari e pensioni più alti e un aumento dei finanziamenti per il sociale, la sanità e l'istruzione.",
+    "changed": "12 dicembre: Si sono verificati scontri tra polizia e manifestanti vicino al Colosseo, con conseguenti feriti e fermi."
    },
-   "summary": "Il 12 dicembre 2026 si è svolta a Roma una grande manifestazione, organizzata dall'Unione Sindacale di Base (USB) insieme a gruppi studenteschi e movimenti sociali. I partecipanti hanno marciato da Piazza della Repubblica a Piazza San Giovanni per protestare contro l'aumento del costo della vita, le spese militari e le politiche del governo della Presidente del Consiglio Giorgia Meloni. Sebbene la marcia sia iniziata pacificamente, la tensione è salita quando alcuni gruppi si sono staccati dal corteo principale, portando a scontri con la polizia vicino alla stazione Termini e al Colosseo. I manifestanti hanno lanciato fumogeni, bengala e bottiglie, mentre la polizia ha risposto con idranti e manganelli. I rapporti indicano che otto agenti di polizia sono rimasti feriti e diversi manifestanti sono stati fermati. Gli organizzatori hanno criticato la risposta della polizia definendola eccessiva, mentre il governo ha mantenuto la sua posizione sulle politiche attuali.",
+   "summary": "Il 12 dicembre 2026, si è svolta una protesta su larga scala a Roma, organizzata dall'Unione Sindacale di Base (USB) e da vari gruppi studenteschi. Circa 100.000 partecipanti hanno marciato da Piazza della Repubblica a San Giovanni per chiedere le dimissioni della Presidente del Consiglio Giorgia Meloni e invocare riforme economiche, tra cui il controllo degli affitti e un aumento della spesa pubblica per la sanità e l'istruzione. Sebbene la marcia sia iniziata pacificamente, la tensione è salita vicino al Colosseo e alla stazione Termini quando alcuni gruppi si sono separati dal corteo principale, portando a scontri con la polizia. I manifestanti hanno lanciato bottiglie, pietre e materiale pirotecnico, mentre le forze dell'ordine hanno utilizzato manganelli e idranti. I rapporti sul numero dei fermi variano, con alcune fonti che ne citano due e altre 22. Otto agenti di polizia sono rimasti feriti durante gli scontri.",
    "demands": [
     "Dimissioni del governo Meloni",
-    "Minore costo della vita",
-    "Salari più alti",
-    "Aumento dei finanziamenti per i servizi pubblici",
+    "Salari e pensioni più alti",
+    "Controllo degli affitti",
+    "Aumento dei finanziamenti per sanità e istruzione",
     "Riduzione delle spese militari"
    ],
-   "response": "La polizia ha utilizzato idranti, scudi e manganelli per disperdere i manifestanti. La Presidente del Consiglio Giorgia Meloni ha espresso orgoglio per la sua comunità politica e ha sottolineato l'importanza del dialogo.",
+   "response": "La Questura ha attuato un'operazione di sicurezza per monitorare la marcia. La polizia ha usato manganelli e idranti per disperdere i gruppi che lanciavano oggetti contro i cordoni di sicurezza. La Presidente del Consiglio Meloni ha espresso orgoglio per la sua comunità politica durante un evento separato.",
    "updates": [
-    "I manifestanti hanno marciato da Piazza della Repubblica verso Piazza San Giovanni.",
-    "Si sono verificati scontri vicino alla stazione Termini e al Colosseo con l'uso di fumogeni e idranti della polizia."
+    "I manifestanti si sono riuniti a Piazza della Repubblica per una marcia organizzata dall'USB e da gruppi studenteschi.",
+    "Sono scoppiati scontri vicino al Colosseo e alla stazione Termini mentre alcuni manifestanti lanciavano oggetti contro la polizia.",
+    "La polizia ha dispiegato idranti e manganelli per disperdere la folla."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le fonti divergono sul numero dei fermi, con alcune che riportano due persone e altre 22."
+   ],
    "numbers": {
-    "crowd": "circa 100.000",
-    "arrests": "22 manifestanti",
+    "crowd": "circa 100.000 persone",
+    "arrests": "diverse fonti hanno riportato due arresti, mentre un'altra fonte ha riportato 22 fermi",
     "injuries": "otto agenti di polizia e un manifestante"
    }
   },
   "pt": {
    "title": "Milhares marcham em Roma contra o custo de vida e o governo Meloni",
-   "seoTitle": "Marcha em Roma contra o custo de vida",
+   "seoTitle": "Marcha em Roma contra o governo Meloni",
    "tea": {
-    "why": "Os manifestantes opuseram-se ao aumento do custo de vida, aos baixos salários, às despesas militares e às políticas económicas do governo.",
-    "want": "Exigiram a demissão da primeira-ministra Giorgia Meloni e um aumento do financiamento para os serviços públicos, a educação e a saúde.",
-    "changed": "12 de dezembro: A polícia utilizou canhões de água e bastões para dispersar os manifestantes perto do Coliseu após confrontos."
+    "why": "Os manifestantes expressaram insatisfação com o aumento do custo de vida, os baixos salários, a escassez de habitação e as despesas militares do governo.",
+    "want": "As exigências incluíram a demissão do governo Meloni, salários e pensões mais elevados e um aumento do financiamento social, de saúde e de educação.",
+    "changed": "12 de dezembro: Ocorreram confrontos entre a polícia e os manifestantes perto do Coliseu, resultando em feridos e detenções."
    },
-   "summary": "No dia 12 de dezembro de 2026, realizou-se uma grande manifestação em Roma, organizada pela Unione Sindacale di Base (USB) juntamente com grupos de estudantes e movimentos sociais. Os participantes marcharam da Piazza della Repubblica até à Piazza San Giovanni para protestar contra o aumento do custo de vida, as despesas militares e as políticas do governo da primeira-ministra Giorgia Meloni. Embora a marcha tenha começado de forma pacífica, a tensão aumentou quando grupos se separaram da procissão principal, levando a confrontos com a polícia perto da estação Termini e do Coliseu. Os manifestantes lançaram bombas de fumo, sinalizadores e garrafas, enquanto a polícia respondeu com canhões de água e bastões. Os relatórios indicam que oito agentes da polícia ficaram feridos e vários manifestantes foram detidos. Os organizadores criticaram a resposta da polícia como excessiva, enquanto o governo manteve a sua posição sobre as políticas atuais.",
+   "summary": "No dia 12 de dezembro de 2026, realizou-se um protesto de grande escala em Roma, organizado pela Unione Sindacale di Base (USB) e vários grupos de estudantes. Aproximadamente 100.000 participantes marcharam da Piazza della Repubblica até San Giovanni para exigir a demissão da primeira-ministra Giorgia Meloni e pedir reformas económicas, incluindo o controlo de rendas e um aumento da despesa pública em saúde e educação. Embora a marcha tenha começado pacificamente, a tensão aumentou perto do Coliseu e da estação Termini quando alguns grupos se separaram da procissão principal, levando a confrontos com a polícia. Os manifestantes atiraram garrafas, pedras e pirotecnia, enquanto as forças de segurança utilizaram bastões e canhões de água. Os relatórios sobre o número de detenções variam, com algumas fontes a citar duas e outras 22. Oito agentes da polícia foram dados como feridos durante os confrontos.",
    "demands": [
     "Demissão do governo Meloni",
-    "Menor custo de vida",
-    "Salários mais altos",
-    "Aumento do financiamento dos serviços públicos",
+    "Salários e pensões mais elevados",
+    "Controlo de rendas",
+    "Aumento do financiamento para saúde e educação",
     "Redução das despesas militares"
    ],
-   "response": "A polícia utilizou canhões de água, escudos e bastões para dispersar os manifestantes. A primeira-ministra Giorgia Meloni expressou orgulho na sua comunidade política e enfatizou a importância do diálogo.",
+   "response": "A Questura implementou uma operação de segurança para monitorizar a marcha. A polícia utilizou bastões e canhões de água para dispersar grupos que atiravam objetos contra os cordões de segurança. A primeira-ministra Meloni expressou orgulho na sua comunidade política durante um evento separado.",
    "updates": [
-    "Os manifestantes marcharam da Piazza della Repubblica em direção à Piazza San Giovanni.",
-    "Ocorreram confrontos perto da estação Termini e do Coliseu envolvendo bombas de fumo e canhões de água da polícia."
+    "Os manifestantes reuniram-se na Piazza della Repubblica para uma marcha organizada pela USB e grupos de estudantes.",
+    "Ocorreram confrontos perto do Coliseu e da estação Termini quando alguns manifestantes atiraram objetos contra a polícia.",
+    "A polícia utilizou canhões de água e bastões para dispersar a multidão."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "As fontes divergem quanto ao número de detenções, com algumas a reportar duas e outras 22."
+   ],
    "numbers": {
-    "crowd": "cerca de 100.000",
-    "arrests": "22 manifestantes",
+    "crowd": "cerca de 100.000 pessoas",
+    "arrests": "várias fontes reportaram duas detenções, enquanto outra fonte reportou 22 detenções",
     "injuries": "oito agentes da polícia e um manifestante"
    }
   },
   "nl": {
    "title": "Duizenden demonstreren in Rome tegen kosten van levensonderhoud en regering-Meloni",
-   "seoTitle": "Mars in Rome tegen kosten van levensonderhoud",
+   "seoTitle": "Mars in Rome tegen regering-Meloni",
    "tea": {
-    "why": "Demonstranten verzetten zich tegen stijgende kosten van levensonderhoud, lage lonen, militaire uitgaven en het economisch beleid van de regering.",
-    "want": "Zij eisten het aftreden van premier Giorgia Meloni en meer financiering voor openbare diensten, onderwijs en gezondheidszorg.",
-    "changed": "12 december: De politie gebruikte waterkanonnen en wapenstokken om demonstranten uiteen te drijven bij het Colosseum na confrontaties."
+    "why": "Demonstranten uitten hun ontevredenheid over stijgende kosten van levensonderhoud, lage lonen, woningtekorten en de militaire uitgaven van de regering.",
+    "want": "De eisen omvatten het aftreden van de regering-Meloni, hogere lonen en pensioenen, en meer financiering voor sociale voorzieningen, gezondheidszorg en onderwijs.",
+    "changed": "12 december: Er vonden botsingen plaats tussen de politie en demonstranten nabij het Colosseum, wat leidde tot gewonden en arrestaties."
    },
-   "summary": "Op 12 december 2026 vond in Rome een grote demonstratie plaats, georganiseerd door de Unione Sindacale di Base (USB) samen met studentengroepen en sociale bewegingen. De deelnemers marcheerden van Piazza della Repubblica naar Piazza San Giovanni om te protesteren tegen de stijgende kosten van levensonderhoud, militaire uitgaven en het beleid van de regering van premier Giorgia Meloni. Hoewel de mars vreedzaam begon, liepen de spanningen op toen groepen zich afsplitsten van de hoofdstoet, wat leidde tot confrontaties met de politie bij station Termini en het Colosseum. Demonstranten gooiden met rookbommen, fakkels en flessen, terwijl de politie reageerde met waterkanonnen en wapenstokken. Rapporten geven aan dat acht politieagenten gewond raakten en verschillende demonstranten werden aangehouden. De organisatoren bekritiseerden de reactie van de politie als buitensporig, terwijl de regering vasthield aan haar standpunt over het huidige beleid.",
+   "summary": "Op 12 december 2026 vond er een grootschalig protest plaats in Rome, georganiseerd door de Unione Sindacale di Base (USB) en diverse studentengroepen. Ongeveer 100.000 deelnemers marcheerden van Piazza della Repubblica naar San Giovanni om het aftreden van premier Giorgia Meloni te eisen en op te roepen tot economische hervormingen, waaronder huurprijsbeheersing en hogere overheidsuitgaven voor gezondheidszorg en onderwijs. Hoewel de mars vreedzaam begon, liepen de spanningen nabij het Colosseum en station Termini op toen sommige groepen zich afsplitsten van de hoofdstoet, wat leidde tot confrontaties met de politie. Demonstranten gooiden met flessen, stenen en vuurwerk, terwijl de veiligheidstroepen wapenstokken en waterkanonnen inzetten. De berichten over het aantal arrestaties lopen uiteen; sommige bronnen noemen er twee en andere 22. Acht politieagenten raakten gewond tijdens de confrontaties.",
    "demands": [
     "Aftreden van de regering-Meloni",
-    "Lagere kosten van levensonderhoud",
-    "Hogere lonen",
-    "Verhoogde financiering voor openbare diensten",
-    "Lagere militaire uitgaven"
+    "Hogere lonen en pensioenen",
+    "Huurprijsbeheersing",
+    "Meer financiering voor gezondheidszorg en onderwijs",
+    "Verlaging van de militaire uitgaven"
    ],
-   "response": "De politie gebruikte waterkanonnen, schilden en wapenstokken om demonstranten uiteen te drijven. Premier Giorgia Meloni sprak haar trots uit over haar politieke gemeenschap en benadrukte het belang van dialoog.",
+   "response": "De Questura voerde een veiligheidsoperatie uit om de mars te monitoren. De politie gebruikte wapenstokken en waterkanonnen om groepen te verspreiden die voorwerpen naar de veiligheidsafzettingen gooiden. Premier Meloni sprak tijdens een apart evenement haar trots uit over haar politieke gemeenschap.",
    "updates": [
-    "De demonstranten marcheerden van Piazza della Repubblica richting Piazza San Giovanni.",
-    "Er vonden confrontaties plaats bij station Termini en het Colosseum waarbij rookbommen en waterkanonnen van de politie werden ingezet."
+    "Demonstranten verzamelden zich op Piazza della Repubblica voor een mars georganiseerd door de USB en studentengroepen.",
+    "Er braken confrontaties uit nabij het Colosseum en station Termini toen sommige demonstranten voorwerpen naar de politie gooiden.",
+    "De politie zette waterkanonnen en wapenstokken in om de menigte te verspreiden."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Bronnen verschillen van mening over het aantal arrestaties, waarbij sommigen melding maken van twee en anderen van 22."
+   ],
    "numbers": {
-    "crowd": "ongeveer 100.000",
-    "arrests": "22 demonstranten",
+    "crowd": "ongeveer 100.000 mensen",
+    "arrests": "meerdere bronnen meldden twee arrestaties, terwijl een andere bron 22 arrestaties meldde",
     "injuries": "acht politieagenten en één demonstrant"
    }
   }
  },
  "endedOn": "2026-12-12",
- "summaryOf": "de1f24f844e0"
+ "summaryOf": "a92157c37d68"
 }
