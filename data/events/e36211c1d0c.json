@@ -2,8 +2,8 @@
  "id": "e36211c1d0c",
  "slug": "berlin-rigaer-eviction-protest-dec-2026",
  "stage": "live",
- "title": "Protests announced in Berlin against eviction at Rigaer Straße 94",
- "seoTitle": "Berlin protest against Rigaer 94 eviction",
+ "title": "Protests and police operation during eviction at Rigaer Straße 94 in Berlin",
+ "seoTitle": "Berlin protests against Rigaer Straße eviction",
  "place": {
   "city": "Berlin",
   "region": "State of Berlin",
@@ -15,210 +15,274 @@
  },
  "scope": "local",
  "causes": [
-  "housing"
+  "housing",
+  "local-civic"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-15",
- "status": "scheduled",
+ "kind": "multi-day",
+ "startedOn": "2026-12-11",
+ "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "low-confidence"
+  "top-10"
  ],
- "isOngoing": false,
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Residents and activists protest against the planned court-ordered eviction of several apartments at Rigaer Straße 94 in Berlin.",
-  "want": "Protesters and residents resist the execution of the eviction at the residential complex.",
-  "changed": "Dec 15: Police deployed a large force and enforced a temporary ban on outdoor assemblies around the area."
+  "why": "Protesters and residents demonstrated against the court-ordered eviction of several apartments at Rigaer Straße 94 in Berlin.",
+  "want": "Protesters and residents demanded the cancellation of the apartment evictions and called for resistance against the police operation.",
+  "changed": "Dec 15: A bailiff accompanied by police entered the building to enforce the eviction while hundreds of demonstrators gathered outside."
  },
- "summary": "Activist networks and residents in Berlin announced protests and resistance against the scheduled eviction of several apartments in the partly occupied residential complex at Rigaer Straße 94 in Friedrichshain. Following a multi-year legal dispute, a bailiff requested police assistance to carry out the evictions affecting nine people. According to news sources, residents and local left-wing groups called for protests on social media, with demonstrations already taking place over the weekend. In response, Berlin police deployed hundreds of officers, established barricades, and issued a general decree banning outdoor assemblies in the surrounding streets until midnight.",
- "organizers": [
-  "linke Szene Berlins",
-  "Bewohnerinnen und Bewohner"
- ],
+ "summary": "Demonstrations and clashes occurred in Berlin-Friedrichshain as police and a bailiff began executing a court-ordered eviction of several apartments at the partially occupied building on Rigaer Straße 94. The building is considered a stronghold of the local radical left scene. Ahead of and during the operation, residents announced resistance and calls for protest were shared across social media and online platforms. Hundreds of protesters gathered behind police barricades surrounding the cordoned-off street, with some individuals throwing fireworks and pyrotechnics from roofs. According to police statements, more than 30 people have been detained and multiple officers injured during the ongoing operation, while authorities deployed over 2,000 police personnel in shifts.",
+ "organizers": [],
  "demands": [
-  "Halt the planned eviction at Rigaer Straße 94"
+  "Halt the eviction of apartments at Rigaer Straße 94"
  ],
- "response": "According to Spiegel and Tagesspiegel, police deployed hundreds of officers with a large-scale presence, set up barricades, and issued a general decree banning outdoor assemblies in the immediate area until midnight.",
- "numbers": {},
+ "response": "According to the sources, police deployed over 2,000 officers in shifts, cordoned off the area with barriers, used an armored vehicle to remove a door, and detained dozens of individuals following attacks with pyrotechnics and objects.",
+ "numbers": {
+  "crowd": {
+   "value": 1000,
+   "text": "between 500 and 1,000 demonstrators",
+   "sources": [
+    1
+   ]
+  },
+  "arrests": {
+   "value": 34,
+   "text": "34",
+   "sources": [
+    2
+   ]
+  },
+  "injuries": {
+   "value": 2,
+   "text": "Zwei Einsatzkräfte",
+   "sources": [
+    1
+   ]
+  }
+ },
  "updates": [
   {
-   "at": "2026-12-14",
-   "text": "Police began security preparations on Monday afternoon, setting up barriers and towing vehicles around Rigaer Straße and Liebigstraße.",
+   "at": "2026-12-11",
+   "text": "Police reported between 500 and 1,000 protesters gathering around the building, with pyrotechnics fired from roofs.",
    "sources": [
-    1,
+    1
+   ]
+  },
+  {
+   "at": "2026-12-15",
+   "text": "Police stated that a total of 34 people had been detained so far in connection with the operation and protests.",
+   "sources": [
     2
    ]
   },
   {
    "at": "2026-12-15",
-   "text": "Authorities enforced an assembly ban starting Monday midday through midnight Tuesday, prohibiting outdoor gatherings in the restricted zone.",
+   "text": "A bailiff accompanied by police entered Rigaer Straße 94 more than four hours after the morning operation began.",
    "sources": [
-    2
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c",
-   "publisher": "spiegel.de",
-   "title": "Berlin-Friedrichshain: Großeinsatz der Polizei soll Räumung der »Rigaer 94« begleiten",
-   "publishedAt": "2026-12-14T17:30:00.000Z"
+   "url": "https://www.rbb24.de/panorama/beitrag/2026/12/termin-raeumung-wohnungen-rigaer-strasse-94-polizei-berlin.html",
+   "publisher": "rbb24.de",
+   "title": "Räumung in Rigaer Straße 94 läuft - mehr als 30 Festnahmen",
+   "publishedAt": "2026-12-11T17:36:09.000Z"
   },
   {
    "n": 2,
-   "url": "https://www.tagesspiegel.de/berlin/dpa-rigaer-strasse-linksextreme-hochburg-polizei-grosseinsatz-wegen-raumung-16408737.html",
+   "url": "https://www.spiegel.de/panorama/justiz/berlin-raeumung-der-rigaer-94-hat-begonnen-a-10339123-2618-44a2-9bd7-49fc8db1725d",
+   "publisher": "spiegel.de",
+   "title": "Berlin: Räumung der »Rigaer 94« hat begonnen",
+   "publishedAt": "2026-12-15T07:51:00.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.tagesspiegel.de/berlin/dpa-linkes-szeneobjekt-raumung-gerichtsvollzieherin-betritt-rigaer-strasse-16409899.html",
    "publisher": "tagesspiegel.de",
-   "title": "Rigaer Straße: Linksextreme Hochburg: Polizei-Großeinsatz wegen Räumung",
-   "publishedAt": "2026-12-15T02:01:14.000Z"
+   "title": "Linkes Szeneobjekt: Räumung: Gerichtsvollzieherin betritt Rigaer Straße",
+   "publishedAt": "2026-12-15T09:52:08.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.75,
- "publishers": 2,
- "reports24h": 2,
+ "confidence": 0.85,
+ "publishers": 3,
+ "reports24h": 4,
  "reportsPrev24h": 0,
- "reports48h": 2,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-14T19:54:47.974Z",
- "lastReportAt": "2026-12-15T02:01:14.000Z",
- "lastCheckedAt": "2026-12-15T07:54:59.444Z",
- "updatedAt": "2026-12-15T03:52:51.645Z",
+ "lastReportAt": "2026-12-15T09:52:08.000Z",
+ "lastCheckedAt": "2026-12-15T11:57:49.726Z",
+ "updatedAt": "2026-12-15T11:56:50.613Z",
  "searchedAt": "2026-12-14T23:50:48.517Z",
  "responseSources": [
   1,
-  2
+  2,
+  3
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-15T03:52:51.645Z",
- "summaryOf": "88031f7a47bc",
+ "summarizedAt": "2026-12-15T11:56:50.613Z",
+ "summaryOf": "5ee4a1fd768c",
  "publishedAt": "2026-12-15T03:53:25.470Z",
  "i18n": {
-  "of": "79738893e1af8eae",
-  "at": "2026-12-15T03:53:49.038Z",
+  "of": "89ccf751ebfce823",
+  "at": "2026-12-15T11:58:27.378Z",
   "tries": 1,
   "es": {
-   "title": "Anunciadas protestas en Berlín contra el desalojo en Rigaer Straße 94",
-   "seoTitle": "Protesta en Berlín contra el desalojo de Rigaer 94",
+   "title": "Protestas y operación policial durante el desalojo en Rigaer Straße 94 en Berlín",
+   "seoTitle": "Protestas en Berlín contra el desalojo de Rigaer Straße",
    "tea": {
-    "why": "Residentes y activistas protestan contra el desalojo ordenado por el tribunal de varios apartamentos en Rigaer Straße 94 en Berlín.",
-    "want": "Los manifestantes y residentes se resisten a la ejecución del desalojo en el complejo residencial.",
-    "changed": "15 de diciembre: La policía desplegó una gran fuerza e impuso una prohibición temporal de reuniones al aire libre en la zona."
+    "why": "Manifestantes y residentes se manifestaron contra el desalojo ordenado por un tribunal de varios apartamentos en el número 94 de la Rigaer Straße en Berlín.",
+    "want": "Manifestantes y residentes exigieron la cancelación de los desalojos de los apartamentos y pidieron resistencia contra la operación policial.",
+    "changed": "15 de dic.: Un agente judicial acompañado por la policía entró en el edificio para hacer cumplir el desalojo mientras cientos de manifestantes se congregaban en el exterior."
    },
-   "summary": "Redes de activistas y residentes en Berlín anunciaron protestas y resistencia contra el desalojo programado de varios apartamentos en el complejo residencial parcialmente ocupado en Rigaer Straße 94 en Friedrichshain. Tras una disputa legal de varios años, un alguacil solicitó asistencia policial para llevar a cabo los desalojos que afectan a nueve personas. Según fuentes de noticias, los residentes y grupos locales de izquierda convocaron protestas en las redes sociales, con manifestaciones que ya tuvieron lugar durante el fin de semana. En respuesta, la policía de Berlín desplegó cientos de agentes, estableció barricadas y emitió un decreto general que prohíbe las reuniones al aire libre en las calles circundantes hasta la medianoche.",
+   "summary": "Se produjeron manifestaciones y enfrentamientos en Berlín-Friedrichshain cuando la policía y un agente judicial comenzaron a ejecutar un desalojo ordenado por un tribunal de varios apartamentos en el edificio parcialmente ocupado de la Rigaer Straße 94. El edificio es considerado un bastión de la escena de extrema izquierda local. Antes y durante la operación, los residentes anunciaron resistencia y se compartieron llamamientos a la protesta en las redes sociales y plataformas en línea. Cientos de manifestantes se congregaron detrás de las barricadas policiales que rodeaban la calle acordonada, y algunas personas lanzaron fuegos artificiales y pirotecnia desde los tejados. Según declaraciones de la policía, más de 30 personas han sido detenidas y varios agentes resultaron heridos durante la operación en curso, mientras las autoridades desplegaron a más de 2.000 efectivos policiales en turnos.",
    "demands": [
-    "Detener el desalojo planeado en Rigaer Straße 94"
+    "Detener el desalojo de los apartamentos en la Rigaer Straße 94"
    ],
-   "response": "Según Spiegel y Tagesspiegel, la policía desplegó cientos de agentes con una presencia a gran escala, instaló barricadas y emitió un decreto general que prohíbe las reuniones al aire libre en el área inmediata hasta la medianoche.",
+   "response": "Según las fuentes, la policía desplegó a más de 2.000 agentes en turnos, acordonó la zona con barreras, utilizó un vehículo blindado para retirar una puerta y detuvo a decenas de personas tras ataques con pirotecnia y objetos.",
    "updates": [
-    "La policía comenzó los preparativos de seguridad el lunes por la tarde, instalando barreras y remolcando vehículos alrededor de Rigaer Straße y Liebigstraße.",
-    "Las autoridades hicieron cumplir una prohibición de reunión desde el lunes al mediodía hasta la medianoche del martes, prohibiendo las reuniones al aire libre en la zona restringida."
+    "La policía informó de que entre 500 y 1.000 manifestantes se congregaron alrededor del edificio, con pirotecnia disparada desde los tejados.",
+    "La policía declaró que un total de 34 personas habían sido detenidas hasta el momento en relación con la operación y las protestas.",
+    "Un agente judicial acompañado por la policía entró en el número 94 de la Rigaer Straße más de cuatro horas después de que comenzara la operación matutina."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "entre 500 y 1.000 manifestantes",
+    "arrests": "34",
+    "injuries": "Varios agentes"
+   }
   },
   "fr": {
-   "title": "Protestations annoncées à Berlin contre l'expulsion au 94 Rigaer Straße",
-   "seoTitle": "Protestation à Berlin contre l'expulsion au 94 Rigaer",
+   "title": "Manifestations et opération policière lors de l'expulsion au 94 de la Rigaer Straße à Berlin",
+   "seoTitle": "Manifestations à Berlin contre l'expulsion Rigaer Straße",
    "tea": {
-    "why": "Des résidents et des militants protestent contre l'expulsion ordonnée par le tribunal de plusieurs appartements au 94 Rigaer Straße à Berlin.",
-    "want": "Les manifestants et les résidents résistent à l'exécution de l'expulsion dans le complexe résidentiel.",
-    "changed": "15 décembre : La police a déployé des forces importantes et a imposé une interdiction temporaire des rassemblements en extérieur dans la zone."
+    "why": "Des manifestants et des résidents ont manifesté contre l'expulsion ordonnée par un tribunal de plusieurs appartements situés au 94 de la Rigaer Straße à Berlin.",
+    "want": "Des manifestants et des résidents ont exigé l'annulation des expulsions d'appartements et ont appelé à la résistance contre l'opération policière.",
+    "changed": "15 déc. : Un huissier de justice accompagné de la police est entré dans le bâtiment pour faire exécuter l'expulsion tandis que des centaines de manifestants se rassemblaient à l'extérieur."
    },
-   "summary": "Des réseaux de militants et des résidents à Berlin ont annoncé des protestations et une résistance contre l'expulsion prévue de plusieurs appartements dans le complexe résidentiel partiellement occupé au 94 Rigaer Straße à Friedrichshain. Suite à un litige juridique de plusieurs années, un huissier a demandé l'assistance de la police pour procéder aux expulsions concernant neuf personnes. Selon des sources d'information, des résidents et des groupes locaux de gauche ont appelé à manifester sur les réseaux sociaux, des manifestations ayant déjà eu lieu au cours du week-end. En réponse, la police de Berlin a déployé des centaines d'agents, a mis en place des barricades et a émis un décret général interdisant les rassemblements en extérieur dans les rues environnantes jusqu'à minuit.",
+   "summary": "Des manifestations et des affrontements ont eu lieu à Berlin-Friedrichshain alors que la police et un huissier de justice commençaient à exécuter une expulsion ordonnée par un tribunal de plusieurs appartements dans le bâtiment partiellement occupé du 94 de la Rigaer Straße. Le bâtiment est considéré comme un bastion de la scène d'extrême gauche locale. Avant et pendant l'opération, les résidents ont annoncé de la résistance et des appels à manifester ont été partagés sur les réseaux sociaux et les plateformes en ligne. Des centaines de manifestants se sont rassemblés derrière les barricades policières entourant la rue bouclée, certains individus lançant des feux d'artifice et des engins pyrotechniques depuis les toits. Selon des déclarations de la police, plus de 30 personnes ont été interpellées et de multiples agents ont été blessés au cours de l'opération en cours, tandis que les autorités ont déployé plus de 2 000 policiers par rotation.",
    "demands": [
-    "Arrêter l'expulsion prévue au 94 Rigaer Straße"
+    "Stopper l'expulsion des appartements situés au 94 de la Rigaer Straße"
    ],
-   "response": "Selon Spiegel et Tagesspiegel, la police a déployé des centaines d'agents avec une présence à grande échelle, a mis en place des barricades et a émis un décret général interdisant les rassemblements en extérieur dans la zone immédiate jusqu'à minuit.",
+   "response": "Selon les sources, la police a déployé plus de 2 000 agents par rotation, a bouclé la zone avec des barrières, a utilisé un véhicule blindé pour retirer une porte et a interpellé des dizaines d'individus à la suite d'attaques à l'aide d'engins pyrotechniques et d'objets.",
    "updates": [
-    "La police a commencé les préparatifs de sécurité lundi après-midi, en installant des barrières et en remorquant des véhicules autour de Rigaer Straße et Liebigstraße.",
-    "Les autorités ont fait respecter une interdiction de rassemblement du lundi midi jusqu'au mardi minuit, interdisant les rassemblements en extérieur dans la zone restreinte."
+    "La police a indiqué qu'entre 500 et 1 000 manifestants s'étaient rassemblés autour du bâtiment, des feux d'artifice étant tirés depuis les toits.",
+    "La police a déclaré qu'un total de 34 personnes avaient été interpellées jusqu'à présent en lien avec l'opération et les manifestations.",
+    "Un huissier de justice accompagné de la police est entré au 94 de la Rigaer Straße plus de quatre heures après le début de l'opération matinale."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "entre 500 et 1 000 manifestants",
+    "arrests": "34",
+    "injuries": "Multiples agents"
+   }
   },
   "de": {
-   "title": "Proteste in Berlin gegen Räumung in der Rigaer Straße 94 angekündigt",
-   "seoTitle": "Berliner Protest gegen Räumung Rigaer 94",
+   "title": "Proteste und Polizeieinsatz bei Räumung in der Rigaer Straße 94 in Berlin",
+   "seoTitle": "Berlin: Proteste gegen Räumung in Rigaer Straße",
    "tea": {
-    "why": "Bewohner und Aktivisten protestieren gegen die geplante gerichtliche Räumung mehrerer Wohnungen in der Rigaer Straße 94 in Berlin.",
-    "want": "Demonstranten und Bewohner leisten Widerstand gegen die Vollstreckung der Räumung in dem Wohnkomplex.",
-    "changed": "15. Dez.: Die Polizei setzte ein Großaufgebot ein und verhängte ein vorübergehendes Verbot für Versammlungen unter freiem Himmel in der Umgebung."
+    "why": "Demonstrierende und Bewohner demonstrierten gegen die gerichtlich angeordnete Räumung mehrerer Wohnungen in der Rigaer Straße 94 in Berlin.",
+    "want": "Demonstrierende und Bewohner forderten die Absage der Wohnungsräumungen und riefen zum Widerstand gegen den Polizeieinsatz auf.",
+    "changed": "15. Dez.: Ein Gerichtsvollzieher betrat in Begleitung der Polizei das Gebäude, um die Räumung durchzusetzen, während sich Hunderte Demonstranten draußen versammelten."
    },
-   "summary": "Aktivistennetzwerke und Bewohner in Berlin kündigten Proteste und Widerstand gegen die geplante Räumung mehrerer Wohnungen in dem teilweise besetzten Wohnkomplex in der Rigaer Straße 94 in Friedrichshain an. Nach einem mehrjährigen Rechtsstreit beantragte ein Gerichtsvollzieher Polizeihilfe zur Durchführung der Räumungen, von denen neun Personen betroffen sind. Laut Medienberichten riefen Bewohner und lokale linke Gruppen in sozialen Medien zu Protesten auf, wobei bereits am Wochenende Demonstrationen stattfanden. Als Reaktion darauf setzte die Berliner Polizei Hunderte Beamte ein, errichtete Barrikaden und erließ eine Allgemeinverfügung, die Versammlungen unter freiem Himmel in den umliegenden Straßen bis Mitternacht untersagt.",
+   "summary": "In Berlin-Friedrichshain kam es zu Demonstration und Zusammenstößen, als Polizei und Gerichtsvollzieher mit der Vollstreckung einer gerichtlich angeordneten Räumung mehrerer Wohnungen in dem teilbesetzten Gebäude in der Rigaer Straße 94 begannen. Das Gebäude gilt als Hochburg der lokalen radikalen linken Szene. Im Vorfeld und während des Einsatzes kündigten Bewohner Widerstand an, und Aufrufe zum Protest wurden über soziale Medien und Online-Plattformen verbreitet. Hunderte Demonstranten versammelten sich hinter Polizeibarrikaden, die die abgeriegelte Straße umgaben, wobei einige Personen Feuerwerkskörper und Pyrotechnik von Dächern warfen. Nach Angaben der Polizei wurden im Zuge des laufenden Einsatzes mehr als 30 Menschen festgenommen und mehrere Einsatzkräfte verletzt, während die Behörden über 2.000 Polizeikräfte in Schichten einsetzten.",
    "demands": [
-    "Stopp der geplanten Räumung in der Rigaer Straße 94"
+    "Stopp der Räumung von Wohnungen in der Rigaer Straße 94"
    ],
-   "response": "Laut Spiegel und Tagesspiegel setzte die Polizei Hunderte Beamte mit einem Großaufgebot ein, errichtete Barrikaden und erließ eine Allgemeinverfügung, die Versammlungen unter freiem Himmel im unmittelbaren Bereich bis Mitternacht untersagt.",
+   "response": "Quellen zufolge setzte die Polizei über 2.000 Einsatzkräfte in Schichten ein, sperrte das Gebiet mit Barrieren ab, setzte ein gepanzertes Fahrzeug ein, um eine Tür zu entfernen, und nahm Dutzende Personen nach Angriffen mit Pyrotechnik und Gegenständen fest.",
    "updates": [
-    "Die Polizei begann am Montagnachmittag mit Sicherheitsvorkehrungen, stellte Absperrungen auf und ließ Fahrzeuge rund um die Rigaer Straße und Liebigstraße abschleppen.",
-    "Die Behörden setzten von Montagmittag bis Dienstagmitternacht ein Versammlungsverbot durch, das Versammlungen unter freiem Himmel in der Sperrzone untersagte."
+    "Die Polizei berichtete, dass sich zwischen 500 und 1.000 Demonstranten um das Gebäude versammelt hatten, wobei Pyrotechnik von Dächern abgefeuert wurde.",
+    "Die Polizei gab an, dass im Zusammenhang mit dem Einsatz und den Protesten bislang insgesamt 34 Personen festgenommen worden seien.",
+    "Ein Gerichtsvollzieher in Begleitung der Polizei betrat die Rigaer Straße 94 mehr als vier Stunden nach Beginn des morgendlichen Einsatzes."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "zwischen 500 und 1.000 Demonstranten",
+    "arrests": "34",
+    "injuries": "Zwei Einsatzkräfte"
+   }
   },
   "it": {
-   "title": "Annunciate proteste a Berlino contro lo sgombero in Rigaer Straße 94",
-   "seoTitle": "Protesta a Berlino contro lo sgombero di Rigaer 94",
+   "title": "Proteste e operazione di polizia durante lo sgombero in Rigaer Straße 94 a Berlino",
+   "seoTitle": "Berlino, proteste contro lo sgombero in Rigaer Straße",
    "tea": {
-    "why": "Residenti e attivisti protestano contro lo sgombero ordinato dal tribunale di diversi appartamenti in Rigaer Straße 94 a Berlino.",
-    "want": "I manifestanti e i residenti resistono all'esecuzione dello sgombero nel complesso residenziale.",
-    "changed": "15 dicembre: La polizia ha dispiegato un'ingente forza e ha imposto un divieto temporaneo di assembramenti all'aperto nell'area."
+    "why": "Manifestanti e residenti hanno manifestato contro lo sgombero ordinato dal tribunale di diversi appartamenti al civico 94 di Rigaer Straße a Berlino.",
+    "want": "Manifestanti e residenti hanno chiesto l'annullamento degli sgomberi degli appartamenti e hanno invocato la resistenza contro l'operazione di polizia.",
+    "changed": "15 dic.: Un ufficiale giudiziario accompagnato dalla polizia è entrato nell'edificio per far rispettare lo sgombero mentre centinaia di manifestanti si radunavano all'esterno."
    },
-   "summary": "Reti di attivisti e residenti a Berlino hanno annunciato proteste e resistenza contro lo sgombero programmato di diversi appartamenti nel complesso residenziale parzialmente occupato in Rigaer Straße 94 a Friedrichshain. A seguito di una disputa legale durata anni, un ufficiale giudiziario ha richiesto l'assistenza della polizia per eseguire gli sgomberi che interessano nove persone. Secondo fonti giornalistiche, residenti e gruppi locali di sinistra hanno indetto proteste sui social media, con manifestazioni già avvenute durante il fine settimana. In risposta, la polizia di Berlino ha dispiegato centinaia di agenti, ha eretto barricate e ha emesso un decreto generale che vieta gli assembramenti all'aperto nelle strade circostanti fino a mezzanotte.",
+   "summary": "Manifestazioni e scontri si sono verificati a Berlino-Friedrichshain mentre la polizia e un ufficiale giudiziario iniziavano a eseguire uno sgombero ordinato dal tribunale di diversi appartamenti nell'edificio parzialmente occupato di Rigaer Straße 94. L'edificio è considerato una roccaforte della scena della sinistra radicale locale. Prima e durante l'operazione, i residenti hanno annunciato resistenza e gli appelli alla protesta sono stati condivisi sui social media e sulle piattaforme online. Centinaia di manifestanti si sono radunati dietro le barricate della polizia che circondavano la strada transennata, con alcuni individui che lanciavano fuochi d'artificio e pirotecnica dai tetti. Secondo le dichiarazioni della polizia, più di 30 persone sono state fermate e diversi agenti sono rimasti feriti durante l'operazione in corso, mentre le autorità hanno dispiegato oltre 2.000 agenti di polizia a turni.",
    "demands": [
-    "Fermare lo sgombero programmato in Rigaer Straße 94"
+    "Fermare lo sgombero degli appartamenti in Rigaer Straße 94"
    ],
-   "response": "Secondo Spiegel e Tagesspiegel, la polizia ha dispiegato centinaia di agenti con una presenza su larga scala, ha allestito barricate e ha emesso un decreto generale che vieta gli assembramenti all'aperto nell'area immediata fino a mezzanotte.",
+   "response": "Secondo le fonti, la polizia ha dispiegato oltre 2.000 agenti a turni, ha transennato l'area con barriere, ha utilizzato un veicolo blindato per rimuovere una porta e ha fermato decine di individui in seguito ad attacchi con materiale pirotecnico e oggetti.",
    "updates": [
-    "La polizia ha iniziato i preparativi di sicurezza lunedì pomeriggio, installando barriere e rimuovendo veicoli attorno a Rigaer Straße e Liebigstraße.",
-    "Le autorità hanno fatto rispettare un divieto di assembramento da lunedì a mezzogiorno fino a martedì a mezzanotte, vietando i raduni all'aperto nella zona limitata."
+    "La polizia ha riferito che tra 500 e 1.000 manifestanti si sono radunati intorno all'edificio, con materiale pirotecnico sparato dai tetti.",
+    "La polizia ha dichiarato che un totale di 34 persone sono state fermate finora in relazione all'operazione e alle proteste.",
+    "Un ufficiale giudiziario accompagnato dalla polizia è entrato in Rigaer Straße 94 più di quattro ore dopo l'inizio dell'operazione mattutina."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "tra 500 e 1.000 manifestanti",
+    "arrests": "34",
+    "injuries": "Diversi agenti"
+   }
   },
   "pt": {
-   "title": "Anunciados protestos em Berlim contra o despejo na Rigaer Straße 94",
-   "seoTitle": "Protesto em Berlim contra o despejo na Rigaer 94",
+   "title": "Protestos e operação policial durante despejo na Rigaer Straße 94 em Berlim",
+   "seoTitle": "Protestos em Berlim contra despejo na Rigaer Straße",
    "tea": {
-    "why": "Residentes e ativistas protestam contra o despejo ordenado pelo tribunal de vários apartamentos na Rigaer Straße 94 em Berlim.",
-    "want": "Manifestantes e residentes resistem à execução do despejo no complexo residencial.",
-    "changed": "15 de dezembro: A polícia destacou uma grande força e impôs uma proibição temporária de assembleias ao ar livre na área."
+    "why": "Manifestantes e residentes manifestaram-se contra o despejo ordenado por tribunal de vários apartamentos na Rigaer Straße 94 em Berlim.",
+    "want": "Manifestantes e residentes exigiram o cancelamento dos despejos dos apartamentos e apelaram à resistência contra a operação policial.",
+    "changed": "15 dez.: Um oficial de justiça acompanhado pela polícia entrou no edifício para fazer cumprir o despejo enquanto centenas de manifestantes se reuniam no exterior."
    },
-   "summary": "Redes de ativistas e residentes em Berlim anunciaram protestos e resistência contra o despejo agendado de vários apartamentos no complexo residencial parcialmente ocupado na Rigaer Straße 94 em Friedrichshain. Após uma disputa judicial de vários anos, um oficial de justiça solicitou assistência policial para realizar os despejos que afetam nove pessoas. Segundo fontes noticiosas, residentes e grupos locais de esquerda convocaram protestos nas redes sociais, com manifestações já ocorridas durante o fim de semana. Em resposta, a polícia de Berlim destacou centenas de agentes, estabeleceu barricadas e emitiu um decreto geral proibindo assembleias ao ar livre nas ruas circundantes até à meia-noite.",
+   "summary": "Manifestações e confrontos ocorreram em Berlim-Friedrichshain à medida que a polícia e um oficial de justiça começaram a executar um despejo ordenado por tribunal de vários apartamentos no edifício parcialmente ocupado na Rigaer Straße 94. O edifício é considerado um reduto da cena da esquerda radical local. Antes e durante a operação, os residentes anunciaram resistência e chamados ao protesto foram partilhados através de redes sociais e plataformas online. Centenas de manifestantes reuniram-se atrás de barricadas policiais que cercavam a rua isolada, com alguns indivíduos a lançarem fogo de artifício e pirotecnia a partir dos telhados. De acordo com declarações da polícia, mais de 30 pessoas foram detidas e vários agentes feridos durante a operação em curso, enquanto as autoridades mobilizaram mais de 2.000 efetivos policiais em turnos.",
    "demands": [
-    "Parar o despejo planeado na Rigaer Straße 94"
+    "Parar o despejo de apartamentos na Rigaer Straße 94"
    ],
-   "response": "Segundo o Spiegel e o Tagesspiegel, a polícia destacou centenas de agentes com uma presença em larga escala, montou barricadas e emitiu um decreto geral proibindo assembleias ao ar livre na área imediata até à meia-noite.",
+   "response": "De acordo com as fontes, a polícia mobilizou mais de 2.000 agentes em turnos, isolou a área com barreiras, utilizou um veículo blindado para remover uma porta e deteve dezenas de indivíduos na sequência de ataques com pirotecnia e objetos.",
    "updates": [
-    "A polícia iniciou os preparativos de segurança na segunda-feira à tarde, montando barreiras e rebocando veículos em redor da Rigaer Straße e da Liebigstraße.",
-    "As autoridades impuseram uma proibição de assembleias desde segunda-feira ao meio-dia até à meia-noite de terça-feira, proibindo reuniões ao ar livre na zona restrita."
+    "A polícia relatou entre 500 e 1.000 manifestantes reunidos em redor do edifício, com pirotecnia disparada a partir dos telhados.",
+    "A polícia afirmou que um total de 34 pessoas tinham sido detidas até ao momento em ligação com a operação e os protestos.",
+    "Um oficial de justiça acompanhado pela polícia entrou na Rigaer Straße 94 mais de quatro horas após o início da operação matinal."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "entre 500 e 1.000 manifestantes",
+    "arrests": "34",
+    "injuries": "Vários agentes"
+   }
   },
   "nl": {
-   "title": "Protesten aangekondigd in Berlijn tegen ontruiming aan de Rigaer Straße 94",
-   "seoTitle": "Berlijns protest tegen ontruiming Rigaer 94",
+   "title": "Protesten en politieoptreden tijdens ontruiming aan Rigaer Straße 94 in Berlijn",
+   "seoTitle": "Berlijn: protesten tegen ontruiming Rigaer Straße",
    "tea": {
-    "why": "Bewoners en activisten protesteren tegen de geplande gerechtelijke ontruiming van verschillende appartementen aan de Rigaer Straße 94 in Berlijn.",
-    "want": "Betogers en bewoners verzetten zich tegen de uitvoering van de ontruiming in het wooncomplex.",
-    "changed": "15 dec.: De politie zette een grote macht in en handhaafde een tijdelijk verbod op openluchtbijeenkomsten in de omgeving."
+    "why": "Demonstranten en bewoners hebben gedemonstreerd tegen de door de rechtbank bevolen ontruiming van verschillende appartementen aan de Rigaer Straße 94 in Berlijn.",
+    "want": "Demonstranten en bewoners eisten de afgelasting van de woningontruimingen en operden op tot verzet tegen het politieoptreden.",
+    "changed": "15 dec.: Een deurwaarder vergezeld door de politie betrad het pand om de ontruiming te handhaven terwijl honderden demonstranten zich buiten verzamelden."
    },
-   "summary": "Activistennetwerken en bewoners in Berlijn hebben protesten en verzet aangekondigd tegen de geplande ontruiming van verschillende appartementen in het deels gekraakte wooncomplex aan de Rigaer Straße 94 in Friedrichshain. Na een jarenlang juridisch geschil verzocht een deurwaarder om politiebijstand om de ontruimingen uit te voeren, die negen personen treffen. Volgens nieuwsbronnen riepen bewoners en lokale linkse groepen op sociale media op tot protesten, waarbij in het weekend al demonstraties plaatsvonden. Als reactie daarop zette de Berlijnse politie honderden agenten in, plaatste barricades en vaardigde een algemeen decreet uit dat openluchtbijeenkomsten in de omliggende straten tot middernacht verbiedt.",
+   "summary": "Er vonden demonstraties en botsingen plaats in Berlijn-Friedrichshain toen de politie en een deurwaarder begonnen met het uitvoeren van een door de rechtbank bevolen ontruiming van verscheidene appartementen in het Gedeeltelijk gekraakte pand aan de Rigaer Straße 94. Het gebouw wordt beschouwd als een bolwerk van de lokale radicaal-linkse scene. Voorafgaand aan en tijdens de operatie kondigden bewoners verzet aan en werden oproepen tot protest gedeeld via sociale media en online platforms. Honderden demonstranten verzamelden zich achter politiebarricades rond de afgezet straat, waarbij sommige individuen vuurwerk en pyrotechniek vanaf daken gooiden. Volgens politieverklaringen zijn meer dan 30 mensen aangehouden en zijn er meerdere agenten gewond geraakt tijdens de lopende operatie, terwijl de autoriteiten meer dan 2.000 politieagenten in ploegen hebben ingezet.",
    "demands": [
-    "Stop de geplande ontruiming aan de Rigaer Straße 94"
+    "Stop de ontruiming van appartementen aan de Rigaer Straße 94"
    ],
-   "response": "Volgens Spiegel en Tagesspiegel zette de politie honderden agenten in met een grootschalige aanwezigheid, plaatste barricades en vaardigde een algemeen decreet uit dat openluchtbijeenkomsten in de directe omgeving tot middernacht verbiedt.",
+   "response": "Volgens bronnen heeft de politie meer dan 2.000 agenten in ploegen ingezet, het gebied afgezet met barrières, een gepantserd voertuig gebruikt om een deur te verwijderen en tientallen personen aangehouden na aanvallen met pyrotechniek en voorwerpen.",
    "updates": [
-    "De politie begon maandagmiddag met veiligheidsvoorbereidingen, plaatste barrières en liet voertuigen rond de Rigaer Straße en Liebigstraße wegslepen.",
-    "De autoriteiten handhaafden een verbod op bijeenkomsten van maandagmiddag tot dinsdagmiddernacht, waardoor openluchtbijeenkomsten in de beperkte zone verboden waren."
+    "De politie meldde dat tussen de 500 en 1.000 demonstranten zich rond het gebouw hadden verzameld, waarbij vuurwerk vanaf daken werd afgeschoten.",
+    "De politie verklaarde dat in totaal 34 personen tot dusver waren aangehouden in verband met de operatie en de protesten.",
+    "Een deurwaarder vergezeld door de politie betrad de Rigaer Straße 94 meer dan vier uur nadat de ochtendoperatie was begonnen."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "tussen 500 en 1.000 demonstranten",
+    "arrests": "34",
+    "injuries": "Meerdere agenten"
+   }
   }
  },
  "distinctFrom": [
