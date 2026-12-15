@@ -23,31 +23,51 @@
  "status": "scheduled",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Italo operational staff and crews called a nationwide strike affecting high-speed rail connections.",
-  "want": "Unspecified labor demands associated with the union action.",
-  "changed": "Dec 14: Italo published lists of guaranteed trains and alternative routes ahead of the 23-hour stoppage."
+  "why": "Staff are protesting for better working conditions, including increased salary, pension contributions, and support for parental leave.",
+  "want": "The unions demand greater flexibility in work shifts, wage increases, improved pension contributions, and parental leave protections.",
+  "changed": "Dec 15: Italo published a list of guaranteed train services for the upcoming 23-hour strike scheduled for December 16."
  },
- "summary": "Italo train staff and operational crews have announced a 23-hour nationwide strike across Italy, impacting high-speed rail connections and major routes to and from Milan, Rome, Naples, Turin, and Venice. According to businessmobility.travel, the primary work stoppage is scheduled to begin at 3:00 AM on Wednesday, December 16, 2026, and conclude at 2:00 AM on Thursday, December 17, 2026. A secondary union action involving company personnel is also planned for the same day from 9:01 AM to 4:59 PM. The overlapping mobilizations are expected to cause widespread travel disruptions, affecting key Milan stations including Milano Centrale, Rogoredo, and Rho Fiera. The company has published a list of guaranteed trains, though some routes will only be assured for partial segments of their journeys.",
+ "summary": "Italo train staff have announced a nationwide strike scheduled to take place from 3:00 AM on December 16 to 2:00 AM on December 17, 2026. The industrial action, organised by unions including Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri, and Fast-Confsal, aims to address concerns regarding salary, pension contributions, shift flexibility, and parental leave. The strike is expected to cause significant disruptions to high-speed rail services across Italy, including in Milan. While the company has released a list of guaranteed trains, passengers are advised to verify their specific travel details, as some routes may only be partially covered. Authorities and the rail operator have warned that delays and cancellations may occur outside the official strike hours due to the overlapping nature of the various union mobilisations.",
  "organizers": [
-  "Italo operational staff and crews"
+  "Uilt-Uil",
+  "Filt-Cgil",
+  "Fit-Cisl",
+  "Ugl Ferrovieri",
+  "Fast-Confsal"
  ],
- "demands": [],
- "response": "The company published an official list of guaranteed trains and route limitations in response to the strike notice, while Rete Ferroviaria Italiana warned of potential disruptions before and after the official stoppage.",
+ "demands": [
+  "Wage increases",
+  "Greater shift flexibility",
+  "Increased pension contributions",
+  "Parental leave protections"
+ ],
+ "response": "Italo has published a list of guaranteed train services to maintain essential connections on major routes during the strike period.",
  "numbers": {},
  "updates": [
   {
-   "at": "2026-12-14",
-   "text": "Italo operational staff and crews announced a nationwide strike from December 16 to December 17.",
+   "at": "2026-11-22",
+   "text": "Uilt-Uil announced a 23-hour strike for Italo staff.",
    "sources": [
-    1,
-    2
+    3
+   ]
+  },
+  {
+   "at": "2026-12-05",
+   "text": "Fast-Confsal announced a strike action for December 16.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "at": "2026-12-14",
+   "text": "Italo released information regarding guaranteed trains and potential service disruptions in Milan.",
+   "sources": [
+    1
    ]
   }
  ],
@@ -65,45 +85,60 @@
    "publisher": "karlobag.eu",
    "title": "Italo strike in Italy on December 16-17, 2026: trains",
    "publishedAt": "2026-12-15T00:09:37.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilsole24ore.com/art/treni-italo-sciopero-16-dicembre-cosa-c-e-sapere-AJk2PkmC",
+   "publisher": "ilsole24ore.com",
+   "title": "Treni, Italo in sciopero il 16 dicembre: cosa c’è da sapere",
+   "publishedAt": "2026-12-15T11:25:29.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 1,
+ "confidence": 0.8,
+ "publishers": 3,
+ "reports24h": 2,
  "reportsPrev24h": 1,
- "reports48h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-14T23:53:33.683Z",
- "lastReportAt": "2026-12-15T00:09:37.000Z",
- "lastCheckedAt": "2026-12-15T11:57:49.726Z",
- "updatedAt": "2026-12-15T03:53:10.895Z",
+ "lastReportAt": "2026-12-15T11:25:29.000Z",
+ "lastCheckedAt": "2026-12-15T15:55:26.288Z",
+ "updatedAt": "2026-12-15T15:55:09.067Z",
  "searchedAt": "2026-12-15T03:50:53.368Z",
  "endedOn": "2026-12-17",
  "responseSources": [
-  1
+  1,
+  3
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-15T03:53:10.895Z",
- "summaryOf": "281250a1f5e9",
+ "summarizedAt": "2026-12-15T15:55:09.067Z",
+ "summaryOf": "838f648c4e49",
  "publishedAt": "2026-12-15T03:53:25.470Z",
  "i18n": {
-  "of": "9c5a86bd164a7aa6",
-  "at": "2026-12-15T03:54:02.575Z",
+  "of": "7f425dbb22ac990a",
+  "at": "2026-12-15T15:56:46.688Z",
   "tries": 1,
   "es": {
    "title": "El personal de trenes Italo anuncia una huelga nacional",
    "seoTitle": "Huelga del personal de trenes Italo en Milán",
    "tea": {
-    "why": "El personal operativo y las tripulaciones de Italo convocaron una huelga nacional que afecta a las conexiones ferroviarias de alta velocidad.",
-    "want": "Demandas laborales no especificadas asociadas con la acción sindical.",
-    "changed": "14 de diciembre: Italo publicó listas de trenes garantizados y rutas alternativas antes del paro de 23 horas."
+    "why": "El personal protesta por mejores condiciones laborales, incluyendo aumentos salariales, contribuciones a las pensiones y apoyo para la licencia parental.",
+    "want": "Los sindicatos exigen mayor flexibilidad en los turnos de trabajo, aumentos salariales, mejores contribuciones a las pensiones y protecciones para la licencia parental.",
+    "changed": "15 de diciembre: Italo publicó una lista de servicios ferroviarios garantizados para la próxima huelga de 23 horas programada para el 16 de diciembre."
    },
-   "summary": "El personal de trenes y las tripulaciones operativas de Italo han anunciado una huelga nacional de 23 horas en toda Italia, que afectará a las conexiones ferroviarias de alta velocidad y a las principales rutas con origen y destino en Milán, Roma, Nápoles, Turín y Venecia. Según businessmobility.travel, el principal paro laboral está programado para comenzar a las 3:00 AM del miércoles 16 de diciembre de 2026 y concluir a las 2:00 AM del jueves 17 de diciembre de 2026. También se ha planificado una acción sindical secundaria que involucra al personal de la empresa para el mismo día, de 9:01 AM a 4:59 PM. Se espera que las movilizaciones superpuestas causen interrupciones generalizadas en los viajes, afectando a estaciones clave de Milán, incluidas Milano Centrale, Rogoredo y Rho Fiera. La empresa ha publicado una lista de trenes garantizados, aunque algunas rutas solo estarán aseguradas para segmentos parciales de sus trayectos.",
-   "demands": [],
-   "response": "La empresa publicó una lista oficial de trenes garantizados y limitaciones de ruta en respuesta al aviso de huelga, mientras que Rete Ferroviaria Italiana advirtió sobre posibles interrupciones antes y después del paro oficial.",
+   "summary": "El personal de trenes Italo ha anunciado una huelga nacional programada para llevarse a cabo desde las 3:00 AM del 16 de diciembre hasta las 2:00 AM del 17 de diciembre de 2026. La acción industrial, organizada por sindicatos que incluyen a Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri y Fast-Confsal, tiene como objetivo abordar preocupaciones relacionadas con el salario, las contribuciones a las pensiones, la flexibilidad de turnos y la licencia parental. Se espera que la huelga cause interrupciones significativas en los servicios ferroviarios de alta velocidad en toda Italia, incluyendo Milán. Aunque la empresa ha publicado una lista de trenes garantizados, se aconseja a los pasajeros verificar sus detalles de viaje específicos, ya que algunas rutas podrían estar cubiertas solo parcialmente. Las autoridades y el operador ferroviario han advertido que pueden ocurrir retrasos y cancelaciones fuera de las horas oficiales de huelga debido a la naturaleza superpuesta de las diversas movilizaciones sindicales.",
+   "demands": [
+    "Aumentos salariales",
+    "Mayor flexibilidad en los turnos",
+    "Aumento de las contribuciones a las pensiones",
+    "Protecciones para la licencia parental"
+   ],
+   "response": "Italo ha publicado una lista de servicios ferroviarios garantizados para mantener las conexiones esenciales en las rutas principales durante el período de huelga.",
    "updates": [
-    "El personal operativo y las tripulaciones de Italo anunciaron una huelga nacional del 16 al 17 de diciembre."
+    "Uilt-Uil anunció una huelga de 23 horas para el personal de Italo.",
+    "Fast-Confsal anunció una acción de huelga para el 16 de diciembre.",
+    "Italo publicó información sobre los trenes garantizados y posibles interrupciones del servicio en Milán."
    ],
    "conflicts": [],
    "numbers": {}
@@ -112,15 +147,22 @@
    "title": "Le personnel des trains Italo annonce une grève nationale",
    "seoTitle": "Grève du personnel des trains Italo à Milan",
    "tea": {
-    "why": "Le personnel opérationnel et les équipages d'Italo ont appelé à une grève nationale affectant les liaisons ferroviaires à grande vitesse.",
-    "want": "Revendications syndicales non spécifiées associées à l'action syndicale.",
-    "changed": "14 décembre : Italo a publié des listes de trains garantis et d'itinéraires alternatifs avant l'arrêt de travail de 23 heures."
+    "why": "Le personnel manifeste pour de meilleures conditions de travail, notamment une augmentation des salaires, des cotisations de retraite et un soutien au congé parental.",
+    "want": "Les syndicats exigent une plus grande flexibilité des horaires de travail, des augmentations de salaire, une amélioration des cotisations de retraite et des protections pour le congé parental.",
+    "changed": "15 décembre : Italo a publié une liste des services ferroviaires garantis pour la grève de 23 heures prévue le 16 décembre."
    },
-   "summary": "Le personnel des trains et les équipages opérationnels d'Italo ont annoncé une grève nationale de 23 heures à travers l'Italie, impactant les liaisons ferroviaires à grande vitesse et les itinéraires majeurs vers et depuis Milan, Rome, Naples, Turin et Venise. Selon businessmobility.travel, l'arrêt de travail principal est prévu pour commencer à 3h00 le mercredi 16 décembre 2026 et se terminer à 2h00 le jeudi 17 décembre 2026. Une action syndicale secondaire impliquant le personnel de l'entreprise est également prévue le même jour de 9h01 à 16h59. Les mobilisations qui se chevauchent devraient causer des perturbations de voyage généralisées, affectant des gares clés de Milan, notamment Milano Centrale, Rogoredo et Rho Fiera. L'entreprise a publié une liste de trains garantis, bien que certains itinéraires ne soient assurés que pour des segments partiels de leurs trajets.",
-   "demands": [],
-   "response": "L'entreprise a publié une liste officielle des trains garantis et des limitations d'itinéraires en réponse à l'avis de grève, tandis que Rete Ferroviaria Italiana a mis en garde contre des perturbations potentielles avant et après l'arrêt de travail officiel.",
+   "summary": "Le personnel des trains Italo a annoncé une grève nationale prévue du 16 décembre à 3h00 au 17 décembre 2026 à 2h00. L'action syndicale, organisée par des syndicats dont Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri et Fast-Confsal, vise à répondre aux préoccupations concernant le salaire, les cotisations de retraite, la flexibilité des horaires et le congé parental. La grève devrait entraîner des perturbations importantes des services ferroviaires à grande vitesse dans toute l'Italie, y compris à Milan. Bien que la compagnie ait publié une liste de trains garantis, il est conseillé aux passagers de vérifier leurs détails de voyage spécifiques, car certaines lignes pourraient n'être que partiellement couvertes. Les autorités et l'opérateur ferroviaire ont averti que des retards et des annulations pourraient survenir en dehors des heures de grève officielles en raison de la nature chevauchante des diverses mobilisations syndicales.",
+   "demands": [
+    "Augmentations de salaire",
+    "Plus grande flexibilité des horaires",
+    "Augmentation des cotisations de retraite",
+    "Protections pour le congé parental"
+   ],
+   "response": "Italo a publié une liste de services ferroviaires garantis pour maintenir les liaisons essentielles sur les lignes principales pendant la période de grève.",
    "updates": [
-    "Le personnel opérationnel et les équipages d'Italo ont annoncé une grève nationale du 16 décembre au 17 décembre."
+    "Uilt-Uil a annoncé une grève de 23 heures pour le personnel d'Italo.",
+    "Fast-Confsal a annoncé une action de grève pour le 16 décembre.",
+    "Italo a publié des informations concernant les trains garantis et les perturbations potentielles du service à Milan."
    ],
    "conflicts": [],
    "numbers": {}
@@ -129,15 +171,22 @@
    "title": "Italo-Zugpersonal kündigt landesweiten Streik an",
    "seoTitle": "Streik des Italo-Zugpersonals in Mailand",
    "tea": {
-    "why": "Das operative Personal und die Besatzungen von Italo haben zu einem landesweiten Streik aufgerufen, der Hochgeschwindigkeits-Bahnverbindungen beeinträchtigt.",
-    "want": "Nicht näher bezeichnete arbeitsrechtliche Forderungen im Zusammenhang mit der gewerkschaftlichen Aktion.",
-    "changed": "14. Dezember: Italo veröffentlichte Listen garantierter Züge und alternativer Routen vor dem 23-stündigen Arbeitsausstand."
+    "why": "Das Personal protestiert für bessere Arbeitsbedingungen, einschließlich höherer Gehälter, Rentenbeiträge und Unterstützung für Elternzeit.",
+    "want": "Die Gewerkschaften fordern mehr Flexibilität bei den Arbeitsschichten, Lohnerhöhungen, verbesserte Rentenbeiträge und Schutzmaßnahmen für Elternzeit.",
+    "changed": "15. Dezember: Italo veröffentlichte eine Liste der garantierten Zugverbindungen für den bevorstehenden 23-stündigen Streik am 16. Dezember."
    },
-   "summary": "Das Zugpersonal und die operativen Besatzungen von Italo haben einen 23-stündigen landesweiten Streik in ganz Italien angekündigt, der Hochgeschwindigkeits-Bahnverbindungen sowie wichtige Routen von und nach Mailand, Rom, Neapel, Turin und Venedig beeinträchtigt. Laut businessmobility.travel soll der Hauptarbeitsausstand am Mittwoch, den 16. Dezember 2026, um 3:00 Uhr beginnen und am Donnerstag, den 17. Dezember 2026, um 2:00 Uhr enden. Eine sekundäre gewerkschaftliche Aktion, die das Unternehmenspersonal betrifft, ist ebenfalls für denselben Tag von 9:01 Uhr bis 16:59 Uhr geplant. Die sich überschneidenden Mobilisierungen werden voraussichtlich zu weit verbreiteten Reiseunterbrechungen führen, die wichtige Mailänder Bahnhöfe wie Milano Centrale, Rogoredo und Rho Fiera betreffen. Das Unternehmen hat eine Liste garantierter Züge veröffentlicht, wobei einige Routen nur für Teilstrecken ihrer Fahrten gewährleistet werden.",
-   "demands": [],
-   "response": "Das Unternehmen veröffentlichte als Reaktion auf die Streikankündigung eine offizielle Liste garantierter Züge und Routenbeschränkungen, während Rete Ferroviaria Italiana vor möglichen Störungen vor und nach dem offiziellen Arbeitsausstand warnte.",
+   "summary": "Das Personal der Italo-Züge hat einen landesweiten Streik angekündigt, der vom 16. Dezember um 3:00 Uhr bis zum 17. Dezember 2026 um 2:00 Uhr stattfinden soll. Die Arbeitskampfmaßnahme, die von Gewerkschaften wie Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri und Fast-Confsal organisiert wird, zielt darauf ab, Bedenken hinsichtlich Gehalt, Rentenbeiträgen, Schichtflexibilität und Elternzeit anzusprechen. Es wird erwartet, dass der Streik zu erheblichen Störungen im Hochgeschwindigkeitszugverkehr in ganz Italien, einschließlich Mailand, führen wird. Obwohl das Unternehmen eine Liste garantierter Züge veröffentlicht hat, wird den Fahrgästen empfohlen, ihre spezifischen Reisedetails zu überprüfen, da einige Strecken möglicherweise nur teilweise abgedeckt sind. Behörden und der Bahnbetreiber haben gewarnt, dass es aufgrund der Überschneidungen der verschiedenen gewerkschaftlichen Mobilisierungen außerhalb der offiziellen Streikzeiten zu Verspätungen und Ausfällen kommen kann.",
+   "demands": [
+    "Lohnerhöhungen",
+    "Größere Schichtflexibilität",
+    "Erhöhte Rentenbeiträge",
+    "Schutzmaßnahmen für Elternzeit"
+   ],
+   "response": "Italo hat eine Liste garantierter Zugverbindungen veröffentlicht, um wesentliche Verbindungen auf Hauptstrecken während des Streikzeitraums aufrechtzuerhalten.",
    "updates": [
-    "Das operative Personal und die Besatzungen von Italo kündigten einen landesweiten Streik vom 16. Dezember bis zum 17. Dezember an."
+    "Uilt-Uil kündigte einen 23-stündigen Streik für das Italo-Personal an.",
+    "Fast-Confsal kündigte eine Streikaktion für den 16. Dezember an.",
+    "Italo veröffentlichte Informationen zu garantierten Zügen und möglichen Betriebsstörungen in Mailand."
    ],
    "conflicts": [],
    "numbers": {}
@@ -146,32 +195,46 @@
    "title": "Il personale dei treni Italo annuncia uno sciopero nazionale",
    "seoTitle": "Sciopero del personale dei treni Italo a Milano",
    "tea": {
-    "why": "Il personale operativo e gli equipaggi di Italo hanno indetto uno sciopero nazionale che interessa i collegamenti ferroviari ad alta velocità.",
-    "want": "Rivendicazioni sindacali non specificate associate all'azione sindacale.",
-    "changed": "14 dicembre: Italo ha pubblicato gli elenchi dei treni garantiti e dei percorsi alternativi prima dell'astensione dal lavoro di 23 ore."
+    "why": "Il personale protesta per migliori condizioni di lavoro, tra cui aumenti salariali, contributi pensionistici e sostegno per il congedo parentale.",
+    "want": "I sindacati chiedono maggiore flessibilità nei turni di lavoro, aumenti salariali, migliori contributi pensionistici e tutele per il congedo parentale.",
+    "changed": "15 dicembre: Italo ha pubblicato un elenco dei servizi ferroviari garantiti per l'imminente sciopero di 23 ore previsto per il 16 dicembre."
    },
-   "summary": "Il personale dei treni e gli equipaggi operativi di Italo hanno annunciato uno sciopero nazionale di 23 ore in tutta Italia, che avrà un impatto sui collegamenti ferroviari ad alta velocità e sulle principali tratte da e per Milano, Roma, Napoli, Torino e Venezia. Secondo businessmobility.travel, l'astensione principale dal lavoro è prevista dalle 3:00 di mercoledì 16 dicembre 2026 alle 2:00 di giovedì 17 dicembre 2026. Un'azione sindacale secondaria che coinvolge il personale dell'azienda è prevista per lo stesso giorno dalle 9:01 alle 16:59. Le mobilitazioni sovrapposte dovrebbero causare diffuse interruzioni dei viaggi, interessando le principali stazioni di Milano, tra cui Milano Centrale, Rogoredo e Rho Fiera. L'azienda ha pubblicato un elenco di treni garantiti, sebbene alcune tratte saranno assicurate solo per segmenti parziali dei loro percorsi.",
-   "demands": [],
-   "response": "L'azienda ha pubblicato un elenco ufficiale dei treni garantiti e delle limitazioni di percorso in risposta all'avviso di sciopero, mentre Rete Ferroviaria Italiana ha avvertito di potenziali disagi prima e dopo l'astensione ufficiale dal lavoro.",
+   "summary": "Il personale dei treni Italo ha annunciato uno sciopero nazionale previsto dalle ore 3:00 del 16 dicembre alle ore 2:00 del 17 dicembre 2026. L'azione sindacale, organizzata dai sindacati tra cui Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri e Fast-Confsal, mira ad affrontare le preoccupazioni riguardanti salario, contributi pensionistici, flessibilità dei turni e congedo parentale. Si prevede che lo sciopero causerà interruzioni significative ai servizi ferroviari ad alta velocità in tutta Italia, inclusa Milano. Sebbene l'azienda abbia pubblicato un elenco di treni garantiti, si consiglia ai passeggeri di verificare i propri dettagli di viaggio specifici, poiché alcune tratte potrebbero essere coperte solo parzialmente. Le autorità e l'operatore ferroviario hanno avvertito che potrebbero verificarsi ritardi e cancellazioni al di fuori degli orari ufficiali dello sciopero a causa della natura sovrapposta delle varie mobilitazioni sindacali.",
+   "demands": [
+    "Aumenti salariali",
+    "Maggiore flessibilità dei turni",
+    "Aumento dei contributi pensionistici",
+    "Tutele per il congedo parentale"
+   ],
+   "response": "Italo ha pubblicato un elenco di servizi ferroviari garantiti per mantenere i collegamenti essenziali sulle tratte principali durante il periodo di sciopero.",
    "updates": [
-    "Il personale operativo e gli equipaggi di Italo hanno annunciato uno sciopero nazionale dal 16 dicembre al 17 dicembre."
+    "Uilt-Uil ha annunciato uno sciopero di 23 ore per il personale Italo.",
+    "Fast-Confsal ha annunciato un'azione di sciopero per il 16 dicembre.",
+    "Italo ha rilasciato informazioni riguardanti i treni garantiti e potenziali interruzioni del servizio a Milano."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "pt": {
-   "title": "Pessoal dos comboios Italo anuncia greve nacional",
+   "title": "O pessoal dos comboios Italo anuncia greve nacional",
    "seoTitle": "Greve do pessoal dos comboios Italo em Milão",
    "tea": {
-    "why": "O pessoal operacional e as tripulações da Italo convocaram uma greve nacional que afeta as ligações ferroviárias de alta velocidade.",
-    "want": "Exigências laborais não especificadas associadas à ação sindical.",
-    "changed": "14 de dezembro: A Italo publicou listas de comboios garantidos e rotas alternativas antes da paralisação de 23 horas."
+    "why": "O pessoal protesta por melhores condições de trabalho, incluindo aumentos salariais, contribuições para a reforma e apoio à licença parental.",
+    "want": "Os sindicatos exigem maior flexibilidade nos turnos de trabalho, aumentos salariais, melhores contribuições para a reforma e proteções para a licença parental.",
+    "changed": "15 de dezembro: A Italo publicou uma lista de serviços ferroviários garantidos para a próxima greve de 23 horas agendada para 16 de dezembro."
    },
-   "summary": "O pessoal dos comboios e as tripulações operacionais da Italo anunciaram uma greve nacional de 23 horas em toda a Itália, afetando as ligações ferroviárias de alta velocidade e as principais rotas de e para Milão, Roma, Nápoles, Turim e Veneza. Segundo a businessmobility.travel, a principal paralisação está agendada para começar às 3:00 da manhã de quarta-feira, 16 de dezembro de 2026, e terminar às 2:00 da manhã de quinta-feira, 17 de dezembro de 2026. Uma ação sindical secundária envolvendo o pessoal da empresa também está planeada para o mesmo dia, das 9:01 às 16:59. Espera-se que as mobilizações sobrepostas causem perturbações generalizadas nas viagens, afetando estações-chave de Milão, incluindo Milano Centrale, Rogoredo e Rho Fiera. A empresa publicou uma lista de comboios garantidos, embora algumas rotas apenas sejam asseguradas para segmentos parciais das suas viagens.",
-   "demands": [],
-   "response": "A empresa publicou uma lista oficial de comboios garantidos e limitações de rota em resposta ao aviso de greve, enquanto a Rete Ferroviaria Italiana alertou para potenciais perturbações antes e depois da paralisação oficial.",
+   "summary": "O pessoal dos comboios Italo anunciou uma greve nacional agendada para ocorrer das 3:00 do dia 16 de dezembro até às 2:00 do dia 17 de dezembro de 2026. A ação industrial, organizada por sindicatos incluindo Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri e Fast-Confsal, visa abordar preocupações relacionadas com o salário, contribuições para a reforma, flexibilidade de turnos e licença parental. Espera-se que a greve cause interrupções significativas nos serviços ferroviários de alta velocidade em toda a Itália, incluindo em Milão. Embora a empresa tenha divulgado uma lista de comboios garantidos, aconselha-se aos passageiros que verifiquem os seus detalhes de viagem específicos, uma vez que algumas rotas podem estar apenas parcialmente cobertas. As autoridades e o operador ferroviário alertaram que atrasos e cancelamentos podem ocorrer fora das horas oficiais de greve devido à natureza sobreposta das várias mobilizações sindicais.",
+   "demands": [
+    "Aumentos salariais",
+    "Maior flexibilidade de turnos",
+    "Aumento das contribuições para a reforma",
+    "Proteções para a licença parental"
+   ],
+   "response": "A Italo publicou uma lista de serviços ferroviários garantidos para manter as ligações essenciais nas rotas principais durante o período de greve.",
    "updates": [
-    "O pessoal operacional e as tripulações da Italo anunciaram uma greve nacional de 16 de dezembro a 17 de dezembro."
+    "A Uilt-Uil anunciou uma greve de 23 horas para o pessoal da Italo.",
+    "A Fast-Confsal anunciou uma ação de greve para 16 de dezembro.",
+    "A Italo divulgou informações sobre comboios garantidos e potenciais interrupções de serviço em Milão."
    ],
    "conflicts": [],
    "numbers": {}
@@ -180,15 +243,22 @@
    "title": "Italo-treinpersoneel kondigt landelijke staking aan",
    "seoTitle": "Staking Italo-treinpersoneel in Milaan",
    "tea": {
-    "why": "Het operationele personeel en de bemanningen van Italo hebben opgeroepen tot een landelijke staking die gevolgen heeft voor hogesnelheidstreinverbindingen.",
-    "want": "Niet-gespecificeerde arbeidseisen in verband met de vakbondsactie.",
-    "changed": "14 december: Italo publiceerde lijsten met gegarandeerde treinen en alternatieve routes voorafgaand aan de 23-urige werkonderbreking."
+    "why": "Het personeel protesteert voor betere arbeidsomstandigheden, waaronder hogere salarissen, pensioenbijdragen en ondersteuning voor ouderschapsverlof.",
+    "want": "De vakbonden eisen meer flexibiliteit in werkroosters, loonsverhogingen, verbeterde pensioenbijdragen en bescherming voor ouderschapsverlof.",
+    "changed": "15 december: Italo heeft een lijst met gegarandeerde treindiensten gepubliceerd voor de aanstaande 23-urige staking die gepland staat voor 16 december."
    },
-   "summary": "Het treinpersoneel en de operationele bemanningen van Italo hebben een landelijke staking van 23 uur in heel Italië aangekondigd, wat gevolgen heeft voor hogesnelheidstreinverbindingen en belangrijke routes van en naar Milaan, Rome, Napels, Turijn en Venetië. Volgens businessmobility.travel staat de belangrijkste werkonderbreking gepland om te beginnen op woensdag 16 december 2026 om 03:00 uur en te eindigen op donderdag 17 december 2026 om 02:00 uur. Een secundaire vakbondsactie waarbij het personeel van het bedrijf betrokken is, staat ook gepland voor dezelfde dag van 09:01 tot 16:59 uur. De overlappende mobilisaties zullen naar verwachting leiden tot wijdverspreide reisverstoringen, die van invloed zijn op belangrijke stations in Milaan, waaronder Milano Centrale, Rogoredo en Rho Fiera. Het bedrijf heeft een lijst met gegarandeerde treinen gepubliceerd, hoewel sommige routes alleen voor gedeeltelijke segmenten van hun reizen gegarandeerd zullen zijn.",
-   "demands": [],
-   "response": "Het bedrijf publiceerde een officiële lijst met gegarandeerde treinen en routebeperkingen in reactie op de stakingsaanzegging, terwijl Rete Ferroviaria Italiana waarschuwde voor mogelijke verstoringen voor en na de officiële werkonderbreking.",
+   "summary": "Het personeel van de Italo-treinen heeft een landelijke staking aangekondigd die zal plaatsvinden van 3:00 uur op 16 december tot 2:00 uur op 17 december 2026. De actie, georganiseerd door vakbonden waaronder Uilt-Uil, Filt-Cgil, Fit-Cisl, Ugl Ferrovieri en Fast-Confsal, is bedoeld om zorgen over salaris, pensioenbijdragen, roosterflexibiliteit en ouderschapsverlof aan te pakken. De staking zal naar verwachting leiden tot aanzienlijke verstoringen van hogesnelheidstreindiensten in heel Italië, inclusief in Milaan. Hoewel het bedrijf een lijst met gegarandeerde treinen heeft vrijgegeven, wordt passagiers geadviseerd hun specifieke reisdetails te controleren, aangezien sommige routes mogelijk slechts gedeeltelijk worden bediend. Autoriteiten en de spoorwegexploitant hebben gewaarschuwd dat er buiten de officiële stakingsuren vertragingen en annuleringen kunnen optreden vanwege het overlappende karakter van de verschillende vakbondsmobilisaties.",
+   "demands": [
+    "Loonsverhogingen",
+    "Grotere roosterflexibiliteit",
+    "Verhoogde pensioenbijdragen",
+    "Bescherming voor ouderschapsverlof"
+   ],
+   "response": "Italo heeft een lijst met gegarandeerde treindiensten gepubliceerd om essentiële verbindingen op belangrijke routes tijdens de stakingsperiode te behouden.",
    "updates": [
-    "Het operationele personeel en de bemanningen van Italo kondigden een landelijke staking aan van 16 december tot 17 december."
+    "Uilt-Uil kondigde een 23-urige staking aan voor het Italo-personeel.",
+    "Fast-Confsal kondigde een stakingsactie aan voor 16 december.",
+    "Italo bracht informatie naar buiten over gegarandeerde treinen en mogelijke verstoringen van de dienstregeling in Milaan."
    ],
    "conflicts": [],
    "numbers": {}
