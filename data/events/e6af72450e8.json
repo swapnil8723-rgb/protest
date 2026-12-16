@@ -22,8 +22,10 @@
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "top-10"
+ ],
  "isOngoing": true,
  "published": true,
  "tea": {
@@ -81,7 +83,7 @@
  "reports48h": 3,
  "firstSeenAt": "2026-12-16T07:52:29.464Z",
  "lastReportAt": "2026-12-16T07:33:46.000Z",
- "lastCheckedAt": "2026-12-16T12:00:01.441Z",
+ "lastCheckedAt": "2026-12-16T15:55:23.500Z",
  "updatedAt": "2026-12-16T11:59:24.786Z",
  "searchedAt": "2026-12-16T11:50:40.437Z",
  "responseSources": [
@@ -224,5 +226,8 @@
    "conflicts": [],
    "numbers": {}
   }
- }
+ },
+ "distinctFrom": [
+  "e2726f77e51"
+ ]
 }
