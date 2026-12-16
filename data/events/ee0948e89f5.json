@@ -23,18 +23,16 @@
  "status": "scheduled",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Train staff are holding a nationwide work stoppage to demand better working conditions.",
-  "want": "Improve operational working conditions and labor rights for train crews.",
-  "changed": "Dec 15: Telepass reported upcoming schedule and guaranteed trains for the December 16-17 strike."
+  "why": "Italo train staff are protesting due to an expired company contract, low wages, and unfavorable economic and regulatory conditions.",
+  "want": "Unions are demanding that Italo reopen genuine negotiations and recognize employees' rights to share in the company's success.",
+  "changed": "Dec 10, 2026: Transport sites noted that lists of guaranteed trains were not yet available ahead of the upcoming strike actions."
  },
- "summary": "Italo train staff have announced a nationwide strike affecting high-speed railway services across fourteen regions, including Lazio and Rome. The labor action was proclaimed by multiple unions including UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri, and FAST-Confsal. The primary 23-hour protest is scheduled to run from 3:00 am on Wednesday, December 16, to 2:00 am on Thursday, December 17, 2026, with an overlapping eight-hour stoppage scheduled between 9:01 am and 4:59 pm. According to transport news sources, the disruption could cause significant delays, itinerary changes, and cancellations on high-speed routes. Passengers have been advised to consult official company channels, check guaranteed train lists, and request refunds or alternative connections where applicable.",
+ "summary": "Operating personnel and crew members for the private high-speed rail operator Italo NTV have announced nationwide strike actions across Italy. The disruptions are scheduled to begin on Wednesday, December 16, 2026, and extend until the early hours of Thursday, December 17, 2026. The industrial actions have been called by multiple labor unions, including UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri, and FAST-Confsal. While one primary stoppage is slated to last for 23 hours from 3:00 AM on Wednesday to 2:00 AM on Thursday, other overlapping eight-hour stoppages are also planned during the day, specifically between 9:01 AM and 4:59 PM. According to statements published by the unions, the workers are demanding that Italo reopen genuine negotiations, address expired company contracts, and improve wages and working conditions to match those of competing operators. Passengers across the country face potential delays and cancellations.",
  "organizers": [
   "UILT-UIL",
   "FILT-CGIL",
@@ -43,24 +41,27 @@
   "FAST-Confsal"
  ],
  "demands": [
-  "Improve operational crew working conditions",
-  "Fair labor agreements"
+  "Reopen true negotiations with staff",
+  "Recognize employee rights to company benefits",
+  "Renew the expired company contract",
+  "Increase low wages",
+  "Improve economic and regulatory conditions"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {},
  "updates": [
   {
-   "at": "2026-12-10",
-   "text": "Trasporti-Italia reported that UILT-UIL proclaimed a 23-hour strike starting December 16, with other unions calling 8-hour stoppages.",
+   "at": "2026-11-22",
+   "text": "UILT-UIL proclaimed a 23-hour strike for Italo operational crew members.",
    "sources": [
     1
    ]
   },
   {
-   "at": "2026-12-15",
-   "text": "Moveo Telepass confirmed strike details affecting fourteen regions including Lazio and outlined passenger assistance procedures.",
+   "at": "2026-12-10",
+   "text": "Transport information sites reported that guaranteed train lists for the upcoming strike were still pending publication.",
    "sources": [
-    2
+    1
    ]
   }
  ],
@@ -78,155 +79,185 @@
    "publisher": "moveo.telepass.com",
    "title": "Sciopero Italo del 16 e 17 dicembre: orari e treni garantiti",
    "publishedAt": "2026-12-15T09:59:05.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.gazzetta.it/Motori/15-12-2026/sciopero-italo-16-e-17-dicembre-orari-e-corse-garantite.shtml",
+   "publisher": "gazzetta.it",
+   "title": "Sciopero Italo 16 e 17 dicembre: orari e corse garantite",
+   "publishedAt": "2026-12-15T13:36:18.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 1,
+ "confidence": 0.8,
+ "publishers": 3,
+ "reports24h": 2,
  "reportsPrev24h": 0,
- "reports48h": 1,
+ "reports48h": 2,
  "firstSeenAt": "2026-12-11T00:53:48.046Z",
- "lastReportAt": "2026-12-15T09:59:05.000Z",
- "lastCheckedAt": "2026-12-15T23:55:20.746Z",
- "updatedAt": "2026-12-15T23:55:08.896Z",
+ "lastReportAt": "2026-12-15T13:36:18.000Z",
+ "lastCheckedAt": "2026-12-16T03:57:17.512Z",
+ "updatedAt": "2026-12-16T03:55:47.160Z",
  "searchedAt": "2026-12-11T04:50:47.294Z",
  "distinctFrom": [
-  "ec05bddb532"
+  "ec05bddb532",
+  "e4d67176705",
+  "e631b62d956",
+  "e82c0860c04",
+  "ecf9de5c68b",
+  "e11d6b2e38b"
  ],
  "endedOn": "2026-12-17",
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-15T23:55:08.896Z",
- "summaryOf": "a8b505819d7c",
+ "summarizedAt": "2026-12-16T03:55:47.160Z",
+ "summaryOf": "b75e7f6ea2d4",
  "publishedAt": "2026-12-15T23:55:20.746Z",
  "i18n": {
-  "of": "3970f0d19bbf0038",
-  "at": "2026-12-15T23:58:39.200Z",
+  "of": "7282a8d7bd21ee59",
+  "at": "2026-12-16T03:59:30.162Z",
   "tries": 1,
   "es": {
-   "title": "El personal de los trenes Italo anuncia huelga nacional en Italia",
-   "seoTitle": "Huelga de personal de Italo en Roma",
+   "title": "El personal de trenes Italo anuncia una huelga nacional en Italia",
+   "seoTitle": "Huelga del personal de trenes Italo en Roma",
    "tea": {
-    "why": "El personal ferroviario realiza un paro laboral a nivel nacional para exigir mejores condiciones de trabajo.",
-    "want": "Mejorar las condiciones laborales operativas y los derechos de los trabajadores de los trenes.",
-    "changed": "15 de diciembre: Telepass informó sobre el próximo horario y los trenes garantizados para la huelga del 16 al 17 de diciembre."
+    "why": "El personal de trenes Italo protesta debido a un contrato de empresa caducado, salarios bajos y condiciones económicas y normativas desfavorables.",
+    "want": "Los sindicatos exigen que Italo reabra negociaciones genuinas y reconozca el derecho de los empleados a compartir el éxito de la empresa.",
+    "changed": "10 de diciembre de 2026: Los sitios de transporte señalaron que las listas de trenes garantizados aún no estaban disponibles antes de las próximas acciones de huelga."
    },
-   "summary": "El personal de los trenes Italo ha anunciado una huelga nacional que afectará los servicios ferroviarios de alta velocidad en catorce regiones, incluyendo Lacio y Roma. La acción laboral fue proclamada por múltiples sindicatos, entre ellos UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri y FAST-Confsal. La protesta principal de 23 horas está programada para llevarse a cabo desde las 3:00 a. m. del miércoles 16 de diciembre hasta las 2:00 a. m. del jueves 17 de diciembre de 2026, con un paro superpuesto de ocho horas programado entre las 9:01 a. m. y las 4:59 p. m. Según fuentes de noticias de transporte, la interrupción podría causar retrasos significativos, cambios de itinerario y cancelaciones en las rutas de alta velocidad. Se ha aconsejado a los pasajeros que consulten los canales oficiales de la empresa, verifiquen las listas de trenes garantizados y soliciten reembolsos o conexiones alternativas cuando corresponda.",
+   "summary": "El personal operativo y los miembros de la tripulación del operador ferroviario privado de alta velocidad Italo NTV han anunciado acciones de huelga a nivel nacional en toda Italia. Las interrupciones están programadas para comenzar el miércoles 16 de diciembre de 2026 y extenderse hasta las primeras horas del jueves 17 de diciembre de 2026. Las acciones industriales han sido convocadas por múltiples sindicatos, incluidos UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri y FAST-Confsal. Si bien un paro principal está programado para durar 23 horas, desde las 3:00 AM del miércoles hasta las 2:00 AM del jueves, también se planean otros paros superpuestos de ocho horas durante el día, específicamente entre las 9:01 AM y las 4:59 PM. Según declaraciones publicadas por los sindicatos, los trabajadores exigen que Italo reabra negociaciones genuinas, aborde los contratos de empresa caducados y mejore los salarios y las condiciones laborales para igualarlos a los de los operadores competidores. Los pasajeros de todo el país se enfrentan a posibles retrasos y cancelaciones.",
    "demands": [
-    "Mejorar las condiciones de trabajo de las tripulaciones operativas",
-    "Acuerdos laborales justos"
+    "Reabrir negociaciones reales con el personal",
+    "Reconocer los derechos de los empleados a los beneficios de la empresa",
+    "Renovar el contrato de empresa caducado",
+    "Aumentar los salarios bajos",
+    "Mejorar las condiciones económicas y normativas"
    ],
    "response": "No se ha informado de ninguna respuesta oficial en las fuentes.",
    "updates": [
-    "Trasporti-Italia informó que UILT-UIL proclamó una huelga de 23 horas a partir del 16 de diciembre, y otros sindicatos convocaron paros de 8 horas.",
-    "Moveo Telepass confirmó los detalles de la huelga que afecta a catorce regiones, incluido Lacio, y describió los procedimientos de asistencia a los pasajeros."
+    "UILT-UIL proclamó una huelga de 23 horas para los miembros de la tripulación operativa de Italo.",
+    "Los sitios de información de transporte informaron que las listas de trenes garantizados para la próxima huelga aún estaban pendientes de publicación."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
-   "title": "Le personnel des trains Italo annonce une grève nationale à travers l'Italie",
+   "title": "Le personnel des trains Italo annonce une grève nationale en Italie",
    "seoTitle": "Grève du personnel des trains Italo à Rome",
    "tea": {
-    "why": "Le personnel ferroviaire mène un arrêt de travail national pour exiger de meilleures conditions de travail.",
-    "want": "Améliorer les conditions de travail opérationnelles et les droits du travail pour les équipages de trains.",
-    "changed": "15 déc. : Telepass a signalé le calendrier à venir et les trains garantis pour la grève du 16 au 17 décembre."
+    "why": "Le personnel des trains Italo manifeste en raison de l'expiration d'un contrat d'entreprise, de bas salaires et de conditions économiques et réglementaires défavorables.",
+    "want": "Les syndicats exigent qu'Italo rouvre de véritables négociations et reconnaisse le droit des employés à partager le succès de l'entreprise.",
+    "changed": "10 décembre 2026 : Les sites de transport ont noté que les listes des trains garantis n'étaient pas encore disponibles avant les prochaines actions de grève."
    },
-   "summary": "Le personnel des trains Italo a annoncé une grève nationale affectant les services ferroviaires à grande vitesse dans quatorze régions, dont le Latium et Rome. L'action syndicale a été proclamée par de multiples syndicats, notamment UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri et FAST-Confsal. La principale manifestation de 23 heures doit se dérouler de 3h00 le mercredi 16 décembre à 2h00 le jeudi 17 décembre 2026, avec un arrêt supplémentaire de huit heures prévu entre 9h01 et 16h59. Selon des sources d'information sur les transports, la perturbation pourrait provoquer d'importants retards, des modifications d'itinéraires et des annulations sur les lignes à grande vitesse. Il a été conseillé aux passagers de consulter les canaux officiels de l'entreprise, de vérifier les listes de trains garantis et de demander des remboursements ou des correspondances alternatives le cas échéant.",
+   "summary": "Le personnel opérationnel et les membres d'équipage de l'opérateur ferroviaire privé à grande vitesse Italo NTV ont annoncé des actions de grève nationales à travers l'Italie. Les perturbations sont prévues pour commencer le mercredi 16 décembre 2026 et se prolonger jusqu'aux premières heures du jeudi 17 décembre 2026. Les actions syndicales ont été appelées par plusieurs syndicats, dont l'UILT-UIL, la FILT-CGIL, la FIT-CISL, l'UGL Ferrovieri et la FAST-Confsal. Alors qu'un arrêt principal doit durer 23 heures, de 3 h 00 le mercredi à 2 h 00 le jeudi, d'autres arrêts de huit heures se chevauchant sont également prévus au cours de la journée, spécifiquement entre 9 h 01 et 16 h 59. Selon les déclarations publiées par les syndicats, les travailleurs exigent qu'Italo rouvre de véritables négociations, traite les contrats d'entreprise expirés et améliore les salaires et les conditions de travail pour les aligner sur ceux des opérateurs concurrents. Les passagers à travers le pays font face à des retards et des annulations potentiels.",
    "demands": [
-    "Améliorer les conditions de travail des équipes opérationnelles",
-    "Des accords de travail équitables"
+    "Rouvrir de vraies négociations avec le personnel",
+    "Reconnaître les droits des employés aux avantages de l'entreprise",
+    "Renouveler le contrat d'entreprise expiré",
+    "Augmenter les bas salaires",
+    "Améliorer les conditions économiques et réglementaires"
    ],
    "response": "Aucune réponse officielle signalée dans les sources.",
    "updates": [
-    "Trasporti-Italia a rapporté que l'UILT-UIL a proclamé une grève de 23 heures à compter du 16 décembre, d'autres syndicats ayant appelé à des arrêts de travail de 8 heures.",
-    "Moveo Telepass a confirmé les détails de la grève touchant quatorze régions, dont le Latium, et a exposé les procédures d'assistance aux passagers."
+    "L'UILT-UIL a proclamé une grève de 23 heures pour les membres de l'équipage opérationnel d'Italo.",
+    "Les sites d'information sur les transports ont rapporté que les listes des trains garantis pour la grève à venir étaient toujours en attente de publication."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Italo-Zugpersonal kündigt landesweiten Streik in ganz Italien an",
+   "title": "Italo-Zugpersonal kündigt landesweiten Streik in Italien an",
    "seoTitle": "Streik des Italo-Zugpersonals in Rom",
    "tea": {
-    "why": "Das Zugpersonal führt einen landesweiten Arbeitskampf durch, um bessere Arbeitsbedingungen zu fordern.",
-    "want": "Verbesserung der betrieblichen Arbeitsbedingungen und Arbeitsrechte für Zugbesatzungen.",
-    "changed": "15. Dez.: Telepass berichtete über den bevorstehenden Fahrplan und garantierte Züge für den Streik vom 16. bis 17. Dezember."
+    "why": "Das Italo-Zugpersonal protestiert aufgrund eines abgelaufenen Firmenvertrags, niedriger Löhne sowie ungünstiger wirtschaftlicher und regulatorischer Bedingungen.",
+    "want": "Die Gewerkschaften fordern, dass Italo echte Verhandlungen wieder aufnimmt und das Recht der Mitarbeiter anerkennt, am Erfolg des Unternehmens teilzuhaben.",
+    "changed": "10. Dezember 2026: Transport-Websites merkten an, dass die Listen der garantierten Züge vor den bevorstehenden Streikmaßnahmen noch nicht verfügbar waren."
    },
-   "summary": "Das Italo-Zugpersonal hat einen landesweiten Streik angekündigt, der den Hochgeschwindigkeitszugverkehr in vierzehn Regionen, einschließlich Latium und Rom, beeinträchtigt. Die Arbeitskampfmaßnahme wurde von mehreren Gewerkschaften ausgerufen, darunter UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri und FAST-Confsal. Der 23-stündige Hauptprotest soll von Mittwoch, dem 16. Dezember, um 3:00 Uhr bis Donnerstag, dem 17. Dezember 2026, um 2:00 Uhr dauern, wobei eine sich überschneidende achtwündige beziehungsweise achtstündige Arbeitsniederlegung zwischen 9:01 Uhr und 16:59 Uhr angesetzt ist. Transportnachrichtenquellen zufolge könnte die Störung erhebliche Verspätungen, Fahrplanänderungen und Zugausfälle auf Hochgeschwindigkeitsstrecken verursachen. Den Fahrgästen wurde geraten, die offiziellen Kanäle des Unternehmens zu konsultieren, Listen garantierter Züge zu überprüfen und gegebenenfalls Rückerstattungen oder alternative Verbindungen anzufordern.",
+   "summary": "Das Betriebspersonal und die Besatzungsmitglieder des privaten Hochgeschwindigkeitsbahnbetreibers Italo NTV haben landesweite Streikmaßnahmen in ganz Italien angekündigt. Die Störungen sollen am Mittwoch, dem 16. Dezember 2026, beginnen und bis in die frühen Morgenstunden des Donnerstags, dem 17. Dezember 2026, andauern. Die Arbeitskampfmaßnahmen wurden von mehreren Gewerkschaften ausgerufen, darunter UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri und FAST-Confsal. Während ein Hauptstreik für 23 Stunden von 3:00 Uhr am Mittwoch bis 2:00 Uhr am Donnerstag angesetzt ist, sind tagsüber auch weitere überlappende achtstündige Arbeitsniederlegungen geplant, insbesondere zwischen 9:01 Uhr und 16:59 Uhr. Laut den von den Gewerkschaften veröffentlichten Erklärungen fordern die Arbeiter, dass Italo echte Verhandlungen wieder aufnimmt, abgelaufene Firmenverträge angeht und die Löhne sowie Arbeitsbedingungen verbessert, um sie an die der konkurrierenden Betreiber anzupassen. Passagiere im ganzen Land müssen mit möglichen Verspätungen und Ausfällen rechnen.",
    "demands": [
-    "Verbesserung der Arbeitsbedingungen des Betriebspersonals",
-    "Faire Arbeitsvereinbarungen"
+    "Echte Verhandlungen mit dem Personal wieder aufnehmen",
+    "Rechte der Mitarbeiter auf Unternehmensleistungen anerkennen",
+    "Den abgelaufenen Firmenvertrag erneuern",
+    "Niedrige Löhne erhöhen",
+    "Wirtschaftliche und regulatorische Bedingungen verbessern"
    ],
-   "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
+   "response": "In den Quellen wurde keine offizielle Antwort gemeldet.",
    "updates": [
-    "Trasporti-Italia berichtete, dass UILT-UIL einen 23-stündigen Streik ab dem 16. Dezember ausgerufen hat, während andere Gewerkschaften 8-stündige Arbeitsniederlegungen forderten.",
-    "Moveo Telepass bestätigte Streikdetails, die vierzehn Regionen einschließlich Latium betreffen, und skizzierte die Verfahren für die Fahrgastbetreuung."
+    "UILT-UIL rief einen 23-stündigen Streik für das operative Besatzungspersonal von Italo aus.",
+    "Transport-Informationsseiten berichteten, dass die Listen der garantierten Züge für den bevorstehenden Streik noch auf ihre Veröffentlichung warteten."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
-   "title": "Il personale dei treni Italo annuncia uno sciopero nazionale in tutta Italia",
-   "seoTitle": "Sciopero del personale dei treni Italo a Roma",
+   "title": "Il personale dei treni Italo annuncia uno sciopero nazionale in Italia",
+   "seoTitle": "Sciopero personale treni Italo a Roma",
    "tea": {
-    "why": "Il personale ferroviario sta tenendo un'astensione dal lavoro a livello nazionale per chiedere migliori condizioni di lavoro.",
-    "want": "Migliorare le condizioni di lavoro operative e i diritti sindacali per gli equipaggi dei treni.",
-    "changed": "15 dic: Telepass ha riportato il programma imminente e i treni garantiti per lo sciopero del 16-17 dicembre."
+    "why": "Il personale dei treni Italo sta protestando a causa di un contratto aziendale scaduto, bassi salari e condizioni economiche e normative sfavorevoli.",
+    "want": "I sindacati chiedono che Italo riapra vere trattative e riconosca il diritto dei dipendenti a condividere il successo dell'azienda.",
+    "changed": "10 dicembre 2026: I siti di trasporto hanno segnalato che gli elenchi dei treni garantiti non erano ancora disponibili prima delle imminenti azioni di sciopero."
    },
-   "summary": "Il personale dei treni Italo ha annunciato uno sciopero nazionale che interesserà i servizi ferroviari ad alta velocità in quattordici regioni, tra cui il Lazio e Roma. L'azione sindacale è stata proclamata da più sindacati tra cui UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri e FAST-Confsal. La principale protesta di 23 ore è prevista dalle 3:00 di mercoledì 16 dicembre alle 2:00 di giovedì 17 dicembre 2026, con un'interruzione sovrapposta di otto ore programmata tra le 9:01 e le 16:59. Secondo fonti di notizie sui trasporti, l'interruzione potrebbe causare ritardi significativi, modifiche di itinerario e cancellazioni sulle tratte ad alta velocità. Ai passeggeri è stato consigliato di consultare i canali ufficiali dell'azienda, verificare gli elenchi dei treni garantiti e richiedere rimborsi o collegamenti alternativi ove applicabile.",
+   "summary": "Il personale operativo e i membri dell'equipaggio dell'operatore ferroviario privato ad alta velocità Italo NTV hanno annunciato azioni di sciopero a livello nazionale in tutta Italia. Le interruzioni sono previste per mercoledì 16 dicembre 2026 e si estenderanno fino alle prime ore di giovedì 17 dicembre 2026. Le azioni sindacali sono state indette da molteplici sindacati, tra cui UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri e FAST-Confsal. Mentre un'astensione principale è prevista per 23 ore, dalle 3:00 di mercoledì alle 2:00 di giovedì, sono previste anche altre astensioni sovrapposte di otto ore durante la giornata, specificamente tra le 9:01 e le 16:59. Secondo le dichiarazioni pubblicate dai sindacati, i lavoratori chiedono che Italo riapra vere trattative, affronti i contratti aziendali scaduti e migliori i salari e le condizioni di lavoro per allinearli a quelli degli operatori concorrenti. I passeggeri in tutto il paese devono affrontare potenziali ritardi e cancellazioni.",
    "demands": [
-    "Migliorare le condizioni di lavoro degli equipaggi operativi",
-    "Equi accordi di lavoro"
+    "Riaprire vere trattative con il personale",
+    "Riconoscere i diritti dei dipendenti ai benefici aziendali",
+    "Rinnovare il contratto aziendale scaduto",
+    "Aumentare i bassi salari",
+    "Migliorare le condizioni economiche e normative"
    ],
    "response": "Nessuna risposta ufficiale riportata nelle fonti.",
    "updates": [
-    "Trasporti-Italia ha riferito che la UILT-UIL ha proclamato uno sciopero di 23 ore a partire dal 16 dicembre, con altri sindacati che hanno proclamato astensioni di 8 ore.",
-    "Moveo Telepass ha confermato i dettagli dello sciopero che interessa quattordici regioni, tra cui il Lazio, e ha delineato le procedure di assistenza ai passeggeri."
+    "UILT-UIL ha proclamato uno sciopero di 23 ore per i membri dell'equipaggio operativo di Italo.",
+    "I siti di informazione sui trasporti hanno riferito che gli elenchi dei treni garantiti per lo sciopero imminente erano ancora in attesa di pubblicazione."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "pt": {
-   "title": "Funcionários dos comboios Italo anunciam greve nacional em toda a Itália",
+   "title": "Pessoal dos comboios Italo anuncia greve nacional em Itália",
    "seoTitle": "Greve do pessoal dos comboios Italo em Roma",
    "tea": {
-    "why": "O pessoal ferroviário está a realizar uma paralisação nacional do trabalho para exigir melhores condições laborais.",
-    "want": "Melhorar as condições de trabalho operacionais e os direitos laborais das tripulações dos comboios.",
-    "changed": "15 dez.: A Telepass divulgou o próximo horário e os comboios garantidos para a greve de 16 a 17 de dezembro."
+    "why": "O pessoal dos comboios Italo está a protestar devido a um contrato de empresa expirado, baixos salários e condições económicas e regulamentares desfavoráveis.",
+    "want": "Os sindicatos exigem que a Italo reabra negociações genuínas e reconheça o direito dos funcionários a partilhar o sucesso da empresa.",
+    "changed": "10 de dezembro de 2026: Os sites de transporte notaram que as listas de comboios garantidos ainda não estavam disponíveis antes das próximas ações de greve."
    },
-   "summary": "O pessoal dos comboios Italo anunciou uma greve nacional que afeta os serviços ferroviários de alta velocidade em catorze regiões, incluindo o Lácio e Roma. A ação laboral foi proclamada por vários sindicatos, incluindo UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri e FAST-Confsal. O protesto principal de 23 horas está agendado para decorrer desde as 3:00 de quarta-feira, 16 de dezembro, até às 2:00 de quinta-feira, 17 de dezembro de 2026, com uma paralisação sobreposta de oito horas agendada entre as 9:01 e as 16:59. De acordo com fontes de notícias de transportes, a perturbação poderá causar atrasos significativos, alterações de itinerário e cancelamentos nas rotas de alta velocidade. Aconselhou-se os passageiros a consultarem os canais oficiais da empresa, a verificarem as listas de comboios garantidos e a solicitarem reembolsos ou ligações alternativas, quando aplicável.",
+   "summary": "O pessoal operacional e os membros da tripulação do operador ferroviário privado de alta velocidade Italo NTV anunciaram ações de greve a nível nacional em toda a Itália. As perturbações estão agendadas para começar na quarta-feira, 16 de dezembro de 2026, e estender-se até às primeiras horas de quinta-feira, 17 de dezembro de 2026. As ações industriais foram convocadas por múltiplos sindicatos, incluindo UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri e FAST-Confsal. Embora uma paralisação principal esteja prevista para durar 23 horas, das 3:00 da manhã de quarta-feira até às 2:00 da manhã de quinta-feira, outras paralisações sobrepostas de oito horas também estão planeadas durante o dia, especificamente entre as 9:01 e as 16:59. De acordo com declarações publicadas pelos sindicatos, os trabalhadores exigem que a Italo reabra negociações genuínas, aborde os contratos de empresa expirados e melhore os salários e as condições de trabalho para igualar os dos operadores concorrentes. Os passageiros em todo o país enfrentam potenciais atrasos e cancelamentos.",
    "demands": [
-    "Melhorar as condições de trabalho das equipas operacionais",
-    "Acordos laborais justos"
+    "Reabrir negociações reais com o pessoal",
+    "Reconhecer os direitos dos funcionários aos benefícios da empresa",
+    "Renovar o contrato de empresa expirado",
+    "Aumentar os baixos salários",
+    "Melhorar as condições económicas e regulamentares"
    ],
-   "response": "Nenhuma resposta oficial relatada nas fontes.",
+   "response": "Nenhuma resposta oficial reportada nas fontes.",
    "updates": [
-    "A Trasporti-Italia relatou que a UILT-UIL proclamou uma greve de 23 horas com início a 16 de dezembro, tendo outros sindicatos convocado paralisações de 8 horas.",
-    "A Moveo Telepass confirmou os detalhes da greve que afeta catorze regiões, incluindo o Lácio, e delineou os procedimentos de assistência aos passageiros."
+    "A UILT-UIL proclamou uma greve de 23 horas para os membros da tripulação operacional da Italo.",
+    "Os sites de informação de transporte relataram que as listas de comboios garantidos para a próxima greve ainda estavam pendentes de publicação."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Italo-treinpersoneel kondigt landelijke staking aan in heel Italië",
-   "seoTitle": "Staking Italo-treinpersoneel Rome",
+   "title": "Italo-treinpersoneel kondigt landelijke staking in Italië aan",
+   "seoTitle": "Staking Italo-treinpersoneel in Rome",
    "tea": {
-    "why": "Treinpersoneel houdt een landelijke werkonderbreking om betere arbeidsomstandigheden te eisen.",
-    "want": "De operationele arbeidsomstandigheden en arbeidsrechten voor treinpersoneel verbeteren.",
-    "changed": "15 dec.: Telepass rapporteerde de aankomende dienstregeling en gegarandeerde treinen voor de staking van 16-17 december."
+    "why": "Het Italo-treinpersoneel protesteert vanwege een verlopen bedrijfscontract, lage lonen en ongunstige economische en regelgevende omstandigheden.",
+    "want": "Vakbonden eisen dat Italo echte onderhandelingen heropent en het recht van werknemers erkent om te delen in het succes van het bedrijf.",
+    "changed": "10 december 2026: Transportwebsites merkten op dat de lijsten met gegarandeerde treinen nog niet beschikbaar waren voorafgaand aan de komende stakingsacties."
    },
-   "summary": "Italo-treinpersoneel heeft een landelijke staking aangekondigd die hogesnelheidstreindiensten in veertien regio's, waaronder Lazio en Rome, treft. De actie werd uitgeroepen door meerdere vakbonden, waaronder UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri en FAST-Confsal. Het belangrijkste protest van 23 uur staat gepland van woensdag 16 december om 3:00 uur tot donderdag 17 december 2026 om 2:00 uur, met een overlappende werkonderbreking van acht uur gepland tussen 9:01 uur en 16:59 uur. Volgens transportnieuwsbronnen kan de verstoring zorgen voor aanzienlijke vertragingen, reisschemawijzigingen en annuleringen op hogesnelheidsroutes. Passagiers is geadviseerd om de officiële kanalen van het bedrijf te raadplegen, lijsten met gegarandeerde treinen te controleren en indien van toepassing restituties of alternatieve aansluitingen aan te vragen.",
+   "summary": "Het operationeel personeel en de bemanningsleden van de private hogesnelheidstreinexploitant Italo NTV hebben landelijke stakingsacties in heel Italië aangekondigd. De verstoringen staan gepland om te beginnen op woensdag 16 december 2026 en duren tot de vroege uren van donderdag 17 december 2026. De acties zijn uitgeroepen door meerdere vakbonden, waaronder UILT-UIL, FILT-CGIL, FIT-CISL, UGL Ferrovieri en FAST-Confsal. Terwijl een hoofdstaking gepland staat voor 23 uur, van 3:00 uur op woensdag tot 2:00 uur op donderdag, zijn er gedurende de dag ook andere overlappende acht-urige stakingen gepland, specifiek tussen 9:01 uur en 16:59 uur. Volgens verklaringen van de vakbonden eisen de werknemers dat Italo echte onderhandelingen heropent, verlopen bedrijfscontracten aanpakt en de lonen en arbeidsomstandigheden verbetert om deze gelijk te trekken met die van concurrerende exploitanten. Passagiers in het hele land worden geconfronteerd met mogelijke vertragingen en annuleringen.",
    "demands": [
-    "De operationele arbeidsomstandigheden van bemanningen verbeteren",
-    "Eerlijke arbeidsovereenkomsten"
+    "Echte onderhandelingen met het personeel heropenen",
+    "Rechten van werknemers op bedrijfsvoordelen erkennen",
+    "Het verlopen bedrijfscontract vernieuwen",
+    "Lage lonen verhogen",
+    "Economische en regelgevende omstandigheden verbeteren"
    ],
    "response": "Geen officiële reactie gemeld in de bronnen.",
    "updates": [
-    "Trasporti-Italia meldde dat UILT-UIL een staking van 23 uur heeft uitgeroepen vanaf 16 december, waarbij andere vakbonden opriepen tot werkonderbrekingen van 8 uur.",
-    "Moveo Telepass bevestigde stakingsdetails die veertien regio's, waaronder Lazio, treffen en schetste procedures voor reizigersassistentie."
+    "UILT-UIL riep een 23-urige staking uit voor de operationele bemanningsleden van Italo.",
+    "Transportinformatiesites meldden dat de lijsten met gegarandeerde treinen voor de komende staking nog in afwachting van publicatie waren."
    ],
    "conflicts": [],
    "numbers": {}
