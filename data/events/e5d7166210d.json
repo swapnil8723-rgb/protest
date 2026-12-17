@@ -13,11 +13,11 @@
   "citySlug": "jerusalem",
   "regionSlug": "jerusalem"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "anti-government",
-  "governance",
-  "ethnic-rights"
+  "elections",
+  "governance"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-15",
@@ -26,41 +26,45 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
+  "sources-disagree",
   "tone-words"
  ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Right-wing activists protested against Israel's new government and its reliance on Arab-led parties.",
-  "want": "To bring down Prime Minister Gadi Eisenkot's newly formed government.",
-  "changed": "Dec 16: Prime Minister Gadi Eisenkot vowed a crackdown on racist violence, and police established a special task force."
+  "why": "Protesters opposed the newly formed government led by Prime Minister Gadi Eisenkot, which relies on support from Arab-led parties.",
+  "want": "Demonstrators demanded the resignation of Prime Minister Gadi Eisenkot and the fall of his coalition government.",
+  "changed": "Dec 16: Prime Minister Gadi Eisenkot condemned violent attacks on Arab drivers during the rally and ordered police to arrest rioters."
  },
- "summary": "Hundreds of right-wing demonstrators gathered near the Chords Bridge at the main entrance to Jerusalem on Tuesday evening to protest Prime Minister Gadi Eisenkot's new government. Protesters blocked roads, set objects on fire, and clashed with police, while some targeted Arab motorists and passersby, damaging vehicles and assaulting a bus driver and a delivery rider. The demonstration followed calls by former Prime Minister Benjamin Netanyahu for protests against the new administration, which relies on backing from Arab-led parties. In response, police deployed a water cannon, used force to clear the roads, and arrested several individuals. Prime Minister Gadi Eisenkot strongly condemned the violence and racist incidents, directing Public Security Minister Yair Golan and police to take firm action against rioters.",
+ "summary": "On December 15, 2026, hundreds of right-wing demonstrators gathered near the Chords Bridge and blocked the main entrance to Jerusalem to protest Prime Minister Gadi Eisenkot's newly formed coalition government. Demonstrators, responding to calls from former Prime Minister Benjamin Netanyahu to oppose the government's reliance on parliamentary support from Arab-led parties, blocked roads, set fires, and attacked several Arab drivers and passersby while chanting racist slogans. Police deployed water cannons to clear the roads after protesters failed to comply with dispersal orders. Four demonstrators were arrested on suspicion of assaulting police officers and a civilian. Prime Minister Eisenkot and Public Security Minister Yair Golan condemned the violence, stating that racist attacks crossed a red line and ordering law enforcement to take firm action against offenders.",
  "organizers": [
-  "Benjamin Netanyahu supporters"
+  "Benjamin Netanyahu",
+  "Likud"
  ],
  "demands": [
-  "Topple the new government",
-  "Reject reliance on Arab-led parties in parliament"
+  "Dissolve the new coalition government led by Gadi Eisenkot",
+  "Reject government reliance on Arab-led parliamentary parties"
  ],
- "response": "Police used a water cannon and physical force to disperse protesters and reopen roads, arresting four people and forming a special investigative team. Prime Minister Gadi Eisenkot condemned the violence as severe and racist, while Public Security Minister Yair Golan vowed a heavy-handed crackdown.",
+ "response": "Prime Minister Gadi Eisenkot and Public Security Minister Yair Golan condemned the violence as unacceptable racism and instructed police to arrest rioters. Police established a special task force to identify attackers.",
  "numbers": {
   "crowd": {
    "value": 300,
-   "text": "hundreds of protesters / approximately 300 people",
+   "text": "approximately 300 according to Hebrew media",
    "sources": [
-    1,
-    4
+    4,
+    6
    ]
   },
   "arrests": {
    "value": 4,
-   "text": "four people had been arrested",
+   "text": "four arrested according to police",
    "sources": [
     4,
-    5,
     6,
-    9
+    7,
+    8,
+    9,
+    10
    ]
   },
   "injuries": {
@@ -75,22 +79,30 @@
  "updates": [
   {
    "at": "2026-12-15",
-   "text": "Hundreds of right-wing protesters blocked the entrance to Jerusalem, clashing with police and attacking Arab motorists.",
+   "text": "Right-wing demonstrators blocked Jerusalem's main entrance and attacked Arab motorists; police used water cannons and made four arrests.",
    "sources": [
     1,
     2,
-    4
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "at": "2026-12-16",
-   "text": "Prime Minister Gadi Eisenkot condemned the protests as racist, and police formed a special task force following four arrests.",
+   "text": "Prime Minister Gadi Eisenkot condemned the violent incidents as racist and ordered police to prosecute all involved rioters.",
    "sources": [
     3,
     4,
     5,
     6,
-    9
+    7,
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -125,50 +137,59 @@
   },
   {
    "n": 5,
-   "url": "https://cyprus-mail.com/2026/12/16/israels-eisenkot-vows-crackdown-after-violent-jerusalem-protests",
-   "publisher": "cyprus-mail.com",
-   "title": "Israel’s Eisenkot vows crackdown after violent Jerusalem protests",
-   "publishedAt": "2026-12-16T10:35:50.000Z"
+   "url": "https://metrohk.com.hk/%E5%9C%8B%E9%9A%9B/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86%E8%AA%93%E8%A8%80%E6%89%93%E6%93%8A%E5%8F%8D%E9%98%BF%E6%8B%89%E4%BC%AF%E7%A4%BA%E5%A8%81-4d507c",
+   "publisher": "metrohk.com.hk",
+   "title": "以色列總理誓言打擊反阿拉伯示威｜METROHK.com.hk",
+   "publishedAt": "2026-12-16T10:13:20.000Z"
   },
   {
    "n": 6,
+   "url": "https://nova.rs/vesti/svet/video-haos-u-izraelu-protest-protiv-nove-vlade-se-pretvorio-u-rasisticke-napade-reagovao-premijer-ajzenkot/",
+   "publisher": "nova.rs",
+   "title": "VIDEO Haos u Izraelu: Protest protiv nove vlade se pretvorio u rasističke napade, reagovao premijer Ajzenkot",
+   "publishedAt": "2026-12-16T11:44:21.107Z"
+  },
+  {
+   "n": 7,
    "url": "https://www.bendigoadvertiser.com.au/story/9410786/israel-pm-vows-crackdown-as-racist-riots-turn-violent/",
    "publisher": "bendigoadvertiser.com.au",
    "title": "Israel PM vows crackdown as 'racist' riots turn violent",
    "publishedAt": "2026-12-16T14:17:07.000Z"
   },
   {
-   "n": 7,
+   "n": 8,
    "url": "https://www.bbc.com/news/articles/ckj05l606jggo",
    "publisher": "bbc.com",
    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
    "publishedAt": "2026-12-16T16:02:12.878Z"
   },
   {
-   "n": 8,
+   "n": 9,
    "url": "https://www.clevelandjewishnews.com/jta/eisenkot-warns-against-incitement-to-violence-after-anti-government-protest/article_0f41f982-e701-5411-9a4f-ef4def3c55cc.html",
    "publisher": "clevelandjewishnews.com",
    "title": "Eisenkot warns against incitement to violence after anti-government protest",
    "publishedAt": "2026-12-16T21:30:50.000Z"
   },
   {
-   "n": 9,
+   "n": 10,
    "url": "https://www.bostonglobe.com/2026/12/16/world/eisenkot-condemns-attacks-arabs-anti-government-protests-israel/",
    "publisher": "bostonglobe.com",
    "title": "Eisenkot condemns attacks on Arabs in anti-government protests in Israel - The Boston Globe",
    "publishedAt": "2026-12-16T22:23:50.764Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.95,
- "publishers": 9,
- "reports24h": 17,
- "reportsPrev24h": 9,
+ "conflicts": [
+  "Initial media reports stated three arrests were made, while police later confirmed four individuals were arrested."
+ ],
+ "confidence": 0.8,
+ "publishers": 10,
+ "reports24h": 7,
+ "reportsPrev24h": 19,
  "reports48h": 26,
  "firstSeenAt": "2026-12-15T23:52:19.167Z",
  "lastReportAt": "2026-12-16T22:23:50.764Z",
- "lastCheckedAt": "2026-12-17T07:55:14.806Z",
- "updatedAt": "2026-12-17T07:53:05.217Z",
+ "lastCheckedAt": "2026-12-17T12:03:23.605Z",
+ "updatedAt": "2026-12-17T11:52:45.704Z",
  "endedOn": "2026-12-15",
  "responseSources": [
   1,
@@ -176,12 +197,15 @@
   4,
   5,
   6,
-  9
+  7,
+  8,
+  9,
+  10
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-17T07:53:05.217Z",
- "summaryOf": "e83699d66b5b",
+ "summarizedAt": "2026-12-17T11:52:45.704Z",
+ "summaryOf": "2bf11a5f5637",
  "publishedAt": "2026-12-15T23:55:20.746Z",
  "i18n": {
   "of": "eb928efbadd3dd8f",
