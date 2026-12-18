@@ -3,7 +3,7 @@
  "slug": "jerusalem-right-wing-protest-dec-2026",
  "stage": "live",
  "title": "Right-wing demonstrators block Jerusalem entrance against new government",
- "seoTitle": "Jerusalem protest against new government",
+ "seoTitle": "Jerusalem protest against Eisenkot government",
  "place": {
   "city": "Jerusalem",
   "region": "Jerusalem",
@@ -13,51 +13,53 @@
   "citySlug": "jerusalem",
   "regionSlug": "jerusalem"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
+  "governance",
   "anti-government",
-  "ethnic-rights"
+  "elections"
  ],
- "kind": "one-day",
+ "kind": "multi-day",
  "startedOn": "2026-12-15",
- "status": "ended",
- "vibe": "wrapped-up",
- "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
- "isOngoing": false,
+ "status": "ongoing",
+ "vibe": "tense",
+ "severity": "serious",
+ "review": "pending",
+ "reviewReasons": [
+  "serious",
+  "top-10"
+ ],
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on support from Arab political parties.",
-  "want": "The resignation or delegitimization of the current government coalition.",
-  "changed": "Dec 15: Police used water cannons to disperse protesters blocking roads; four individuals were arrested for assaulting officers and civilians."
+  "why": "Protesters oppose Prime Minister Gadi Eisenkot's newly formed coalition government and its reliance on Arab political parties.",
+  "want": "Demonstrators demand the removal of Prime Minister Gadi Eisenkot's administration and an end to cooperation with Arab parties.",
+  "changed": "Dec 17: Protests escalated in Jerusalem, leaving an opposition lawmaker injured during police dispersal and over two dozen arrested."
  },
- "summary": "On December 15, 2026, hundreds of right-wing demonstrators gathered near the Chords Bridge at the entrance to Jerusalem to protest against the newly formed government of Prime Minister Gadi Eisenkot. Organised by supporters of former Prime Minister Benjamin Netanyahu, the protest involved blocking traffic, setting objects on fire, and targeting Arab motorists. Reports indicate that an Arab bus driver was assaulted and required medical treatment, and an Arab woman's vehicle was damaged. Police intervened to clear the roads, using water cannons and force after protesters failed to comply with dispersal orders. Four people were arrested on suspicion of assaulting police officers and civilians. Prime Minister Eisenkot condemned the violence as racist and a result of societal polarization, while opposition figures continued to call for further demonstrations against the government.",
+ "summary": "Right-wing demonstrators gathered at the entrance to Jerusalem near the Chords Bridge and along Begin Boulevard to protest against Prime Minister Gadi Eisenkot's newly formed coalition government and its reliance on Arab political parties. Demonstrators blocked major roads, set fires, and attacked several Arab motorists and a delivery worker, according to Israeli media. Police used water cannons to clear blockades and reported multiple arrests. On Thursday night, protests resumed in Jerusalem and other cities, where demonstrators clashed with police and attacked a Kan television news crew. During the dispersal, opposition lawmaker Limor Son Har-Melech suffered a broken arm after being pushed by a police officer. Prime Minister Eisenkot condemned the violent attacks, stating they crossed a red line, while former Prime Minister Benjamin Netanyahu called for further demonstrations against the administration.",
  "organizers": [
-  "Supporters of Benjamin Netanyahu"
+  "Otzma Yehudit",
+  "Likud"
  ],
  "demands": [
-  "Oppose the new government coalition",
-  "Protest against the inclusion of Arab parties"
+  "Resignation of Prime Minister Gadi Eisenkot's government",
+  "End to government reliance on Arab political parties"
  ],
- "response": "Prime Minister Gadi Eisenkot condemned the violence as racist and stated that the government would protect the safety of all citizens. Police established a special investigative team to identify those involved in attacks on civilians and officers.",
+ "response": "Prime Minister Gadi Eisenkot condemned the attacks on Arab citizens as crossing a red line, stating such violence has no place in Israeli society. Public Security Minister Yair Golan vowed that police would use all available means to bring perpetrators to justice.",
  "numbers": {
   "crowd": {
    "value": 300,
-   "text": "approximately 300 right-wing protesters",
+   "text": "approximately 300 right-wing protesters according to The Jerusalem Post",
    "sources": [
     2,
     4
    ]
   },
   "arrests": {
-   "value": 11,
-   "text": "at least 11 people arrested in Jerusalem according to police",
+   "value": 26,
+   "text": "at least 26 protesters were arrested across Israel according to Yle",
    "sources": [
-    10,
-    11,
-    12,
-    7
+    9
    ]
   },
   "injuries": {
@@ -65,26 +67,44 @@
    "text": "Three people required medical treatment or were injured during the disturbances including an Arab bus driver.",
    "sources": [
     1,
-    13
+    11
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-15",
-   "text": "Hundreds of protesters blocked the entrance to Jerusalem and Begin Boulevard, leading to clashes with police and attacks on Arab motorists.",
+   "text": "Protesters block Jerusalem's entrance near Chords Bridge and Begin Boulevard; police use water cannons to disperse the crowd.",
    "sources": [
     1,
-    2,
-    5
+    2
    ]
   },
   {
    "at": "2026-12-16",
-   "text": "Israel Police announced the formation of a special investigative team to identify individuals involved in the violence.",
+   "text": "Prime Minister Gadi Eisenkot publicly condemns violent and racist attacks on Arab motorists during the Jerusalem protest.",
    "sources": [
-    2,
+    3,
+    4,
     5
+   ]
+  },
+  {
+   "at": "2026-12-17",
+   "text": "Demonstrators clash with police in Jerusalem, attack a Kan television news team, and block traffic across several cities.",
+   "sources": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "at": "2026-12-17",
+   "text": "Opposition lawmaker Limor Son Har-Melech breaks her arm after being pushed to the ground by a police officer in Jerusalem.",
+   "sources": [
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -133,10 +153,10 @@
   },
   {
    "n": 7,
-   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-   "publisher": "aljazeera.com",
-   "title": "Journalists, police attacked as pro-Netanyahu protests turn violent",
-   "publishedAt": "2026-12-18T09:12:12.000Z"
+   "url": "https://www.tagesspiegel.de/internationales/dpa-proteste-munden-in-gewalt-israel-zusammenstosse-zwischen-regierungsgegnern-und-polizei-16424401.html",
+   "publisher": "tagesspiegel.de",
+   "title": "Proteste münden in Gewalt: Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+   "publishedAt": "2026-12-18T03:25:33.000Z"
   },
   {
    "n": 8,
@@ -147,33 +167,19 @@
   },
   {
    "n": 9,
+   "url": "https://yle.fi/a/74-20263129",
+   "publisher": "yle.fi",
+   "title": "Israelissa Netanjahun lietsomat hallituksen vastaiset mielenosoitukset ovat kärjistyneet mellakoiksi",
+   "publishedAt": "2026-12-18T13:21:27.000Z"
+  },
+  {
+   "n": 10,
    "url": "https://www.theyeshivaworld.com/news/israel-news/2638627/mk-injured-limor-son-har-melech-suffers-broken-wrist-after-being-shoved-by-police-officer-at-yerushalayim-protest.html",
    "publisher": "theyeshivaworld.com",
    "title": "MK INJURED: Limor Son Har-Melech Suffers Broken Wrist After Being Shoved By Police Officer At Yerushalayim Protest"
   },
   {
-   "n": 10,
-   "url": "https://www.interfax.ru/world/1136386",
-   "publisher": "interfax.ru",
-   "title": "Не менее 25 человек задержаны в Израиле в ходе антиправительственных протестов",
-   "publishedAt": "2026-12-18T01:07:00.000Z"
-  },
-  {
    "n": 11,
-   "url": "https://aa.com.tr/en/middle-east/at-least-11-arrested-during-right-wing-anti-government-protest-in-jerusalem/4163301",
-   "publisher": "aa.com.tr",
-   "title": "At least 11 arrested during right-wing anti-government protest in Jerusalem",
-   "publishedAt": "2026-12-18T04:53:43.710Z"
-  },
-  {
-   "n": 12,
-   "url": "https://ct24.ceskatelevize.cz/clanek/svet/policie-v-izraeli-zadrzela-behem-protestu-proti-eisenkotove-vlade-25-lidi-380580",
-   "publisher": "ct24.ceskatelevize.cz",
-   "title": "Policie v Izraeli zadržela během protestů proti Eisenkotově vládě 25 lidí",
-   "publishedAt": "2026-12-18T04:56:50.000Z"
-  },
-  {
-   "n": 13,
    "url": "https://allisraelnews.com/chaos-in-jerusalem-arab-drivers-attacked-as-right-wing-protest-in-capital-turns-violent",
    "publisher": "allisraelnews.com",
    "title": "Chaos in Jerusalem – Arab drivers attacked as right-wing protest in capital turns violent",
@@ -181,177 +187,188 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.95,
- "publishers": 13,
- "reports24h": 14,
- "reportsPrev24h": 5,
- "reports48h": 19,
+ "confidence": 0.9,
+ "publishers": 11,
+ "reports24h": 15,
+ "reportsPrev24h": 7,
+ "reports48h": 22,
  "firstSeenAt": "2026-12-15T23:52:19.167Z",
- "lastReportAt": "2026-12-18T13:30:00.000Z",
- "lastCheckedAt": "2026-12-18T19:57:48.563Z",
- "updatedAt": "2026-12-18T19:54:45.443Z",
+ "lastReportAt": "2026-12-18T18:25:00.000Z",
+ "lastCheckedAt": "2026-12-18T23:54:23.878Z",
+ "updatedAt": "2026-12-18T23:52:04.627Z",
  "responseSources": [
-  2,
   3,
   4,
   5,
   6
  ],
- "seriousInjuries": false,
+ "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-18T19:54:45.443Z",
+ "summarizedAt": "2026-12-18T23:52:04.627Z",
  "publishedAt": "2026-12-15T23:55:20.746Z",
  "i18n": {
-  "of": "63f03f8cc92d9b22",
-  "at": "2026-12-18T19:59:46.380Z",
+  "of": "b838e4928f1a33ef",
+  "at": "2026-12-18T23:54:50.466Z",
   "tries": 1,
   "es": {
-   "title": "Manifestantes de derecha bloquean la entrada a Jerusalén contra el nuevo gobierno",
-   "seoTitle": "Protesta en Jerusalén contra el nuevo gobierno",
+   "title": "Manifestantes de derecha bloquean la entrada de Jerusalén contra el nuevo gobierno",
+   "seoTitle": "Protesta en Jerusalén contra el gobierno de Eisenkot",
    "tea": {
-    "why": "Los manifestantes se oponen al gobierno recién formado liderado por el primer ministro Gadi Eisenkot y su dependencia del apoyo de partidos políticos árabes.",
-    "want": "La dimisión o deslegitimación de la actual coalición de gobierno.",
-    "changed": "15 de dic: La policía utilizó cañones de agua para dispersar a los manifestantes que bloqueaban las carreteras; cuatro personas fueron detenidas por agredir a agentes y civiles."
+    "why": "Los manifestantes se oponen al gobierno de coalición recién formado por el primer ministro Gadi Eisenkot y su dependencia de los partidos políticos árabes.",
+    "want": "Los manifestantes exigen la destitución de la administración del primer ministro Gadi Eisenkot y el fin de la cooperación con los partidos árabes.",
+    "changed": "17 de diciembre: Las protestas se intensificaron en Jerusalén, dejando a una legisladora de la oposición herida durante la dispersión policial y más de dos docenas de detenidos."
    },
-   "summary": "El 15 de diciembre de 2026, cientos de manifestantes de derecha se reunieron cerca del Puente de las Cuerdas en la entrada a Jerusalén para protestar contra el gobierno recién formado del primer ministro Gadi Eisenkot. Organizada por partidarios del ex primer ministro Benjamin Netanyahu, la protesta incluyó el bloqueo del tráfico, la quema de objetos y ataques contra automovilistas árabes. Los informes indican que un conductor de autobús árabe fue agredido y requirió atención médica, y el vehículo de una mujer árabe resultó dañado. La policía intervino para despejar las carreteras, utilizando cañones de agua y fuerza después de que los manifestantes no cumplieran con las órdenes de dispersión. Cuatro personas fueron detenidas bajo sospecha de agredir a agentes de policía y civiles. El primer ministro Eisenkot condenó la violencia como racista y resultado de la polarización social, mientras que figuras de la oposición continuaron pidiendo más manifestaciones contra el gobierno.",
+   "summary": "Manifestantes de derecha se reunieron en la entrada de Jerusalén cerca del Puente de las Cuerdas y a lo largo del Bulevar Begin para protestar contra el gobierno de coalición recién formado por el primer ministro Gadi Eisenkot y su dependencia de los partidos políticos árabes. Los manifestantes bloquearon carreteras principales, provocaron incendios y atacaron a varios automovilistas árabes y a un repartidor, según medios israelíes. La policía utilizó cañones de agua para despejar los bloqueos e informó de múltiples detenciones. El jueves por la noche, las protestas se reanudaron en Jerusalén y otras ciudades, donde los manifestantes se enfrentaron a la policía y atacaron a un equipo de noticias de Kan. Durante la dispersión, la legisladora de la oposición Limor Son Har-Melech sufrió una fractura de brazo tras ser empujada por un agente de policía. El primer ministro Eisenkot condenó los ataques violentos, afirmando que cruzaron una línea roja, mientras que el ex primer ministro Benjamin Netanyahu pidió más manifestaciones contra la administración.",
    "demands": [
-    "Oponerse a la nueva coalición de gobierno",
-    "Protestar contra la inclusión de partidos árabes"
+    "Dimisión del gobierno del primer ministro Gadi Eisenkot",
+    "Fin de la dependencia del gobierno de los partidos políticos árabes"
    ],
-   "response": "El primer ministro Gadi Eisenkot condenó la violencia como racista y declaró que el gobierno protegería la seguridad de todos los ciudadanos. La policía estableció un equipo de investigación especial para identificar a los involucrados en ataques contra civiles y agentes.",
+   "response": "El primer ministro Gadi Eisenkot condenó los ataques contra ciudadanos árabes por cruzar una línea roja, afirmando que dicha violencia no tiene cabida en la sociedad israelí. El ministro de Seguridad Pública, Yair Golan, prometió que la policía utilizaría todos los medios disponibles para llevar a los perpetradores ante la justicia.",
    "updates": [
-    "Cientos de manifestantes bloquearon la entrada a Jerusalén y el Bulevar Begin, lo que provocó enfrentamientos con la policía y ataques a automovilistas árabes.",
-    "La Policía de Israel anunció la formación de un equipo de investigación especial para identificar a los individuos involucrados en la violencia."
+    "Los manifestantes bloquean la entrada de Jerusalén cerca del Puente de las Cuerdas y el Bulevar Begin; la policía utiliza cañones de agua para dispersar a la multitud.",
+    "El primer ministro Gadi Eisenkot condena públicamente los ataques violentos y racistas contra automovilistas árabes durante la protesta de Jerusalén.",
+    "Los manifestantes se enfrentan a la policía en Jerusalén, atacan a un equipo de noticias de Kan y bloquean el tráfico en varias ciudades.",
+    "La legisladora de la oposición Limor Son Har-Melech se rompe el brazo tras ser empujada al suelo por un agente de policía en Jerusalén."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "aproximadamente 300 manifestantes de derecha",
-    "arrests": "al menos 11 personas detenidas en Jerusalén según la policía",
-    "injuries": "Tres personas requirieron atención médica o resultaron heridas durante los disturbios, incluido un conductor de autobús árabe."
+    "crowd": "aproximadamente 300 manifestantes de derecha según The Jerusalem Post",
+    "arrests": "al menos 26 manifestantes fueron detenidos en todo Israel según Yle",
+    "injuries": "Tres personas requirieron tratamiento médico o resultaron heridas durante los disturbios, incluido un conductor de autobús árabe."
    }
   },
   "fr": {
    "title": "Des manifestants de droite bloquent l'entrée de Jérusalem contre le nouveau gouvernement",
-   "seoTitle": "Manifestation à Jérusalem contre le nouveau gouvernement",
+   "seoTitle": "Protestation à Jérusalem contre le gouvernement Eisenkot",
    "tea": {
-    "why": "Les manifestants s'opposent au gouvernement nouvellement formé dirigé par le Premier ministre Gadi Eisenkot et à sa dépendance vis-à-vis du soutien de partis politiques arabes.",
-    "want": "La démission ou la délégitimation de la coalition gouvernementale actuelle.",
-    "changed": "15 déc. : La police a utilisé des canons à eau pour disperser les manifestants bloquant les routes ; quatre personnes ont été arrêtées pour avoir agressé des officiers et des civils."
+    "why": "Les manifestants s'opposent au gouvernement de coalition nouvellement formé par le Premier ministre Gadi Eisenkot et à sa dépendance vis-à-vis des partis politiques arabes.",
+    "want": "Les manifestants exigent le renvoi de l'administration du Premier ministre Gadi Eisenkot et la fin de la coopération avec les partis arabes.",
+    "changed": "17 décembre : Les manifestations se sont intensifiées à Jérusalem, blessant une députée de l'opposition lors de la dispersion par la police et entraînant plus de deux douzaines d'arrestations."
    },
-   "summary": "Le 15 décembre 2026, des centaines de manifestants de droite se sont rassemblés près du pont des Cordes à l'entrée de Jérusalem pour protester contre le gouvernement nouvellement formé du Premier ministre Gadi Eisenkot. Organisée par des partisans de l'ancien Premier ministre Benjamin Netanyahu, la manifestation a impliqué le blocage de la circulation, l'incendie d'objets et le ciblage d'automobilistes arabes. Des rapports indiquent qu'un chauffeur de bus arabe a été agressé et a nécessité des soins médicaux, et que le véhicule d'une femme arabe a été endommagé. La police est intervenue pour dégager les routes, utilisant des canons à eau et la force après que les manifestants n'ont pas obéi aux ordres de dispersion. Quatre personnes ont été arrêtées pour suspicion d'agression contre des policiers et des civils. Le Premier ministre Eisenkot a condamné la violence comme étant raciste et le résultat d'une polarisation sociétale, tandis que des figures de l'opposition ont continué d'appeler à d'autres manifestations contre le gouvernement.",
+   "summary": "Des manifestants de droite se sont rassemblés à l'entrée de Jérusalem près du pont des Cordes et le long du boulevard Begin pour protester contre le gouvernement de coalition nouvellement formé par le Premier ministre Gadi Eisenkot et sa dépendance vis-à-vis des partis politiques arabes. Les manifestants ont bloqué des routes principales, allumé des incendies et attaqué plusieurs automobilistes arabes ainsi qu'un livreur, selon les médias israéliens. La police a utilisé des canons à eau pour lever les blocages et a fait état de multiples arrestations. Jeudi soir, les manifestations ont repris à Jérusalem et dans d'autres villes, où les manifestants se sont heurtés à la police et ont attaqué une équipe de journalistes de la chaîne Kan. Lors de la dispersion, la députée de l'opposition Limor Son Har-Melech a eu le bras cassé après avoir été poussée par un policier. Le Premier ministre Eisenkot a condamné les attaques violentes, déclarant qu'elles avaient franchi une ligne rouge, tandis que l'ancien Premier ministre Benjamin Netanyahu a appelé à poursuivre les manifestations contre l'administration.",
    "demands": [
-    "S'opposer à la nouvelle coalition gouvernementale",
-    "Protester contre l'inclusion de partis arabes"
+    "Démission du gouvernement du Premier ministre Gadi Eisenkot",
+    "Fin de la dépendance du gouvernement vis-à-vis des partis politiques arabes"
    ],
-   "response": "Le Premier ministre Gadi Eisenkot a condamné la violence comme étant raciste et a déclaré que le gouvernement protégerait la sécurité de tous les citoyens. La police a mis en place une équipe d'enquête spéciale pour identifier les personnes impliquées dans les attaques contre des civils et des officiers.",
+   "response": "Le Premier ministre Gadi Eisenkot a condamné les attaques contre les citoyens arabes comme ayant franchi une ligne rouge, déclarant qu'une telle violence n'a pas sa place dans la société israélienne. Le ministre de la Sécurité publique, Yair Golan, a promis que la police utiliserait tous les moyens disponibles pour traduire les auteurs en justice.",
    "updates": [
-    "Des centaines de manifestants ont bloqué l'entrée de Jérusalem et le boulevard Begin, menant à des affrontements avec la police et à des attaques contre des automobilistes arabes.",
-    "La police israélienne a annoncé la formation d'une équipe d'enquête spéciale pour identifier les individus impliqués dans les violences."
+    "Les manifestants bloquent l'entrée de Jérusalem près du pont des Cordes et du boulevard Begin ; la police utilise des canons à eau pour disperser la foule.",
+    "Le Premier ministre Gadi Eisenkot condamne publiquement les attaques violentes et racistes contre des automobilistes arabes lors de la manifestation de Jérusalem.",
+    "Les manifestants se heurtent à la police à Jérusalem, attaquent une équipe de journalistes de Kan et bloquent la circulation dans plusieurs villes.",
+    "La députée de l'opposition Limor Son Har-Melech se casse le bras après avoir été poussée au sol par un policier à Jérusalem."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "environ 300 manifestants de droite",
-    "arrests": "au moins 11 personnes arrêtées à Jérusalem selon la police",
-    "injuries": "Trois personnes ont nécessité des soins médicaux ou ont été blessées lors des troubles, dont un chauffeur de bus arabe."
+    "crowd": "environ 300 manifestants de droite selon The Jerusalem Post",
+    "arrests": "au moins 26 manifestants ont été arrêtés à travers Israël selon Yle",
+    "injuries": "Trois personnes ont nécessité un traitement médical ou ont été blessées lors des troubles, dont un chauffeur de bus arabe."
    }
   },
   "de": {
    "title": "Rechte Demonstranten blockieren Jerusalemer Stadteingang gegen neue Regierung",
-   "seoTitle": "Jerusalem-Protest gegen neue Regierung",
+   "seoTitle": "Protest in Jerusalem gegen Regierung Eisenkot",
    "tea": {
-    "why": "Die Demonstranten lehnen die neu gebildete Regierung unter Premierminister Gadi Eisenkot und deren Abhängigkeit von der Unterstützung arabischer politischer Parteien ab.",
-    "want": "Der Rücktritt oder die Delegitimierung der aktuellen Regierungskoalition.",
-    "changed": "15. Dez.: Die Polizei setzte Wasserwerfer ein, um Demonstranten zu vertreiben, die Straßen blockierten; vier Personen wurden wegen Angriffs auf Beamte und Zivilisten festgenommen."
+    "why": "Die Demonstranten lehnen die neu gebildete Koalitionsregierung von Premierminister Gadi Eisenkot und deren Abhängigkeit von arabischen politischen Parteien ab.",
+    "want": "Die Demonstranten fordern die Absetzung der Regierung von Premierminister Gadi Eisenkot und ein Ende der Zusammenarbeit mit arabischen Parteien.",
+    "changed": "17. Dezember: Die Proteste in Jerusalem eskalierten, wobei eine Oppositionsabgeordnete bei der polizeilichen Räumung verletzt wurde und über zwei Dutzend Personen festgenommen wurden."
    },
-   "summary": "Am 15. Dezember 2026 versammelten sich Hunderte rechte Demonstranten in der Nähe der Chords-Brücke am Eingang von Jerusalem, um gegen die neu gebildete Regierung von Premierminister Gadi Eisenkot zu protestieren. Die von Anhängern des ehemaligen Premierministers Benjamin Netanjahu organisierte Protestaktion umfasste die Blockade des Verkehrs, das Anzünden von Gegenständen und Angriffe auf arabische Autofahrer. Berichten zufolge wurde ein arabischer Busfahrer angegriffen und musste medizinisch behandelt werden, zudem wurde das Fahrzeug einer arabischen Frau beschädigt. Die Polizei intervenierte, um die Straßen zu räumen, und setzte Wasserwerfer sowie Gewalt ein, nachdem die Demonstranten den Auflösungsbefehlen nicht nachgekommen waren. Vier Personen wurden wegen des Verdachts auf Angriffe auf Polizeibeamte und Zivilisten festgenommen. Premierminister Eisenkot verurteilte die Gewalt als rassistisch und als Folge gesellschaftlicher Polarisierung, während Oppositionsfiguren weiterhin zu weiteren Demonstrationen gegen die Regierung aufriefen.",
+   "summary": "Rechte Demonstranten versammelten sich am Eingang von Jerusalem in der Nähe der Chords Bridge und entlang des Begin Boulevard, um gegen die neu gebildete Koalitionsregierung von Premierminister Gadi Eisenkot und deren Abhängigkeit von arabischen politischen Parteien zu protestieren. Die Demonstranten blockierten Hauptstraßen, legten Feuer und griffen laut israelischen Medien mehrere arabische Autofahrer sowie einen Lieferanten an. Die Polizei setzte Wasserwerfer ein, um die Blockaden zu räumen, und meldete mehrere Festnahmen. Am Donnerstagabend flammten die Proteste in Jerusalem und anderen Städten wieder auf, wobei Demonstranten mit der Polizei zusammenstießen und ein Nachrichtenteam des Senders Kan angriffen. Während der Räumung erlitt die Oppositionsabgeordnete Limor Son Har-Melech einen Armbruch, nachdem sie von einem Polizeibeamten geschubst worden war. Premierminister Eisenkot verurteilte die gewaltsamen Angriffe als Überschreitung einer roten Linie, während der ehemalige Premierminister Benjamin Netanjahu zu weiteren Demonstrationen gegen die Regierung aufrief.",
    "demands": [
-    "Ablehnung der neuen Regierungskoalition",
-    "Protest gegen die Einbeziehung arabischer Parteien"
+    "Rücktritt der Regierung von Premierminister Gadi Eisenkot",
+    "Ende der Abhängigkeit der Regierung von arabischen politischen Parteien"
    ],
-   "response": "Premierminister Gadi Eisenkot verurteilte die Gewalt als rassistisch und erklärte, die Regierung werde die Sicherheit aller Bürger schützen. Die Polizei richtete ein spezielles Ermittlungsteam ein, um die an den Angriffen auf Zivilisten und Beamte beteiligten Personen zu identifizieren.",
+   "response": "Premierminister Gadi Eisenkot verurteilte die Angriffe auf arabische Bürger als Überschreitung einer roten Linie und erklärte, dass solche Gewalt keinen Platz in der israelischen Gesellschaft habe. Der Minister für öffentliche Sicherheit, Yair Golan, versprach, dass die Polizei alle verfügbaren Mittel einsetzen werde, um die Täter vor Gericht zu bringen.",
    "updates": [
-    "Hunderte Demonstranten blockierten den Eingang nach Jerusalem und den Begin Boulevard, was zu Zusammenstößen mit der Polizei und Angriffen auf arabische Autofahrer führte.",
-    "Die israelische Polizei kündigte die Bildung eines speziellen Ermittlungsteams an, um die an der Gewalt beteiligten Personen zu identifizieren."
+    "Demonstranten blockieren den Eingang von Jerusalem in der Nähe der Chords Bridge und des Begin Boulevard; die Polizei setzt Wasserwerfer ein, um die Menge zu zerstreuen.",
+    "Premierminister Gadi Eisenkot verurteilt öffentlich gewaltsame und rassistische Angriffe auf arabische Autofahrer während des Protests in Jerusalem.",
+    "Demonstranten stoßen in Jerusalem mit der Polizei zusammen, greifen ein Nachrichtenteam von Kan an und blockieren den Verkehr in mehreren Städten.",
+    "Die Oppositionsabgeordnete Limor Son Har-Melech bricht sich den Arm, nachdem sie in Jerusalem von einem Polizeibeamten zu Boden gestoßen wurde."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "etwa 300 rechte Demonstranten",
-    "arrests": "mindestens 11 Personen in Jerusalem festgenommen, laut Polizei",
+    "crowd": "etwa 300 rechte Demonstranten laut The Jerusalem Post",
+    "arrests": "mindestens 26 Demonstranten wurden in ganz Israel festgenommen laut Yle",
     "injuries": "Drei Personen benötigten medizinische Behandlung oder wurden während der Unruhen verletzt, darunter ein arabischer Busfahrer."
    }
   },
   "it": {
    "title": "Manifestanti di destra bloccano l'ingresso di Gerusalemme contro il nuovo governo",
-   "seoTitle": "Protesta a Gerusalemme contro il nuovo governo",
+   "seoTitle": "Protesta a Gerusalemme contro il governo Eisenkot",
    "tea": {
-    "why": "I manifestanti si oppongono al governo appena formato guidato dal primo ministro Gadi Eisenkot e alla sua dipendenza dal sostegno dei partiti politici arabi.",
-    "want": "Le dimissioni o la delegittimazione dell'attuale coalizione di governo.",
-    "changed": "15 dic: La polizia ha usato idranti per disperdere i manifestanti che bloccavano le strade; quattro persone sono state arrestate per aver aggredito agenti e civili."
+    "why": "I manifestanti si oppongono al governo di coalizione appena formato dal primo ministro Gadi Eisenkot e alla sua dipendenza dai partiti politici arabi.",
+    "want": "I manifestanti chiedono la rimozione dell'amministrazione del primo ministro Gadi Eisenkot e la fine della cooperazione con i partiti arabi.",
+    "changed": "17 dicembre: Le proteste si sono intensificate a Gerusalemme, lasciando una parlamentare dell'opposizione ferita durante la dispersione da parte della polizia e oltre due dozzine di arresti."
    },
-   "summary": "Il 15 dicembre 2026, centinaia di manifestanti di destra si sono radunati vicino al Ponte delle Corde all'ingresso di Gerusalemme per protestare contro il governo appena formato del primo ministro Gadi Eisenkot. Organizzata dai sostenitori dell'ex primo ministro Benjamin Netanyahu, la protesta ha comportato il blocco del traffico, l'incendio di oggetti e il prendere di mira gli automobilisti arabi. I rapporti indicano che un autista di autobus arabo è stato aggredito e ha richiesto cure mediche, e il veicolo di una donna araba è stato danneggiato. La polizia è intervenuta per liberare le strade, utilizzando idranti e la forza dopo che i manifestanti non hanno rispettato gli ordini di dispersione. Quattro persone sono state arrestate con l'accusa di aver aggredito agenti di polizia e civili. Il primo ministro Eisenkot ha condannato la violenza definendola razzista e frutto della polarizzazione sociale, mentre figure dell'opposizione hanno continuato a chiedere ulteriori manifestazioni contro il governo.",
+   "summary": "Manifestanti di destra si sono riuniti all'ingresso di Gerusalemme vicino al Ponte delle Corde e lungo il Boulevard Begin per protestare contro il governo di coalizione appena formato dal primo ministro Gadi Eisenkot e la sua dipendenza dai partiti politici arabi. I manifestanti hanno bloccato le strade principali, appiccato incendi e attaccato diversi automobilisti arabi e un fattorino, secondo i media israeliani. La polizia ha usato idranti per sgomberare i blocchi e ha riferito di numerosi arresti. Giovedì sera, le proteste sono riprese a Gerusalemme e in altre città, dove i manifestanti si sono scontrati con la polizia e hanno attaccato una troupe televisiva di Kan. Durante la dispersione, la parlamentare dell'opposizione Limor Son Har-Melech ha subito la rottura di un braccio dopo essere stata spinta da un agente di polizia. Il primo ministro Eisenkot ha condannato gli attacchi violenti, dichiarando che hanno superato una linea rossa, mentre l'ex primo ministro Benjamin Netanyahu ha chiesto ulteriori manifestazioni contro l'amministrazione.",
    "demands": [
-    "Opporsi alla nuova coalizione di governo",
-    "Protestare contro l'inclusione dei partiti arabi"
+    "Dimissioni del governo del primo ministro Gadi Eisenkot",
+    "Fine della dipendenza del governo dai partiti politici arabi"
    ],
-   "response": "Il primo ministro Gadi Eisenkot ha condannato la violenza come razzista e ha dichiarato che il governo proteggerà la sicurezza di tutti i cittadini. La polizia ha istituito una squadra investigativa speciale per identificare i responsabili degli attacchi contro civili e agenti.",
+   "response": "Il primo ministro Gadi Eisenkot ha condannato gli attacchi contro i cittadini arabi come il superamento di una linea rossa, affermando che tale violenza non ha posto nella società israeliana. Il ministro della Pubblica Sicurezza, Yair Golan, ha promesso che la polizia utilizzerà tutti i mezzi disponibili per assicurare i responsabili alla giustizia.",
    "updates": [
-    "Centinaia di manifestanti hanno bloccato l'ingresso di Gerusalemme e il Begin Boulevard, portando a scontri con la polizia e attacchi contro automobilisti arabi.",
-    "La polizia israeliana ha annunciato la formazione di una squadra investigativa speciale per identificare gli individui coinvolti nelle violenze."
+    "I manifestanti bloccano l'ingresso di Gerusalemme vicino al Ponte delle Corde e al Boulevard Begin; la polizia usa idranti per disperdere la folla.",
+    "Il primo ministro Gadi Eisenkot condanna pubblicamente gli attacchi violenti e razzisti contro gli automobilisti arabi durante la protesta di Gerusalemme.",
+    "I manifestanti si scontrano con la polizia a Gerusalemme, attaccano una troupe televisiva di Kan e bloccano il traffico in diverse città.",
+    "La parlamentare dell'opposizione Limor Son Har-Melech si rompe un braccio dopo essere stata spinta a terra da un agente di polizia a Gerusalemme."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "circa 300 manifestanti di destra",
-    "arrests": "almeno 11 persone arrestate a Gerusalemme secondo la polizia",
-    "injuries": "Tre persone hanno richiesto cure mediche o sono rimaste ferite durante i disordini, incluso un autista di autobus arabo."
+    "crowd": "circa 300 manifestanti di destra secondo The Jerusalem Post",
+    "arrests": "almeno 26 manifestanti sono stati arrestati in tutto Israele secondo Yle",
+    "injuries": "Tre persone hanno richiesto cure mediche o sono rimaste ferite durante i disordini, tra cui un autista di autobus arabo."
    }
   },
   "pt": {
    "title": "Manifestantes de direita bloqueiam a entrada de Jerusalém contra o novo governo",
-   "seoTitle": "Protesto em Jerusalém contra o novo governo",
+   "seoTitle": "Protesto em Jerusalém contra o governo Eisenkot",
    "tea": {
-    "why": "Os manifestantes opõem-se ao governo recém-formado liderado pelo primeiro-ministro Gadi Eisenkot e à sua dependência do apoio de partidos políticos árabes.",
-    "want": "A demissão ou deslegitimação da atual coligação governamental.",
-    "changed": "15 de dez: A polícia utilizou canhões de água para dispersar os manifestantes que bloqueavam as estradas; quatro indivíduos foram detidos por agredirem agentes e civis."
+    "why": "Os manifestantes opõem-se ao governo de coligação recém-formado pelo primeiro-ministro Gadi Eisenkot e à sua dependência de partidos políticos árabes.",
+    "want": "Os manifestantes exigem a destituição da administração do primeiro-ministro Gadi Eisenkot e o fim da cooperação com partidos árabes.",
+    "changed": "17 de dezembro: Os protestos intensificaram-se em Jerusalém, deixando uma deputada da oposição ferida durante a dispersão policial e mais de duas dezenas de detidos."
    },
-   "summary": "A 15 de dezembro de 2026, centenas de manifestantes de direita reuniram-se perto da Ponte das Cordas, à entrada de Jerusalém, para protestar contra o governo recém-formado do primeiro-ministro Gadi Eisenkot. Organizado por apoiantes do antigo primeiro-ministro Benjamin Netanyahu, o protesto envolveu o bloqueio do trânsito, a queima de objetos e ataques a automobilistas árabes. Relatórios indicam que um motorista de autocarro árabe foi agredido e necessitou de tratamento médico, e o veículo de uma mulher árabe foi danificado. A polícia interveio para desobstruir as estradas, utilizando canhões de água e força após os manifestantes não terem cumprido as ordens de dispersão. Quatro pessoas foram detidas sob suspeita de agredirem agentes da polícia e civis. O primeiro-ministro Eisenkot condenou a violência como racista e resultado da polarização social, enquanto figuras da oposição continuaram a apelar a novas manifestações contra o governo.",
+   "summary": "Manifestantes de direita reuniram-se à entrada de Jerusalém, perto da Ponte das Cordas e ao longo do Boulevard Begin, para protestar contra o governo de coligação recém-formado pelo primeiro-ministro Gadi Eisenkot e a sua dependência de partidos políticos árabes. Os manifestantes bloquearam estradas principais, atearam fogos e atacaram vários automobilistas árabes e um estafeta, segundo os meios de comunicação israelitas. A polícia utilizou canhões de água para desobstruir os bloqueios e comunicou várias detenções. Na noite de quinta-feira, os protestos recomeçaram em Jerusalém e noutras cidades, onde os manifestantes entraram em confronto com a polícia e atacaram uma equipa de notícias da Kan. Durante a dispersão, a deputada da oposição Limor Son Har-Melech partiu um braço após ter sido empurrada por um agente da polícia. O primeiro-ministro Eisenkot condenou os ataques violentos, afirmando que ultrapassaram uma linha vermelha, enquanto o antigo primeiro-ministro Benjamin Netanyahu apelou a mais manifestações contra a administração.",
    "demands": [
-    "Opor-se à nova coligação governamental",
-    "Protestar contra a inclusão de partidos árabes"
+    "Demissão do governo do primeiro-ministro Gadi Eisenkot",
+    "Fim da dependência do governo de partidos políticos árabes"
    ],
-   "response": "O primeiro-ministro Gadi Eisenkot condenou a violência como racista e declarou que o governo protegeria a segurança de todos os cidadãos. A polícia estabeleceu uma equipa de investigação especial para identificar os envolvidos nos ataques a civis e agentes.",
+   "response": "O primeiro-ministro Gadi Eisenkot condenou os ataques contra cidadãos árabes por terem ultrapassado uma linha vermelha, afirmando que tal violência não tem lugar na sociedade israelita. O ministro da Segurança Pública, Yair Golan, prometeu que a polícia utilizaria todos os meios disponíveis para levar os autores à justiça.",
    "updates": [
-    "Centenas de manifestantes bloquearam a entrada de Jerusalém e o Boulevard Begin, levando a confrontos com a polícia e ataques a automobilistas árabes.",
-    "A Polícia de Israel anunciou a formação de uma equipa de investigação especial para identificar os indivíduos envolvidos na violência."
+    "Manifestantes bloqueiam a entrada de Jerusalém perto da Ponte das Cordas e do Boulevard Begin; a polícia utiliza canhões de água para dispersar a multidão.",
+    "O primeiro-ministro Gadi Eisenkot condena publicamente os ataques violentos e racistas contra automobilistas árabes durante o protesto em Jerusalém.",
+    "Manifestantes entram em confronto com a polícia em Jerusalém, atacam uma equipa de notícias da Kan e bloqueiam o trânsito em várias cidades.",
+    "A deputada da oposição Limor Son Har-Melech parte o braço após ter sido empurrada para o chão por um agente da polícia em Jerusalém."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "aproximadamente 300 manifestantes de direita",
-    "arrests": "pelo menos 11 pessoas detidas em Jerusalém segundo a polícia",
+    "crowd": "aproximadamente 300 manifestantes de direita segundo o The Jerusalem Post",
+    "arrests": "pelo menos 26 manifestantes foram detidos em todo o Israel segundo a Yle",
     "injuries": "Três pessoas necessitaram de tratamento médico ou ficaram feridas durante os distúrbios, incluindo um motorista de autocarro árabe."
    }
   },
   "nl": {
-   "title": "Rechtse demonstranten blokkeren ingang Jeruzalem tegen nieuwe regering",
-   "seoTitle": "Protest in Jeruzalem tegen nieuwe regering",
+   "title": "Rechtse demonstranten blokkeren ingang van Jeruzalem tegen nieuwe regering",
+   "seoTitle": "Protest in Jeruzalem tegen regering Eisenkot",
    "tea": {
-    "why": "De demonstranten verzetten zich tegen de nieuw gevormde regering onder leiding van premier Gadi Eisenkot en de afhankelijkheid daarvan van steun van Arabische politieke partijen.",
-    "want": "Het aftreden of de delegitimering van de huidige regeringscoalitie.",
-    "changed": "15 dec: De politie gebruikte waterkanonnen om demonstranten die wegen blokkeerden uiteen te drijven; vier personen werden gearresteerd wegens het aanvallen van agenten en burgers."
+    "why": "De demonstranten verzetten zich tegen de nieuw gevormde coalitieregering van premier Gadi Eisenkot en de afhankelijkheid daarvan van Arabische politieke partijen.",
+    "want": "De demonstranten eisen het vertrek van de regering van premier Gadi Eisenkot en een einde aan de samenwerking met Arabische partijen.",
+    "changed": "17 december: De protesten in Jeruzalem escaleerden, waarbij een oppositielid gewond raakte tijdens de ontruiming door de politie en meer dan twee dozijn mensen werden gearresteerd."
    },
-   "summary": "Op 15 december 2026 verzamelden honderden rechtse demonstranten zich nabij de Chords-brug bij de ingang van Jeruzalem om te protesteren tegen de nieuw gevormde regering van premier Gadi Eisenkot. Het protest, georganiseerd door aanhangers van voormalig premier Benjamin Netanyahu, omvatte het blokkeren van het verkeer, het in brand steken van voorwerpen en het aanvallen van Arabische automobilisten. Rapporten geven aan dat een Arabische buschauffeur werd aangevallen en medische behandeling nodig had, en dat het voertuig van een Arabische vrouw werd beschadigd. De politie greep in om de wegen vrij te maken, waarbij waterkanonnen en geweld werden gebruikt nadat demonstranten niet voldeden aan bevelen om uiteen te gaan. Vier mensen werden gearresteerd op verdenking van het aanvallen van politieagenten en burgers. Premier Eisenkot veroordeelde het geweld als racistisch en als een resultaat van maatschappelijke polarisatie, terwijl oppositiefiguren bleven oproepen tot verdere demonstraties tegen de regering.",
+   "summary": "Rechtse demonstranten verzamelden zich bij de ingang van Jeruzalem nabij de Chords Bridge en langs de Begin Boulevard om te protesteren tegen de nieuw gevormde coalitieregering van premier Gadi Eisenkot en de afhankelijkheid daarvan van Arabische politieke partijen. De demonstranten blokkeerden hoofdwegen, stichtten branden en vielen volgens Israëlische media verschillende Arabische automobilisten en een bezorger aan. De politie gebruikte waterkanonnen om de blokkades op te heffen en meldde meerdere arrestaties. Op donderdagavond laaiden de protesten in Jeruzalem en andere steden weer op, waarbij demonstranten botsten met de politie en een nieuwsteam van de zender Kan aanvielen. Tijdens de ontruiming liep oppositielid Limor Son Har-Melech een gebroken arm op nadat ze door een politieagent was geduwd. Premier Eisenkot veroordeelde de gewelddadige aanvallen als het overschrijden van een rode lijn, terwijl voormalig premier Benjamin Netanyahu opriep tot verdere demonstraties tegen de regering.",
    "demands": [
-    "Verzet tegen de nieuwe regeringscoalitie",
-    "Protest tegen de opname van Arabische partijen"
+    "Aftreden van de regering van premier Gadi Eisenkot",
+    "Einde aan de afhankelijkheid van de regering van Arabische politieke partijen"
    ],
-   "response": "Premier Gadi Eisenkot veroordeelde het geweld als racistisch en verklaarde dat de regering de veiligheid van alle burgers zou beschermen. De politie stelde een speciaal onderzoeksteam in om de betrokkenen bij aanvallen op burgers en agenten te identificeren.",
+   "response": "Premier Gadi Eisenkot veroordeelde de aanvallen op Arabische burgers als het overschrijden van een rode lijn en verklaarde dat dergelijk geweld geen plaats heeft in de Israëlische samenleving. Minister van Openbare Veiligheid Yair Golan beloofde dat de politie alle beschikbare middelen zou inzetten om de daders voor de rechter te brengen.",
    "updates": [
-    "Honderden demonstranten blokkeerden de ingang van Jeruzalem en de Begin Boulevard, wat leidde tot confrontaties met de politie en aanvallen op Arabische automobilisten.",
-    "De Israëlische politie kondigde de vorming van een speciaal onderzoeksteam aan om individuen die betrokken waren bij het geweld te identificeren."
+    "Demonstranten blokkeren de ingang van Jeruzalem nabij de Chords Bridge en de Begin Boulevard; de politie gebruikt waterkanonnen om de menigte uiteen te drijven.",
+    "Premier Gadi Eisenkot veroordeelt publiekelijk gewelddadige en racistische aanvallen op Arabische automobilisten tijdens het protest in Jeruzalem.",
+    "Demonstranten botsen met de politie in Jeruzalem, vallen een nieuwsteam van Kan aan en blokkeren het verkeer in verschillende steden.",
+    "Oppositielid Limor Son Har-Melech breekt haar arm nadat ze in Jeruzalem door een politieagent op de grond is geduwd."
    ],
    "conflicts": [],
    "numbers": {
-    "crowd": "ongeveer 300 rechtse demonstranten",
-    "arrests": "minstens 11 mensen gearresteerd in Jeruzalem volgens de politie",
+    "crowd": "ongeveer 300 rechtse demonstranten volgens The Jerusalem Post",
+    "arrests": "ten minste 26 demonstranten werden in heel Israël gearresteerd volgens Yle",
     "injuries": "Drie mensen hadden medische behandeling nodig of raakten gewond tijdens de ongeregeldheden, waaronder een Arabische buschauffeur."
    }
   }
@@ -360,6 +377,5 @@
   "ea7eaef6721",
   "e0e5d1fd710"
  ],
- "endedOn": "2026-12-15",
- "summaryOf": "63b85b06246e"
+ "summaryOf": "c508d42dd3ce"
 }

@@ -17,53 +17,53 @@
  "causes": [
   "labour",
   "police",
-  "transport"
+  "infrastructure"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-24",
  "status": "scheduled",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence",
+  "sources-disagree"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Police officers at Charleroi airport are protesting against poor working conditions and a lack of personnel recruitment.",
-  "want": "They demand proper human, material, and organizational resources to ensure safe and dignified working conditions and passenger safety.",
-  "changed": "Dec 16: Police unions filed a joint strike notice, with actions expected to begin around the week of December 28."
+  "why": "Police unions cite staff shortages, lack of resources, and poor working conditions, noting unmet commitments made after the 2016 attacks.",
+  "want": "The unions demand concrete, precise, and verifiable commitments regarding staffing levels and working conditions.",
+  "changed": "Dec 16: Police unions filed a joint strike notice effective through January 3, 2027, with potential actions starting the week of December 28."
  },
- "summary": "Police unions at Charleroi airport in Belgium announced a joint strike notice to protest working conditions and a lack of personnel recruitment perspectives. According to the unions, including CGSP and SNPS Hainaut, officers require adequate human, material, and organizational means to perform their duties safely, referencing commitments made following the 2016 terrorist attacks. The joint union front emphasized that the concerns involve both staff working conditions and passenger safety. Planned actions, expected around the week of December 28 following a strike notice beginning in late December or early January, may include work stoppages, intensified border checks, and demonstrations at airport arrivals. Union representatives noted they remain open to dialogue provided it leads to concrete and verifiable commitments.",
+ "summary": "Police unions at Brussels South Charleroi Airport have filed a joint strike notice in response to ongoing concerns regarding staffing shortages, lack of resources, and working conditions. The unions, including the CGSP, SNPS, and CSC, state that current conditions fail to meet commitments made to police following the 2016 terrorist attacks in Belgium. According to union representatives, the planned actions may include work stoppages, stricter border controls, and protests at the airport entrance. While the strike notice covers the period through January 3, 2027, specific dates for industrial action remain under discussion with staff, with reports suggesting potential disruptions beginning the week of December 28. The unions have expressed a willingness to continue dialogue with authorities, provided that negotiations result in concrete and verifiable improvements for the personnel.",
  "organizers": [
   "CGSP",
-  "SNPS Hainaut"
+  "SNPS",
+  "CSC"
  ],
  "demands": [
-  "Better working conditions for airport police",
-  "Increased personnel recruitment",
-  "Adequate human, material, and organizational resources for police missions"
+  "Increased staffing levels",
+  "Improved working conditions",
+  "Provision of necessary human and material resources"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {},
  "updates": [
   {
-   "at": "2026-12-16",
-   "text": "Police unions at Charleroi airport announced a joint strike notice over working conditions and staffing levels.",
+   "at": "2026-12-03",
+   "text": "Unions held their third Thursday information action at the airport to highlight their grievances.",
    "sources": [
-    1,
-    2,
-    3,
-    5
+    6
    ]
   },
   {
    "at": "2026-12-16",
-   "text": "Union representatives stated that actions could include work stoppages, border check delays, and arrival protests.",
+   "text": "Police unions filed a joint strike notice covering the period through January 3, 2027.",
    "sources": [
     1,
     2,
-    3,
-    5
+    6
    ]
   }
  ],
@@ -102,158 +102,179 @@
    "publisher": "dhnet.be",
    "title": "Aéroport de Charleroi: préavis de grève, en front commun, pour les services de police",
    "publishedAt": "2026-12-17T07:45:29.079Z"
+  },
+  {
+   "n": 6,
+   "url": "https://deeparrival.com/news/charleroi-airport-police-strike-passport-checks-january-3-2027/",
+   "publisher": "deeparrival.com",
+   "title": "Brussels South Charleroi Airport Police Strike May Slow Passport Checks",
+   "publishedAt": "2026-12-18T23:37:00.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
- "publishers": 5,
- "reports24h": 0,
- "reportsPrev24h": 3,
- "reports48h": 3,
+ "conflicts": [
+  "Sources provide conflicting information regarding the start date of the strike, with some reports mentioning December 17, December 24, or the week of December 28."
+ ],
+ "confidence": 0.75,
+ "publishers": 6,
+ "reports24h": 1,
+ "reportsPrev24h": 1,
+ "reports48h": 2,
  "firstSeenAt": "2026-12-16T19:55:30.910Z",
- "lastReportAt": "2026-12-17T07:45:29.079Z",
- "lastCheckedAt": "2026-12-18T19:57:48.563Z",
- "updatedAt": "2026-12-17T19:53:39.216Z",
+ "lastReportAt": "2026-12-18T23:37:00.000Z",
+ "lastCheckedAt": "2026-12-18T23:54:23.878Z",
+ "updatedAt": "2026-12-18T23:53:44.257Z",
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-17T19:53:39.216Z",
- "summaryOf": "1a3b9791d133",
+ "summarizedAt": "2026-12-18T23:53:44.257Z",
+ "summaryOf": "6c6817808021",
  "publishedAt": "2026-12-16T19:58:17.598Z",
  "i18n": {
-  "of": "8dbc8d8ad8db3a7d",
-  "at": "2026-12-17T19:59:31.150Z",
+  "of": "05569d8f5e198edb",
+  "at": "2026-12-18T23:55:21.113Z",
   "tries": 1,
   "es": {
-   "title": "Los sindicatos de policía del aeropuerto de Charleroi anuncian un preaviso de huelga por las condiciones laborales",
+   "title": "Los sindicatos policiales del aeropuerto de Charleroi anuncian un preaviso de huelga por las condiciones laborales",
    "seoTitle": "Preaviso de huelga policial en el aeropuerto de Charleroi",
    "tea": {
-    "why": "Los agentes de policía del aeropuerto de Charleroi protestan contra las malas condiciones laborales y la falta de contratación de personal.",
-    "want": "Exigen recursos humanos, materiales y organizativos adecuados para garantizar unas condiciones laborales seguras y dignas, así como la seguridad de los pasajeros.",
-    "changed": "16 de diciembre: Los sindicatos policiales presentaron un preaviso de huelga conjunto, y se espera que las acciones comiencen alrededor de la semana del 28 de diciembre."
+    "why": "Los sindicatos policiales citan la escasez de personal, la falta de recursos y las malas condiciones laborales, señalando compromisos incumplidos tras los atentados de 2016.",
+    "want": "Los sindicatos exigen compromisos concretos, precisos y verificables sobre los niveles de personal y las condiciones laborales.",
+    "changed": "16 de diciembre: Los sindicatos policiales presentaron un preaviso de huelga conjunto efectivo hasta el 3 de enero de 2027, con posibles acciones a partir de la semana del 28 de diciembre."
    },
-   "summary": "Los sindicatos de policía del aeropuerto de Charleroi, en Bélgica, anunciaron un preaviso de huelga conjunto para protestar por las condiciones laborales y la falta de perspectivas de contratación de personal. Según los sindicatos, incluidos la CGSP y el SNPS Hainaut, los agentes requieren medios humanos, materiales y organizativos adecuados para desempeñar sus funciones de forma segura, haciendo referencia a los compromisos adquiridos tras los atentados terroristas de 2016. El frente sindical conjunto subrayó que las preocupaciones afectan tanto a las condiciones laborales del personal como a la seguridad de los pasajeros. Las acciones previstas, que se esperan para la semana del 28 de diciembre tras un preaviso de huelga que comienza a finales de diciembre o principios de enero, podrían incluir paros laborales, intensificación de los controles fronterizos y manifestaciones en las llegadas del aeropuerto. Los representantes sindicales señalaron que siguen abiertos al diálogo siempre que conduzca a compromisos concretos y verificables.",
+   "summary": "Los sindicatos policiales del Aeropuerto de Bruselas Sur Charleroi han presentado un preaviso de huelga conjunto en respuesta a las preocupaciones constantes sobre la escasez de personal, la falta de recursos y las condiciones laborales. Los sindicatos, incluidos CGSP, SNPS y CSC, afirman que las condiciones actuales no cumplen con los compromisos adquiridos con la policía tras los ataques terroristas de 2016 en Bélgica. Según los representantes sindicales, las acciones previstas podrían incluir paros laborales, controles fronterizos más estrictos y protestas en la entrada del aeropuerto. Aunque el preaviso de huelga cubre el periodo hasta el 3 de enero de 2027, las fechas específicas para la acción industrial siguen bajo discusión con el personal, con informes que sugieren posibles interrupciones a partir de la semana del 28 de diciembre. Los sindicatos han expresado su disposición a continuar el diálogo con las autoridades, siempre que las negociaciones resulten en mejoras concretas y verificables para el personal.",
    "demands": [
-    "Mejores condiciones laborales para la policía aeroportuaria",
-    "Aumento de la contratación de personal",
-    "Recursos humanos, materiales y organizativos adecuados para las misiones policiales"
+    "Aumento de los niveles de personal",
+    "Mejora de las condiciones laborales",
+    "Provisión de los recursos humanos y materiales necesarios"
    ],
    "response": "No se ha informado de ninguna respuesta oficial en las fuentes.",
    "updates": [
-    "Los sindicatos de policía del aeropuerto de Charleroi anunciaron un preaviso de huelga conjunto por las condiciones laborales y los niveles de personal.",
-    "Los representantes sindicales declararon que las acciones podrían incluir paros laborales, retrasos en los controles fronterizos y protestas en las llegadas."
+    "Los sindicatos llevaron a cabo su tercera acción informativa del jueves en el aeropuerto para destacar sus quejas.",
+    "Los sindicatos policiales presentaron un preaviso de huelga conjunto que cubre el periodo hasta el 3 de enero de 2027."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Las fuentes proporcionan información contradictoria sobre la fecha de inicio de la huelga, con algunos informes que mencionan el 17 de diciembre, el 24 de diciembre o la semana del 28 de diciembre."
+   ],
    "numbers": {}
   },
   "fr": {
    "title": "Les syndicats de police de l'aéroport de Charleroi déposent un préavis de grève concernant les conditions de travail",
    "seoTitle": "Préavis de grève de la police à l'aéroport de Charleroi",
    "tea": {
-    "why": "Les policiers de l'aéroport de Charleroi protestent contre leurs mauvaises conditions de travail et le manque de recrutement de personnel.",
-    "want": "Ils exigent des ressources humaines, matérielles et organisationnelles adéquates pour assurer des conditions de travail sûres et dignes ainsi que la sécurité des passagers.",
-    "changed": "16 déc. : Les syndicats de police ont déposé un préavis de grève commun, avec des actions attendues autour de la semaine du 28 décembre."
+    "why": "Les syndicats de police évoquent des pénuries de personnel, un manque de ressources et des conditions de travail difficiles, notant des engagements non tenus après les attentats de 2016.",
+    "want": "Les syndicats exigent des engagements concrets, précis et vérifiables concernant les niveaux d'effectifs et les conditions de travail.",
+    "changed": "16 décembre : Les syndicats de police ont déposé un préavis de grève commun effectif jusqu'au 3 janvier 2027, avec des actions potentielles débutant la semaine du 28 décembre."
    },
-   "summary": "Les syndicats de police de l'aéroport de Charleroi en Belgique ont annoncé un préavis de grève commun pour protester contre les conditions de travail et le manque de perspectives de recrutement de personnel. Selon les syndicats, dont la CGSP et le SNPS Hainaut, les agents ont besoin de moyens humains, matériels et organisationnels adéquats pour accomplir leurs missions en toute sécurité, en référence aux engagements pris après les attentats terroristes de 2016. Le front syndical commun a souligné que les préoccupations concernent à la fois les conditions de travail du personnel et la sécurité des passagers. Les actions prévues, attendues autour de la semaine du 28 décembre suite à un préavis de grève commençant fin décembre ou début janvier, pourraient inclure des arrêts de travail, une intensification des contrôles aux frontières et des manifestations aux arrivées de l'aéroport. Les représentants syndicaux ont noté qu'ils restent ouverts au dialogue à condition qu'il mène à des engagements concrets et vérifiables.",
+   "summary": "Les syndicats de police de l'aéroport de Charleroi Bruxelles-Sud ont déposé un préavis de grève commun en réponse aux préoccupations persistantes concernant les pénuries de personnel, le manque de ressources et les conditions de travail. Les syndicats, dont la CGSP, le SNPS et la CSC, déclarent que les conditions actuelles ne respectent pas les engagements pris envers la police après les attentats terroristes de 2016 en Belgique. Selon les représentants syndicaux, les actions prévues pourraient inclure des arrêts de travail, des contrôles aux frontières plus stricts et des manifestations à l'entrée de l'aéroport. Bien que le préavis de grève couvre la période jusqu'au 3 janvier 2027, les dates spécifiques des actions syndicales restent en discussion avec le personnel, des rapports suggérant des perturbations potentielles à partir de la semaine du 28 décembre. Les syndicats ont exprimé leur volonté de poursuivre le dialogue avec les autorités, à condition que les négociations aboutissent à des améliorations concrètes et vérifiables pour le personnel.",
    "demands": [
-    "De meilleures conditions de travail pour la police aéroportuaire",
-    "Un recrutement accru de personnel",
-    "Des ressources humaines, matérielles et organisationnelles adéquates pour les missions de police"
+    "Augmentation des niveaux d'effectifs",
+    "Amélioration des conditions de travail",
+    "Fourniture des ressources humaines et matérielles nécessaires"
    ],
-   "response": "Aucune réponse officielle signalée dans les sources.",
+   "response": "Aucune réponse officielle n'a été rapportée dans les sources.",
    "updates": [
-    "Les syndicats de police de l'aéroport de Charleroi ont annoncé un préavis de grève commun concernant les conditions de travail et les niveaux d'effectifs.",
-    "Les représentants syndicaux ont déclaré que les actions pourraient inclure des arrêts de travail, des retards aux contrôles frontaliers et des manifestations aux arrivées."
+    "Les syndicats ont tenu leur troisième action d'information du jeudi à l'aéroport pour souligner leurs griefs.",
+    "Les syndicats de police ont déposé un préavis de grève commun couvrant la période jusqu'au 3 janvier 2027."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Les sources fournissent des informations contradictoires concernant la date de début de la grève, certains rapports mentionnant le 17 décembre, le 24 décembre ou la semaine du 28 décembre."
+   ],
    "numbers": {}
   },
   "de": {
    "title": "Polizeigewerkschaften am Flughafen Charleroi kündigen Streik wegen Arbeitsbedingungen an",
    "seoTitle": "Streikankündigung der Polizei am Flughafen Charleroi",
    "tea": {
-    "why": "Polizeibeamte am Flughafen Charleroi protestieren gegen schlechte Arbeitsbedingungen und mangelnde Personalrekrutierung.",
-    "want": "Sie fordern angemessene personelle, materielle und organisatorische Ressourcen, um sichere und würdige Arbeitsbedingungen sowie die Sicherheit der Passagiere zu gewährleisten.",
-    "changed": "16. Dez.: Die Polizeigewerkschaften reichten eine gemeinsame Streikankündigung ein, wobei Aktionen ab der Woche vom 28. Dezember erwartet werden."
+    "why": "Polizeigewerkschaften führen Personalmangel, fehlende Ressourcen und schlechte Arbeitsbedingungen an und verweisen auf nicht eingehaltene Zusagen nach den Anschlägen von 2016.",
+    "want": "Die Gewerkschaften fordern konkrete, präzise und überprüfbare Zusagen bezüglich der Personalstärke und der Arbeitsbedingungen.",
+    "changed": "16. Dez.: Polizeigewerkschaften reichten eine gemeinsame Streikankündigung ein, die bis zum 3. Januar 2027 gilt, mit möglichen Aktionen ab der Woche vom 28. Dezember."
    },
-   "summary": "Die Polizeigewerkschaften am Flughafen Charleroi in Belgien kündigten eine gemeinsame Streikankündigung an, um gegen die Arbeitsbedingungen und fehlende Perspektiven bei der Personalrekrutierung zu protestieren. Laut den Gewerkschaften, darunter CGSP und SNPS Hainaut, benötigen die Beamten angemessene personelle, materielle und organisatorische Mittel, um ihre Aufgaben sicher zu erfüllen, wobei sie sich auf Verpflichtungen nach den Terroranschlägen von 2016 beziehen. Die gemeinsame Gewerkschaftsfront betonte, dass die Bedenken sowohl die Arbeitsbedingungen des Personals als auch die Sicherheit der Passagiere betreffen. Die geplanten Aktionen, die nach einer Streikankündigung ab Ende Dezember oder Anfang Januar für die Woche vom 28. Dezember erwartet werden, könnten Arbeitsniederlegungen, verstärkte Grenzkontrollen und Demonstrationen in den Ankunftsbereichen des Flughafens umfassen. Gewerkschaftsvertreter merkten an, dass sie für einen Dialog offen bleiben, sofern dieser zu konkreten und überprüfbaren Verpflichtungen führt.",
+   "summary": "Die Polizeigewerkschaften am Flughafen Brüssel-Charleroi haben eine gemeinsame Streikankündigung als Reaktion auf anhaltende Bedenken hinsichtlich Personalmangel, Ressourcenmangel und Arbeitsbedingungen eingereicht. Die Gewerkschaften, darunter CGSP, SNPS und CSC, erklären, dass die derzeitigen Bedingungen die Zusagen, die der Polizei nach den Terroranschlägen von 2016 in Belgien gemacht wurden, nicht erfüllen. Laut Gewerkschaftsvertretern könnten die geplanten Aktionen Arbeitsniederlegungen, strengere Grenzkontrollen und Proteste am Flughafeneingang umfassen. Während die Streikankündigung den Zeitraum bis zum 3. Januar 2027 abdeckt, werden spezifische Termine für Arbeitskampfmaßnahmen noch mit dem Personal diskutiert, wobei Berichte auf mögliche Störungen ab der Woche vom 28. Dezember hindeuten. Die Gewerkschaften haben ihre Bereitschaft zum weiteren Dialog mit den Behörden bekundet, sofern die Verhandlungen zu konkreten und überprüfbaren Verbesserungen für das Personal führen.",
    "demands": [
-    "Bessere Arbeitsbedingungen für die Flughafenpolizei",
-    "Erhöhte Personalrekrutierung",
-    "Angemessene personelle, materielle und organisatorische Ressourcen für Polizeieinsätze"
+    "Erhöhung der Personalstärke",
+    "Verbesserung der Arbeitsbedingungen",
+    "Bereitstellung der notwendigen personellen und materiellen Ressourcen"
    ],
-   "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
+   "response": "In den Quellen wurde keine offizielle Antwort gemeldet.",
    "updates": [
-    "Die Polizeigewerkschaften am Flughafen Charleroi kündigten eine gemeinsame Streikankündigung aufgrund der Arbeitsbedingungen und des Personalbestands an.",
-    "Gewerkschaftsvertreter erklärten, dass die Aktionen Arbeitsniederlegungen, Verzögerungen bei Grenzkontrollen und Proteste bei der Ankunft umfassen könnten."
+    "Die Gewerkschaften hielten ihre dritte Informationsaktion am Donnerstag am Flughafen ab, um auf ihre Beschwerden aufmerksam zu machen.",
+    "Die Polizeigewerkschaften reichten eine gemeinsame Streikankündigung ein, die den Zeitraum bis zum 3. Januar 2027 abdeckt."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Quellen liefern widersprüchliche Informationen zum Beginn des Streiks, wobei einige Berichte den 17. Dezember, den 24. Dezember oder die Woche vom 28. Dezember nennen."
+   ],
    "numbers": {}
   },
   "it": {
-   "title": "I sindacati di polizia dell'aeroporto di Charleroi annunciano un preavviso di sciopero per le condizioni di lavoro",
-   "seoTitle": "Preavviso di sciopero della polizia a Charleroi",
+   "title": "I sindacati di polizia dell'aeroporto di Charleroi annunciano un preavviso di sciopero sulle condizioni di lavoro",
+   "seoTitle": "Preavviso di sciopero polizia aeroporto Charleroi",
    "tea": {
-    "why": "Gli agenti di polizia dell'aeroporto di Charleroi protestano contro le scarse condizioni di lavoro e la mancanza di assunzioni di personale.",
-    "want": "Richiedono risorse umane, materiali e organizzative adeguate per garantire condizioni di lavoro sicure e dignitose e la sicurezza dei passeggeri.",
-    "changed": "16 dic: I sindacati di polizia hanno presentato un preavviso di sciopero congiunto, con azioni previste a partire dalla settimana del 28 dicembre."
+    "why": "I sindacati di polizia citano carenze di personale, mancanza di risorse e cattive condizioni di lavoro, notando impegni non mantenuti dopo gli attacchi del 2016.",
+    "want": "I sindacati chiedono impegni concreti, precisi e verificabili riguardanti i livelli di personale e le condizioni di lavoro.",
+    "changed": "16 dic: I sindacati di polizia hanno depositato un preavviso di sciopero congiunto efficace fino al 3 gennaio 2027, con potenziali azioni a partire dalla settimana del 28 dicembre."
    },
-   "summary": "I sindacati di polizia dell'aeroporto di Charleroi in Belgio hanno annunciato un preavviso di sciopero congiunto per protestare contro le condizioni di lavoro e la mancanza di prospettive di assunzione di personale. Secondo i sindacati, tra cui CGSP e SNPS Hainaut, gli agenti necessitano di mezzi umani, materiali e organizzativi adeguati per svolgere i propri compiti in sicurezza, facendo riferimento agli impegni presi dopo gli attacchi terroristici del 2016. Il fronte sindacale congiunto ha sottolineato che le preoccupazioni riguardano sia le condizioni di lavoro del personale che la sicurezza dei passeggeri. Le azioni pianificate, previste intorno alla settimana del 28 dicembre a seguito di un preavviso di sciopero che inizia a fine dicembre o inizio gennaio, potrebbero includere interruzioni del lavoro, intensificazione dei controlli di frontiera e manifestazioni agli arrivi dell'aeroporto. I rappresentanti sindacali hanno osservato che rimangono aperti al dialogo a condizione che porti a impegni concreti e verificabili.",
+   "summary": "I sindacati di polizia dell'aeroporto di Bruxelles-Charleroi hanno depositato un preavviso di sciopero congiunto in risposta alle continue preoccupazioni riguardanti la carenza di personale, la mancanza di risorse e le condizioni di lavoro. I sindacati, tra cui CGSP, SNPS e CSC, affermano che le condizioni attuali non rispettano gli impegni presi con la polizia dopo gli attacchi terroristici del 2016 in Belgio. Secondo i rappresentanti sindacali, le azioni pianificate potrebbero includere interruzioni del lavoro, controlli di frontiera più rigorosi e proteste all'ingresso dell'aeroporto. Sebbene il preavviso di sciopero copra il periodo fino al 3 gennaio 2027, le date specifiche per l'azione sindacale rimangono in discussione con il personale, con rapporti che suggeriscono potenziali interruzioni a partire dalla settimana del 28 dicembre. I sindacati hanno espresso la volontà di continuare il dialogo con le autorità, a condizione che i negoziati portino a miglioramenti concreti e verificabili per il personale.",
    "demands": [
-    "Migliori condizioni di lavoro per la polizia aeroportuale",
-    "Maggiore assunzione di personale",
-    "Risorse umane, materiali e organizzative adeguate per le missioni di polizia"
+    "Aumento dei livelli di personale",
+    "Miglioramento delle condizioni di lavoro",
+    "Fornitura delle risorse umane e materiali necessarie"
    ],
    "response": "Nessuna risposta ufficiale riportata nelle fonti.",
    "updates": [
-    "I sindacati di polizia dell'aeroporto di Charleroi hanno annunciato un preavviso di sciopero congiunto per le condizioni di lavoro e i livelli di personale.",
-    "I rappresentanti sindacali hanno dichiarato che le azioni potrebbero includere interruzioni del lavoro, ritardi nei controlli di frontiera e proteste agli arrivi."
+    "I sindacati hanno tenuto la loro terza azione informativa del giovedì all'aeroporto per evidenziare le loro rimostranze.",
+    "I sindacati di polizia hanno depositato un preavviso di sciopero congiunto che copre il periodo fino al 3 gennaio 2027."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le fonti forniscono informazioni contrastanti riguardo alla data di inizio dello sciopero, con alcuni rapporti che menzionano il 17 dicembre, il 24 dicembre o la settimana del 28 dicembre."
+   ],
    "numbers": {}
   },
   "pt": {
    "title": "Sindicatos da polícia do aeroporto de Charleroi anunciam pré-aviso de greve devido às condições de trabalho",
    "seoTitle": "Pré-aviso de greve da polícia no aeroporto de Charleroi",
    "tea": {
-    "why": "Os agentes da polícia no aeroporto de Charleroi estão a protestar contra as más condições de trabalho e a falta de recrutamento de pessoal.",
-    "want": "Exigem recursos humanos, materiais e organizacionais adequados para garantir condições de trabalho seguras e dignas e a segurança dos passageiros.",
-    "changed": "16 de dez.: Os sindicatos da polícia apresentaram um pré-aviso de greve conjunto, com ações previstas para começar por volta da semana de 28 de dezembro."
+    "why": "Os sindicatos da polícia citam a escassez de pessoal, a falta de recursos e as más condições de trabalho, assinalando compromissos não cumpridos após os ataques de 2016.",
+    "want": "Os sindicatos exigem compromissos concretos, precisos e verificáveis relativamente aos níveis de pessoal e às condições de trabalho.",
+    "changed": "16 de dez: Os sindicatos da polícia apresentaram um pré-aviso de greve conjunto efetivo até 3 de janeiro de 2027, com potenciais ações a começar na semana de 28 de dezembro."
    },
-   "summary": "Os sindicatos da polícia no aeroporto de Charleroi, na Bélgica, anunciaram um pré-aviso de greve conjunto para protestar contra as condições de trabalho e a falta de perspetivas de recrutamento de pessoal. Segundo os sindicatos, incluindo a CGSP e o SNPS Hainaut, os agentes necessitam de meios humanos, materiais e organizacionais adequados para desempenhar as suas funções em segurança, fazendo referência aos compromissos assumidos após os ataques terroristas de 2016. A frente sindical conjunta sublinhou que as preocupações envolvem tanto as condições de trabalho do pessoal como a segurança dos passageiros. As ações planeadas, esperadas por volta da semana de 28 de dezembro após um pré-aviso de greve que começa no final de dezembro ou início de janeiro, podem incluir paralisações, intensificação dos controlos fronteiriços e manifestações nas chegadas do aeroporto. Os representantes sindicais notaram que permanecem abertos ao diálogo, desde que este conduza a compromissos concretos e verificáveis.",
+   "summary": "Os sindicatos da polícia no Aeroporto de Bruxelas-Charleroi apresentaram um pré-aviso de greve conjunto em resposta a preocupações contínuas sobre a escassez de pessoal, falta de recursos e condições de trabalho. Os sindicatos, incluindo a CGSP, o SNPS e a CSC, afirmam que as condições atuais não cumprem os compromissos assumidos com a polícia após os ataques terroristas de 2016 na Bélgica. Segundo os representantes sindicais, as ações planeadas podem incluir paralisações, controlos de fronteira mais rigorosos e protestos à entrada do aeroporto. Embora o pré-aviso de greve cubra o período até 3 de janeiro de 2027, as datas específicas para a ação industrial permanecem em discussão com o pessoal, com relatórios a sugerir potenciais perturbações a começar na semana de 28 de dezembro. Os sindicatos expressaram disponibilidade para continuar o diálogo com as autoridades, desde que as negociações resultem em melhorias concretas e verificáveis para o pessoal.",
    "demands": [
-    "Melhores condições de trabalho para a polícia aeroportuária",
-    "Aumento do recrutamento de pessoal",
-    "Recursos humanos, materiais e organizacionais adequados para as missões policiais"
+    "Aumento dos níveis de pessoal",
+    "Melhoria das condições de trabalho",
+    "Disponibilização dos recursos humanos e materiais necessários"
    ],
    "response": "Nenhuma resposta oficial reportada nas fontes.",
    "updates": [
-    "Os sindicatos da polícia do aeroporto de Charleroi anunciaram um pré-aviso de greve conjunto devido às condições de trabalho e aos níveis de pessoal.",
-    "Os representantes sindicais declararam que as ações poderiam incluir paralisações, atrasos nos controlos fronteiriços e protestos nas chegadas."
+    "Os sindicatos realizaram a sua terceira ação de informação de quinta-feira no aeroporto para destacar as suas queixas.",
+    "Os sindicatos da polícia apresentaram um pré-aviso de greve conjunto que cobre o período até 3 de janeiro de 2027."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "As fontes fornecem informações contraditórias relativamente à data de início da greve, com alguns relatórios a mencionar 17 de dezembro, 24 de dezembro ou a semana de 28 de dezembro."
+   ],
    "numbers": {}
   },
   "nl": {
    "title": "Politievakbonden op luchthaven Charleroi kondigen stakingsaanzegging aan vanwege arbeidsomstandigheden",
    "seoTitle": "Stakingsaanzegging politie luchthaven Charleroi",
    "tea": {
-    "why": "Politieagenten op de luchthaven van Charleroi protesteren tegen slechte arbeidsomstandigheden en een gebrek aan personeelswerving.",
-    "want": "Zij eisen passende menselijke, materiële en organisatorische middelen om veilige en waardige arbeidsomstandigheden en de veiligheid van passagiers te waarborgen.",
-    "changed": "16 dec.: Politievakbonden dienden een gezamenlijke stakingsaanzegging in, waarbij acties worden verwacht rond de week van 28 december."
+    "why": "Politievakbonden noemen personeelstekorten, gebrek aan middelen en slechte arbeidsomstandigheden, en wijzen op niet nagekomen toezeggingen na de aanslagen van 2016.",
+    "want": "De vakbonden eisen concrete, precieze en verifieerbare toezeggingen met betrekking tot personeelsbezetting en arbeidsomstandigheden.",
+    "changed": "16 dec.: Politievakbonden dienden een gezamenlijke stakingsaanzegging in die geldig is tot 3 januari 2027, met mogelijke acties vanaf de week van 28 december."
    },
-   "summary": "Politievakbonden op de luchthaven van Charleroi in België hebben een gezamenlijke stakingsaanzegging aangekondigd om te protesteren tegen de arbeidsomstandigheden en het gebrek aan perspectieven voor personeelswerving. Volgens de vakbonden, waaronder CGSP en SNPS Hainaut, hebben agenten adequate menselijke, materiële en organisatorische middelen nodig om hun taken veilig uit te voeren, verwijzend naar toezeggingen die zijn gedaan na de terroristische aanslagen van 2016. Het gezamenlijke vakbondsfront benadrukte dat de zorgen zowel de arbeidsomstandigheden van het personeel als de veiligheid van de passagiers betreffen. De geplande acties, die worden verwacht rond de week van 28 december na een stakingsaanzegging die eind december of begin januari ingaat, kunnen bestaan uit werkonderbrekingen, intensievere grenscontroles en demonstraties bij de aankomsthal van de luchthaven. Vakbondsvertegenwoordigers merkten op dat zij open blijven staan voor dialoog, mits dit leidt tot concrete en verifieerbare toezeggingen.",
+   "summary": "Politievakbonden op Brussels South Charleroi Airport hebben een gezamenlijke stakingsaanzegging ingediend als reactie op aanhoudende zorgen over personeelstekorten, gebrek aan middelen en arbeidsomstandigheden. De vakbonden, waaronder CGSP, SNPS en CSC, stellen dat de huidige omstandigheden niet voldoen aan de toezeggingen die aan de politie zijn gedaan na de terroristische aanslagen van 2016 in België. Volgens vakbondsvertegenwoordigers kunnen de geplande acties werkonderbrekingen, strengere grenscontroles en protesten bij de ingang van de luchthaven omvatten. Hoewel de stakingsaanzegging de periode tot 3 januari 2027 beslaat, worden specifieke data voor acties nog besproken met het personeel, waarbij berichten wijzen op mogelijke verstoringen vanaf de week van 28 december. De vakbonden hebben hun bereidheid uitgesproken om de dialoog met de autoriteiten voort te zetten, mits de onderhandelingen leiden tot concrete en verifieerbare verbeteringen voor het personeel.",
    "demands": [
-    "Betere arbeidsomstandigheden voor de luchthavenpolitie",
-    "Verhoogde personeelswerving",
-    "Adequate menselijke, materiële en organisatorische middelen voor politietaken"
+    "Verhoging van de personeelsbezetting",
+    "Verbetering van de arbeidsomstandigheden",
+    "Beschikbaarstelling van de nodige menselijke en materiële middelen"
    ],
    "response": "Geen officiële reactie gemeld in de bronnen.",
    "updates": [
-    "Politievakbonden op de luchthaven van Charleroi kondigden een gezamenlijke stakingsaanzegging aan vanwege de arbeidsomstandigheden en de personeelsbezetting.",
-    "Vakbondsvertegenwoordigers verklaarden dat acties werkonderbrekingen, vertragingen bij grenscontroles en protesten bij aankomsten kunnen omvatten."
+    "De vakbonden hielden hun derde donderdagse informatieactie op de luchthaven om hun grieven kenbaar te maken.",
+    "De politievakbonden dienden een gezamenlijke stakingsaanzegging in die de periode tot 3 januari 2027 beslaat."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Bronnen bieden tegenstrijdige informatie over de startdatum van de staking, waarbij sommige berichten 17 december, 24 december of de week van 28 december noemen."
+   ],
    "numbers": {}
   }
  },
