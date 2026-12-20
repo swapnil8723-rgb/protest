@@ -13,86 +13,92 @@
   "citySlug": "gopalganj",
   "regionSlug": "dhaka-division"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "governance",
-  "anti-government"
+  "police",
+  "justice"
  ],
- "kind": "one-day",
+ "kind": "multi-day",
  "startedOn": "2026-12-19",
- "status": "ended",
- "vibe": "wrapped-up",
+ "status": "ongoing",
+ "vibe": "tense",
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
-  "serious"
+  "serious",
+  "top-10"
  ],
- "isOngoing": false,
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters demonstrated to demand the government lift the ban on the Awami League's political activities and to support former PM Hasina's return.",
-  "want": "Lift the ban on the Awami League's political activities and allow the return of former Prime Minister Sheikh Hasina.",
-  "changed": "Dec 19: Clashes between security forces and party supporters left multiple people dead and dozens injured."
+  "why": "Supporters of ousted Prime Minister Sheikh Hasina protested to demand the lifting of the ban on the Awami League's political activities.",
+  "want": "Lift the ban on the Awami League's political activities and protest the deaths resulting from earlier confrontations.",
+  "changed": "Dec 20: Angry protesters erected barricades on Sunday and set fire to roadside debris at a key intersection in Gopalganj after the Awami League announced a week of…"
  },
- "summary": "Security forces and supporters of the banned Awami League clashed in Gopalganj and neighboring Madaripur district on Saturday. Protesters blocked major highways by burning tires and setting up barricades to demand that the government lift the ban on the party's political activities and to express support for the possible return from exile of former Prime Minister Sheikh Hasina. Local media and health officials reported that security personnel opened fire and used tear gas to disperse the crowds, resulting in multiple deaths and dozens of injuries. The Awami League accused security forces of using excessive force against peaceful demonstrators, while authorities defended their actions to maintain peace and clear the blocked highways.",
+ "summary": "Violent confrontations erupted in Gopalganj and neighbouring Madaripur as supporters of ousted Prime Minister Sheikh Hasina's banned Awami League party took to the streets to enforce a shutdown and protest blockade. Activists erected barricades, blocked highways with burning tyres, and threw bricks at security personnel. According to local media reports and health officials, security forces responded by opening fire and deploying tear gas and baton charges to clear the roads. The clashes resulted in multiple deaths and dozens of injuries, with many victims suffering gunshot wounds. The unrest was triggered by tensions surrounding former Prime Minister Sheikh Hasina's announced plan to return to Bangladesh from exile in India by the end of December, despite facing a death sentence in absentia. In response to the unrest, authorities deployed thousands of security personnel, tightened border security, and launched arrests.",
  "organizers": [
   "Awami League"
  ],
  "demands": [
-  "Lift the ban on the Awami League's political activities",
-  "Support the return of former Prime Minister Sheikh Hasina from exile"
+  "Lift the ban on the Awami League's political activities"
  ],
- "response": "Security forces opened fire, used tear gas, and attempted to clear highway blockades. Home Minister Salahuddin Ahmed warned that law enforcement would take action against unlawful attempts to disrupt movement.",
+ "response": "Home minister Salahuddin Ahmed warned that law enforcement agencies would take action against unlawful attempts to disrupt traffic. Security forces deployed tear gas, batons, and live ammunition to disperse protesters, while thousands of personnel were subsequently deployed nationwide.",
  "numbers": {
   "injuries": {
-   "value": 61,
-   "text": "more than 60 injured, 61 others",
+   "value": 80,
+   "text": "more than 80 injured",
    "sources": [
-    3,
-    4
+    5
    ]
   },
   "deaths": {
-   "value": 7,
-   "text": "Seven killed",
+   "value": 8,
+   "text": "eight people have died",
    "sources": [
-    4
+    6
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-19",
-   "text": "Clashes broke out between security forces and Awami League supporters blockading highways in Gopalganj and Madaripur.",
+   "text": "Clashes broke out between security forces and Awami League supporters enforcing a highway blockade in Gopalganj and Madaripur.",
    "sources": [
-    1,
     2,
     3,
     4
+   ]
+  },
+  {
+   "at": "2026-12-20",
+   "text": "Protesters erected barricades and set fire to roadside debris in Gopalganj as the Awami League announced a week of protests.",
+   "sources": [
+    6
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
+   "url": "https://www.seattletimes.com/nation-world/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina/",
+   "publisher": "seattletimes.com",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "publishedAt": "2026-12-19T14:54:08.000Z"
+  },
+  {
+   "n": 2,
    "url": "https://www.oneindia.com/international/sheikh-hasinas-possible-return-sparks-fresh-tensions-in-bangladesh-5-killed-in-violent-clashes-8294513.html",
    "publisher": "oneindia.com",
    "title": "Sheikh Hasina",
    "publishedAt": "2026-12-19T15:43:46.000Z"
   },
   {
-   "n": 2,
+   "n": 3,
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/clashes-between-ex-pm-hasina-supporters-police-kill-4-in-bangladesh",
    "publisher": "freemalaysiatoday.com",
    "title": "Clashes between ex-PM Hasina supporters, police kill 4 in Bangladesh",
    "publishedAt": "2026-12-19T16:11:08.000Z"
-  },
-  {
-   "n": 3,
-   "url": "https://www.ottumwacourier.com/news/national_news/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina/article_35b99abe-a43b-5ddb-b818-a5fa52ee8683.html",
-   "publisher": "ottumwacourier.com",
-   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
-   "publishedAt": "2026-12-19T16:15:12.000Z"
   },
   {
    "n": 4,
@@ -100,171 +106,185 @@
    "publisher": "aljazeera.com",
    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
    "publishedAt": "2026-12-19T23:46:30.000Z"
+  },
+  {
+   "n": 5,
+   "url": "https://www.hindustantimes.com/world-news/7-killed-over-80-injured-as-violence-escalates-in-bangladesh-over-sheikh-hasina-s-planned-return-101797736644206.html",
+   "publisher": "hindustantimes.com",
+   "title": "7 killed, over 80 injured as violence escalates in Bangladesh over Sheikh Hasina’s planned return",
+   "publishedAt": "2026-12-20T03:22:05.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://www.justiceinfo.net/en/170644-bangladesh-deploys-security-personnel-after-protest-deaths.html",
+   "publisher": "justiceinfo.net",
+   "title": "Bangladesh deploys security personnel after protest deaths",
+   "publishedAt": "2026-12-20T04:03:04.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.91,
- "publishers": 4,
- "reports24h": 7,
+ "confidence": 0.95,
+ "publishers": 6,
+ "reports24h": 9,
  "reportsPrev24h": 0,
- "reports48h": 7,
+ "reports48h": 9,
  "firstSeenAt": "2026-12-19T15:53:27.492Z",
- "lastReportAt": "2026-12-19T23:46:30.000Z",
- "lastCheckedAt": "2026-12-20T03:55:43.550Z",
- "updatedAt": "2026-12-20T03:55:23.606Z",
+ "lastReportAt": "2026-12-20T04:03:04.000Z",
+ "lastCheckedAt": "2026-12-20T07:53:52.143Z",
+ "updatedAt": "2026-12-20T07:52:50.081Z",
  "searchedAt": "2026-12-19T19:50:54.129Z",
  "responseSources": [
-  1,
   2,
-  4
+  3,
+  5,
+  6
  ],
  "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-20T03:55:23.606Z",
- "summaryOf": "9ce312a2f471",
+ "summarizedAt": "2026-12-20T07:52:50.081Z",
+ "summaryOf": "2e42c25bc90c",
  "publishedAt": "2026-12-19T20:00:25.064Z",
  "i18n": {
-  "of": "6dd604794a32a342",
-  "at": "2026-12-20T03:56:08.109Z",
+  "of": "e7d6e7007473b5ce",
+  "at": "2026-12-20T07:54:30.118Z",
   "tries": 1,
   "es": {
-   "title": "Fuerzas de seguridad y simpatizantes de la Liga Awami se enfrentan en Gopalganj",
+   "title": "Fuerzas de seguridad y partidarios de la Liga Awami se enfrentan en Gopalganj",
    "seoTitle": "Enfrentamientos en Gopalganj por el regreso de Hasina",
    "tea": {
-    "why": "Los manifestantes se manifestaron para exigir que el gobierno levante la prohibición de las actividades políticas de la Liga Awami y para apoyar el regreso de la ex primera ministra Hasina.",
-    "want": "Levantar la prohibición de las actividades políticas de la Liga Awami y permitir el regreso de la ex primera ministra Sheikh Hasina.",
-    "changed": "19 de dic.: Los enfrentamientos entre las fuerzas de seguridad y los simpatizantes del partido dejaron múltiples muertos y decenas de heridos."
+    "why": "Partidarios de la ex primera ministra depuesta Sheikh Hasina protestaron para exigir que se levante la prohibición de las actividades políticas de la Liga Awami.",
+    "want": "Levantar la prohibición de las actividades políticas de la Liga Awami y protestar por las muertes resultantes de enfrentamientos anteriores.",
+    "changed": "20 de diciembre: Manifestantes enfadados erigieron barricadas el domingo e incendiaron restos en la carretera en una intersección clave de Gopalganj después de que la Liga Awami anunciara una semana de..."
    },
-   "summary": "Las fuerzas de seguridad y los simpatizantes de la prohibida Liga Awami se enfrentaron el sábado en Gopalganj y en el distrito vecino de Madaripur. Los manifestantes bloquearon las principales carreteras quemando neumáticos y colocando barricadas para exigir que el gobierno levante la prohibición de las actividades políticas del partido y para expresar su apoyo al posible regreso desde el exilio de la ex primera ministra Sheikh Hasina. Los medios locales y los funcionarios de salud informaron que el personal de seguridad abrió fuego y utilizó gases lacrimógenos para dispersar a las multitudes, lo que provocó múltiples muertes y decenas de heridos. La Liga Awami acusó a las fuerzas de seguridad de utilizar fuerza excesiva contra manifestantes pacíficos, mientras que las autoridades defendieron sus acciones para mantener la paz y despejar las carreteras bloqueadas.",
+   "summary": "Estallaron enfrentamientos violentos en Gopalganj y el distrito vecino de Madaripur cuando partidarios de la prohibida Liga Awami, partido de la ex primera ministra depuesta Sheikh Hasina, salieron a las calles para hacer cumplir un cierre y un bloqueo de protesta. Los activistas erigieron barricadas, bloquearon carreteras con neumáticos en llamas y lanzaron ladrillos contra el personal de seguridad. Según informes de los medios locales y funcionarios de salud, las fuerzas de seguridad respondieron abriendo fuego y desplegando gases lacrimógenos y cargas de porra para despejar las carreteras. Los enfrentamientos resultaron en múltiples muertes y decenas de heridos, y muchas víctimas sufrieron heridas de bala. Los disturbios fueron desencadenados por las tensiones en torno al planeado regreso de la ex primera ministra Sheikh Hasina a Bangladés desde su exilio en la India para finales de diciembre, a pesar de enfrentarse a una condena a muerte en ausencia. En respuesta a los disturbios, las autoridades desplegaron a miles de miembros de las fuerzas de seguridad, endurecieron la seguridad fronteriza y lanzaron detenciones.",
    "demands": [
-    "Levantar la prohibición de las actividades políticas de la Liga Awami",
-    "Apoyar el regreso de la ex primera ministra Sheikh Hasina del exilio"
+    "Levantar la prohibición de las actividades políticas de la Liga Awami"
    ],
-   "response": "Las fuerzas de seguridad abrieron fuego, utilizaron gases lacrimógenos e intentaron despejar los bloqueos de las carreteras. El ministro del Interior, Salahuddin Ahmed, advirtió que las fuerzas del orden tomarían medidas contra los intentos ilegales de perturbar el tránsito.",
+   "response": "El ministro del Interior, Salahuddin Ahmed, advirtió que las fuerzas del orden tomarían medidas contra los intentos ilegales de perturbar el tráfico. Las fuerzas de seguridad desplegaron gases lacrimógenos, porras y munición real para dispersar a los manifestantes, mientras que miles de agentes fueron desplegados posteriormente a nivel nacional.",
    "updates": [
-    "Se desataron enfrentamientos entre las fuerzas de seguridad y simpatizantes de la Liga Awami que bloqueaban carreteras en Gopalganj y Madaripur."
+    "Se produjeron enfrentamientos entre las fuerzas de seguridad y partidarios de la Liga Awami que hacían cumplir un bloqueo de carreteras en Gopalganj y Madaripur.",
+    "Los manifestantes erigieron barricadas e incendiaron restos en la carretera en Gopalganj cuando la Liga Awami anunció una semana de protestas."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "más de 60 heridos, otros 61",
-    "deaths": "Siete muertos"
+    "injuries": "más de 80 heridos",
+    "deaths": "ocho personas han muerto"
    }
   },
   "fr": {
    "title": "Affrontements entre forces de sécurité et partisans de la Ligue Awami à Gopalganj",
    "seoTitle": "Affrontements à Gopalganj liés au retour de Hasina",
    "tea": {
-    "why": "Des manifestants ont manifesté pour exiger que le gouvernement lève l'interdiction des activités politiques de la Ligue Awami et pour soutenir le retour de l'ancienne Première ministre Hasina.",
-    "want": "Lever l'interdiction des activités politiques de la Ligue Awami et permettre le retour de l'ancienne Première ministre Sheikh Hasina.",
-    "changed": "19 déc. : Des affrontements entre les forces de sécurité et des partisans du parti ont fait plusieurs morts et des dizaines de blessés."
+    "why": "Des partisans de la première ministre déchue Sheikh Hasina ont manifesté pour exiger la levée de l'interdiction des activités politiques de la Ligue Awami.",
+    "want": "Lever l'interdiction des activités politiques de la Ligue Awami et protester contre les décès résultant de confrontations antérieures.",
+    "changed": "20 déc. : Des manifestants en colère ont dressé des barricades dimanche et incendié des débris en bord de route à un carrefour clé de Gopalganj après l'annonce par la Ligue Awami d'une semaine de..."
    },
-   "summary": "Les forces de sécurité et des partisans de la Ligue Awami, un parti interdit, se sont affrontés samedi à Gopalganj et dans le district voisin de Madaripur. Des manifestants ont bloqué des axes routiers majeurs en brûlant des pneus et en installant des barricades pour exiger que le gouvernement lève l'interdiction des activités politiques du parti et pour exprimer leur soutien au possible retour d'exil de l'ancienne Première ministre Sheikh Hasina. Des médias locaux et des responsables de la santé ont indiqué que les forces de sécurité avaient ouvert le feu et fait usage de gaz lacrymogènes pour disperser les foules, ce qui a entraîné de multiples morts et des dizaines de blessés. La Ligue Awami a accusé les forces de sécurité d'avoir fait usage d'une force excessive contre des manifestants pacifiques, tandis que les autorités ont défendu leurs actions visant à maintenir la paix et à libérer les routes bloquées.",
+   "summary": "De violents affrontements ont éclaté à Gopalganj et dans le district voisin de Madaripur lorsque des partisans du parti interdit de la Ligue Awami, dirigé par la première ministre déchue Sheikh Hasina, sont descendus dans la rue pour imposer une fermeture et un blocage de protestation. Des militants ont dressé des barricades, bloqué des autoroutes avec des pneus en flammes et jeté des briques sur les forces de l'ordre. Selon des sources médiatiques locales et des responsables de la santé, les forces de sécurité ont riposté en ouvrant le feu et en déployant des gaz lacrymogènes ainsi que des charges de matraque pour dégager les axes routiers. Les affrontements ont fait plusieurs morts et des dizaines de blessés, de nombreuses victimes souffrant de blessures par balle. Les troubles ont été déclenchés par les tensions entourant le projet annoncé de l'ancienne première ministre Sheikh Hasina de regagner le Bangladesh depuis son exil en Inde d'ici la fin du mois de décembre, bien qu'elle soit sous le coup d'une condamnation à mort par contumace. En réponse aux troubles, les autorités ont déployé des milliers de membres des forces de sécurité, renforcé la sécurité aux frontières et procédé à des arrestations.",
    "demands": [
-    "Lever l'interdiction des activités politiques de la Ligue Awami",
-    "Soutenir le retour d'exil de l'ancienne Première ministre Sheikh Hasina"
+    "Lever l'interdiction des activités politiques de la Ligue Awami"
    ],
-   "response": "Les forces de sécurité ont ouvert le feu, utilisé du gaz lacrymogène et tenté de dégager les blocages routiers. Le ministre de l'Intérieur, Salahuddin Ahmed, a prévenu que les forces de l'ordre prendraient des mesures contre les tentatives illégales de perturber la circulation.",
+   "response": "Le ministre de l'Intérieur, Salahuddin Ahmed, a averti que les services de l'ordre prendraient des mesures contre les tentatives illégales de perturber la circulation. Les forces de sécurité ont déployé des gaz lacrymogènes, des matraques et des tirs à balles réelles pour disperser les manifestants, tandis que des milliers d'agents ont ensuite été déployés à l'échelle nationale.",
    "updates": [
-    "Des affrontements ont éclaté entre les forces de sécurité et des partisans de la Ligue Awami bloquant des routes à Gopalganj et Madaripur."
+    "Des affrontements ont éclaté entre les forces de sécurité et des partisans de la Ligue Awami qui imposaient un blocus routier à Gopalganj et Madaripur.",
+    "Des manifestants ont dressé des barricades et incendié des débris en bord de route à Gopalganj alors que la Ligue Awami annonçait une semaine de protestations."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "plus de 60 blessés, 61 autres",
-    "deaths": "Sept tués"
+    "injuries": "plus de 80 blessés",
+    "deaths": "huit personnes sont décédées"
    }
   },
   "de": {
-   "title": "Sicherheitskräfte und Anhänger der Awami-Liga prallen in Gopalganj aufeinander",
-   "seoTitle": "Zusammenstöße in Gopalganj wegen Hasina-Rückkehr",
+   "title": "Sicherheitskräfte und Awami-Liga-Anhänger prallen in Gopalganj aufeinander",
+   "seoTitle": "Gopalganj: Zusammenstöße wegen Hasina-Rückkehr",
    "tea": {
-    "why": "Demonstranten protestierten, um zu fordern, dass die Regierung das Verbot der politischen Aktivitäten der Awami-Liga aufhebt, und um die Rückkehr der ehemaligen Premierministerin Hasina zu unterstützen.",
-    "want": "Das Verbot der politischen Aktivitäten der Awami-Liga aufheben und die Rückkehr der ehemaligen Premierministerin Sheikh Hasina ermöglichen.",
-    "changed": "19. Dez.: Zusammenstöße zwischen Sicherheitskräften und Parteianhängern forderten mehrere Tote und Dutzende Verletzte."
+    "why": "Anhänger der gestürzten Premierministerin Sheikh Hasina protestierten, um die Aufhebung des Verbots der politischen Aktivitäten der Awami-Liga zu fordern.",
+    "want": "Das Verbot der politischen Aktivitäten der Awami-Liga aufheben und gegen die aus früheren Konfrontationen resultierenden Todesfälle protestieren.",
+    "changed": "20. Dez.: Wütende Demonstranten errichteten am Sonntag Barrikaden und zündeten Straßenschutt an einer wichtigen Kreuzung in Gopalganj an, nachdem die Awami-Liga eine Woche angekündigt hatte..."
    },
-   "summary": "Sicherheitskräfte und Anhänger der verbotenen Awami-Liga stießen am Samstag in Gopalganj und dem benachbarten Distrikt Madaripur zusammen. Demonstranten blockierten wichtige Autobahnen, indem sie Reifen verbrannten und Barrikaden errichteten, um zu fordern, dass die Regierung das Verbot der politischen Aktivitäten der Partei aufhebt, und um ihre Unterstützung für eine mögliche Rückkehr der ehemaligen Premierministerin Sheikh Hasina aus dem Exil auszudrücken. Lokale Medien und Gesundheitsbeamte berichteten, dass Sicherheitskräfte das Feuer eröffneten und Tränengas einsetzten, um die Menschenmengen zu zerstreuen, was zu mehreren Todesfällen und Dutzenden Verletzten führte. Die Awami-Liga warf den Sicherheitskräften vor, unverhältnismäßige Gewalt gegen friedliche Demonstrierende angewendet zu haben, während die Behörden ihr Vorgehen verteidigten, um den Frieden zu wahren und die blockierten Autobahnen freizuräumen.",
+   "summary": "In Gopalganj und dem benachbarten Madaripur kam es zu gewaltsamen Auseinandersetzungen, als Anhänger der verbotenen Awami-Liga der gestürzten Premierministerin Sheikh Hasina auf die Straßen gingen, um einen Shutdown und eine Protestblockade durchzusetzen. Aktivisten errichteten Barrikaden, blockierten Autobahnen mit brennenden Reifen und warfen Ziegelsteine auf Sicherheitskräfte. Berichten lokaler Medien und Gesundheitsbeamten zufolge reagierten die Sicherheitskräfte mit dem Einsatz von Schusswaffen, Tränengas und Schlagstöcken, um die Straßen zu räumen. Die Zusammenstöße forderten mehrere Todesfälle und Dutzende Verletzte, wobei viele Opfer Schusswunden erlitten. Die Unruhen wurden durch Spannungen im Zusammenhang mit dem angekündigten Plan der ehemaligen Premierministerin Sheikh Hasina ausgelöst, bis Ende Dezember aus dem indischen Exil nach Bangladesch zurückzukehren, obwohl sie in Abwesenheit zum Tode verurteilt wurde. Als Reaktion auf die Unruhen entsandten die Behörden Tausende Sicherheitskräfte, verschärften die Grenzsicherheit und leiteten Festnahmen ein.",
    "demands": [
-    "Das Verbot der politischen Aktivitäten der Awami-Liga aufheben",
-    "Die Rückkehr der ehemaligen Premierministerin Sheikh Hasina aus dem Exil unterstützen"
+    "Das Verbot der politischen Aktivitäten der Awami-Liga aufheben"
    ],
-   "response": "Sicherheitskräfte eröffneten das Feuer, setzten Tränengas ein und versuchten, Autobahnblockaden zu räumen. Innenminister Salahuddin Ahmed warnte, dass die Strafverfolgungsbehörden gegen ungesetzliche Versuche vorgehen würden, den Verkehr zu stören.",
+   "response": "Innenminister Salahuddin Ahmed warnte, dass die Strafverfolgungsbehörden gegen rechtswidrige Versuche zur Störung des Verkehrs vorgehen würden. Die Sicherheitskräfte setzten Tränengas, Schlagstöcke und scharfe Munition ein, um die Demonstranten auseinanderzutreiben, während im Anschluss Tausende Einsatzkräfte landesweit stationiert wurden.",
    "updates": [
-    "In Gopalganj und Madaripur kam es zu Zusammenstößen zwischen Sicherheitskräften und Anhängern der Awami-Liga, die Autobahnen blockierten."
+    "In Gopalganj und Madaripur kam es zu Zusammenstößen zwischen Sicherheitskräften und Anhängern der Awami-Liga, die eine Autobahnblockade durchsetzten.",
+    "Demonstranten errichteten Barrikaden und zündeten Straßenschutt in Gopalganj an, als die Awami-Liga eine Protestwoche ankündigte."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "mehr als 60 Verletzte, 61 weitere",
-    "deaths": "Sieben Getötete"
+    "injuries": "mehr als 80 Verletzte",
+    "deaths": "acht Menschen sind gestorben"
    }
   },
   "it": {
-   "title": "Forze di sicurezza e sostenitori della Lega Awami si scontrano a Gopalganj",
+   "title": "Scontri a Gopalganj tra le forze di sicurezza e i sostenitori della Lega Awami",
    "seoTitle": "Scontri a Gopalganj per il ritorno di Hasina",
    "tea": {
-    "why": "I manifestanti hanno protestato per chiedere che il governo rimuova il bando sulle attività politiche della Lega Awami e per sostenere il ritorno dell'ex prima ministra Hasina.",
-    "want": "Rimuovere il bando sulle attività politiche della Lega Awami e consentire il ritorno dell'ex prima ministra Sheikh Hasina.",
-    "changed": "19 dic.: Scontri tra forze di sicurezza e sostenitori del partito hanno provocato diversi morti e decine di feriti."
+    "why": "I sostenitori della deposta prima ministra Sheikh Hasina hanno protestato per chiedere la revoca del bando sulle attività politiche della Lega Awami.",
+    "want": "Revocare il bando sulle attività politiche della Lega Awami e protestare contro i decessi derivanti dai precedenti scontri.",
+    "changed": "20 dic: I manifestanti infuriati hanno eretto barricate domenica e dato alle fiamme detriti stradali in un importante incrocio a Gopalganj dopo che la Lega Awami ha annunciato una settimana di..."
    },
-   "summary": "Le forze di sicurezza e i sostenitori della bandita Lega Awami si sono scontrati sabato a Gopalganj e nel distretto limitrofo di Madaripur. I manifestanti hanno bloccato le principali autostrade bruciando pneumatici e installando barricate per chiedere che il governo rimuova il bando sulle attività politiche del partito e per esprimere sostegno al possibile ritorno dall'esilio dell'ex prima ministra Sheikh Hasina. Media locali e funzionari sanitari hanno riferito che il personale di sicurezza ha aperto il fuoco e usato gas lacrimogeni per disperdere le folle, causando molteplici morti e decine di feriti. La Lega Awami ha accusato le forze di sicurezza di aver usato una forza eccessiva contro manifestanti pacifici, mentre le autorità hanno difeso le loro azioni per mantenere la pace e liberare le autostrade bloccate.",
+   "summary": "Violenti scontri sono scoppiati a Gopalganj e nella vicina Madaripur quando i sostenitori della Lega Awami, il partito messo al bando della deposta prima ministra Sheikh Hasina, sono scesi in piazza per imporre una chiusura e un blocco di protesta. Gli attivisti hanno eretto barricate, bloccato autostrade con pneumatici in fiamme e lanciato mattoni contro il personale di sicurezza. Secondo i resoconti dei media locali e i funzionari sanitari, le forze di sicurezza hanno risposto aprendo il fuoco e impiegando gas lacrimogeni e cariche di manganello per sgomberare le strade. Gli scontri hanno causato numerosi morti e decine di feriti, con molte vittime che hanno riportato ferite da arma da fuoco. I disordini sono stati innescati dalle tensioni relative al piano annunciato dall'ex prima ministra Sheikh Hasina di fare ritorno in Bangladesh dall'esilio in India entro la fine di dicembre, nonostante debba affrontare una condanna a morte in contumacia. In risposta ai disordini, le autorità hanno schierato migliaia di agenti delle forze di sicurezza, inasprito i controlli alle frontiere e avviato arresti.",
    "demands": [
-    "Rimuovere il bando sulle attività politiche della Lega Awami",
-    "Sostenere il ritorno dall'esilio dell'ex prima ministra Sheikh Hasina"
+    "Revocare il bando sulle attività politiche della Lega Awami"
    ],
-   "response": "Le forze di sicurezza hanno aperto il fuoco, usato gas lacrimogeni e tentato di sgombrare i blocchi stradali autostradali. Il ministro dell'Interno Salahuddin Ahmed ha avvertito che le forze dell'ordine intraprenderanno azioni contro i tentativi illegali di interrompere la circolazione.",
+   "response": "Il ministro dell'Interno Salahuddin Ahmed ha avvertito che le agenzie di applicazione della legge avrebbero preso provvedimenti contro i tentativi illegali di interrompere il traffico. Le forze di sicurezza hanno impiegato gas lacrimogeni, manganelli e munizioni vere per disperdere i manifestanti, mentre migliaia di agenti sono stati successivamente dispiegati a livello nazionale.",
    "updates": [
-    "Sono scoppiati scontri tra le forze di sicurezza e i sostenitori della Lega Awami che bloccavano le autostrade a Gopalganj e Madaripur."
+    "Sono scoppiati scontri tra le forze di sicurezza e i sostenitori della Lega Awami che imponevano un blocco autostradale a Gopalganj e Madaripur.",
+    "I manifestanti hanno eretto barricate e dato alle fiamme detriti stradali a Gopalganj mentre la Lega Awami annunciava una settimana di protestas."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "più di 60 feriti, altri 61",
-    "deaths": "Sette uccisi"
+    "injuries": "più di 80 feriti",
+    "deaths": "otto persone sono morte"
    }
   },
   "pt": {
    "title": "Forças de segurança e apoiantes da Liga Awami entram em confronto em Gopalganj",
    "seoTitle": "Confrontos em Gopalganj devido ao regresso de Hasina",
    "tea": {
-    "why": "Os manifestantes protestaram para exigir que o governo levantasse a proibição das atividades políticas da Liga Awami e para apoiar o regresso da antiga primeira-ministra Hasina.",
-    "want": "Levantar a proibição das atividades políticas da Liga Awami e permitir o regresso da antiga primeira-ministra Sheikh Hasina.",
-    "changed": "19 de dez.: Confrontos entre forças de segurança e apoiantes do partido deixaram vários mortos e dezenas de feridos."
+    "why": "Apoiantes da deposta primeira-ministra Sheikh Hasina protestaram para exigir o levantamento da proibição das atividades políticas da Liga Awami.",
+    "want": "Levantar a proibição das atividades políticas da Liga Awami e protestar contra as mortes resultantes de confrontos anteriores.",
+    "changed": "20 dez.: Manifestantes revoltados ergueram barricadas no domingo e incendiaram detritos na estrada num cruzamento importante em Gopalganj, depois de a Liga Awami ter anunciado uma semana de..."
    },
-   "summary": "As forças de segurança e apoiantes da banida Liga Awami entraram em confronto em Gopalganj e no distrito vizinho de Madaripur no sábado. Os manifestantes bloquearam as principais autoestradas queimando pneus e montando barricadas para exigir que o governo levantasse a proibição das atividades políticas do partido e para expressar apoio ao possível regresso do exílio da antiga primeira-ministra Sheikh Hasina. Os meios de comunicação locais e funcionários da saúde relataram que o pessoal de segurança abriu fogo e usou gás lacrimogéneo para dispersar as multidões, resultando em várias mortes e dezenas de feridos. A Liga Awami acusou as forças de segurança de usar força excessiva contra manifestantes pacíficos, enquanto as autoridades defenderam as suas ações para manter a paz e desimpedir as autoestradas bloqueadas.",
+   "summary": "Violentos confrontos eclodiram em Gopalganj e na vizinha Madaripur quando apoiantes do partido banido Liga Awami, da deposta primeira-ministra Sheikh Hasina, saíram à rua para impor um encerramento e um bloqueio de protesto. Os ativistas ergueram barricadas, bloquearam autoestradas com pneus a arder e atiraram tijolos contra o pessoal de segurança. De acordo com relatos dos meios de comunicação social locais e responsáveis de saúde, as forças de segurança responderam abrindo fogo e utilizando gás lacrimogéneo e cargas de cassetete para desimpedir as estradas. Os confrontos resultaram em várias mortes e dezenas de feridos, com muitas vítimas a sofrerem ferimentos de arma de fogo. A agitação foi desencadeada pelas tensões em torno do plano anunciado pela antiga primeira-ministra Sheikh Hasina de regressar ao Bangladexe a partir do seu exílio na Índia até ao final de dezembro, apesar de enfrentar uma sentença de morte à revelia. Em resposta à agitação, as autoridades mobilizaram milhares de efetivos das forças de segurança, apertaram a segurança fronteiriça e iniciaram detenções.",
    "demands": [
-    "Levantar a proibição das atividades políticas da Liga Awami",
-    "Apoiar o regresso do exílio da antiga primeira-ministra Sheikh Hasina"
+    "Levantar a proibição das atividades políticas da Liga Awami"
    ],
-   "response": "As forças de segurança abriram fogo, usaram gás lacrimogéneo e tentaram desimpedir os bloqueios de autoestradas. O ministro da Administração Interna, Salahuddin Ahmed, alertou que a aplicação da lei tomaria medidas contra tentativas ilegais de perturbar a circulação.",
+   "response": "O ministro da Administração Interna, Salahuddin Ahmed, alertou que as agências de aplicação da lei tomariam medidas contra tentativas ilegais de perturbar o tráfego. As forças de segurança utilizaram gás lacrimogéneo, cassetetes e munições reais para dispersar os manifestantes, enquanto milhares de efetivos foram posteriormente destacados a nível nacional.",
    "updates": [
-    "Desencadearam-se confrontos entre as forças de segurança e apoiantes da Liga Awami que bloqueavam autoestradas em Gopalganj e Madaripur."
+    "Eclodiram confrontos entre as forças de segurança e apoiantes da Liga Awami que impunham um bloqueio rodoviário em Gopalganj e Madaripur.",
+    "Os manifestantes ergueram barricadas e incendiaram detritos na estrada em Gopalganj quando a Liga Awami anunciou uma semana de protestos."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "mais de 60 feridos, outros 61",
-    "deaths": "Sete mortos"
+    "injuries": "mais de 80 feridos",
+    "deaths": "oito pessoas morreram"
    }
   },
   "nl": {
-   "title": "Veiligheidstroepen en aanhangers van de Awami-liga botsen in Gopalganj",
-   "seoTitle": "Botsingen in Gopalganj om terugkeer Hasina",
+   "title": "Veiligheidstroepen en supporters van Awami-liga slagsveld in Gopalganj",
+   "seoTitle": "Gopalganj: botsingen om terugkeer Hasina",
    "tea": {
-    "why": "Demonstranten protesteerden om te eisen dat de regering het verbod op de politieke activiteiten van de Awami-liga opheft en om de terugkeer van oud-premier Hasina te steunen.",
-    "want": "Het verbod op de politieke activiteiten van de Awami-liga opheffen en de terugkeer van oud-premier Sheikh Hasina mogelijk maken.",
-    "changed": "19 dec.: Botsingen tussen veiligheidstroepen en partijaanhangers lieten meerdere doden en tientallen gewonden achter."
+    "why": "Aanhangers van de afgezette premier Sheikh Hasina protesteerden om opheffing te eisen van het verbod op de politieke activiteiten van de Awami-liga.",
+    "want": "Het verbod op de politieke activiteiten van de Awami-liga opheffen en protesteren tegen de doden als gevolg van eerdere confrontaties.",
+    "changed": "20 dec.: Boze demonstranten wierpen zondag barricades op en staken wegpuin in brand op een belangrijk kruispunt in Gopalganj nadat de Awami-liga een week van..."
    },
-   "summary": "Veiligheidstroepen en aanhangers van de verboden Awami-liga botsten zaterdag in Gopalganj en het naburige district Madaripur. Demonstranten blokkeerden grote snelwegen door banden te verbranden en barricades op te werpen om te eisen dat de regering het verbod op de politieke activiteiten van de partij opheft en om steun te betuigen aan de mogelijke terugkeer uit ballingschap van oud-premier Sheikh Hasina. Lokale media en gezondheidsfunctionarissen meldden dat beveiligingspersoneel het vuur opende en traangas gebruikte om de menigten uiteen te jagen, wat resulteerde in meerdere sterfgevallen en tientallen gewonden. De Awami-liga beschuldigde de veiligheidstroepen ervan buitensporig geweld te hebben gebruikt tegen vredesdemonstranten, terwijl de autoriteiten hun optreden verdedigden om de vrede te handhaven en de geblokkeerde snelwegen vrij te maken.",
+   "summary": "In Gopalganj en het naburige Madaripur braken heftige confrontaties uit toen aanhangers van de verboden Awami-ligapartij van de afgezette premier Sheikh Hasina de straat op gingen om een shutdown en een protestblokkade af te dwingen. Activisten wierpen barricades op, blokkeerden snelwegen met brandende banden en gooiden stenen naar beveiligingspersoneel. Volgens lokale mediaverslagen en gezondheidsambtenaren reageerden de veiligheidstroepen door het vuur te openen en traangas en wapenstokken in te zetten om de wegen vrij te maken. De botsingen resulteerden in meerdere doden en tientallen gewonden, waarbij veel slachtoffers schotwonden opliepen. De onrust werd aangewakkerd door spanningen rond het aangekondigde plan van voormalig premier Sheikh Hasina om tegen het einde van december vanuit ballingschap in India terug te keren naar Bangladesh, ondanks het feit dat zij bij verstek ter dood is veroordeeld. Als reactie op de onrust zetten de autoriteiten duizenden veiligheidstroepen in, scherpten zij de grensbeveiliging aan en gingen zij over tot arrestaties.",
    "demands": [
-    "Het verbod op de politieke activiteiten van de Awami-liga opheffen",
-    "De terugkeer van oud-premier Sheikh Hasina uit ballingschap steunen"
+    "Het verbod op de politieke activiteiten van de Awami-liga opheffen"
    ],
-   "response": "Veiligheidstroepen openden het vuur, gebruikten traangas en probeerden snelwegblokkades op te ruimen. Minister van Binnenlandse Zaken Salahuddin Ahmed waarschuwde dat de wetshandhaving actie zou ondernemen tegen illegale pogingen om het verkeer te ontwrichten.",
+   "response": "Minister van Binnenlandse Zaken Salahuddin Ahmed waarschuwde dat de wetshandhavingsinstanties zouden optreden tegen onwettige pogingen om het verkeer te ontwrichten. Veiligheidstroepen zetten traangas, wapenstokken en scherpe munitie in om demonstranten uiteen te jagen, waarna landelijk duizenden manschappen werden ingezet.",
    "updates": [
-    "Er zijn botsingen uitgebroken tussen veiligheidstroepen en aanhangers van de Awami-liga die snelwegen blokkeerden in Gopalganj en Madaripur."
+    "Er braken gevechten uit tussen veiligheidstroepen en supporters van de Awami-liga die een snelwegblokkade afdwongen in Gopalganj en Madaripur.",
+    "Demonstranten wierpen barricades op en staken wegpuin in brand in Gopalganj toen de Awami-liga een week van protesten aankondigde."
    ],
    "conflicts": [],
    "numbers": {
-    "injuries": "meer dan 60 gewonden, 61 anderen",
-    "deaths": "Zeven gedood"
+    "injuries": "ruim 80 gewonden",
+    "deaths": "acht mensen zijn om het leven gekomen"
    }
   }
- },
- "endedOn": "2026-12-19"
+ }
 }
