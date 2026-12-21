@@ -26,78 +26,86 @@
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
-  "serious"
+  "serious",
+  "sources-disagree"
  ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters are demonstrating against the rising cost of living and government policies as the Christmas holidays begin.",
-  "want": "Demonstrators demand better living conditions and continued economic relief from the government.",
-  "changed": "Dec 20: Interior Ministry reported 73,000 demonstrators nationwide and over 660 arrests following clashes and banned marches."
+  "why": "Protesters took to the streets to voice anger over the rising cost of living and other grievances.",
+  "want": "Demonstrators demanded better living standards and action against high costs.",
+  "changed": "Dec 19: Police deployed 70,000 officers nationwide, used tear gas to disperse crowds, and arrested over 660 people following court bans on marches."
  },
- "summary": "On December 19, 2026, unions, student groups, and Yellow Vests organized cost-of-living protests across France, including in Paris, coinciding with the start of the Christmas school holidays. Authorities classified the day as high risk and deployed 70,000 police officers nationwide. Courts banned march routes in city centers, including Paris, allowing only a static gathering in the eastern Vincennes area, though small crowds and youth groups still defied the bans to stage unauthorized marches. Security forces used tear gas, batons, and issued fines to disperse protesters. Interior Minister Laurent Nunez stated that security measures worked despite violent incidents and attempts to loot shops, while traders reported a significant drop in Christmas sales.",
+ "summary": "Labor unions, student organisations, and Yellow Vests activists organised a nationwide day of action on December 19, 2026, to protest the high cost of living. In Paris, authorities banned the planned march from Place de la République to Place de la Nation, permitting only a static gathering in the eastern district, though small crowds defied the restrictions and staged spontaneous marches. Security forces deployed heavily, using tear gas, batons, and conducting thousands of checks. According to the Ministry of the Interior, 73,000 people protested nationwide, including 5,500 in Paris, while unions estimated over 100,000 participants across France. Clashes and attempts to breach city centers led to more than 660 arrests nationwide.",
  "organizers": [
   "CGT Paris",
   "Unef",
-  "Yellow Vests coordination",
+  "coordination des gilets jaunes",
   "Solidaires"
  ],
  "demands": [
-  "Noël pour tous et toutes",
-  "Better cost-of-living measures"
+  "Take action against the high cost of living",
+  "Noël pour tous et toutes"
  ],
- "response": "According to the Interior Ministry, 70,000 police and gendarmes were deployed nationwide. Minister Laurent Nuñez stated that security forces were uncompromising against unauthorized marches. Police used tear gas, baton charges, and carried out thousands of checks, resulting in hundreds of arrests across the country.",
+ "response": "According to sources, the French government deployed 70,000 police officers and security personnel. Courts banned marches in central areas of major cities, and security forces used tear gas, batons, and mass checks to disperse crowds. Interior Minister Laurent Nuñez stated that security measures worked perfectly.",
  "numbers": {
   "crowd": {
    "value": 5500,
-   "text": "5,500 in Paris",
+   "text": "5,500 in Paris according to the Ministry of the Interior",
    "sources": [
+    5,
     7,
+    9,
     10
    ]
   },
   "arrests": {
    "value": 662,
-   "text": "662 people",
+   "text": "more than 660 people arrested nationwide",
    "sources": [
-    11,
-    12,
-    13,
-    14
+    7,
+    10
    ]
   }
  },
  "updates": [
   {
+   "at": "2026-12-11",
+   "text": "Calls to mobilise on December 19 increased across social media platforms like TikTok and Instagram.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "at": "2026-12-17",
+   "text": "Intelligence services noted rising tensions as encrypted messaging groups discussed tactics and targeted authorities.",
+   "sources": [
+    3
+   ]
+  },
+  {
    "at": "2026-12-18",
-   "text": "The Paris administrative court rejected an appeal by organizers against the police prefecture's ban on the planned march route.",
+   "text": "The Paris administrative court rejected an appeal by organisers against the police ban on the planned march route.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-19",
-   "text": "Authorities deployed 70,000 police and gendarmes nationwide, banning marches in central city areas over fears of violence and looting.",
+   "text": "Authorities deployed 70,000 police officers, banned city-centre demonstrations, and dispersed crowds with tear gas.",
    "sources": [
-    3,
     5,
-    7
-   ]
-  },
-  {
-   "at": "2026-12-19",
-   "text": "Police used tear gas and batons to disperse small groups holding unauthorized gatherings in Paris and other cities.",
-   "sources": [
     7,
-    10
+    9
    ]
   },
   {
    "at": "2026-12-20",
-   "text": "The Interior Ministry confirmed nationwide turnout at 73,000 and total arrests exceeding 660 people.",
+   "text": "The Ministry of the Interior confirmed that 73,000 people protested nationwide and over 660 individuals were arrested.",
    "sources": [
-    9,
-    10
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -118,99 +126,73 @@
   },
   {
    "n": 3,
-   "url": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html",
-   "publisher": "franceinfo.fr",
-   "title": "A quoi faut-il s'attendre pour la journ&eacute;e de mobilisation du 19 d&eacute;cembre, jug&eacute;e &agrave; \"haut risque\" par Laurent Nu&ntilde;ez ?",
-   "publishedAt": "2026-12-17T14:40:30.000Z"
+   "url": "https://www.lefigaro.fr/actualite-france/saccage-de-l-elysee-et-recettes-de-cocktails-molotov-plongee-dans-les-conversations-cryptees-des-manifestants-qui-preparent-le-19-decembre-20261217",
+   "publisher": "lefigaro.fr",
+   "title": "«Saccage de l’Élysée» et recettes de cocktails Molotov : plongée dans les conversations cryptées des manifestants qui préparent le 19 décembre",
+   "publishedAt": "2026-12-17T14:45:00.000Z"
   },
   {
    "n": 4,
-   "url": "https://www.lefigaro.fr/actualite-france/manifestation-du-19-decembre-70-000-forces-de-l-ordre-deployees-en-france-nous-serons-absolument-intraitables-met-en-garde-laurent-nunez-20261218",
-   "publisher": "lefigaro.fr",
-   "title": "Manifestations du 19 décembre : «Nous serons absolument intraitables», met en garde Laurent Nuñez",
-   "publishedAt": "2026-12-18T10:56:02.000Z"
+   "url": "https://www.sudouest.fr/societe/greves-et-manifestations/direct-manifestations-du-19-decembre-pas-grand-chose-a-voir-avec-le-mouvement-lyceen-selon-le-gouvernement-qui-prevoit-un-gros-dispositif-31966233.php",
+   "publisher": "sudouest.fr",
+   "title": "Manifestations du 19 décembre : “pas grand-chose à voir avec le mouvement lycéen” selon le gouvernement qui prévoit un “gros dispositif”",
+   "publishedAt": "2026-12-18T11:22:24.000Z"
   },
   {
    "n": 5,
-   "url": "https://n1info.rs/svet/francuske-vlasti-rasporedile-sirom-zemlje-70000-policajaca-zbog-protesta-protiv-rasta-troskova-zivota/",
-   "publisher": "n1info.rs",
-   "title": "Francuske vlasti rasporedile širom zemlje 70.000 policajaca zbog protesta protiv rasta troškova života",
-   "publishedAt": "2026-12-19T12:15:19.802Z"
+   "url": "https://www.audacy.com/1010wins/news/world/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
+   "publisher": "audacy.com",
+   "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+   "publishedAt": "2026-12-19T12:38:29.000Z"
   },
   {
    "n": 6,
-   "url": "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
-   "publisher": "europapress.es",
-   "title": "Más de 70.000 personas se manifiestan en toda Francia en una jornada que se salda con casi 400 detenciones",
-   "publishedAt": "2026-12-19T18:21:54.000Z"
+   "url": "https://www.newser.com/story/401969/france-deploys-70k-police-officers-amid-more-protests.html",
+   "publisher": "newser.com",
+   "title": "France Deploys 70K Police Officers Amid More Protests",
+   "publishedAt": "2026-12-19T23:00:00.000Z"
   },
   {
    "n": 7,
-   "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living",
-   "publisher": "csmonitor.com",
-   "title": "France deploys 70,000 police as small crowds defy protest ban",
-   "publishedAt": "2026-12-19T21:23:00.000Z"
+   "url": "https://www.dw.com/ru/protesty-vo-francii-desatki-tysac-ucastnikov-sotni-zaderzannyh/a-80267182",
+   "publisher": "dw.com",
+   "title": "На протесты во Франции из-за высокой стоимости жизни вышли 73 тысячи человек, более 660 были задержаны",
+   "publishedAt": "2026-12-19T23:41:05.646Z"
   },
   {
    "n": 8,
-   "url": "https://telex.hu/kulfold/2026/12/20/franciaorszag-tuntetesek-orizetbe-vett-tuntetok-rendorok-zavargasok",
-   "publisher": "telex.hu",
-   "title": "A rendőrség több száz embert vett őrizetbe a franciaországi kormányellenes tüntetéseken",
-   "publishedAt": "2026-12-20T14:53:00.000Z"
-  },
-  {
-   "n": 9,
    "url": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
    "publisher": "euronews.com",
    "title": "France clears protest damage as traders warn of lost Christmas sales",
    "publishedAt": "2026-12-20T15:06:00.000Z"
   },
   {
-   "n": 10,
+   "n": 9,
    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869853",
    "publisher": "taipeitimes.com",
    "title": "French police crack down on pre-Christmas unrest - Taipei Times",
    "publishedAt": "2026-12-20T16:00:00.000Z"
   },
   {
-   "n": 11,
-   "url": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
-   "publisher": "rte.ie",
-   "title": "France deploys heavy security ahead of expected protests",
-   "publishedAt": "2026-12-19T09:06:09.000Z"
-  },
-  {
-   "n": 12,
-   "url": "https://www.tagesspiegel.de/internationales/dpa-sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich--proteste-kleiner-16432232.html",
-   "publisher": "tagesspiegel.de",
-   "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-   "publishedAt": "2026-12-19T19:34:17.000Z"
-  },
-  {
-   "n": 13,
-   "url": "https://taz.de/Zehntausende-demonstrieren-gegen-hohe-Lebenshaltungskosten/!6239984/",
-   "publisher": "taz.de",
-   "title": "Protesttag in Frankreich: Zehntausende demonstrieren gegen hohe Lebenshaltungskosten",
-   "publishedAt": "2026-12-20T08:48:00.000Z"
-  },
-  {
-   "n": 14,
-   "url": "https://report.az/en/other-countries/number-of-detainees-at-demonstrations-in-france-increases-to-662-interior-ministry",
-   "publisher": "report.az",
-   "title": "Number of detainees at demonstrations in France increases to 662 - Interior Ministry",
-   "publishedAt": "2026-12-20T11:27:20.000Z"
+   "n": 10,
+   "url": "https://www.wenweipo.com/a/202612/21/AP6b2836aae4b028ec0198dbd0.html",
+   "publisher": "wenweipo.com",
+   "title": "法國逾7.3萬人抗議生活成本高 警拘662人 - 香港文匯報",
+   "publishedAt": "2026-12-20T20:12:08.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
- "publishers": 14,
- "reports24h": 23,
- "reportsPrev24h": 62,
- "reports48h": 85,
+ "conflicts": [
+  "The Ministry of the Interior stated that 73,000 people participated nationwide, while a union organisation claimed over 100,000 took part."
+ ],
+ "confidence": 0.8,
+ "publishers": 10,
+ "reports24h": 16,
+ "reportsPrev24h": 71,
+ "reports48h": 87,
  "firstSeenAt": "2026-12-10T12:52:21.181Z",
- "lastReportAt": "2026-12-20T20:12:08.000Z",
- "lastCheckedAt": "2026-12-20T23:44:16.808Z",
- "updatedAt": "2026-12-20T23:41:34.959Z",
+ "lastReportAt": "2026-12-21T01:40:47.000Z",
+ "lastCheckedAt": "2026-12-21T03:55:15.160Z",
+ "updatedAt": "2026-12-21T03:52:42.048Z",
  "distinctFrom": [
   "e2838ef5f58",
   "ee08aa06ba4",
@@ -223,174 +205,193 @@
  ],
  "searchedAt": "2026-12-10T16:50:43.969Z",
  "responseSources": [
-  3,
+  5,
   7,
+  8,
   9,
   10
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-20T23:41:34.959Z",
- "summaryOf": "e5f607b82f9d",
+ "summarizedAt": "2026-12-21T03:52:42.048Z",
+ "summaryOf": "415b218b0632",
  "publishedAt": "2026-12-11T16:56:04.164Z",
  "i18n": {
-  "of": "660694e020d417ca",
-  "at": "2026-12-20T23:45:14.669Z",
+  "of": "3cd84c9ad8e12696",
+  "at": "2026-12-21T03:56:25.987Z",
   "tries": 1,
   "es": {
-   "title": "Sindicatos, estudiantes y chalecos amarillos protestan por el coste de la vida en París",
-   "seoTitle": "Protesta por el coste de la vida en París",
+   "title": "Sindicatos, estudiantes y chalecos amarillos protestan por el costo de la vida en París",
+   "seoTitle": "Protesta por costo de vida en París",
    "tea": {
-    "why": "Los manifestantes se manifiestan contra el aumento del coste de la vida y las políticas gubernamentales al comenzar las vacaciones de Navidad.",
-    "want": "Los manifestantes exigen mejores condiciones de vida y una ayuda económica continua por parte del gobierno.",
-    "changed": "20 de dic: El Ministerio del Interior informó de 73.000 manifestantes en todo el país y más de 660 detenciones tras enfrentamientos y marchas prohibidas."
+    "why": "Los manifestantes salieron a las calles para expresar su enojo por el aumento del costo de la vida y otras quejas.",
+    "want": "Los manifestantes exigieron mejores niveles de vida y medidas contra los altos costos.",
+    "changed": "19 de dic.: la policía desplegó 70.000 agentes a nivel nacional, usó gases lacrimógenos para dispersar a las multitudes y detuvo a más de 660 personas tras las prohibiciones judiciales de las marchas."
    },
-   "summary": "El 19 de diciembre de 2026, sindicatos, grupos estudiantiles y chalecos amarillos organizaron protestas por el coste de la vida en toda Francia, incluida París, coincidiendo con el inicio de las vacaciones escolares de Navidad. Las autoridades clasificaron el día como de alto riesgo y desplegaron 70.000 agentes de policía en todo el país. Los tribunales prohibieron las rutas de marcha en los centros de las ciudades, incluida París, permitiendo solo una concentración estática en la zona este de Vincennes, aunque pequeñas multitudes y grupos de jóvenes desafiaron las prohibiciones para organizar marchas no autorizadas. Las fuerzas de seguridad utilizaron gases lacrimógenos, porras e impusieron multas para dispersar a los manifestantes. El ministro del Interior, Laurent Nunez, declaró que las medidas de seguridad funcionaron a pesar de los incidentes violentos y los intentos de saqueo de tiendas, mientras que los comerciantes informaron de una caída significativa en las ventas navideñas.",
+   "summary": "Sindicatos laborales, organizaciones estudiantiles y activistas de los chalecos amarillos organizaron una jornada nacional de acción el 19 de diciembre de 2026 para protestar por el alto costo de la vida. En París, las autoridades prohibieron la marcha planeada desde la plaza de la República hasta la plaza de la Nación, permitiendo únicamente una concentración estática en el distrito oriental, aunque pequeñas multitudes desafiaron las restricciones y organizaron marchas espontáneas. Las fuerzas de seguridad se desplegaron fuertemente, utilizando gases lacrimógenos, porras y realizando miles de controles. Según el Ministerio del Interior, 73.000 personas protestaron a nivel nacional, incluidos 5.500 en París, mientras que los sindicatos estimaron más de 100.000 participantes en toda Francia. Los enfrentamientos y los intentos de irrumpir en los centros urbanos provocaron más de 660 detenciones a nivel nacional.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Mejores medidas contra el coste de la vida"
+    "Tomar medidas contra el alto costo de la vida",
+    "Noël pour tous et toutes"
    ],
-   "response": "Según el Ministerio del Interior, se desplegaron 70.000 policías y gendarmes en todo el país. El ministro Laurent Nuñez declaró que las fuerzas de seguridad fueron intransigentes contra las marchas no autorizadas. La policía utilizó gases lacrimógenos, cargas con porras y llevó a cabo miles de controles, lo que resultó en cientos de detenciones en todo el país.",
+   "response": "Según fuentes, el gobierno francés desplegó 70.000 agentes de policía y personal de seguridad. Los tribunales prohibieron las marchas en las zonas céntricas de las principales ciudades, y las fuerzas de seguridad utilizaron gases lacrimógenos, porras y controles masivos para dispersar a las multitudes. El ministro del Interior, Laurent Nuñez, declaró que las medidas de seguridad funcionaron perfectamente.",
    "updates": [
-    "El tribunal administrativo de París rechazó un recurso de los organizadores contra la prohibición de la prefectura de policía sobre la ruta de marcha prevista.",
-    "Las autoridades desplegaron 70.000 policías y gendarmes en todo el país, prohibiendo las marchas en las zonas centrales de las ciudades por temor a la violencia y los saqueos.",
-    "La policía utilizó gases lacrimógenos y porras para dispersar a pequeños grupos que celebraban concentraciones no autorizadas en París y otras ciudades.",
-    "El Ministerio del Interior confirmó una participación nacional de 73.000 personas y un total de detenciones superior a 660."
+    "Los llamamientos a movilizarse el 19 de diciembre aumentaron en plataformas de redes sociales como TikTok e Instagram.",
+    "Los servicios de inteligencia señalaron crecientes tensiones a medida que grupos de mensajería cifrada discutían tácticas y atacaban a las autoridades.",
+    "El tribunal administrativo de París rechazó un recurso presentado por los organizadores contra la prohibición policial de la ruta de la marcha prevista.",
+    "Las autoridades desplegaron 70.000 policías, prohibieron las manifestaciones en el centro de las ciudades y dispersaron a las multitudes con gases lacrimógenos.",
+    "El Ministerio del Interior confirmó que 73.000 personas protestaron a nivel nacional y más de 660 individuos fueron detenidos."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "El Ministerio del Interior declaró que 73.000 personas participaron a nivel nacional, mientras que una organización sindical afirmó que más de 100.000 tomaron parte."
+   ],
    "numbers": {
-    "crowd": "5.500 en París",
-    "arrests": "662 personas"
+    "crowd": "5.500 en París según el Ministerio del Interior",
+    "arrests": "más de 660 personas detenidas a nivel nacional"
    }
   },
   "fr": {
-   "title": "Syndicats, étudiants et Gilets jaunes manifestent contre le coût de la vie à Paris",
-   "seoTitle": "Manifestation contre le coût de la vie à Paris",
+   "title": "Des syndicats, des étudiants et des Gilets jaunes protestent contre le coût de la vie à Paris",
+   "seoTitle": "Protestation contre le coût de la vie à Paris",
    "tea": {
-    "why": "Les manifestants protestent contre la hausse du coût de la vie et les politiques gouvernementales alors que les vacances de Noël débutent.",
-    "want": "Les manifestants exigent de meilleures conditions de vie et une aide économique continue de la part du gouvernement.",
-    "changed": "20 déc. : Le ministère de l'Intérieur a fait état de 73 000 manifestants dans tout le pays et de plus de 660 arrestations suite à des affrontements et des marches interdites."
+    "why": "Des manifestants sont descendus dans la rue pour exprimer leur colère face à la hausse du coût de la vie et à d'autres griefs.",
+    "want": "Les manifestants ont exigé de meilleures conditions de vie et des mesures contre les coûts élevés.",
+    "changed": "19 déc. : la police a déployé 70 000 agents à l'échelle nationale, a utilisé des gaz lacrymogènes pour disperser les foules et a arrêté plus de 660 personnes à la suite d'interdictions de manifestations prononcées par les tribunaux."
    },
-   "summary": "Le 19 décembre 2026, des syndicats, des groupes étudiants et des Gilets jaunes ont organisé des manifestations contre le coût de la vie à travers la France, notamment à Paris, coïncidant avec le début des vacances scolaires de Noël. Les autorités ont classé la journée comme à haut risque et ont déployé 70 000 policiers dans tout le pays. Les tribunaux ont interdit les itinéraires de manifestation dans les centres-villes, y compris à Paris, n'autorisant qu'un rassemblement statique dans la zone est de Vincennes, bien que de petites foules et des groupes de jeunes aient bravé les interdictions pour organiser des marches non autorisées. Les forces de sécurité ont utilisé des gaz lacrymogènes, des matraques et ont infligé des amendes pour disperser les manifestants. Le ministre de l'Intérieur, Laurent Nunez, a déclaré que les mesures de sécurité avaient fonctionné malgré des incidents violents et des tentatives de pillage de magasins, tandis que les commerçants ont signalé une baisse significative des ventes de Noël.",
+   "summary": "Des syndicats de salariés, des organisations étudiantes et des militants des Gilets jaunes ont organisé une journée d'action nationale le 19 décembre 2026 pour protester contre le coût de la vie élevé. À Paris, les autorités ont interdit la marche prévue de la place de la République à la place de la Nation, n'autorisant qu'un rassemblement statique dans le district de l'est, bien que de petites foules aient défié les restrictions et organisé des marches spontanées. Les forces de sécurité ont été déployées en masse, utilisant des gaz lacrymogènes, des matraques et effectuant des milliers de contrôles. Selon le ministère de l'Intérieur, 73 000 personnes ont manifesté à l'échelle nationale, dont 5 500 à Paris, tandis que les syndicats ont estimé à plus de 100 000 le nombre de participants dans toute la France. Des heurts et des tentatives de percée vers les centres-villes ont entraîné plus de 660 arrestations dans tout le pays.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Meilleures mesures contre le coût de la vie"
+    "Agir contre le coût de la vie élevé",
+    "Noël pour tous et toutes"
    ],
-   "response": "Selon le ministère de l'Intérieur, 70 000 policiers et gendarmes ont été déployés dans tout le pays. Le ministre Laurent Nuñez a déclaré que les forces de sécurité étaient intransigeantes face aux marches non autorisées. La police a utilisé des gaz lacrymogènes, des charges à la matraque et a effectué des milliers de contrôles, entraînant des centaines d'arrestations à travers le pays.",
+   "response": "Selon des sources, le gouvernement français a déployé 70 000 policiers et agents de sécurité. Les tribunaux ont interdit les manifestations dans les zones centrales des grandes villes, et les forces de sécurité ont utilisé des gaz lacrymogènes, des matraques et des contrôles de masse pour disperser les foules. Le ministre de l'Intérieur, Laurent Nuñez, a déclaré que les mesures de sécurité avaient fonctionné à la perfection.",
    "updates": [
-    "Le tribunal administratif de Paris a rejeté un recours des organisateurs contre l'interdiction par la préfecture de police de l'itinéraire de manifestation prévu.",
-    "Les autorités ont déployé 70 000 policiers et gendarmes dans tout le pays, interdisant les manifestations dans les centres-villes par crainte de violences et de pillages.",
-    "La police a utilisé des gaz lacrymogènes et des matraques pour disperser de petits groupes tenant des rassemblements non autorisés à Paris et dans d'autres villes.",
-    "Le ministère de l'Intérieur a confirmé une participation nationale de 73 000 personnes et un total d'arrestations dépassant 660 personnes."
+    "Les appels à la mobilisation pour le 19 décembre se sont multipliés sur les plateformes de réseaux sociaux telles que TikTok et Instagram.",
+    "Les services de renseignement ont noté des tensions croissantes alors que des groupes de messagerie chiffrée discutaient de tactiques et ciblaient les autorités.",
+    "Le tribunal administratif de Paris a rejeté un recours déposé par les organisateurs contre l'interdiction de l'itinéraire de marche prévu par la police.",
+    "Les autorités ont déployé 70 000 policiers, interdit les manifestations dans les centres-villes et dispersé les foules à coups de gaz lacrymogènes.",
+    "Le ministère de l'Intérieur a confirmé que 73 000 personnes avaient manifesté à l'échelle nationale et que plus de 660 individus avaient été arrêtés."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le ministère de l'Intérieur a déclaré que 73 000 personnes avaient participé à l'échelle nationale, tandis qu'une organisation syndicale a affirmé que plus de 100 000 y avaient pris part."
+   ],
    "numbers": {
-    "crowd": "5 500 à Paris",
-    "arrests": "662 personnes"
+    "crowd": "5 500 à Paris selon le ministère de l'Intérieur",
+    "arrests": "plus de 660 personnes arrêtées à l'échelle nationale"
    }
   },
   "de": {
-   "title": "Gewerkschaften, Studenten und Gelbwesten protestieren in Paris gegen Lebenshaltungskosten",
+   "title": "Gewerkschaften, Studierende und Gelbwesten protestieren in Paris gegen die Lebenshaltungskosten",
    "seoTitle": "Protest gegen Lebenshaltungskosten in Paris",
    "tea": {
-    "why": "Die Demonstranten protestieren gegen die steigenden Lebenshaltungskosten und die Regierungspolitik zu Beginn der Weihnachtsferien.",
-    "want": "Die Demonstranten fordern bessere Lebensbedingungen und anhaltende wirtschaftliche Entlastungen durch die Regierung.",
-    "changed": "20. Dez.: Das Innenministerium meldete 73.000 Demonstranten landesweit und über 660 Festnahmen nach Zusammenstößen und verbotenen Märschen."
+    "why": "Demonstranten gingen auf die Straße, um ihrer Wut über die steigenden Lebenshaltungskosten und andere Missstände Luft zu machen.",
+    "want": "Die Demonstranten forderten einen besseren Lebensstandard und Maßnahmen gegen die hohen Kosten.",
+    "changed": "19. Dez.: Die Polizei setzte landesweit 70 000 Beamte ein, setzte Tränengas zur Auflösung von Menschenansammlungen ein und nahm nach gerichtlichen Verboten von Märschen über 660 Personen fest."
    },
-   "summary": "Am 19. Dezember 2026 organisierten Gewerkschaften, Studentengruppen und Gelbwesten in ganz Frankreich, einschließlich Paris, Proteste gegen die Lebenshaltungskosten, die mit dem Beginn der Weihnachtsferien zusammenfielen. Die Behörden stuften den Tag als risikoreich ein und setzten landesweit 70.000 Polizeibeamte ein. Die Gerichte verboten Demonstrationsrouten in den Stadtzentren, einschließlich Paris, und erlaubten nur eine statische Versammlung im östlichen Gebiet von Vincennes, obwohl kleine Menschenmengen und Jugendgruppen die Verbote missachteten, um nicht genehmigte Märsche durchzuführen. Sicherheitskräfte setzten Tränengas, Schlagstöcke und Bußgelder ein, um die Demonstranten zu zerstreuen. Innenminister Laurent Nunez erklärte, dass die Sicherheitsmaßnahmen trotz gewaltsamer Vorfälle und Versuchen, Geschäfte zu plündern, funktioniert hätten, während Händler einen deutlichen Rückgang der Weihnachtsverkäufe meldeten.",
+   "summary": "Gewerkschaften, Studentenorganisationen und Aktivisten der Gelbwesten organisierten am 19. Dezember 2026 einen landesweiten Aktionstag, um gegen die hohen Lebenshaltungskosten zu protestieren. In Paris untersagten die Behörden den geplanten Marsch vom Platz der Republik zum Platz der Nation und erlaubten lediglich eine stationäre Kundgebung im östlichen Stadtteil, obwohl kleine Menschenmengen die Beschränkungen missachteten und spontane Märsche veranstalteten. Die Sicherheitskräfte waren stark präsent und setzten Tränengas sowie Schlagstöcke ein und führten Tausende Kontrollen durch. Nach Angaben des Innenministeriums protestierten landesweit 73 000 Menschen, darunter 5 500 in Paris, während Gewerkschaften von über 100 000 Teilnehmern in ganz Frankreich ausgingen. Zusammenstöße und Versuche, in die Innenstädte vorzudringen, führten landesweit zu mehr als 660 Festnahmen.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Bessere Maßnahmen gegen Lebenshaltungskosten"
+    "Maßnahmen gegen die hohen Lebenshaltungskosten ergreifen",
+    "Noël pour tous et toutes"
    ],
-   "response": "Nach Angaben des Innenministeriums waren landesweit 70.000 Polizisten und Gendarmen im Einsatz. Minister Laurent Nuñez erklärte, dass die Sicherheitskräfte kompromisslos gegen nicht genehmigte Märsche vorgingen. Die Polizei setzte Tränengas und Schlagstockeinsätze ein und führte Tausende von Kontrollen durch, was zu Hunderten von Festnahmen im ganzen Land führte.",
+   "response": "Kreisen zufolge setzte die französische Regierung 70 000 Polizeibeamte und Sicherheitskräfte ein. Gerichte verboten Märsche in den Innenstädten größerer Städte, und die Sicherheitskräfte setzten Tränengas, Schlagstöcke und Massenkontrollen ein, um die Menschenmengen zu zerstreuen. Innenminister Laurent Nuñez erklärte, die Sicherheitsmaßnahmen hätten perfekt funktioniert.",
    "updates": [
-    "Das Verwaltungsgericht von Paris wies eine Beschwerde der Organisatoren gegen das Verbot der geplanten Demonstrationsroute durch die Polizeipräfektur zurück.",
-    "Die Behörden setzten landesweit 70.000 Polizisten und Gendarmen ein und verboten Märsche in zentralen Stadtgebieten aus Angst vor Gewalt und Plünderungen.",
-    "Die Polizei setzte Tränengas und Schlagstöcke ein, um kleine Gruppen bei nicht genehmigten Versammlungen in Paris und anderen Städten zu zerstreuen.",
-    "Das Innenministerium bestätigte eine landesweite Teilnehmerzahl von 73.000 und insgesamt über 660 Festnahmen."
+    "Die Aufrufe zur Mobilisierung am 19. Dezember nahmen auf Social-Media-Plattformen wie TikTok und Instagram zu.",
+    "Nach Angaben von Geheimdiensten nahmen die Spannungen zu, da Gruppen in verschlüsselten Nachrichtendiensten Taktiken besprachen und Behörden ins Visier nahmen.",
+    "Das Pariser Verwaltungsgericht wies eine Beschwerde von Organisatoren gegen das polizeiliche Verbot der geplanten Marschroute ab.",
+    "Die Behörden setzten 70 000 Polizeibeamte ein, verboten Demonstrationen in den Innenstädten und lösten Menschenmengen mit Tränengas auf.",
+    "Das Innenministerium bestätigte, dass landesweit 73 000 Menschen protestierten und über 660 Personen festgenommen wurden."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Das Innenministerium gab an, dass landesweit 73 000 Menschen teilnahmen, während eine Gewerkschaftsorganisation von über 100 000 Teilnehmern sprach."
+   ],
    "numbers": {
-    "crowd": "5.500 in Paris",
-    "arrests": "662 Personen"
+    "crowd": "5 500 in Paris nach Angaben des Innenministeriums",
+    "arrests": "mehr als 660 Personen landesweit festgenommen"
    }
   },
   "it": {
    "title": "Sindacati, studenti e Gilet gialli protestano contro il costo della vita a Parigi",
-   "seoTitle": "Protesta contro il costo della vita a Parigi",
+   "seoTitle": "Protesta costo della vita a Parigi",
    "tea": {
-    "why": "I manifestanti protestano contro l'aumento del costo della vita e le politiche governative all'inizio delle vacanze di Natale.",
-    "want": "I manifestanti chiedono migliori condizioni di vita e continui aiuti economici da parte del governo.",
-    "changed": "20 dic: Il Ministero dell'Interno ha riferito di 73.000 manifestanti a livello nazionale e oltre 660 arresti in seguito a scontri e marce vietate."
+    "why": "I manifestanti sono scesi in piazza per esprimere rabbia per il crescente costo della vita e per altre lamentele.",
+    "want": "I manifestanti hanno chiesto migliori tenore di vita e azioni contro i costi elevati.",
+    "changed": "19 dic.: la polizia ha dispiegato 70.000 agenti a livello nazionale, ha usato gas lacrimogeni per disperdere le folle e ha arrestato oltre 660 persone a seguito dei divieti dei tribunali sui cortei."
    },
-   "summary": "Il 19 dicembre 2026, sindacati, gruppi studenteschi e Gilet gialli hanno organizzato proteste contro il costo della vita in tutta la Francia, inclusa Parigi, in coincidenza con l'inizio delle vacanze scolastiche di Natale. Le autorità hanno classificato la giornata come ad alto rischio e hanno dispiegato 70.000 agenti di polizia a livello nazionale. I tribunali hanno vietato i percorsi di marcia nei centri cittadini, inclusa Parigi, consentendo solo un raduno statico nell'area orientale di Vincennes, sebbene piccole folle e gruppi giovanili abbiano sfidato i divieti per organizzare marce non autorizzate. Le forze di sicurezza hanno utilizzato gas lacrimogeni, manganelli e hanno emesso multe per disperdere i manifestanti. Il ministro dell'Interno, Laurent Nunez, ha dichiarato che le misure di sicurezza hanno funzionato nonostante gli incidenti violenti e i tentativi di saccheggiare i negozi, mentre i commercianti hanno segnalato un calo significativo delle vendite natalizie.",
+   "summary": "Sindacati dei lavoratori, organizzazioni studentesche e attivisti dei Gilet gialli hanno organizzato una giornata di azione nazionale il 19 dicembre 2026 per protestare contro l'alto costo della vita. A Parigi, le autorità hanno vietato la marcia pianificata da Place de la République a Place de la Nation, consentendo solo un raduno statico nel distretto orientale, sebbene piccoli gruppi abbiano sfidato le restrizioni organizzando marce spontanee. Le forze di sicurezza sono state dispiegate massicciamente, usando gas lacrimogeni, manganelli e conducendo migliaia di controlli. Secondo il Ministero dell'Interno, 73.000 persone hanno protestato a livello nazionale, tra cui 5.500 a Parigi, mentre i sindacati hanno stimato oltre 100.000 partecipanti in tutta la Francia. Scontri e tentativi di violare i centri urbani hanno portato a più di 660 arresti a livello nazionale.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Migliori misure contro il costo della vita"
+    "Adottare provvedimenti contro l'alto costo della vita",
+    "Noël pour tous et toutes"
    ],
-   "response": "Secondo il Ministero dell'Interno, 70.000 poliziotti e gendarmi sono stati dispiegati a livello nazionale. Il ministro Laurent Nuñez ha dichiarato che le forze di sicurezza sono state intransigenti contro le marce non autorizzate. La polizia ha utilizzato gas lacrimogeni, cariche con manganelli e ha effettuato migliaia di controlli, portando a centinaia di arresti in tutto il paese.",
+   "response": "Secondo fonti, il governo francese ha dispiegato 70.000 agenti di polizia e personale di sicurezza. I tribunali hanno vietato i cortei nelle aree centrali delle principali città e le forze di sicurezza hanno usato gas lacrimogeni, manganelli e controlli di massa per disperdere le folle. Il ministro dell'Interno Laurent Nuñez ha dichiarato che le misure di sicurezza hanno funzionato perfettamente.",
    "updates": [
-    "Il tribunale amministrativo di Parigi ha respinto un ricorso degli organizzatori contro il divieto della prefettura di polizia sul percorso di marcia pianificato.",
-    "Le autorità hanno dispiegato 70.000 poliziotti e gendarmi a livello nazionale, vietando le marce nelle aree centrali delle città per timore di violenze e saccheggi.",
-    "La polizia ha utilizzato gas lacrimogeni e manganelli per disperdere piccoli gruppi che tenevano raduni non autorizzati a Parigi e in altre città.",
-    "Il Ministero dell'Interno ha confermato una partecipazione nazionale di 73.000 persone e un totale di arresti superiore a 660."
+    "Gli appelli alla mobilitazione per il 19 dicembre sono aumentati sulle piattaforme di social media come TikTok e Instagram.",
+    "I servizi di intelligence hanno notato tensioni crescenti mentre gruppi di messaggistica crittografata discutevano tattiche e prendevano di mira le autorità.",
+    "Il tribunale amministrativo di Parigi ha respinto un ricorso presentato dagli organizzatori contro il divieto della polizia sul percorso della marcia pianificata.",
+    "Le autorità hanno dispiegato 70.000 agenti di polizia, vietato le manifestazioni nei centri cittadini e disperso le folle con gas lacrimogeni.",
+    "Il Ministero dell'Interno ha confermato che 73.000 persone hanno protestato a livello nazionale e oltre 660 individui sono stati arrestati."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Il Ministero dell'Interno ha dichiarato che 73.000 persone hanno partecipato a livello nazionale, mentre un'organizzazione sindacale ha affermato che più di 100.000 vi hanno preso parte."
+   ],
    "numbers": {
-    "crowd": "5.500 a Parigi",
-    "arrests": "662 persone"
+    "crowd": "5.500 a Parigi secondo il Ministero dell'Interno",
+    "arrests": "più di 660 persone arrestate a livello nazionale"
    }
   },
   "pt": {
-   "title": "Sindicatos, estudantes e Coletes Amarelos protestam contra o custo de vida em Paris",
-   "seoTitle": "Protesto contra o custo de vida em Paris",
+   "title": "Sindicatos, estudantes e coletes amarelos protestam contra o custo de vida em Paris",
+   "seoTitle": "Protesto sobre custo de vida em Paris",
    "tea": {
-    "why": "Os manifestantes estão a demonstrar contra o aumento do custo de vida e as políticas governamentais no início das férias de Natal.",
-    "want": "Os manifestantes exigem melhores condições de vida e apoio económico contínuo por parte do governo.",
-    "changed": "20 de dez: O Ministério do Interior reportou 73.000 manifestantes a nível nacional e mais de 660 detenções após confrontos e marchas proibidas."
+    "why": "Manifestantes saíram às ruas para manifestar revolta contra o aumento do custo de vida e outras reivindicações.",
+    "want": "Os manifestantes exigiram melhores condições de vida e medidas contra os custos elevados.",
+    "changed": "19 dez.: a polícia mobilizou 70.000 agentes a nível nacional, usou gás lacrimogéneo para dispersar multidões e deteve mais de 660 pessoas após proibições judiciais de marchas."
    },
-   "summary": "No dia 19 de dezembro de 2026, sindicatos, grupos de estudantes e Coletes Amarelos organizaram protestos contra o custo de vida em toda a França, incluindo em Paris, coincidindo com o início das férias escolares de Natal. As autoridades classificaram o dia como de alto risco e destacaram 70.000 agentes da polícia a nível nacional. Os tribunais proibiram rotas de marcha nos centros das cidades, incluindo Paris, permitindo apenas uma concentração estática na zona leste de Vincennes, embora pequenas multidões e grupos de jovens tenham desafiado as proibições para realizar marchas não autorizadas. As forças de segurança utilizaram gás lacrimogéneo, bastões e emitiram multas para dispersar os manifestantes. O ministro do Interior, Laurent Nunez, afirmou que as medidas de segurança funcionaram apesar dos incidentes violentos e tentativas de pilhagem de lojas, enquanto os comerciantes reportaram uma queda significativa nas vendas de Natal.",
+   "summary": "Sindicatos de trabalhadores, organizações estudantis e ativistas dos coletes amarelos organizaram um dia nacional de ação a 19 de dezembro de 2026 para protestar contra o elevado custo de vida. Em Paris, as autoridades proibiram a marcha planeada da Place de la République até à Place de la Nation, permitindo apenas um comício estático no distrito oriental, embora pequenos grupos tenham desafiado as restrições e realizado marchas espontâneas. As forças de segurança foram fortemente mobilizadas, utilizando gás lacrimogéneo, cassetetes e efetuando milhares de controlos. Segundo o Ministério da Administração Interna, 73.000 pessoas protestaram a nível nacional, incluindo 5.500 em Paris, enquanto os sindicatos estimaram mais de 100.000 participantes em toda a França. Confrontos e tentativas de furar os centros urbanos resultaram em mais de 660 detenções a nível nacional.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Melhores medidas contra o custo de vida"
+    "Tomar medidas contra o elevado custo de vida",
+    "Noël pour tous et toutes"
    ],
-   "response": "Segundo o Ministério do Interior, 70.000 polícias e gendarmes foram destacados a nível nacional. O ministro Laurent Nuñez afirmou que as forças de segurança foram intransigentes contra as marchas não autorizadas. A polícia utilizou gás lacrimogéneo, cargas com bastões e realizou milhares de verificações, resultando em centenas de detenções em todo o país.",
+   "response": "Segundo fontes, o governo francês mobilizou 70.000 polícias e efetivos de segurança. Os tribunais proibiram marchas nas zonas centrais das principais cidades, e as forças de segurança usaram gás lacrimogéneo, cassetetes e controlos em massa para dispersar multidões. O ministro da Administração Interna Laurent Nuñez afirmou que as medidas de segurança funcionaram na perfeição.",
    "updates": [
-    "O tribunal administrativo de Paris rejeitou um recurso dos organizadores contra a proibição da prefeitura de polícia sobre a rota de marcha planeada.",
-    "As autoridades destacaram 70.000 polícias e gendarmes a nível nacional, proibindo marchas nas áreas centrais das cidades por receio de violência e pilhagens.",
-    "A polícia utilizou gás lacrimogéneo e bastões para dispersar pequenos grupos que realizavam concentrações não autorizadas em Paris e noutras cidades.",
-    "O Ministério do Interior confirmou uma participação nacional de 73.000 pessoas e um total de detenções superior a 660."
+    "Os apelos à mobilização para 19 de dezembro aumentaram em plataformas de redes sociais como o TikTok e o Instagram.",
+    "Os serviços de informações registaram crescentes tensões à medida que grupos de mensagens encriptadas discutiam táticas e visavam as autoridades.",
+    "O tribunal administrativo de Paris rejeitados um recurso interposto pelos organizadores contra a proibição policial do percurso de marcha planeado.",
+    "As autoridades mobilizaram 70.000 polícias, proibiram manifestações nos centros das cidades e dispersaram multidões com gás lacrimogéneo.",
+    "O Ministério da Administração Interna confirmou que 73.000 pessoas protestaram a nível nacional e mais de 660 indivíduos foram detidos."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "O Ministério da Administração Interna declarou que 73.000 pessoas participaram a nível nacional, enquanto uma organização sindical afirmou que mais de 100.000 tomaram parte."
+   ],
    "numbers": {
-    "crowd": "5.500 em Paris",
-    "arrests": "662 pessoas"
+    "crowd": "5.500 em Paris segundo o Ministério da Administração Interna",
+    "arrests": "mais de 660 pessoas detidas a nível nacional"
    }
   },
   "nl": {
-   "title": "Vakbonden, studenten en Gele Hesjes protesteren tegen kosten van levensonderhoud in Parijs",
-   "seoTitle": "Protest tegen kosten van levensonderhoud in Parijs",
+   "title": "Vakbonden, studenten en gele hesjes protesteren tegen de kosten van het bestaan in Parijs",
+   "seoTitle": "Protest tegen kosten van bestaan in Parijs",
    "tea": {
-    "why": "Demonstranten protesteren tegen de stijgende kosten van levensonderhoud en het overheidsbeleid nu de kerstvakantie begint.",
-    "want": "Demonstranten eisen betere levensomstandigheden en aanhoudende economische steun van de overheid.",
-    "changed": "20 dec: Het Ministerie van Binnenlandse Zaken meldde 73.000 demonstranten landelijk en meer dan 660 arrestaties na botsingen en verboden marsen."
+    "why": "Demonstranten gingen de straat op om woede te uiten over de stijgende kosten van het bestaan en andere grieven.",
+    "want": "Demonstranten eisten betere levensstandaarden en actie tegen de hoge kosten.",
+    "changed": "19 dec.: de politie zette landelijk 70.000 agenten in, gebruikte traangas om menigten uiteen te jagen en arresteerde meer dan 660 personen na een rechterlijk verbod op marsen."
    },
-   "summary": "Op 19 december 2026 organiseerden vakbonden, studentengroepen en Gele Hesjes protesten tegen de kosten van levensonderhoud in heel Frankrijk, inclusief in Parijs, samenvallend met het begin van de kerstvakantie. De autoriteiten classificeerden de dag als hoog risico en zetten 70.000 politieagenten landelijk in. Rechtbanken verboden marsroutes in stadscentra, waaronder Parijs, en stonden alleen een statische bijeenkomst toe in het oostelijke gebied van Vincennes, hoewel kleine menigten en jongerengroepen de verboden trotseerden om ongeautoriseerde marsen te houden. Veiligheidstroepen gebruikten traangas, wapenstokken en deelden boetes uit om demonstranten uiteen te drijven. Minister van Binnenlandse Zaken Laurent Nunez verklaarde dat de veiligheidsmaatregelen werkten ondanks gewelddadige incidenten en pogingen om winkels te plunderen, terwijl handelaren een aanzienlijke daling in de kerstverkoop meldden.",
+   "summary": "Vakbonden, studentenorganisaties en activisten van de gele hesjes organiseerden op 19 december 2026 een landelijke actiedag om te protesteren tegen de hoge kosten van het bestaan. In Parijs verboden de autoriteiten de geplande mars van Place de la République naar Place de la Nation en stond men enkel een statische bijeenkomst toe in het oostelijke district, hoewel kleine groepen de beperkingen negeerden en spontane marsen hielden. De veiligheidstroepen waren massaal aanwezig en gebruikten traangas, wapenstokken en voerden duizenden controles uit. Volgens het Ministerie van Binnenlandse Zaken protesteerden landelijk 73.000 mensen, onder wie 5.500 in Parijs, terwijl vakbonden schatten dat er meer dan 100.000 deelnemers waren in heel Frankrijk. Botsingen en pogingen om stadscentra binnen te dringen leidden landelijk tot meer dan 660 arrestaties.",
    "demands": [
-    "Noël pour tous et toutes",
-    "Betere maatregelen tegen kosten van levensonderhoud"
+    "Onderneem actie tegen de hoge kosten van het bestaan",
+    "Noël pour tous et toutes"
    ],
-   "response": "Volgens het Ministerie van Binnenlandse Zaken werden 70.000 politieagenten en gendarmes landelijk ingezet. Minister Laurent Nuñez verklaarde dat veiligheidstroepen onverzettelijk waren tegen ongeautoriseerde marsen. De politie gebruikte traangas, charges met wapenstokken en voerde duizenden controles uit, wat resulteerde in honderden arrestaties in het hele land.",
+   "response": "Volgens bronnen zette de Franse regering 70.000 politieagenten en veiligheidspersoneel in. Rechtbanken verboden marsen in de centrale gebieden van grote steden en de veiligheidstroepen gebruikten traangas, wapenstokken en massale controles om menigten te verspreiden. Minister van Binnenlandse Zaken Laurent Nuñez verklaarde dat de veiligheidsmaatregelen perfect hadden gewerkt.",
    "updates": [
-    "De administratieve rechtbank van Parijs wees een beroep van organisatoren tegen het verbod van de politieprefectuur op de geplande marsroute af.",
-    "De autoriteiten zetten 70.000 politieagenten en gendarmes landelijk in en verboden marsen in centrale stadsgebieden uit angst voor geweld en plunderingen.",
-    "De politie gebruikte traangas en wapenstokken om kleine groepen uiteen te drijven die ongeautoriseerde bijeenkomsten hielden in Parijs en andere steden.",
-    "Het Ministerie van Binnenlandse Zaken bevestigde een landelijke opkomst van 73.000 en in totaal meer dan 660 arrestaties."
+    "Oproepen om te mobiliseren op 19 december namen toe op sociale mediaplatforms zoals TikTok en Instagram.",
+    "Inlichtingendiensten merkten stijgende spanningen op doordat versleutelde berichteninfrastructuur-groepen tactieken bespraken en autoriteiten viseerden.",
+    "De administratieve rechtbank van Parijs verwierp een beroep van organisatoren tegen het politieverbod op de geplande marsroute.",
+    "De autoriteiten zetten 70.000 politieagenten in, verboden demonstraties in stadscentra en dreven menigten uiteen met traangas.",
+    "Het Ministerie van Binnenlandse Zaken bevestigde dat landelijk 73.000 mensen protesteerden en meer dan 660 personen werden gearresteerd."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Het Ministerie van Binnenlandse Zaken verklaarde dat 73.000 mensen landelijk deelnamen, terwijl een vakbondsorganisatie claimde dat er meer dan 100.000 meededen."
+   ],
    "numbers": {
-    "crowd": "5.500 in Parijs",
-    "arrests": "662 personen"
+    "crowd": "5.500 in Parijs volgens het Ministerie van Binnenlandse Zaken",
+    "arrests": "meer dan 660 mensen landelijk gearresteerd"
    }
   }
  },
