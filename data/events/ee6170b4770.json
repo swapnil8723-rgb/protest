@@ -13,10 +13,11 @@
   "citySlug": "gopalganj",
   "regionSlug": "dhaka-division"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
+  "governance",
   "anti-government",
-  "governance"
+  "police"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-19",
@@ -26,29 +27,29 @@
  "review": "pending",
  "reviewReasons": [
   "serious",
-  "top-10",
-  "sources-disagree"
+  "top-10"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Supporters of the banned Awami League party are protesting to support the return of former Prime Minister Sheikh Hasina from exile.",
-  "want": "The protesters demand the government lift the ban on the Awami League's political activities.",
-  "changed": "Dec 20: The government granted executive magistracy powers to army officers within the Border Guard Bangladesh to manage ongoing unrest."
+  "why": "Protesters demonstrated in support of ousted Prime Minister Sheikh Hasina's planned return to Bangladesh and against the ban on their party.",
+  "want": "Demonstrators demanded that the government lift the ban on the Awami League's political activities.",
+  "changed": "Dec 21: Authorities expanded executive magistracy powers for army officers serving with the Border Guard Bangladesh."
  },
- "summary": "On December 19, 2026, clashes erupted in the Gopalganj and Madaripur districts of Bangladesh between security forces and supporters of the banned Awami League party. The protesters, who were enforcing a blockade on major highways including the Dhaka-Barisal route, were demonstrating in anticipation of the return of former Prime Minister Sheikh Hasina from India. According to reports, security forces used tear gas and gunfire to disperse the crowds. Sources provide varying death tolls, with figures ranging from eight to nine, and nearly 100 people reported injured. The Awami League has accused the government of using excessive force, while the government maintains that the security measures were necessary to maintain public order. Following the violence, the Awami League announced a week of protest actions, and authorities have increased security deployments across multiple districts.",
+ "summary": "On Saturday, December 19, 2026, violent clashes erupted in the central Bangladeshi districts of Gopalganj and Madaripur between security forces and supporters of the banned Awami League party. Party activists had called for a blockade and erected barricades on major highways, such as the Dhaka-Barishal highway, to protest against the government and express support for the anticipated return of ousted former Prime Minister Sheikh Hasina. According to local media, police and security personnel used batons, tear gas, and live ammunition to clear the blockades. Rights groups and local media reported multiple fatalities and dozens of injuries from gunshot wounds. In response, the government deployed thousands of security personnel, tightened border security with India, and expanded the policing powers of army officers serving within the border guard.",
  "organizers": [
   "Awami League"
  ],
  "demands": [
-  "Lift the ban on Awami League political activities"
+  "Lift the ban on the Awami League's political activities"
  ],
- "response": "Home Minister Salahuddin Ahmed stated that law enforcement agencies were tasked with taking action against unlawful attempts to disrupt traffic and maintain security. The government also authorized army officers serving with the Border Guard Bangladesh to exercise executive magistracy powers.",
+ "response": "Security forces deployed tear gas, batons, and live ammunition to clear blockades. The government deployed thousands of security personnel, increased border security, and authorized army officers in the border force to exercise executive magistracy powers.",
  "numbers": {
   "injuries": {
    "value": 100,
-   "text": "nearly 100 people injured",
+   "text": "nearly 100",
    "sources": [
+    9,
     10
    ]
   },
@@ -63,26 +64,35 @@
  "updates": [
   {
    "at": "2026-12-19",
-   "text": "Clashes break out in Gopalganj and Madaripur as Awami League supporters block highways.",
+   "text": "Clashes broke out between security forces and Awami League supporters blockading highways in Gopalganj and Madaripur.",
    "sources": [
-    1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "at": "2026-12-20",
-   "text": "The government authorizes army officers in the Border Guard Bangladesh to exercise executive magistracy powers to manage the unrest.",
+   "text": "The death toll from the Saturday clashes rose to nine, with dozens more hospitalized for gunshot wounds.",
    "sources": [
-    10
+    7,
+    9
    ]
   },
   {
    "at": "2026-12-20",
-   "text": "The Awami League announces a week of protests in response to the deaths.",
+   "text": "The Awami League announced nearly a week of protests across the country in response to the deaths.",
    "sources": [
-    5,
+    6,
     8
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "text": "The government granted executive magistracy powers to army officers serving with the Border Guard Bangladesh until June 2027.",
+   "sources": [
+    9,
+    10
    ]
   }
  ],
@@ -117,24 +127,24 @@
   },
   {
    "n": 5,
+   "url": "https://www.hindustantimes.com/world-news/7-killed-over-80-injured-as-violence-escalates-in-bangladesh-over-sheikh-hasina-s-planned-return-101797736644206.html",
+   "publisher": "hindustantimes.com",
+   "title": "7 killed, over 80 injured as violence escalates in Bangladesh over Sheikh Hasina’s planned return",
+   "publishedAt": "2026-12-20T03:22:05.000Z"
+  },
+  {
+   "n": 6,
    "url": "https://www.justiceinfo.net/en/170644-bangladesh-deploys-security-personnel-after-protest-deaths.html",
    "publisher": "justiceinfo.net",
    "title": "Bangladesh deploys security personnel after protest deaths",
    "publishedAt": "2026-12-20T04:03:04.000Z"
   },
   {
-   "n": 6,
+   "n": 7,
    "url": "https://www.prokerala.com/news/articles/a1851311.html",
    "publisher": "prokerala.com",
    "title": "Bangladesh: Death toll rises to nine after clashes between police, Awami League workers",
    "publishedAt": "2026-12-20T08:30:01.000Z"
-  },
-  {
-   "n": 7,
-   "url": "https://www.orissapost.com/bangladesh-clashes-death-toll-rises-to-nine-in-gopalganj-madaripur/",
-   "publisher": "orissapost.com",
-   "title": "Bangladesh clashes: Death toll rises to nine in Gopalganj, Madaripur - OrissaPOST",
-   "publishedAt": "2026-12-20T09:39:48.000Z"
   },
   {
    "n": 8,
@@ -145,16 +155,16 @@
   },
   {
    "n": 9,
-   "url": "https://www.moneycontrol.com/world/like-jallianwala-bagh-sheikh-hasina-alleges-massacre-in-bangladesh-as-8-die-in-violence-warns-of-counter-blow-article-14108112.html",
-   "publisher": "moneycontrol.com",
-   "title": "‘Like Jallianwala Bagh’: Sheikh Hasina alleges ‘massacre’ in Bangladesh as 8 die in violence, warns of ‘counter-blow’- Moneycontrol.com"
-  },
-  {
-   "n": 10,
    "url": "https://tribune.com.pk/story/2646650/bangladesh-tightens-security-ahead-of-hasinas-possible-return",
    "publisher": "tribune.com.pk",
    "title": "Bangladesh tightens security ahead of Hasina",
    "publishedAt": "2026-12-21T06:26:36.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://www.moneycontrol.com/world/army-gets-sweeping-powers-india-border-fortified-after-deadly-clashses-how-bangladesh-is-preparing-for-sheikh-hasina-s-return-article-14108368.html",
+   "publisher": "moneycontrol.com",
+   "title": "Army gets sweeping powers, India border fortified after deadly clashses: How Bangladesh is preparing for Sheikh Hasina's return- Moneycontrol.com"
   },
   {
    "n": 11,
@@ -164,195 +174,182 @@
    "publishedAt": "2026-12-20T09:23:23.000Z"
   }
  ],
- "conflicts": [
-  "The Awami League claimed 11 people were killed, while the government reported eight deaths.",
-  "Police and hospital officials reported at least nine deaths, while other sources initially reported five, seven, or eight."
- ],
- "confidence": 0.8,
+ "conflicts": [],
+ "confidence": 0.95,
  "publishers": 11,
- "reports24h": 8,
- "reportsPrev24h": 10,
- "reports48h": 18,
+ "reports24h": 6,
+ "reportsPrev24h": 13,
+ "reports48h": 19,
  "firstSeenAt": "2026-12-19T15:53:27.492Z",
- "lastReportAt": "2026-12-21T06:26:36.000Z",
- "lastCheckedAt": "2026-12-21T08:00:36.257Z",
- "updatedAt": "2026-12-21T07:54:21.243Z",
+ "lastReportAt": "2026-12-21T09:00:00.000Z",
+ "lastCheckedAt": "2026-12-21T11:55:51.902Z",
+ "updatedAt": "2026-12-21T11:54:31.744Z",
  "searchedAt": "2026-12-19T19:50:54.129Z",
  "responseSources": [
+  2,
   3,
   5,
-  8,
+  6,
+  9,
   10
  ],
  "seriousInjuries": true,
- "sensitive": true,
- "summarizedAt": "2026-12-21T07:54:21.243Z",
- "summaryOf": "766683858d8c",
+ "sensitive": false,
+ "summarizedAt": "2026-12-21T11:54:31.744Z",
+ "summaryOf": "f2f14b53de0d",
  "publishedAt": "2026-12-19T20:00:25.064Z",
  "i18n": {
-  "of": "48059fa2b4bca796",
-  "at": "2026-12-21T08:00:59.371Z",
+  "of": "dbc87bbaca714cd5",
+  "at": "2026-12-21T11:56:49.550Z",
   "tries": 1,
   "es": {
-   "title": "Enfrentamientos entre fuerzas de seguridad y partidarios de la Liga Awami en Gopalganj y Madaripur",
-   "seoTitle": "Enfrentamientos en Gopalganj por el regreso de Hasina",
+   "title": "Choques entre fuerzas de seguridad y partidarios de la Liga Awami en Gopalganj y Madaripur",
+   "seoTitle": "Choques en Gopalganj por el regreso de Hasina",
    "tea": {
-    "why": "Partidarios del partido prohibido Liga Awami protestan para apoyar el regreso de la ex primera ministra Sheikh Hasina desde el exilio.",
-    "want": "Los manifestantes exigen que el gobierno levante la prohibición de las actividades políticas de la Liga Awami.",
-    "changed": "20 de dic: El gobierno otorgó poderes de magistratura ejecutiva a oficiales del ejército dentro de la Guardia Fronteriza de Bangladesh para gestionar los disturbios en curso."
+    "why": "Los manifestantes protestaron en apoyo del regreso planeado a Bangladés de la ex primera ministra depuesta Sheikh Hasina y en contra de la prohibición de su partido.",
+    "want": "Los manifestantes exigieron que el gobierno levante la prohibición de las actividades políticas de la Liga Awami.",
+    "changed": "21 de diciembre: Las autoridades ampliaron los poderes de magistratura ejecutiva para los oficiales del ejército que sirven en la Guardia Fronteriza de Bangladés."
    },
-   "summary": "El 19 de diciembre de 2026, estallaron enfrentamientos en los distritos de Gopalganj y Madaripur, en Bangladesh, entre las fuerzas de seguridad y partidarios del partido prohibido Liga Awami. Los manifestantes, que bloqueaban carreteras principales, incluida la ruta Dhaka-Barisal, se manifestaban ante la expectativa del regreso de la ex primera ministra Sheikh Hasina desde la India. Según informes, las fuerzas de seguridad utilizaron gases lacrimógenos y disparos para dispersar a las multitudes. Las fuentes ofrecen cifras de muertos variables, que oscilan entre ocho y nueve, y casi 100 personas resultaron heridas. La Liga Awami ha acusado al gobierno de utilizar fuerza excesiva, mientras que el gobierno sostiene que las medidas de seguridad eran necesarias para mantener el orden público. Tras la violencia, la Liga Awami anunció una semana de protestas y las autoridades han aumentado el despliegue de seguridad en varios distritos.",
+   "summary": "El sábado 19 de diciembre de 2026, estallaron violentos enfrentamientos en los distritos del centro de Bangladés de Gopalganj y Madaripur entre las fuerzas de seguridad y partidarios del ilegalizado partido Liga Awami. Los activistas del partido habían convocado un bloqueo y erigido barricadas en las principales autopistas, como la autopista Dhaka-Barishal, para protestar contra el gobierno y expresar su apoyo al regreso anticipado de la ex primera ministra depuesta Sheikh Hasina. Según los medios locales, la policía y el personal de seguridad utilizaron porras, gases lacrimógenos y munición real para despejar los bloqueos. Grupos de derechos humanos y medios locales informaron de múltiples víctimas mortales y decenas de heridos por heridas de bala. En respuesta, el gobierno desplegó a miles de agentes de seguridad, reforzó la seguridad fronteriza con la India y amplió los poderes policiales de los oficiales del ejército que sirven en la guardia fronteriza.",
    "demands": [
     "Levantar la prohibición de las actividades políticas de la Liga Awami"
    ],
-   "response": "El ministro del Interior, Salahuddin Ahmed, declaró que las agencias de aplicación de la ley tenían la tarea de tomar medidas contra los intentos ilegales de interrumpir el tráfico y mantener la seguridad. El gobierno también autorizó a los oficiales del ejército que sirven en la Guardia Fronteriza de Bangladesh a ejercer poderes de magistratura ejecutiva.",
+   "response": "Las fuerzas de seguridad desplegaron gases lacrimógenos, porras y munición real para despejar los bloqueos. El gobierno desplegó a miles de agentes de seguridad, aumentó la seguridad fronteriza y autorizó a los oficiales del ejército en la fuerza fronteriza a ejercer poderes de magistratura ejecutiva.",
    "updates": [
-    "Estallan enfrentamientos en Gopalganj y Madaripur mientras partidarios de la Liga Awami bloquean carreteras.",
-    "El gobierno autoriza a oficiales del ejército en la Guardia Fronteriza de Bangladesh a ejercer poderes de magistratura ejecutiva para gestionar los disturbios.",
-    "La Liga Awami anuncia una semana de protestas en respuesta a las muertes."
+    "Se produjeron enfrentamientos entre las fuerzas de seguridad y partidarios de la Liga Awami que bloqueaban autopistas en Gopalganj y Madaripur.",
+    "El número de muertos por los enfrentamientos del sábado ascendió a nueve, y decenas más fueron hospitalizados por heridas de bala.",
+    "La Liga Awami anunció casi una semana de protestas en todo el país en respuesta a las muertes.",
+    "El gobierno concedió poderes de magistratura ejecutiva a los oficiales del ejército que sirven en la Guardia Fronteriza de Bangladés hasta junio de 2027."
    ],
-   "conflicts": [
-    "La Liga Awami afirmó que 11 personas murieron, mientras que el gobierno informó de ocho muertes.",
-    "La policía y funcionarios de hospitales informaron de al menos nueve muertes, mientras que otras fuentes informaron inicialmente de cinco, siete u ocho."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "casi 100 personas heridas",
-    "deaths": "Al menos 13 muertos según un líder de la Liga Awami"
+    "injuries": "casi 100",
+    "deaths": "Al menos 13 muertos según un dirigente de la Liga Awami"
    }
   },
   "fr": {
-   "title": "Affrontements entre les forces de sécurité et les partisans de la Ligue Awami à Gopalganj et Madaripur",
-   "seoTitle": "Affrontements à Gopalganj sur le retour de Hasina",
+   "title": "Affrontements entre forces de sécurité et partisans de la Ligue Awami à Gopalganj et Madaripur",
+   "seoTitle": "Affrontements à Gopalganj liés au retour de Hasina",
    "tea": {
-    "why": "Des partisans du parti interdit de la Ligue Awami manifestent pour soutenir le retour de l'ancienne Première ministre Sheikh Hasina depuis l'exil.",
-    "want": "Les manifestants exigent que le gouvernement lève l'interdiction des activités politiques de la Ligue Awami.",
-    "changed": "20 déc. : Le gouvernement a accordé des pouvoirs de magistrature exécutive aux officiers de l'armée au sein de la Garde des frontières du Bangladesh pour gérer les troubles en cours."
+    "why": "Des manifestants ont défilé pour soutenir le retour prévu au Bangladesh de la première ministre déchue Sheikh Hasina et contre l'interdiction de leur parti.",
+    "want": "Les manifestants ont exigé que le gouvernement lève l'interdiction des activités politiques de la Ligue Awami.",
+    "changed": "21 déc. : Les autorités ont élargi les pouvoirs de magistrature exécutive pour les officiers de l'armée servant au sein des Gardes-frontières du Bangladesh."
    },
-   "summary": "Le 19 décembre 2026, des affrontements ont éclaté dans les districts de Gopalganj et Madaripur au Bangladesh entre les forces de sécurité et les partisans du parti interdit de la Ligue Awami. Les manifestants, qui imposaient un blocus sur les routes principales, y compris l'axe Dhaka-Barisal, manifestaient en prévision du retour de l'ancienne Première ministre Sheikh Hasina depuis l'Inde. Selon des rapports, les forces de sécurité ont utilisé des gaz lacrymogènes et des tirs pour disperser les foules. Les sources fournissent des bilans de décès variables, allant de huit à neuf, et près de 100 personnes ont été signalées blessées. La Ligue Awami a accusé le gouvernement d'utiliser une force excessive, tandis que le gouvernement soutient que les mesures de sécurité étaient nécessaires pour maintenir l'ordre public. Suite aux violences, la Ligue Awami a annoncé une semaine d'actions de protestation, et les autorités ont renforcé les déploiements de sécurité dans plusieurs districts.",
+   "summary": "Le samedi 19 décembre 2026, de violents affrontements ont éclaté dans les districts du centre du Bangladesh de Gopalganj et de Madaripur entre les forces de sécurité et des partisans du parti interdit de la Ligue Awami. Des militants du parti avaient appelé à un blocus et érigé des barricades sur les grandes autoroutes, telles que l'autoroute Dhaka-Barishal, pour protester contre le gouvernement et exprimer leur soutien au retour attendu de l'ancienne première ministre déchue Sheikh Hasina. Selon les médias locaux, la police et le personnel de sécurité ont utilisé des matraques, des gaz lacrymogènes et des munitions réelles pour disperser les barrages. Des groupes de défense des droits humains et des médias locaux ont fait état de plusieurs morts et de dizaines de blessés par balles. En réponse, le gouvernement a déployé des milliers de membres des forces de sécurité, renforcé la sécurité frontalière avec l'Inde et élargi les pouvoirs de police des officiers de l'armée servant au sein des gardes-frontières.",
    "demands": [
     "Lever l'interdiction des activités politiques de la Ligue Awami"
    ],
-   "response": "Le ministre de l'Intérieur, Salahuddin Ahmed, a déclaré que les forces de l'ordre étaient chargées de prendre des mesures contre les tentatives illégales de perturber la circulation et de maintenir la sécurité. Le gouvernement a également autorisé les officiers de l'armée servant au sein de la Garde des frontières du Bangladesh à exercer des pouvoirs de magistrature exécutive.",
+   "response": "Les forces de sécurité ont déployé des gaz lacrymogènes, des matraques et des munitions réelles pour disperser les barrages. Le gouvernement a déployé des milliers de membres des forces de sécurité, accru la sécurité frontalière et autorisé les officiers de l'armée de la force frontalière à exercer des pouvoirs de magistrature exécutive.",
    "updates": [
-    "Des affrontements éclatent à Gopalganj et Madaripur alors que les partisans de la Ligue Awami bloquent des routes.",
-    "Le gouvernement autorise les officiers de l'armée au sein de la Garde des frontières du Bangladesh à exercer des pouvoirs de magistrature exécutive pour gérer les troubles.",
-    "La Ligue Awami annonce une semaine de manifestations en réponse aux décès."
+    "Des affrontements ont éclaté entre les forces de sécurité et des partisans de la Ligue Awami qui bloquaient des autoroutes à Gopalganj et Madaripur.",
+    "Le bilan des affrontements de samedi est passé à neuf morts, et des dizaines d'autres personnes ont été hospitalisées pour des blessures par balles.",
+    "La Ligue Awami a annoncé près d'une semaine de protestations à travers le pays en réaction aux décès.",
+    "Le gouvernement a accordé des pouvoirs de magistrature exécutive aux officiers de l'armée servant avec les Gardes-frontières du Bangladesh jusqu'en juin 2027."
    ],
-   "conflicts": [
-    "La Ligue Awami a affirmé que 11 personnes ont été tuées, tandis que le gouvernement a fait état de huit décès.",
-    "La police et les responsables hospitaliers ont signalé au moins neuf décès, tandis que d'autres sources avaient initialement rapporté cinq, sept ou huit décès."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "près de 100 personnes blessées",
-    "deaths": "Au moins 13 tués selon un dirigeant de la Ligue Awami"
+    "injuries": "près de 100",
+    "deaths": "Au moins 13 morts selon un responsable de la Ligue Awami"
    }
   },
   "de": {
    "title": "Zusammenstöße zwischen Sicherheitskräften und Anhängern der Awami-Liga in Gopalganj und Madaripur",
-   "seoTitle": "Zusammenstöße in Gopalganj wegen Hasinas Rückkehr",
+   "seoTitle": "Zusammenstöße in Gopalganj wegen Hasina-Rückkehr",
    "tea": {
-    "why": "Anhänger der verbotenen Partei Awami-Liga protestieren zur Unterstützung der Rückkehr der ehemaligen Premierministerin Sheikh Hasina aus dem Exil.",
-    "want": "Die Demonstranten fordern, dass die Regierung das Verbot der politischen Aktivitäten der Awami-Liga aufhebt.",
-    "changed": "20. Dez.: Die Regierung erteilte Armeeoffizieren innerhalb der Grenzschutzbehörde von Bangladesch Befugnisse der Exekutivmagistratur, um die anhaltenden Unruhen zu bewältigen."
+    "why": "Demonstranten protestierten zur Unterstützung der geplannten Rückkehr der abgesetzten Premierministerin Sheikh Hasina nach Bangladesch und gegen das Verbot ihrer Partei.",
+    "want": "Demonstranten forderten, dass die Regierung das Verbot der politischen Aktivitäten der Awami-Liga aufhebt.",
+    "changed": "21. Dez.: Die Behörden weiteten die Befugnisse der Exekutivgerichtsbarkeit für Armeeoffiziere aus, die bei den Grenztruppen von Bangladesch dienen."
    },
-   "summary": "Am 19. Dezember 2026 kam es in den Distrikten Gopalganj und Madaripur in Bangladesch zu Zusammenstößen zwischen Sicherheitskräften und Anhängern der verbotenen Awami-Liga. Die Demonstranten, die wichtige Autobahnen, einschließlich der Strecke Dhaka-Barisal, blockierten, demonstrierten in Erwartung der Rückkehr der ehemaligen Premierministerin Sheikh Hasina aus Indien. Berichten zufolge setzten die Sicherheitskräfte Tränengas und Schusswaffen ein, um die Menschenmengen aufzulösen. Quellen nennen unterschiedliche Todeszahlen, die zwischen acht und neun liegen, und fast 100 Personen wurden als verletzt gemeldet. Die Awami-Liga hat der Regierung vorgeworfen, übermäßige Gewalt angewendet zu haben, während die Regierung behauptet, die Sicherheitsmaßnahmen seien notwendig gewesen, um die öffentliche Ordnung aufrechtzuerhalten. Nach der Gewalt kündigte die Awami-Liga eine Woche lang Protestaktionen an, und die Behörden haben die Sicherheitsvorkehrungen in mehreren Distrikten verstärkt.",
+   "summary": "Am Samstag, den 19. Dezember 2026, kam es in den zentralen bangladeschischen Distrikten Gopalganj und Madaripur zu gewaltsamen Zusammenstößen zwischen Sicherheitskräften und Anhängern der verbotenen Awami-Liga-Partei. Parteiaktivisten hatten zu einer Blockade aufgerufen und Barrikaden auf Hauptverkehrsstraßen wie dem Dhaka-Barishal-Highway errichtet, um gegen die Regierung zu protestieren und ihre Unterstützung für die erwartete Rückkehr der abgesetzten ehemaligen Premierministerin Sheikh Hasina auszudrücken. Lokalen Medien zufolge setzten Polizei und Sicherheitspersonal Schlagstöcke, Tränengas und scharfe Munition ein, um die Blockaden zu räumen. Menschenrechtsgruppen und lokale Medien berichteten über mehrere Todesfälle und Dutzende Verletzte durch Schusswaffen. Als Reaktion darauf entsandte die Regierung Tausende Sicherheitskräfte, verschärfte die Grenzsicherheit zu Indien und erweiterte die polizeilichen Befugnisse von Armeeoffizieren, die innerhalb der Grenzwache dienen.",
    "demands": [
-    "Aufhebung des Verbots der politischen Aktivitäten der Awami-Liga"
+    "Das Verbot der politischen Aktivitäten der Awami-Liga aufheben"
    ],
-   "response": "Innenminister Salahuddin Ahmed erklärte, dass die Strafverfolgungsbehörden damit beauftragt wurden, gegen rechtswidrige Versuche zur Störung des Verkehrs vorzugehen und die Sicherheit zu gewährleisten. Die Regierung autorisierte zudem Armeeoffiziere, die bei der Grenzschutzbehörde von Bangladesch dienen, zur Ausübung von Befugnissen der Exekutivmagistratur.",
+   "response": "Sicherheitskräfte setzten Tränengas, Schlagstöcke und scharfe Munition ein, um Blockaden zu räumen. Die Regierung entsandte Tausende Sicherheitskräfte, erhöhte die Grenzsicherheit und ermächtigte Armeeoffiziere in der Grenztruppe zur Ausübung von Befugnissen der Exekutivgerichtsbarkeit.",
    "updates": [
-    "Zusammenstöße brechen in Gopalganj und Madaripur aus, während Anhänger der Awami-Liga Autobahnen blockieren.",
-    "Die Regierung autorisiert Armeeoffiziere bei der Grenzschutzbehörde von Bangladesch zur Ausübung von Befugnissen der Exekutivmagistratur, um die Unruhen zu bewältigen.",
-    "Die Awami-Liga kündigt als Reaktion auf die Todesfälle eine Woche lang Proteste an."
+    "Es kam zu Zusammenstößen zwischen Sicherheitskräften und Anhängern der Awami-Liga, die Autobahnen in Gopalganj und Madaripur blockierten.",
+    "Die Zahl der Todesopfer durch die Zusammenstöße am Samstag stieg auf neun, während Dutzende weitere wegen Schusswunden ins Krankenhaus eingeliefert wurden.",
+    "Die Awami-Liga kündigte als Reaktion auf die Todesfälle fast eine Woche landesweite Proteste an.",
+    "Die Regierung verlieh Armeeoffizieren, die bei den Grenztruppen von Bangladesch dienen, bis Juni 2027 Befugnisse der Exekutivgerichtsbarkeit."
    ],
-   "conflicts": [
-    "Die Awami-Liga behauptete, 11 Menschen seien getötet worden, während die Regierung acht Todesfälle meldete.",
-    "Polizei und Krankenhausbeamte meldeten mindestens neun Todesfälle, während andere Quellen zunächst fünf, sieben oder acht meldeten."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "fast 100 Personen verletzt",
-    "deaths": "Mindestens 13 Getötete laut einem Anführer der Awami-Liga"
+    "injuries": "knapp 100",
+    "deaths": "Mindestens 13 Getötete nach Angaben eines Awami-Liga-Führers"
    }
   },
   "it": {
-   "title": "Scontri tra forze di sicurezza e sostenitori della Lega Awami a Gopalganj e Madaripur",
+   "title": "Scontri tra le forze di sicurezza e i sostenitori della Lega Awami a Gopalganj e Madaripur",
    "seoTitle": "Scontri a Gopalganj per il ritorno di Hasina",
    "tea": {
-    "why": "I sostenitori del partito bandito Lega Awami stanno protestando per sostenere il ritorno dell'ex primo ministro Sheikh Hasina dall'esilio.",
-    "want": "I manifestanti chiedono che il governo revochi il divieto sulle attività politiche della Lega Awami.",
-    "changed": "20 dic: Il governo ha concesso poteri di magistratura esecutiva agli ufficiali dell'esercito all'interno della Guardia di frontiera del Bangladesh per gestire i disordini in corso."
+    "why": "I manifestanti hanno protestato a sostegno del previsto ritorno in Bangladesh dell'ex primo ministro deposta Sheikh Hasina e contro il bando del loro partito.",
+    "want": "I manifestanti hanno chiesto che il governo rimuova il bando sulle attività politiche della Lega Awami.",
+    "changed": "21 dic: Le autorità hanno ampliato i poteri di magistratura esecutiva per gli ufficiali dell'esercito in servizio presso la Guardia di Frontiera del Bangladesh."
    },
-   "summary": "Il 19 dicembre 2026, sono scoppiati scontri nei distretti di Gopalganj e Madaripur in Bangladesh tra le forze di sicurezza e i sostenitori del partito bandito Lega Awami. I manifestanti, che stavano bloccando le principali autostrade, inclusa la rotta Dhaka-Barisal, stavano manifestando in previsione del ritorno dell'ex primo ministro Sheikh Hasina dall'India. Secondo i rapporti, le forze di sicurezza hanno usato gas lacrimogeni e armi da fuoco per disperdere la folla. Le fonti forniscono bilanci variabili delle vittime, con cifre che vanno da otto a nove, e quasi 100 persone risultano ferite. La Lega Awami ha accusato il governo di usare una forza eccessiva, mentre il governo sostiene che le misure di sicurezza fossero necessarie per mantenere l'ordine pubblico. In seguito alle violenze, la Lega Awami ha annunciato una settimana di proteste e le autorità hanno aumentato gli schieramenti di sicurezza in diversi distretti.",
+   "summary": "Sabato 19 dicembre 2026, nei distretti centrali del Bangladesh di Gopalganj e Madaripur sono scoppiati violenti scontri tra le forze di sicurezza e i sostenitori del bbandito partito Lega Awami. Gli attivisti del partito avevano indetto un blocco ed eretto barricate sulle principali autostrade, come l'autostrada Dhaka-Barishal, per protestare contro il governo ed esprimere sostegno al previsto ritorno dell'ex primo ministro deposta Sheikh Hasina. Secondo i media locali, la polizia e il personale di sicurezza hanno usato manganelli, gas lacrimogeni e munizioni letali per sgomberare i blocchi. Organizzazioni per i diritti umani e media locali hanno segnalato numerosi decessi e decine di feriti da arma da fuoco. In risposta, il governo ha schierato migliaia di agenti di sicurezza, inasprito la sicurezza dei confini con l'India e ampliato i poteri di polizia degli ufficiali dell'esercito in servizio nella guardia di frontiera.",
    "demands": [
-    "Revocare il divieto sulle attività politiche della Lega Awami"
+    "Rimuovere il bando sulle attività politiche della Lega Awami"
    ],
-   "response": "Il ministro dell'Interno Salahuddin Ahmed ha dichiarato che le forze dell'ordine sono state incaricate di intraprendere azioni contro i tentativi illegali di interrompere il traffico e mantenere la sicurezza. Il governo ha anche autorizzato gli ufficiali dell'esercito in servizio presso la Guardia di frontiera del Bangladesh a esercitare poteri di magistratura esecutiva.",
+   "response": "Le forze di sicurezza hanno schierato gas lacrimogeni, manganelli e munizioni letali per sgomberare i blocchi. Il governo ha schierato migliaia di agenti di sicurezza, aumentato la sicurezza alle frontiere e autorizzato gli ufficiali dell'esercito nella forza di frontiera a esercitare poteri di magistratura esecutiva.",
    "updates": [
-    "Scoppiano scontri a Gopalganj e Madaripur mentre i sostenitori della Lega Awami bloccano le autostrade.",
-    "Il governo autorizza gli ufficiali dell'esercito nella Guardia di frontiera del Bangladesh a esercitare poteri di magistratura esecutiva per gestire i disordini.",
-    "La Lega Awami annuncia una settimana di proteste in risposta ai decessi."
+    "Sono scoppiati scontri tra le forze di sicurezza e i sostenitori della Lega Awami che bloccavano le autostrade a Gopalganj e Madaripur.",
+    "Il bilancio delle vittime degli scontri di sabato è salito a nove, con decine di altri ricoverati in ospedale per ferite da arma da fuoco.",
+    "La Lega Awami ha annunciato quasi una settimana di proteste in tutto il paese in risposta ai decessi.",
+    "Il governo ha concesso poteri di magistratura esecutiva agli ufficiali dell'esercito in servizio presso la Guardia di Frontiera del Bangladesh fino a giugno 2027."
    ],
-   "conflicts": [
-    "La Lega Awami ha sostenuto che 11 persone sono state uccise, mentre il governo ha riportato otto decessi.",
-    "La polizia e i funzionari ospedalieri hanno riportato almeno nove decessi, mentre altre fonti avevano inizialmente riportato cinque, sette o otto."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "quasi 100 persone ferite",
-    "deaths": "Almeno 13 uccisi secondo un leader della Lega Awami"
+    "injuries": "quasi 100",
+    "deaths": "Almeno 13 uccisi secondo un dirigente della Lega Awami"
    }
   },
   "pt": {
    "title": "Confrontos entre forças de segurança e apoiantes da Liga Awami em Gopalganj e Madaripur",
-   "seoTitle": "Confrontos em Gopalganj sobre o regresso de Hasina",
+   "seoTitle": "Confrontos em Gopalganj devido ao regresso de Hasina",
    "tea": {
-    "why": "Apoiantes do partido banido Liga Awami estão a protestar para apoiar o regresso da ex-primeira-ministra Sheikh Hasina do exílio.",
-    "want": "Os manifestantes exigem que o governo levante a proibição das atividades políticas da Liga Awami.",
-    "changed": "20 de dez: O governo concedeu poderes de magistratura executiva a oficiais do exército dentro da Guarda de Fronteira do Bangladesh para gerir os distúrbios em curso."
+    "why": "Os manifestantes protestaram em apoio ao planeado regresso a Bangladeche da deposta primeira-ministra Sheikh Hasina e contra a proibição do seu partido.",
+    "want": "Os manifestantes exigiram que o governo levantasse a proibição das atividades políticas da Liga Awami.",
+    "changed": "21 dez.: As autoridades expandiram os poderes de magistratura executiva para os oficiais do exército que servem na Guarda de Fronteira de Bangladeche."
    },
-   "summary": "A 19 de dezembro de 2026, eclodiram confrontos nos distritos de Gopalganj e Madaripur, no Bangladesh, entre forças de segurança e apoiantes do partido banido Liga Awami. Os manifestantes, que estavam a impor um bloqueio nas principais autoestradas, incluindo a rota Dhaka-Barisal, estavam a manifestar-se em antecipação ao regresso da ex-primeira-ministra Sheikh Hasina da Índia. Segundo relatos, as forças de segurança usaram gás lacrimogéneo e disparos para dispersar as multidões. As fontes fornecem números variáveis de mortes, com valores que variam entre oito e nove, e quase 100 pessoas foram dadas como feridas. A Liga Awami acusou o governo de usar força excessiva, enquanto o governo sustenta que as medidas de segurança eram necessárias para manter a ordem pública. Após a violência, a Liga Awami anunciou uma semana de ações de protesto, e as autoridades aumentaram os destacamentos de segurança em vários distritos.",
+   "summary": "No sábado, 19 de dezembro de 2026, eclodiram violentos confrontos nos distritos centrais de Bangladeche de Gopalganj e Madaripur entre as forças de segurança e apoiantes do banido partido Liga Awami. Ativistas do partido tinham apelado a um bloqueio e erguido barricadas em grandes autoestradas, como a autoestrada Daca-Barishal, para protestar contra o governo e expressar apoio ao esperado regresso da deposta antiga primeira-ministra Sheikh Hasina. Segundo a imprensa local, a polícia e o pessoal de segurança utilizaram cassetetes, gás lacrimogéneo e munições reais para limpar os bloqueios. Grupos de direitos humanos e a imprensa local relataram múltiplas vítimas mortais e dezenas de feridos por armas de fogo. Em resposta, o governo mobilizou milhares de elementos de segurança, apertou a segurança fronteiriça com a Índia e expandiu os poderes policiais dos oficiais do exército que servem na guarda de fronteira.",
    "demands": [
     "Levantar a proibição das atividades políticas da Liga Awami"
    ],
-   "response": "O ministro do Interior, Salahuddin Ahmed, declarou que as agências de aplicação da lei foram encarregadas de tomar medidas contra tentativas ilegais de interromper o tráfego e manter a segurança. O governo também autorizou oficiais do exército que servem na Guarda de Fronteira do Bangladesh a exercer poderes de magistratura executiva.",
+   "response": "As forças de segurança mobilizaram gás lacrimogéneo, cassetetes e munições reais para limpar os bloqueios. O governo mobilizou milhares de elementos de segurança, aumentou a segurança fronteiriça e autorizou os oficiais do exército na força de fronteira a exercer poderes de magistratura executiva.",
    "updates": [
-    "Confrontos eclodem em Gopalganj e Madaripur enquanto apoiantes da Liga Awami bloqueiam autoestradas.",
-    "O governo autoriza oficiais do exército na Guarda de Fronteira do Bangladesh a exercer poderes de magistratura executiva para gerir os distúrbios.",
-    "A Liga Awami anuncia uma semana de protestos em resposta às mortes."
+    "Eclodiram confrontos entre as forças de segurança e apoiantes da Liga Awami que bloqueavam autoestradas em Gopalganj e Madaripur.",
+    "O número de mortos resultantes dos confrontos de sábado subiu para nove, com dezenas de outros hospitalizados devido a ferimentos de bala.",
+    "A Liga Awami anunciou quase uma semana de protestos em todo o país em resposta às mortes.",
+    "O governo concedeu poderes de magistratura executiva aos oficiais do exército que servem com a Guarda de Fronteira de Bangladeche até junho de 2027."
    ],
-   "conflicts": [
-    "A Liga Awami afirmou que 11 pessoas foram mortas, enquanto o governo reportou oito mortes.",
-    "A polícia e funcionários hospitalares reportaram pelo menos nove mortes, enquanto outras fontes reportaram inicialmente cinco, sete ou oito."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "quase 100 pessoas feridas",
-    "deaths": "Pelo menos 13 mortos segundo um líder da Liga Awami"
+    "injuries": "quase 100",
+    "deaths": "Pelo menos 13 mortos, segundo um dirigente da Liga Awami"
    }
   },
   "nl": {
-   "title": "Botsingen tussen veiligheidstroepen en aanhangers van de Awami-Liga in Gopalganj en Madaripur",
-   "seoTitle": "Botsingen in Gopalganj over terugkeer Hasina",
+   "title": "Botsingen tussen veiligheidstroepen en supporters van de Awami-liga in Gopalganj en Madaripur",
+   "seoTitle": "Botsingen in Gopalganj om terugkeer Hasina",
    "tea": {
-    "why": "Aanhangers van de verboden Awami-Liga protesteren om de terugkeer van voormalig premier Sheikh Hasina uit ballingschap te steunen.",
-    "want": "De demonstranten eisen dat de regering het verbod op de politieke activiteiten van de Awami-Liga opheft.",
-    "changed": "20 dec.: De regering verleende uitvoerende magistraatsbevoegdheden aan legerofficieren binnen de Grenswacht van Bangladesh om de aanhoudende onrust te beheersen."
+    "why": "Demonstranten protesteerden ter ondersteuning van de geplande terugkeer van de afgezette premier Sheikh Hasina naar Bangladesh en tegen het verbod op hun partij.",
+    "want": "Demonstranten eisten dat de regering het verbod op de politieke activiteiten van de Awami-liga opheft.",
+    "changed": "21 dec.: De autoriteiten hebben de bevoegdheden van de executieve rechterlijke macht uitgebreid voor legerofficieren die dienen bij de Grenswacht van Bangladesh."
    },
-   "summary": "Op 19 december 2026 braken er in de districten Gopalganj en Madaripur in Bangladesh botsingen uit tussen veiligheidstroepen en aanhangers van de verboden Awami-Liga. De demonstranten, die belangrijke snelwegen blokkeerden, waaronder de route Dhaka-Barisal, demonstreerden in afwachting van de terugkeer van voormalig premier Sheikh Hasina uit India. Volgens berichten gebruikten veiligheidstroepen traangas en vuurwapens om de menigten uiteen te drijven. Bronnen geven variërende dodentallen, variërend van acht tot negen, en bijna 100 mensen raakten gewond. De Awami-Liga heeft de regering beschuldigd van het gebruik van buitensporig geweld, terwijl de regering volhoudt dat de veiligheidsmaatregelen noodzakelijk waren om de openbare orde te handhaven. Na het geweld kondigde de Awami-Liga een week van protestacties aan en hebben de autoriteiten de veiligheidsinzet in meerdere districten verhoogd.",
+   "summary": "Op zaterdag 19 december 2026 braken in de centrale Bengalese districten Gopalganj en Madaripur heftige botsingen uit tussen veiligheidstroepen en supporters van de verboden Awami-ligapartij. Partijactivisten hadden opgeroepen tot een blokkade en barricades opgeworpen op grote snelwegen, zoals de snelweg Dhaka-Barishal, om te protesteren tegen de regering en steun te betuigen aan de verwachte terugkeer van de afgezette voormalige premier Sheikh Hasina. Volgens lokale media gebruikten de politie en het veiligheidspersoneel knuppels, tranenjas en scherpe munitie om de blokkades op te ruimen. Mensenrechtenorganisaties en lokale media meldden meerdere dodelijke slachtoffers en tientallen gewonden door schotwonden. Als reactie hierop zette de regering duizenden veiligheidspersoneelsleden in, scherpte zij de grensbeveiliging met India aan en breidde zij de politiebevoegdheden uit van legerofficieren die binnen de grenswacht dienen.",
    "demands": [
-    "Hef het verbod op politieke activiteiten van de Awami-Liga op"
+    "Het verbod op de politieke activiteiten van de Awami-liga opheffen"
    ],
-   "response": "Minister van Binnenlandse Zaken Salahuddin Ahmed verklaarde dat wetshandhavingsinstanties de opdracht hadden gekregen om actie te ondernemen tegen onwettige pogingen om het verkeer te verstoren en de veiligheid te handhaven. De regering machtigde ook legerofficieren die dienen bij de Grenswacht van Bangladesh om uitvoerende magistraatsbevoegdheden uit te oefenen.",
+   "response": "Veiligheidstroepen zetten traangas, knuppels en scherpe munitie in om blokkades op te ruimen. De regering zette duizenden veiligheidspersoneelsleden in, verhoogde de grensbeveiliging en machtigde legerofficieren in de grensnoct om bevoegdheden van de executieve rechterlijke macht uit te oefenen.",
    "updates": [
-    "Botsingen breken uit in Gopalganj en Madaripur terwijl aanhangers van de Awami-Liga snelwegen blokkeren.",
-    "De regering machtigt legerofficieren bij de Grenswacht van Bangladesh om uitvoerende magistraatsbevoegdheden uit te oefenen om de onrust te beheersen.",
-    "De Awami-Liga kondigt een week van protesten aan als reactie op de doden."
+    "Er braken botsingen uit tussen veiligheidstroepen en supporters van de Awami-liga die snelwegen blokkeerden in Gopalganj en Madaripur.",
+    "Het dodental door de botsingen op zaterdag is gestegen naar negen, waarbij tientallen anderen in het ziekenhuis zijn opgenomen vanwege schotwonden.",
+    "De Awami-liga kondigde bijna een week aan protesten door het hele land aan als reactie op de sterfgevallen.",
+    "De regering verleende tot juni 2027 bevoegdheden van de executieve rechterlijke macht aan legerofficieren die dienen bij de Grenswacht van Bangladesh."
    ],
-   "conflicts": [
-    "De Awami-Liga claimde dat 11 mensen werden gedood, terwijl de regering acht doden meldde.",
-    "Politie en ziekenhuisfunctionarissen meldden ten minste negen doden, terwijl andere bronnen aanvankelijk vijf, zeven of acht meldden."
-   ],
+   "conflicts": [],
    "numbers": {
-    "injuries": "bijna 100 mensen gewond",
-    "deaths": "Ten minste 13 doden volgens een leider van de Awami-Liga"
+    "injuries": "bijna 100",
+    "deaths": "Ten minste 13 doden volgens een leider van de Awami-liga"
    }
   }
  }
