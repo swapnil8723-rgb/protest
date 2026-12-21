@@ -19,9 +19,9 @@
   "labour",
   "students"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-19",
- "status": "ended",
+ "kind": "multi-day",
+ "startedOn": "2026-09-01",
+ "status": "ongoing",
  "vibe": "wrapped-up",
  "severity": "serious",
  "review": "pending",
@@ -30,82 +30,63 @@
   "sources-disagree"
  ],
  "isOngoing": false,
- "published": true,
+ "published": false,
  "tea": {
-  "why": "Protesters took to the streets to voice anger over the rising cost of living and other grievances.",
-  "want": "Demonstrators demanded better living standards and action against high costs.",
-  "changed": "Dec 19: Police deployed 70,000 officers nationwide, used tear gas to disperse crowds, and arrested over 660 people following court bans on marches."
+  "why": "Protesters are demonstrating against the rising cost of living and insufficient government concessions.",
+  "want": "Protesters demand economic relief and action against the rising cost of living.",
+  "changed": "Dec 19: Police deployed tear gas to disperse crowds in Paris and other cities, resulting in 662 arrests nationwide."
  },
- "summary": "Labor unions, student organisations, and Yellow Vests activists organised a nationwide day of action on December 19, 2026, to protest the high cost of living. In Paris, authorities banned the planned march from Place de la République to Place de la Nation, permitting only a static gathering in the eastern district, though small crowds defied the restrictions and staged spontaneous marches. Security forces deployed heavily, using tear gas, batons, and conducting thousands of checks. According to the Ministry of the Interior, 73,000 people protested nationwide, including 5,500 in Paris, while unions estimated over 100,000 participants across France. Clashes and attempts to breach city centers led to more than 660 arrests nationwide.",
+ "summary": "Labor unions, students, and Yellow Vest activists organized demonstrations across France, including Paris, to protest against the rising cost of living. Ahead of the protests, the Paris administrative court rejected a legal challenge by organizers against a police ban on central march routes, restricting demonstrators to a static gathering in the eastern part of the city. Authorities deployed 70,000 security personnel nationwide to prevent unrest, citing previous violence and looting from earlier demonstrations. Despite bans, small crowds gathered in defiance, leading to police intervention with tear gas in Paris and other urban centers. The Interior Ministry reported 73,000 protesters nationwide with 5,500 in Paris, while a union group claimed over 100,000 participants.",
  "organizers": [
   "CGT Paris",
   "Unef",
-  "coordination des gilets jaunes",
-  "Solidaires"
+  "Solidaires",
+  "coordination des gilets jaunes"
  ],
  "demands": [
-  "Take action against the high cost of living",
-  "Noël pour tous et toutes"
+  "Address rising living costs",
+  "Provide substantial economic concessions",
+  "Allow unhindered public demonstrations"
  ],
- "response": "According to sources, the French government deployed 70,000 police officers and security personnel. Courts banned marches in central areas of major cities, and security forces used tear gas, batons, and mass checks to disperse crowds. Interior Minister Laurent Nuñez stated that security measures worked perfectly.",
+ "response": "Interior Minister Laurent Nunez declared the mission accomplished after deploying 70,000 security personnel. Police banned marches in central city areas, conducted thousands of checks, and used tear gas and batons to disperse unauthorized gatherings.",
  "numbers": {
   "crowd": {
-   "value": 5500,
-   "text": "5,500 in Paris according to the Ministry of the Interior",
+   "value": 73000,
+   "text": "73,000 protesters nationwide, including 5,500 in Paris, according to the Interior Ministry",
    "sources": [
     5,
     7,
-    9,
     10
    ]
   },
   "arrests": {
    "value": 662,
-   "text": "more than 660 people arrested nationwide",
+   "text": "662 people arrested across France",
    "sources": [
     7,
+    8,
+    9,
     10
    ]
   }
  },
  "updates": [
   {
-   "at": "2026-12-11",
-   "text": "Calls to mobilise on December 19 increased across social media platforms like TikTok and Instagram.",
-   "sources": [
-    2
-   ]
-  },
-  {
-   "at": "2026-12-17",
-   "text": "Intelligence services noted rising tensions as encrypted messaging groups discussed tactics and targeted authorities.",
-   "sources": [
-    3
-   ]
-  },
-  {
    "at": "2026-12-18",
-   "text": "The Paris administrative court rejected an appeal by organisers against the police ban on the planned march route.",
+   "text": "The Paris administrative court rejected a legal challenge against the police ban on the planned march route.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-19",
-   "text": "Authorities deployed 70,000 police officers, banned city-centre demonstrations, and dispersed crowds with tear gas.",
+   "text": "Authorities deployed 70,000 police officers nationwide as small crowds gathered in defiance of city-center bans.",
    "sources": [
     5,
-    7,
-    9
-   ]
-  },
-  {
-   "at": "2026-12-20",
-   "text": "The Ministry of the Interior confirmed that 73,000 people protested nationwide and over 660 individuals were arrested.",
-   "sources": [
+    6,
     7,
     8,
-    9
+    10
    ]
   }
  ],
@@ -140,17 +121,17 @@
   },
   {
    "n": 5,
-   "url": "https://www.audacy.com/1010wins/news/world/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
+   "url": "https://www.audacy.com/kdkaradio/news/world/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
    "publisher": "audacy.com",
-   "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+   "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
    "publishedAt": "2026-12-19T12:38:29.000Z"
   },
   {
    "n": 6,
-   "url": "https://www.newser.com/story/401969/france-deploys-70k-police-officers-amid-more-protests.html",
-   "publisher": "newser.com",
-   "title": "France Deploys 70K Police Officers Amid More Protests",
-   "publishedAt": "2026-12-19T23:00:00.000Z"
+   "url": "https://www.2news.com/news/national/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70-000-police/article_9a2eb41b-f088-5cb1-822a-a38c82cfefbf.html",
+   "publisher": "2news.com",
+   "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+   "publishedAt": "2026-12-19T18:34:38.000Z"
   },
   {
    "n": 7,
@@ -161,28 +142,29 @@
   },
   {
    "n": 8,
-   "url": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
-   "publisher": "euronews.com",
-   "title": "France clears protest damage as traders warn of lost Christmas sales",
-   "publishedAt": "2026-12-20T15:06:00.000Z"
-  },
-  {
-   "n": 9,
    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869853",
    "publisher": "taipeitimes.com",
    "title": "French police crack down on pre-Christmas unrest - Taipei Times",
    "publishedAt": "2026-12-20T16:00:00.000Z"
   },
   {
-   "n": 10,
+   "n": 9,
    "url": "https://www.wenweipo.com/a/202612/21/AP6b2836aae4b028ec0198dbd0.html",
    "publisher": "wenweipo.com",
    "title": "法國逾7.3萬人抗議生活成本高 警拘662人 - 香港文匯報",
    "publishedAt": "2026-12-20T20:12:08.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://global.chinadaily.com.cn/a/202612/21/WS6b2883a1e4b03ebf851a37c4.html",
+   "publisher": "global.chinadaily.com.cn",
+   "title": "Protests erupt in France amid spiraling prices",
+   "publishedAt": "2026-12-21T01:40:47.000Z"
   }
  ],
  "conflicts": [
-  "The Ministry of the Interior stated that 73,000 people participated nationwide, while a union organisation claimed over 100,000 took part."
+  "The Interior Ministry counted 73,000 protesters nationwide, while a union organisation claimed over 100,000 participants.",
+  "The Interior Ministry reported 370 arrests in initial updates, while later official figures stated 662 arrests."
  ],
  "confidence": 0.8,
  "publishers": 10,
@@ -192,7 +174,7 @@
  "firstSeenAt": "2026-12-10T12:52:21.181Z",
  "lastReportAt": "2026-12-21T01:40:47.000Z",
  "lastCheckedAt": "2026-12-21T03:55:15.160Z",
- "updatedAt": "2026-12-21T03:52:42.048Z",
+ "updatedAt": "2026-12-21T07:51:27.166Z",
  "distinctFrom": [
   "e2838ef5f58",
   "ee08aa06ba4",
@@ -201,20 +183,25 @@
   "e296c4c0bf7",
   "ec2bbd11cf7",
   "edc4a4723d8",
-  "ec3cfa773b0"
+  "ec3cfa773b0",
+  "e8b68451944",
+  "edd1d31d68a",
+  "e4c8aaf5044",
+  "ecbed49663c",
+  "eccfecfe55e",
+  "edb3fa5dd76"
  ],
  "searchedAt": "2026-12-10T16:50:43.969Z",
  "responseSources": [
   5,
   7,
   8,
-  9,
   10
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-21T03:52:42.048Z",
- "summaryOf": "415b218b0632",
+ "summarizedAt": "2026-12-21T07:51:27.166Z",
+ "summaryOf": "7c0622a7d311",
  "publishedAt": "2026-12-11T16:56:04.164Z",
  "i18n": {
   "of": "3cd84c9ad8e12696",
@@ -395,5 +382,5 @@
    }
   }
  },
- "endedOn": "2026-12-19"
+ "mergedInto": "ec6385243c0"
 }
