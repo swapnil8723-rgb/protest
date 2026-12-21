@@ -3,7 +3,7 @@
  "slug": "paris-line-l-railway-strike-dec-2026",
  "stage": "live",
  "title": "Paris rail workers strike over Line L privatization and staff transfers",
- "seoTitle": "Paris rail workers strike",
+ "seoTitle": "Paris rail workers strike over Line L",
  "place": {
   "city": "Paris",
   "region": "Île-de-France",
@@ -23,16 +23,18 @@
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "tone-words"
+ ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Workers oppose the transfer of staff to a new SNCF subsidiary following the privatization of Line L operations.",
-  "want": "Guarantees on social rights, pay, staffing levels, and working conditions.",
-  "changed": "Dec 18: Unions extended the strike action until Monday, December 21."
+  "why": "Workers oppose the transfer of Line L operations to a private-law subsidiary, fearing loss of social rights and worsened working conditions.",
+  "want": "Guarantees on social rights, job security, adequate staffing, and the preservation of existing working conditions.",
+  "changed": "Dec 21: Unions announced a new day of massive strike action for January 4, 2027, while the current strike continues."
  },
- "summary": "Rail workers on the Transilien Line L in Paris began an indefinite strike on December 13, 2026, to protest the transfer of operations to a new SNCF subsidiary, SNCF Voyageurs Cœur Ouest. The strike, organised by an inter-union coalition including SUD-Rail, CGT, UNSA, CFDT, and FO, has caused significant disruptions to Line L, Line J, and parts of the RER A. Protesters express concerns over potential degradation of working conditions, including increased working hours, changes to rosters, and the long-term security of their social benefits and pay. While management maintains that social guarantees are protected for 24 months, unions argue that the subsidiary model threatens the social unity of the SNCF group. A protest gathering was held at Gare Saint-Lazare on December 14. The strike remains ongoing with service levels significantly reduced.",
+ "summary": "Since December 13, 2026, rail workers have been on a rolling strike affecting Transilien Line L in the Paris region. Organised by an inter-union coalition including SUD-Rail, CGT, UNSA, CFDT, and FO, the action protests the transfer of Line L operations to a new private-law subsidiary, SNCF Voyageurs Cœur Ouest. Unions argue this move threatens social rights, job security, and working conditions, including potential increases in working hours and changes to rosters. The strike has caused significant service disruptions, with SNCF reporting reduced train frequencies. While the operator maintains that social rights are protected for 24 months, unions claim management has failed to provide satisfactory guarantees. Protesters have held rallies at Gare Saint-Lazare and have pledged to continue the movement, with a major day of action scheduled for January 4, 2027.",
  "organizers": [
   "SUD-Rail",
   "CGT",
@@ -42,16 +44,16 @@
  ],
  "demands": [
   "Maintain social rights and status",
-  "Guarantee pay levels",
-  "Ensure adequate staffing",
-  "Protect current working conditions"
+  "Guarantee remuneration",
+  "Ensure adequate staffing levels",
+  "Prevent degradation of working conditions"
  ],
- "response": "SNCF Voyageurs stated that social rights and benefits are maintained for 24 months following the transfer, and that such transitions are standard practice in the sector.",
+ "response": "SNCF Voyageurs stated that the transfer follows legal requirements for competitive tendering and that employees retain their rights and benefits for 24 months before any renegotiation.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-13",
-   "text": "The strike begins on Line L as operations transfer to the new subsidiary.",
+   "text": "The strike begins on Line L following the transfer of operations to the new subsidiary.",
    "sources": [
     1,
     3,
@@ -60,17 +62,23 @@
   },
   {
    "at": "2026-12-14",
-   "text": "Workers hold a gathering at the Cour de Rome in front of Gare Saint-Lazare.",
+   "text": "Workers hold a rally in the Cour de Rome at Gare Saint-Lazare.",
    "sources": [
     4,
-    6
+    5
    ]
   },
   {
-   "at": "2026-12-18",
-   "text": "Unions announce the strike is extended until Monday, December 21.",
+   "at": "2026-12-17",
+   "text": "Unions vote to extend the strike through December 21.",
    "sources": [
-    2,
+    2
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "text": "Unions announce a new day of massive strike action scheduled for January 4, 2027.",
+   "sources": [
     7
    ]
   }
@@ -106,24 +114,24 @@
   },
   {
    "n": 5,
-   "url": "https://www.lefigaro.fr/conjoncture/sncf-une-greve-monstre-perturbe-les-premiers-jours-de-l-ouverture-a-la-concurrence-de-la-ligne-l-en-ile-de-france-20261214",
-   "publisher": "lefigaro.fr",
-   "title": "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France",
-   "publishedAt": "2026-12-14T07:32:09.000Z"
-  },
-  {
-   "n": 6,
    "url": "https://www.bfmtv.com/economie/entreprises/transports/seulement-un-train-par-heure-sur-la-ligne-l-lundi-greve-massive-dans-les-transilien-de-la-sncf-et-sur-le-rer-a-contre-l-ouverture-a-la-concurrence_AD-202612140308.html",
    "publisher": "bfmtv.com",
    "title": "Seulement un train par heure sur la ligne L lundi: grève massive dans les Transilien de la SNCF et sur le RER A contre l'ouverture à la concurrence",
    "publishedAt": "2026-12-14T08:36:45.000Z"
   },
   {
-   "n": 7,
+   "n": 6,
    "url": "https://www.20minutes.fr/paris/4270849-20261218-ile-france-greve-reconduite-jusqu-lundi-ligne?at_medium=display&at_campaign=149",
    "publisher": "20minutes.fr",
    "title": "En Île-de-France, la grève reconduite jusqu’à lundi sur la ligne L",
    "publishedAt": "2026-12-18T04:08:51.868Z"
+  },
+  {
+   "n": 7,
+   "url": "https://www.lefigaro.fr/social/transports-en-ile-de-france-vers-une-nouvelle-journee-de-greve-massive-sur-la-ligne-l-le-4-janvier-20261221",
+   "publisher": "lefigaro.fr",
+   "title": "Île-de-France : la grève se poursuit mardi 22 décembre sur la ligne L avant une «nouvelle journée» de mobilisation le 4 janvier",
+   "publishedAt": "2026-12-21T10:55:54.000Z"
   }
  ],
  "conflicts": [],
@@ -134,162 +142,168 @@
  "reports48h": 1,
  "firstSeenAt": "2026-12-11T12:54:13.420Z",
  "lastReportAt": "2026-12-21T10:55:54.000Z",
- "lastCheckedAt": "2026-12-21T15:55:54.740Z",
- "updatedAt": "2026-12-18T23:53:38.036Z",
+ "lastCheckedAt": "2026-12-21T19:55:36.060Z",
+ "updatedAt": "2026-12-21T19:52:15.831Z",
  "searchedAt": "2026-12-12T16:50:40.840Z",
  "responseSources": [
-  6,
-  7
+  5,
+  6
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-18T23:53:38.036Z",
- "summaryOf": "7ac17e2759fd",
+ "summarizedAt": "2026-12-21T19:52:15.831Z",
+ "summaryOf": "c0b7b68942b6",
  "publishedAt": "2026-12-12T16:55:04.971Z",
  "i18n": {
-  "of": "0ac7cdff3281cdc7",
-  "at": "2026-12-18T23:55:14.694Z",
+  "of": "c62e614278dcaebe",
+  "at": "2026-12-21T19:56:35.450Z",
   "tries": 1,
   "es": {
    "title": "Trabajadores ferroviarios de París en huelga por la privatización de la Línea L y el traslado de personal",
-   "seoTitle": "Huelga de trabajadores ferroviarios en París",
+   "seoTitle": "Trabajadores ferroviarios de París en huelga",
    "tea": {
-    "why": "Los trabajadores se oponen al traslado de personal a una nueva filial de la SNCF tras la privatización de las operaciones de la Línea L.",
-    "want": "Garantías sobre derechos sociales, salarios, niveles de personal y condiciones laborales.",
-    "changed": "18 de diciembre: Los sindicatos extendieron la huelga hasta el lunes 21 de diciembre."
+    "why": "Los trabajadores se oponen al traslado de las operaciones de la Línea L a una filial de derecho privado, por temor a la pérdida de derechos sociales y al empeoramiento de las condiciones laborales.",
+    "want": "Garantías sobre derechos sociales, seguridad laboral, dotación de personal adecuada y la preservación de las condiciones laborales existentes.",
+    "changed": "21 de diciembre: Los sindicatos anunciaron una nueva jornada de huelga masiva para el 4 de enero de 2027, mientras continúa la huelga actual."
    },
-   "summary": "Los trabajadores ferroviarios de la Línea L del Transilien en París comenzaron una huelga indefinida el 13 de diciembre de 2026 para protestar por el traslado de las operaciones a una nueva filial de la SNCF, SNCF Voyageurs Cœur Ouest. La huelga, organizada por una coalición intersindical que incluye a SUD-Rail, CGT, UNSA, CFDT y FO, ha causado interrupciones significativas en la Línea L, la Línea J y partes del RER A. Los manifestantes expresan su preocupación por la posible degradación de las condiciones laborales, incluyendo el aumento de las horas de trabajo, cambios en los turnos y la seguridad a largo plazo de sus beneficios sociales y salarios. Aunque la dirección sostiene que las garantías sociales están protegidas durante 24 meses, los sindicatos argumentan que el modelo de filial amenaza la unidad social del grupo SNCF. El 14 de diciembre se celebró una concentración de protesta en la Gare Saint-Lazare. La huelga continúa con niveles de servicio significativamente reducidos.",
+   "summary": "Desde el 13 de diciembre de 2026, los trabajadores ferroviarios mantienen una huelga rotativa que afecta a la Línea L de Transilien en la región de París. Organizada por una coalición intersindical que incluye a SUD-Rail, CGT, UNSA, CFDT y FO, la acción protesta contra el traslado de las operaciones de la Línea L a una nueva filial de derecho privado, SNCF Voyageurs Cœur Ouest. Los sindicatos argumentan que esta medida amenaza los derechos sociales, la seguridad laboral y las condiciones de trabajo, incluyendo posibles aumentos en las horas laborales y cambios en los turnos. La huelga ha causado importantes interrupciones en el servicio, y la SNCF ha informado de una reducción en la frecuencia de los trenes. Aunque el operador sostiene que los derechos sociales están protegidos durante 24 meses, los sindicatos afirman que la dirección no ha proporcionado garantías satisfactorias. Los manifestantes han realizado concentraciones en la Gare Saint-Lazare y se han comprometido a continuar el movimiento, con una gran jornada de acción programada para el 4 de enero de 2027.",
    "demands": [
-    "Mantener los derechos y el estatus social",
-    "Garantizar los niveles salariales",
-    "Asegurar una dotación de personal adecuada",
-    "Proteger las condiciones laborales actuales"
+    "Mantener los derechos sociales y el estatus",
+    "Garantizar la remuneración",
+    "Asegurar niveles adecuados de dotación de personal",
+    "Prevenir la degradación de las condiciones laborales"
    ],
-   "response": "SNCF Voyageurs declaró que los derechos y beneficios sociales se mantienen durante 24 meses tras el traslado, y que dichas transiciones son una práctica habitual en el sector.",
+   "response": "SNCF Voyageurs declaró que el traslado sigue los requisitos legales de licitación competitiva y que los empleados conservan sus derechos y beneficios durante 24 meses antes de cualquier renegociación.",
    "updates": [
-    "La huelga comienza en la Línea L a medida que las operaciones se trasladan a la nueva filial.",
-    "Los trabajadores realizan una concentración en la Cour de Rome frente a la Gare Saint-Lazare.",
-    "Los sindicatos anuncian que la huelga se extiende hasta el lunes 21 de diciembre."
+    "La huelga comienza en la Línea L tras el traslado de las operaciones a la nueva filial.",
+    "Los trabajadores realizan una concentración en la Cour de Rome de la Gare Saint-Lazare.",
+    "Los sindicatos votan a favor de extender la huelga hasta el 21 de diciembre.",
+    "Los sindicatos anuncian una nueva jornada de huelga masiva programada para el 4 de enero de 2027."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
-   "title": "Grève des cheminots parisiens contre la privatisation de la ligne L et le transfert de personnel",
-   "seoTitle": "Grève des cheminots à Paris",
+   "title": "Grève des cheminots parisiens contre la privatisation de la ligne L et les transferts de personnel",
+   "seoTitle": "Grève des cheminots parisiens sur la ligne L",
    "tea": {
-    "why": "Les travailleurs s'opposent au transfert du personnel vers une nouvelle filiale de la SNCF suite à la privatisation des opérations de la ligne L.",
-    "want": "Des garanties sur les droits sociaux, les salaires, les effectifs et les conditions de travail.",
-    "changed": "18 décembre : Les syndicats ont prolongé la grève jusqu'au lundi 21 décembre."
+    "why": "Les travailleurs s'opposent au transfert des opérations de la ligne L vers une filiale de droit privé, craignant une perte de droits sociaux et une dégradation des conditions de travail.",
+    "want": "Des garanties sur les droits sociaux, la sécurité de l'emploi, des effectifs suffisants et la préservation des conditions de travail actuelles.",
+    "changed": "21 décembre : Les syndicats ont annoncé une nouvelle journée de grève massive pour le 4 janvier 2027, tandis que la grève actuelle se poursuit."
    },
-   "summary": "Les cheminots de la ligne L du Transilien à Paris ont entamé une grève illimitée le 13 décembre 2026 pour protester contre le transfert des opérations vers une nouvelle filiale de la SNCF, SNCF Voyageurs Cœur Ouest. La grève, organisée par une coalition intersyndicale comprenant SUD-Rail, CGT, UNSA, CFDT et FO, a provoqué des perturbations importantes sur la ligne L, la ligne J et certaines parties du RER A. Les manifestants expriment leurs inquiétudes quant à une éventuelle dégradation des conditions de travail, notamment l'augmentation du temps de travail, les changements de roulement et la sécurité à long terme de leurs avantages sociaux et de leurs salaires. Alors que la direction soutient que les garanties sociales sont protégées pendant 24 mois, les syndicats soutiennent que le modèle de filiale menace l'unité sociale du groupe SNCF. Un rassemblement de protestation a eu lieu à la gare Saint-Lazare le 14 décembre. La grève se poursuit avec des niveaux de service considérablement réduits.",
+   "summary": "Depuis le 13 décembre 2026, les cheminots mènent une grève reconductible affectant la ligne L du Transilien en région parisienne. Organisée par une coalition intersyndicale comprenant SUD-Rail, CGT, UNSA, CFDT et FO, l'action proteste contre le transfert des opérations de la ligne L vers une nouvelle filiale de droit privé, SNCF Voyageurs Cœur Ouest. Les syndicats soutiennent que cette décision menace les droits sociaux, la sécurité de l'emploi et les conditions de travail, notamment par des augmentations potentielles du temps de travail et des modifications des plannings. La grève a provoqué d'importantes perturbations du service, la SNCF signalant une réduction de la fréquence des trains. Alors que l'opérateur maintient que les droits sociaux sont protégés pendant 24 mois, les syndicats affirment que la direction n'a pas fourni de garanties satisfaisantes. Les manifestants ont organisé des rassemblements à la gare Saint-Lazare et ont promis de poursuivre le mouvement, avec une journée d'action majeure prévue le 4 janvier 2027.",
    "demands": [
-    "Maintenir les droits et le statut social",
-    "Garantir les niveaux de salaire",
-    "Assurer des effectifs adéquats",
-    "Protéger les conditions de travail actuelles"
+    "Maintenir les droits sociaux et le statut",
+    "Garantir la rémunération",
+    "Assurer des niveaux d'effectifs adéquats",
+    "Empêcher la dégradation des conditions de travail"
    ],
-   "response": "SNCF Voyageurs a déclaré que les droits et avantages sociaux sont maintenus pendant 24 mois après le transfert, et que ces transitions sont une pratique courante dans le secteur.",
+   "response": "SNCF Voyageurs a déclaré que le transfert suit les exigences légales en matière d'appels d'offres et que les employés conservent leurs droits et avantages pendant 24 mois avant toute renégociation.",
    "updates": [
-    "La grève débute sur la ligne L alors que les opérations sont transférées vers la nouvelle filiale.",
-    "Les travailleurs organisent un rassemblement à la Cour de Rome devant la gare Saint-Lazare.",
-    "Les syndicats annoncent que la grève est prolongée jusqu'au lundi 21 décembre."
+    "La grève débute sur la ligne L suite au transfert des opérations vers la nouvelle filiale.",
+    "Les travailleurs organisent un rassemblement dans la cour de Rome à la gare Saint-Lazare.",
+    "Les syndicats votent la prolongation de la grève jusqu'au 21 décembre.",
+    "Les syndicats annoncent une nouvelle journée de grève massive prévue le 4 janvier 2027."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Pariser Bahnbeschäftigte streiken gegen Privatisierung der Linie L und Personalversetzungen",
-   "seoTitle": "Streik der Pariser Bahnbeschäftigten",
+   "title": "Pariser Bahnbeschäftigte streiken gegen Privatisierung der Linie L und Personaltransfers",
+   "seoTitle": "Pariser Bahnbeschäftigte streiken auf Linie L",
    "tea": {
-    "why": "Die Beschäftigten lehnen die Versetzung von Personal in eine neue SNCF-Tochtergesellschaft nach der Privatisierung des Betriebs der Linie L ab.",
-    "want": "Garantien für soziale Rechte, Bezahlung, Personalbestand und Arbeitsbedingungen.",
-    "changed": "18. Dezember: Die Gewerkschaften verlängerten den Streik bis Montag, den 21. Dezember."
+    "why": "Die Beschäftigten lehnen die Übertragung des Betriebs der Linie L auf eine privatrechtliche Tochtergesellschaft ab, da sie den Verlust sozialer Rechte und eine Verschlechterung der Arbeitsbedingungen befürchten.",
+    "want": "Garantien für soziale Rechte, Arbeitsplatzsicherheit, angemessene Personalausstattung und die Beibehaltung bestehender Arbeitsbedingungen.",
+    "changed": "21. Dezember: Die Gewerkschaften kündigten einen neuen Tag massiver Streikaktionen für den 4. Januar 2027 an, während der aktuelle Streik andauert."
    },
-   "summary": "Bahnbeschäftigte der Transilien-Linie L in Paris begannen am 13. Dezember 2026 einen unbefristeten Streik, um gegen die Übertragung des Betriebs auf eine neue SNCF-Tochtergesellschaft, SNCF Voyageurs Cœur Ouest, zu protestieren. Der Streik, der von einem gewerkschaftsübergreifenden Bündnis aus SUD-Rail, CGT, UNSA, CFDT und FO organisiert wurde, hat zu erheblichen Störungen auf der Linie L, der Linie J und Teilen der RER A geführt. Die Protestierenden äußern Bedenken hinsichtlich einer möglichen Verschlechterung der Arbeitsbedingungen, einschließlich längerer Arbeitszeiten, Änderungen bei den Dienstplänen sowie der langfristigen Sicherheit ihrer Sozialleistungen und Gehälter. Während die Geschäftsführung betont, dass die sozialen Garantien für 24 Monate geschützt seien, argumentieren die Gewerkschaften, dass das Tochtergesellschaftsmodell die soziale Einheit der SNCF-Gruppe bedrohe. Am 14. Dezember fand eine Protestkundgebung am Gare Saint-Lazare statt. Der Streik dauert an, wobei das Serviceangebot deutlich reduziert ist.",
+   "summary": "Seit dem 13. Dezember 2026 befinden sich Bahnbeschäftigte in einem unbefristeten Streik, der die Transilien-Linie L in der Region Paris betrifft. Die von einer intergewerkschaftlichen Koalition aus SUD-Rail, CGT, UNSA, CFDT und FO organisierte Aktion protestiert gegen die Übertragung des Betriebs der Linie L auf eine neue privatrechtliche Tochtergesellschaft, SNCF Voyageurs Cœur Ouest. Die Gewerkschaften argumentieren, dass dieser Schritt soziale Rechte, Arbeitsplatzsicherheit und Arbeitsbedingungen bedroht, einschließlich möglicher Erhöhungen der Arbeitszeit und Änderungen der Dienstpläne. Der Streik hat zu erheblichen Betriebsstörungen geführt, wobei die SNCF eine reduzierte Zugfrequenz meldete. Während der Betreiber behauptet, dass die sozialen Rechte für 24 Monate geschützt seien, geben die Gewerkschaften an, dass das Management keine zufriedenstellenden Garantien geliefert habe. Die Protestierenden haben Kundgebungen am Bahnhof Gare Saint-Lazare abgehalten und versprochen, die Bewegung fortzusetzen, wobei ein großer Aktionstag für den 4. Januar 2027 geplant ist.",
    "demands": [
     "Soziale Rechte und Status beibehalten",
-    "Gehaltsniveaus garantieren",
-    "Angemessene Personalstärke sicherstellen",
-    "Aktuelle Arbeitsbedingungen schützen"
+    "Vergütung garantieren",
+    "Angemessene Personalausstattung sicherstellen",
+    "Verschlechterung der Arbeitsbedingungen verhindern"
    ],
-   "response": "SNCF Voyageurs erklärte, dass soziale Rechte und Leistungen für 24 Monate nach der Übertragung beibehalten werden und dass solche Übergänge in der Branche üblich seien.",
+   "response": "SNCF Voyageurs erklärte, dass die Übertragung den gesetzlichen Anforderungen für Ausschreibungen folge und dass die Mitarbeiter ihre Rechte und Leistungen für 24 Monate vor einer Neuverhandlung behalten.",
    "updates": [
-    "Der Streik beginnt auf der Linie L, während der Betrieb auf die neue Tochtergesellschaft übertragen wird.",
-    "Die Beschäftigten halten eine Kundgebung am Cour de Rome vor dem Gare Saint-Lazare ab.",
-    "Die Gewerkschaften kündigen an, dass der Streik bis Montag, den 21. Dezember, verlängert wird."
+    "Der Streik beginnt auf der Linie L nach der Übertragung des Betriebs auf die neue Tochtergesellschaft.",
+    "Die Beschäftigten halten eine Kundgebung im Cour de Rome am Bahnhof Gare Saint-Lazare ab.",
+    "Die Gewerkschaften stimmen für eine Verlängerung des Streiks bis zum 21. Dezember.",
+    "Die Gewerkschaften kündigen einen neuen Tag massiver Streikaktionen für den 4. Januar 2027 an."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
-   "title": "Sciopero dei ferrovieri di Parigi contro la privatizzazione della Linea L e il trasferimento del personale",
-   "seoTitle": "Sciopero dei ferrovieri a Parigi",
+   "title": "Sciopero dei ferrovieri di Parigi contro la privatizzazione della Linea L e i trasferimenti di personale",
+   "seoTitle": "Sciopero dei ferrovieri di Parigi sulla Linea L",
    "tea": {
-    "why": "I lavoratori si oppongono al trasferimento del personale verso una nuova filiale della SNCF in seguito alla privatizzazione delle operazioni della Linea L.",
-    "want": "Garanzie sui diritti sociali, retribuzione, livelli di personale e condizioni di lavoro.",
-    "changed": "18 dicembre: I sindacati hanno esteso lo sciopero fino a lunedì 21 dicembre."
+    "why": "I lavoratori si oppongono al trasferimento delle operazioni della Linea L a una sussidiaria di diritto privato, temendo la perdita di diritti sociali e il peggioramento delle condizioni lavorative.",
+    "want": "Garanzie sui diritti sociali, sicurezza del lavoro, adeguata dotazione di personale e la conservazione delle condizioni di lavoro esistenti.",
+    "changed": "21 dicembre: I sindacati hanno annunciato una nuova giornata di sciopero massiccio per il 4 gennaio 2027, mentre lo sciopero attuale continua."
    },
-   "summary": "I ferrovieri della linea Transilien L a Parigi hanno iniziato uno sciopero a tempo indeterminato il 13 dicembre 2026 per protestare contro il trasferimento delle operazioni a una nuova filiale della SNCF, SNCF Voyageurs Cœur Ouest. Lo sciopero, organizzato da una coalizione intersindacale che include SUD-Rail, CGT, UNSA, CFDT e FO, ha causato interruzioni significative sulla Linea L, la Linea J e parti della RER A. I manifestanti esprimono preoccupazioni riguardo a una possibile degradazione delle condizioni di lavoro, tra cui l'aumento dell'orario di lavoro, cambiamenti nei turni e la sicurezza a lungo termine dei loro benefici sociali e stipendi. Mentre la direzione sostiene che le garanzie sociali sono protette per 24 mesi, i sindacati sostengono che il modello di filiale minacci l'unità sociale del gruppo SNCF. Un raduno di protesta si è tenuto alla Gare Saint-Lazare il 14 dicembre. Lo sciopero rimane in corso con livelli di servizio significativamente ridotti.",
+   "summary": "Dal 13 dicembre 2026, i ferrovieri sono in sciopero a rotazione interessando la Linea L del Transilien nella regione di Parigi. Organizzata da una coalizione intersindacale che include SUD-Rail, CGT, UNSA, CFDT e FO, l'azione protesta contro il trasferimento delle operazioni della Linea L a una nuova sussidiaria di diritto privato, SNCF Voyageurs Cœur Ouest. I sindacati sostengono che questa mossa minacci i diritti sociali, la sicurezza del lavoro e le condizioni lavorative, inclusi potenziali aumenti degli orari di lavoro e modifiche ai turni. Lo sciopero ha causato significative interruzioni del servizio, con la SNCF che ha segnalato frequenze dei treni ridotte. Mentre l'operatore sostiene che i diritti sociali siano protetti per 24 mesi, i sindacati affermano che la direzione non ha fornito garanzie soddisfacenti. I manifestanti hanno tenuto raduni alla Gare Saint-Lazare e si sono impegnati a continuare il movimento, con una grande giornata di azione programmata per il 4 gennaio 2027.",
    "demands": [
-    "Mantenere i diritti e lo status sociale",
-    "Garantire i livelli retributivi",
-    "Assicurare un organico adeguato",
-    "Proteggere le attuali condizioni di lavoro"
+    "Mantenere i diritti sociali e lo status",
+    "Garantire la retribuzione",
+    "Assicurare livelli adeguati di personale",
+    "Prevenire il degrado delle condizioni di lavoro"
    ],
-   "response": "SNCF Voyageurs ha dichiarato che i diritti e i benefici sociali sono mantenuti per 24 mesi dopo il trasferimento e che tali transizioni sono una pratica standard nel settore.",
+   "response": "SNCF Voyageurs ha dichiarato che il trasferimento segue i requisiti legali per le gare d'appalto e che i dipendenti mantengono i loro diritti e benefici per 24 mesi prima di qualsiasi rinegoziazione.",
    "updates": [
-    "Lo sciopero inizia sulla Linea L mentre le operazioni vengono trasferite alla nuova filiale.",
-    "I lavoratori tengono un raduno alla Cour de Rome di fronte alla Gare Saint-Lazare.",
-    "I sindacati annunciano che lo sciopero è esteso fino a lunedì 21 dicembre."
+    "Lo sciopero inizia sulla Linea L in seguito al trasferimento delle operazioni alla nuova sussidiaria.",
+    "I lavoratori tengono un raduno nel Cour de Rome alla Gare Saint-Lazare.",
+    "I sindacati votano per estendere lo sciopero fino al 21 dicembre.",
+    "I sindacati annunciano una nuova giornata di sciopero massiccio programmata per il 4 gennaio 2027."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "pt": {
-   "title": "Trabalhadores ferroviários de Paris em greve contra a privatização da Linha L e a transferência de pessoal",
-   "seoTitle": "Greve dos trabalhadores ferroviários em Paris",
+   "title": "Trabalhadores ferroviários de Paris em greve contra a privatização da Linha L e transferências de pessoal",
+   "seoTitle": "Trabalhadores ferroviários de Paris em greve",
    "tea": {
-    "why": "Os trabalhadores opõem-se à transferência de pessoal para uma nova subsidiária da SNCF após a privatização das operações da Linha L.",
-    "want": "Garantias sobre direitos sociais, vencimentos, níveis de pessoal e condições de trabalho.",
-    "changed": "18 de dezembro: Os sindicatos prolongaram a greve até segunda-feira, 21 de dezembro."
+    "why": "Os trabalhadores opõem-se à transferência das operações da Linha L para uma subsidiária de direito privado, temendo a perda de direitos sociais e o agravamento das condições de trabalho.",
+    "want": "Garantias sobre direitos sociais, segurança no emprego, dotação de pessoal adequada e a preservação das condições de trabalho existentes.",
+    "changed": "21 de dezembro: Os sindicatos anunciaram um novo dia de greve massiva para 4 de janeiro de 2027, enquanto a greve atual continua."
    },
-   "summary": "Os trabalhadores ferroviários da Linha L do Transilien em Paris iniciaram uma greve por tempo indeterminado a 13 de dezembro de 2026, para protestar contra a transferência das operações para uma nova subsidiária da SNCF, a SNCF Voyageurs Cœur Ouest. A greve, organizada por uma coligação intersindical que inclui a SUD-Rail, CGT, UNSA, CFDT e FO, causou perturbações significativas na Linha L, Linha J e partes da RER A. Os manifestantes expressam preocupações sobre uma possível degradação das condições de trabalho, incluindo o aumento do horário de trabalho, alterações nos turnos e a segurança a longo prazo dos seus benefícios sociais e salários. Embora a direção sustente que as garantias sociais estão protegidas durante 24 meses, os sindicatos argumentam que o modelo de subsidiária ameaça a unidade social do grupo SNCF. Uma concentração de protesto realizou-se na Gare Saint-Lazare a 14 de dezembro. A greve mantém-se com níveis de serviço significativamente reduzidos.",
+   "summary": "Desde 13 de dezembro de 2026, os trabalhadores ferroviários estão em greve rotativa afetando a Linha L do Transilien na região de Paris. Organizada por uma coligação intersindical que inclui SUD-Rail, CGT, UNSA, CFDT e FO, a ação protesta contra a transferência das operações da Linha L para uma nova subsidiária de direito privado, a SNCF Voyageurs Cœur Ouest. Os sindicatos argumentam que esta medida ameaça os direitos sociais, a segurança no emprego e as condições de trabalho, incluindo potenciais aumentos nas horas de trabalho e alterações aos turnos. A greve causou interrupções significativas no serviço, com a SNCF a reportar frequências de comboios reduzidas. Embora o operador mantenha que os direitos sociais estão protegidos durante 24 meses, os sindicatos afirmam que a gestão não forneceu garantias satisfatórias. Os manifestantes realizaram concentrações na Gare Saint-Lazare e comprometeram-se a continuar o movimento, com um grande dia de ação agendado para 4 de janeiro de 2027.",
    "demands": [
-    "Manter os direitos e o estatuto social",
-    "Garantir os níveis salariais",
-    "Assegurar uma dotação de pessoal adequada",
-    "Proteger as atuais condições de trabalho"
+    "Manter os direitos sociais e o estatuto",
+    "Garantir a remuneração",
+    "Assegurar níveis adequados de pessoal",
+    "Prevenir a degradação das condições de trabalho"
    ],
-   "response": "A SNCF Voyageurs declarou que os direitos e benefícios sociais são mantidos durante 24 meses após a transferência e que tais transições são uma prática comum no setor.",
+   "response": "A SNCF Voyageurs declarou que a transferência segue os requisitos legais para concursos públicos e que os funcionários mantêm os seus direitos e benefícios durante 24 meses antes de qualquer renegociação.",
    "updates": [
-    "A greve começa na Linha L à medida que as operações são transferidas para a nova subsidiária.",
-    "Os trabalhadores realizam uma concentração na Cour de Rome, em frente à Gare Saint-Lazare.",
-    "Os sindicatos anunciam que a greve é prolongada até segunda-feira, 21 de dezembro."
+    "A greve começa na Linha L após a transferência das operações para a nova subsidiária.",
+    "Os trabalhadores realizam uma concentração no Cour de Rome na Gare Saint-Lazare.",
+    "Os sindicatos votam a extensão da greve até 21 de dezembro.",
+    "Os sindicatos anunciam um novo dia de greve massiva agendado para 4 de janeiro de 2027."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
    "title": "Parijse spoorwegmedewerkers staken tegen privatisering van Lijn L en personeelsoverdrachten",
-   "seoTitle": "Staking van spoorwegmedewerkers in Parijs",
+   "seoTitle": "Parijse spoorwegmedewerkers staken op Lijn L",
    "tea": {
-    "why": "Medewerkers verzetten zich tegen de overdracht van personeel naar een nieuwe SNCF-dochteronderneming na de privatisering van de exploitatie van Lijn L.",
-    "want": "Garanties over sociale rechten, loon, personeelsbezetting en arbeidsomstandigheden.",
-    "changed": "18 december: Vakbonden hebben de staking verlengd tot maandag 21 december."
+    "why": "De werknemers verzetten zich tegen de overdracht van de exploitatie van Lijn L aan een privaatrechtelijke dochteronderneming, uit vrees voor het verlies van sociale rechten en verslechtering van de arbeidsomstandigheden.",
+    "want": "Garanties voor sociale rechten, werkzekerheid, voldoende personeelsbezetting en het behoud van de bestaande arbeidsomstandigheden.",
+    "changed": "21 december: Vakbonden kondigden een nieuwe dag van massale stakingen aan voor 4 januari 2027, terwijl de huidige staking voortduurt."
    },
-   "summary": "Spoorwegmedewerkers op de Transilien-lijn L in Parijs zijn op 13 december 2026 begonnen met een onbepaalde staking om te protesteren tegen de overdracht van de exploitatie naar een nieuwe SNCF-dochteronderneming, SNCF Voyageurs Cœur Ouest. De staking, georganiseerd door een intersyndicale coalitie waaronder SUD-Rail, CGT, UNSA, CFDT en FO, heeft geleid tot aanzienlijke verstoringen op Lijn L, Lijn J en delen van de RER A. De demonstranten uiten hun zorgen over een mogelijke verslechtering van de arbeidsomstandigheden, waaronder langere werktijden, wijzigingen in roosters en de langetermijnzekerheid van hun sociale uitkeringen en loon. Hoewel het management volhoudt dat sociale garanties gedurende 24 maanden beschermd zijn, stellen de vakbonden dat het dochterondernemingsmodel de sociale eenheid van de SNCF-groep bedreigt. Op 14 december vond een protestbijeenkomst plaats bij Gare Saint-Lazare. De staking duurt voort met aanzienlijk verminderde dienstverlening.",
+   "summary": "Sinds 13 december 2026 voeren spoorwegmedewerkers een rollende staking die de Transilien-lijn L in de regio Parijs treft. De actie, georganiseerd door een intersyndicale coalitie waaronder SUD-Rail, CGT, UNSA, CFDT en FO, protesteert tegen de overdracht van de exploitatie van Lijn L aan een nieuwe privaatrechtelijke dochteronderneming, SNCF Voyageurs Cœur Ouest. Vakbonden stellen dat deze stap sociale rechten, werkzekerheid en arbeidsomstandigheden bedreigt, inclusief mogelijke verhogingen van de werktijden en wijzigingen in roosters. De staking heeft geleid tot aanzienlijke verstoringen van de dienstregeling, waarbij de SNCF meldt dat de treinfrequenties zijn verlaagd. Hoewel de exploitant volhoudt dat de sociale rechten gedurende 24 maanden beschermd zijn, beweren de vakbonden dat het management geen bevredigende garanties heeft geboden. Betogers hebben bijeenkomsten gehouden op Gare Saint-Lazare en hebben toegezegd de beweging voort te zetten, met een grote actiedag gepland voor 4 januari 2027.",
    "demands": [
-    "Sociale rechten en status behouden",
-    "Loonniveaus garanderen",
+    "Behoud van sociale rechten en status",
+    "Garantie van beloning",
     "Zorgen voor voldoende personeelsbezetting",
-    "Huidige arbeidsomstandigheden beschermen"
+    "Voorkomen van verslechtering van arbeidsomstandigheden"
    ],
-   "response": "SNCF Voyageurs verklaarde dat sociale rechten en uitkeringen gedurende 24 maanden na de overdracht behouden blijven en dat dergelijke transities standaardpraktijk zijn in de sector.",
+   "response": "SNCF Voyageurs verklaarde dat de overdracht voldoet aan de wettelijke vereisten voor aanbestedingen en dat werknemers hun rechten en voordelen gedurende 24 maanden behouden voordat er opnieuw wordt onderhandeld.",
    "updates": [
-    "De staking begint op Lijn L terwijl de exploitatie wordt overgedragen aan de nieuwe dochteronderneming.",
-    "Medewerkers houden een bijeenkomst op de Cour de Rome voor Gare Saint-Lazare.",
-    "Vakbonden kondigen aan dat de staking wordt verlengd tot maandag 21 december."
+    "De staking begint op Lijn L na de overdracht van de exploitatie aan de nieuwe dochteronderneming.",
+    "Werknemers houden een bijeenkomst op de Cour de Rome bij Gare Saint-Lazare.",
+    "Vakbonden stemmen voor verlenging van de staking tot 21 december.",
+    "Vakbonden kondigen een nieuwe dag van massale stakingen aan voor 4 januari 2027."
    ],
    "conflicts": [],
    "numbers": {}
@@ -313,6 +327,7 @@
   "ecbed49663c",
   "edc4a4723d8",
   "e56baaa740a",
-  "ec6385243c0"
+  "ec6385243c0",
+  "e19054c5f11"
  ]
 }

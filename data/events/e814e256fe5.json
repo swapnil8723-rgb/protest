@@ -16,57 +16,68 @@
  "scope": "local",
  "causes": [
   "labour",
-  "jobs"
+  "transport"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-04",
  "status": "ongoing",
- "vibe": "heating-up",
+ "vibe": "cooling-down",
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "top-10"
+  "top-10",
+  "low-confidence",
+  "sources-disagree"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Workers protest excessive hours, lack of shift transparency, and poor holiday planning imposed by the security firm I-SEC.",
-  "want": "They demand better shift planning, an end to mandatory overtime, clear holiday schedules, and the reversal of recent disciplinary sanctions.",
-  "changed": "Dec 21: The strike resumed following a failure to reach a final agreement on disciplinary sanctions and worker dismissals."
+  "why": "Workers protest against excessive working hours, lack of transparency in shift scheduling, and imposed holiday periods.",
+  "want": "Proportional working hours, right to disconnect, free parking, and resolution of disciplinary sanctions against staff.",
+  "changed": "Dec 21: The strike resumed following failed mediation attempts regarding disciplinary sanctions and staff dismissals."
  },
- "summary": "Security staff at Barcelona-El Prat Airport, employed by the firm I-SEC, initiated a strike on December 4, 2026, to protest working conditions. Organised by the CSIF union, the action highlights grievances regarding excessive monthly hours, lack of transparency in shift rotations, and imposed holiday schedules. While initial negotiations led to progress on organizational issues, the strike resumed on December 21 after talks stalled over the union's demand to reverse disciplinary sanctions and a dismissal. The airport operator, Aena, has maintained that flight operations continue, though passengers have experienced significant queues at security checkpoints. The strike is scheduled to continue intermittently through January 7, 2027, with 90% minimum service levels mandated by authorities. The union claims the company relies on overtime to cover staffing shortages, while I-SEC maintains it is open to further dialogue.",
+ "summary": "Security staff at Barcelona-El Prat airport, employed by the firm I-SEC, initiated strike action on December 4, 2026, to protest working conditions. Organised by the trade union CSIF, the workers demand changes to shift planning, an end to excessive overtime, and better holiday management. The strike caused significant queues and passenger congestion during the December holiday period. While Aena, the airport operator, reported that flight operations continued with 90% minimum services, many travelers experienced delays. Negotiations between the union and I-SEC have addressed scheduling and holiday issues, but remain deadlocked over the union's demand for an amnesty regarding disciplinary sanctions and a recent dismissal. The strike is scheduled to continue intermittently through January 7, 2027, with further mediation efforts ongoing.",
  "organizers": [
   "CSIF"
  ],
  "demands": [
-  "Improved shift planning",
-  "End to mandatory overtime",
-  "Clear holiday scheduling",
-  "Reversal of disciplinary sanctions",
-  "Readmission of a dismissed worker"
+  "Proportional working hours",
+  "Right to disconnect from work",
+  "Free parking spaces",
+  "Improved shift and holiday planning",
+  "Amnesty for disciplinary sanctions"
  ],
- "response": "Aena stated that passengers should arrive early and can file individual claims via their website. I-SEC expressed willingness to continue negotiations but rejected a general amnesty for sanctioned employees, offering instead to review specific cases related to the strike.",
+ "response": "Aena stated that it is collaborating with I-SEC to manage passenger flows and minimize wait times. The company I-SEC maintains that it is negotiating with the union and has reached a principle of agreement on several organizational issues.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-04",
-   "text": "Security staff at Barcelona-El Prat begin a strike over working conditions, with the union warning it could last until January 7.",
+   "text": "Security staff at Barcelona-El Prat airport begin a strike over working conditions.",
    "sources": [
     1,
-    2,
-    3
+    2
    ]
   },
   {
-   "at": "2026-12-08",
-   "text": "The strike continues with lower passenger volumes reported at the airport compared to the start of the holiday period.",
+   "at": "2026-12-05",
+   "text": "Long queues are reported at security checkpoints during the first days of the strike.",
+   "sources": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "at": "2026-12-07",
+   "text": "Aena reports that queues were limited to specific moments and that minimum services are being met.",
    "sources": [
     7
    ]
   },
   {
    "at": "2026-12-20",
-   "text": "Negotiations between I-SEC and the union fail to reach a final agreement, confirming the resumption of the strike on December 21.",
+   "text": "Mediation meetings are held at the Department of Labor to address the ongoing dispute.",
    "sources": [
     8,
     9
@@ -74,8 +85,9 @@
   },
   {
    "at": "2026-12-21",
-   "text": "The strike resumes, causing queues at security checkpoints, compounded by a temporary power supply issue at the airport.",
+   "text": "The strike resumes as negotiations stall over disciplinary sanctions and dismissals.",
    "sources": [
+    9,
     10
    ]
   }
@@ -83,59 +95,59 @@
  "sources": [
   {
    "n": 1,
-   "url": "https://www.20minutos.es/cataluna/convocada-una-huelga-los-controles-seguridad-aeropuerto-barcelona-durante-puente-purisima-navidad_7069180_0.html",
-   "publisher": "20minutos.es",
-   "title": "Convocada una huelga en los controles de seguridad del aeropuerto de Barcelona durante el puente de la Purísima y Navidad",
-   "publishedAt": "2026-12-03T10:50:35.000Z"
-  },
-  {
-   "n": 2,
    "url": "https://www.independent.co.uk/travel/news-and-advice/barcelona-airport-security-strike-b3096739.html",
    "publisher": "independent.co.uk",
    "title": "Last-minute strike called by Barcelona airport security staff",
    "publishedAt": "2026-12-04T11:41:42.000Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "url": "https://bnrnews.bg/horizont/post/568081/sluzhitelite-po-sigurnostta-na-letishteto-v-barselona-zapochnaha-stachka",
    "publisher": "bnrnews.bg",
    "title": "Служителите по сигурността на летището в Барселона започнаха стачка",
    "publishedAt": "2026-12-04T16:34:18.000Z"
   },
   {
-   "n": 4,
+   "n": 3,
    "url": "https://cadenaser.com/cataluna/2026/12/05/largas-colas-y-aglomeraciones-en-el-aeropuerto-de-el-prat-la-huelga-en-los-filtros-de-seguridad-afecta-a-los-viajeros-radio-barcelona/",
    "publisher": "cadenaser.com",
    "title": "Largas colas y aglomeraciones en el Aeropuerto de El Prat: la huelga en los filtros de seguridad afecta a los viajeros",
    "publishedAt": "2026-12-05T09:14:08.640Z"
   },
   {
-   "n": 5,
+   "n": 4,
    "url": "https://es.ara.cat/economia/aerolineas/huelga-prat-durara-protesta-puedes-pierdes-vuelo-colas-control-seguridad_1_5934350.html",
    "publisher": "es.ara.cat",
    "title": "Huelga en El Prat: cuánto durará la protesta y qué puedes hacer si pierdes un vuelo por las colas en el control de seguridad",
    "publishedAt": "2026-12-05T13:50:34.000Z"
   },
   {
-   "n": 6,
+   "n": 5,
    "url": "https://www.antena3.com/noticias/economia/largas-colas-aeropuerto-barcelona-huelga-seguridad-pleno-puente-diciembre_202612056b14208dcbdd9a279d92d6b4.html",
    "publisher": "antena3.com",
    "title": "Largas colas en el aeropuerto de Barcelona por la huelga de seguridad en pleno puente de diciembre",
    "publishedAt": "2026-12-05T14:32:45.000Z"
   },
   {
+   "n": 6,
+   "url": "https://www.lasexta.com/noticias/sociedad/colas-aglomeraciones-aeropuerto-prat-huelga-vigilantes-seguridad-pleno-puente-constitucion_202612056b1430231a01822aa0b74acf.html",
+   "publisher": "lasexta.com",
+   "title": "Colas y aglomeraciones en el aeropuerto de El Prat por la huelga de los vigilantes de seguridad en pleno puente de la Constitución",
+   "publishedAt": "2026-12-05T15:39:15.000Z"
+  },
+  {
    "n": 7,
-   "url": "https://www.diaridetarragona.com/catalunya/277692/nueva-jornada-huelga-controles-seguridad-aeropuerto-prat.html",
-   "publisher": "diaridetarragona.com",
-   "title": "Nueva jornada de huelga en los controles de seguridad del aeropuerto de El Prat",
-   "publishedAt": "2026-12-08T09:53:30.000Z"
+   "url": "https://www.hosteltur.com/180466_nueva-huelga-de-vigilantes-de-seguridad-en-el-aeropuerto-de-barcelona-el-prat.html",
+   "publisher": "hosteltur.com",
+   "title": "Nueva huelga de vigilantes de seguridad en el aeropuerto de Barcelona-El Prat",
+   "publishedAt": "2026-12-07T06:50:56.000Z"
   },
   {
    "n": 8,
-   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html",
-   "publisher": "lavanguardia.com",
-   "title": "Los filtros de seguridad del aeropuerto de El Prat se preparan para volver a la huelga durante la Navidad",
-   "publishedAt": "2026-12-20T13:29:15.000Z"
+   "url": "https://www.elperiodico.com/es/economia/20261220/huelga-vigilantes-controles-aeropuerto-barcelona-137684722",
+   "publisher": "elperiodico.com",
+   "title": "Los vigilantes de los controles del aeropuerto de Barcelona vuelven mañana a la huelga",
+   "publishedAt": "2026-12-20T11:16:26.000Z"
   },
   {
    "n": 9,
@@ -152,193 +164,208 @@
    "publishedAt": "2026-12-21T12:07:01.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.9,
+ "conflicts": [
+  "The union claims the company uses excessive overtime to cover staffing gaps, while the company has focused on reaching agreements on scheduling."
+ ],
+ "confidence": 0.75,
  "publishers": 9,
- "reports24h": 3,
- "reportsPrev24h": 2,
+ "reports24h": 2,
+ "reportsPrev24h": 3,
  "reports48h": 5,
  "firstSeenAt": "2026-12-03T20:53:17.875Z",
  "lastReportAt": "2026-12-21T12:07:01.000Z",
- "lastCheckedAt": "2026-12-21T15:55:54.740Z",
- "updatedAt": "2026-12-21T15:54:48.789Z",
+ "lastCheckedAt": "2026-12-21T19:55:36.060Z",
+ "updatedAt": "2026-12-21T19:54:34.506Z",
  "responseSources": [
-  5,
+  4,
+  7,
   8,
   10
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-21T15:54:48.789Z",
- "summaryOf": "e80529ff3819",
+ "summarizedAt": "2026-12-21T19:54:34.506Z",
+ "summaryOf": "f29fc44d1274",
  "distinctFrom": [
   "e8bc82e4c2a"
  ],
  "publishedAt": "2026-12-04T13:54:44.874Z",
  "i18n": {
-  "of": "a9f75cdb783bac7a",
-  "at": "2026-12-21T11:56:20.013Z",
+  "of": "29143be4bf80f5df",
+  "at": "2026-12-21T19:56:22.489Z",
   "tries": 1,
   "es": {
    "title": "El personal de seguridad del aeropuerto de Barcelona se declara en huelga por las condiciones laborales",
-   "seoTitle": "Huelga de seguridad en el aeropuerto de Barcelona",
+   "seoTitle": "Huelga del personal de seguridad del aeropuerto de Barcelona",
    "tea": {
-    "why": "El personal de seguridad del aeropuerto de Barcelona-El Prat protesta contra las cargas de trabajo pesadas, las horas extra excesivas y la planificación rígida de las vacaciones por parte de su empresa.",
-    "want": "Los manifestantes exigen horas de trabajo proporcionales, una planificación de turnos transparente, la anulación de las sanciones a los trabajadores y la readmisión de un compañero despedido.",
-    "changed": "21 de dic.: Los vigilantes de seguridad retomaron su huelga durante el periodo vacacional de Navidad después de que las negociaciones de último minuto fracasaran por las medidas disciplinarias."
+    "why": "Los trabajadores protestan contra las jornadas laborales excesivas, la falta de transparencia en la planificación de turnos y la imposición de periodos vacacionales.",
+    "want": "Jornadas laborales proporcionales, derecho a la desconexión, aparcamiento gratuito y la resolución de las sanciones disciplinarias contra el personal.",
+    "changed": "21 de diciembre: La huelga se reanudó tras el fracaso de los intentos de mediación sobre las sanciones disciplinarias y los despidos de personal."
    },
-   "summary": "El personal de seguridad del aeropuerto de Barcelona-El Prat inició una serie de huelgas por las condiciones laborales, lo que causó largas filas y congestión durante los periodos de mayor afluencia de viajes. La acción sindical fue organizada por el sindicato CSIF, que representa a aproximadamente 600 empleados de seguridad terrestre contratados por la empresa privada I-SEC. Los manifestantes señalaron quejas relacionadas con las horas de trabajo mensuales excesivas, los periodos de vacaciones forzosos y una gran dependencia de las horas extra. La huelga ya había provocado alteraciones durante el puente festivo de la Constitución en diciembre y se retomó antes de la temporada de viajes navideña tras el fracaso de las conversaciones de último minuto para resolver los litigios sobre las sanciones a los trabajadores y un despido. El gestor aeroportuario español Aena y las aerolíneas mantuvieron las operaciones de vuelo con normalidad mientras aconsejaban a los pasajeros llegar con antelación, si bien se decretaron unos servicios mínimos del 90 por ciento.",
+   "summary": "El personal de seguridad del aeropuerto de Barcelona-El Prat, empleado por la empresa I-SEC, inició una huelga el 4 de diciembre de 2026 para protestar por las condiciones laborales. Organizados por el sindicato CSIF, los trabajadores exigen cambios en la planificación de turnos, el fin de las horas extraordinarias excesivas y una mejor gestión de las vacaciones. La huelga provocó importantes colas y congestión de pasajeros durante el periodo vacacional de diciembre. Aunque Aena, el operador aeroportuario, informó de que las operaciones de vuelo continuaron con unos servicios mínimos del 90%, muchos viajeros sufrieron retrasos. Las negociaciones entre el sindicato e I-SEC han abordado cuestiones de horarios y vacaciones, pero siguen bloqueadas por la exigencia sindical de una amnistía respecto a las sanciones disciplinarias y un despido reciente. La huelga está programada para continuar de forma intermitente hasta el 7 de enero de 2027, mientras prosiguen los esfuerzos de mediación.",
    "demands": [
-    "Poner fin a las horas extra excesivas y a las cargas de trabajo pesadas",
-    "Una planificación de vacaciones justa y flexible",
-    "Rotaciones de turnos y cuadrantes de trabajo claros",
-    "Retirada de las sanciones disciplinarias a los empleados",
-    "Readmisión de un trabajador despedido"
+    "Jornadas laborales proporcionales",
+    "Derecho a la desconexión laboral",
+    "Plazas de aparcamiento gratuitas",
+    "Mejora en la planificación de turnos y vacaciones",
+    "Amnistía para las sanciones disciplinarias"
    ],
-   "response": "Aena afirmó que los vuelos operaron con normalidad y aconsejó a los pasajeros llegar con antelación. I-SEC declaró que realizó importantes esfuerzos de negociación y que seguía abierta a un acuerdo equilibrado, pero consideró inaceptable una amnistía general para el personal sancionado, aunque ofreció revisar las sanciones relacionadas.",
+   "response": "Aena declaró que está colaborando con I-SEC para gestionar los flujos de pasajeros y minimizar los tiempos de espera. La empresa I-SEC sostiene que está negociando con el sindicato y que ha llegado a un principio de acuerdo sobre varias cuestiones organizativas.",
    "updates": [
-    "El personal de seguridad representado por el CSIF inició una huelga en el aeropuerto de Barcelona-El Prat debido a las horas de trabajo excesivas y las malas condiciones.",
-    "Se formaron largas filas y una fuerte congestión de pasajeros en los controles de seguridad del aeropuerto al comienzo del periodo de viajes vacacional.",
-    "Los trabajadores en huelga celebraron otra jornada de movilizaciones con tráfico moderado en las terminales, y los representantes sindicales señalaron hacia la mediación en curso.",
-    "Las negociaciones entre el sindicato y I-SEC se estancaron antes de la avalancha de viajes de Navidad debido a desacuerdos sobre las sanciones al personal y un despido.",
-    "El personal de seguridad renovó su huelga, lo que provocó largas filas de pasajeros en los vestíbulos de las terminales al comenzar el periodo de vacaciones de Navidad."
+    "El personal de seguridad del aeropuerto de Barcelona-El Prat inicia una huelga por las condiciones laborales.",
+    "Se reportan largas colas en los controles de seguridad durante los primeros días de la huelga.",
+    "Aena informa de que las colas se limitaron a momentos específicos y que se están cumpliendo los servicios mínimos.",
+    "Se celebran reuniones de mediación en el Departamento de Trabajo para abordar el conflicto en curso.",
+    "La huelga se reanuda al estancarse las negociaciones sobre las sanciones disciplinarias y los despidos."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "El sindicato afirma que la empresa utiliza horas extraordinarias excesivas para cubrir las carencias de personal, mientras que la empresa se ha centrado en alcanzar acuerdos sobre la planificación."
+   ],
    "numbers": {}
   },
   "fr": {
    "title": "Le personnel de sécurité de l'aéroport de Barcelone en grève pour les conditions de travail",
-   "seoTitle": "Grève de la sécurité à l'aéroport de Barcelone",
+   "seoTitle": "Grève du personnel de sécurité de l'aéroport de Barcelone",
    "tea": {
-    "why": "Le personnel de sécurité de l'aéroport de Barcelone-El Prat proteste contre la lourdeur des charges de travail, les heures supplémentaires excessives et la planification rigide des congés imposée par son employeur.",
-    "want": "Les manifestants exigent des horaires de travail proportionnels, une planification transparente des équipes, l'annulation des sanctions infligées aux travailleurs et la réintégration d'un collègue licencié.",
-    "changed": "21 déc. : Les agents de sécurité ont repris leur grève pendant la période des fêtes de Noël après l'échec des négociations de dernière minute concernant les mesures disciplinaires."
+    "why": "Les travailleurs protestent contre des horaires de travail excessifs, un manque de transparence dans la planification des équipes et des périodes de vacances imposées.",
+    "want": "Des horaires de travail proportionnels, le droit à la déconnexion, un parking gratuit et la résolution des sanctions disciplinaires contre le personnel.",
+    "changed": "21 décembre : La grève a repris après l'échec des tentatives de médiation concernant les sanctions disciplinaires et les licenciements de personnel."
    },
-   "summary": "Le personnel de sécurité de l'aéroport de Barcelone-El Prat a entamé une série de grèves concernant les conditions de travail, provoquant de longues files d'attente et des encombrements lors des périodes de forte affluence. L'action syndicale a été organisée par le syndicat CSIF, représentant environ 600 agents de sûreté au sol employés par l'entreprise privée I-SEC. Les manifestants ont mis en avant des griefs concernant le nombre excessif d'heures de travail mensuelles, les périodes de congés imposées et un recours massif aux heures supplémentaires. La grève avait déjà provoqué des perturbations lors du pont de la Constitution en décembre et a repris à l'approche de la saison des voyages de Noël après l'échec des discussions de dernière minute pour résoudre les différends sur les sanctions infligées aux travailleurs et un licenciement. L'gestionnaire d'aéroports espagnol Aena et les compagnies aériennes ont maintenu des opérations de vol normales tout en conseillant aux passagers d'arriver en avance, bien que les services minimums aient été fixés à 90 pour cent.",
+   "summary": "Le personnel de sécurité de l'aéroport de Barcelone-El Prat, employé par la société I-SEC, a entamé une grève le 4 décembre 2026 pour protester contre les conditions de travail. Organisés par le syndicat CSIF, les travailleurs exigent des changements dans la planification des équipes, la fin des heures supplémentaires excessives et une meilleure gestion des congés. La grève a provoqué d'importantes files d'attente et une congestion des passagers pendant la période des fêtes de décembre. Bien qu'Aena, l'opérateur aéroportuaire, ait rapporté que les opérations aériennes se sont poursuivies avec 90 % de services minimums, de nombreux voyageurs ont subi des retards. Les négociations entre le syndicat et I-SEC ont porté sur les questions d'horaires et de congés, mais restent dans l'impasse sur la demande syndicale d'une amnistie concernant les sanctions disciplinaires et un licenciement récent. La grève doit se poursuivre par intermittence jusqu'au 7 janvier 2027, avec la poursuite des efforts de médiation.",
    "demands": [
-    "Mettre fin aux heures supplémentaires excessives et aux lourdes charges de travail",
-    "Une planification des congés équitable et flexible",
-    "Des rotations de postes et des plannings de travail clairs",
-    "Retrait des sanctions disciplinaires infligées aux employés",
-    "Réintégration d'un travailleur licencié"
+    "Horaires de travail proportionnels",
+    "Droit à la déconnexion du travail",
+    "Places de parking gratuites",
+    "Amélioration de la planification des équipes et des congés",
+    "Amnistie pour les sanctions disciplinaires"
    ],
-   "response": "Aena a déclaré que les vols fonctionnaient normalement et a conseillé aux passagers d'arriver en avance. I-SEC a affirmé avoir fait d'importants efforts de négociation et rester ouverte à un accord équilibré, tout en jugeant inacceptable une amnistie générale pour le personnel sanctionné, tout en proposant de réexaminer les sanctions associées.",
+   "response": "Aena a déclaré qu'elle collabore avec I-SEC pour gérer les flux de passagers et minimiser les temps d'attente. La société I-SEC soutient qu'elle négocie avec le syndicat et qu'elle est parvenue à un principe d'accord sur plusieurs questions organisationnelles.",
    "updates": [
-    "Le personnel de sécurité représenté par le CSIF a entamé une grève à l'aéroport de Barcelone-El Prat en raison d'heures de travail excessives et de conditions précaires.",
-    "De longues files d'attente et une forte affluence de passagers se sont formées aux points de contrôle de sécurité de l'aéroport au début de la période de voyage des fêtes.",
-    "Les grévistes ont tenu une nouvelle journée d'action avec un trafic modéré dans les terminaux, et les représentants syndicaux ont évoqué la médiation en cours.",
-    "Les négociations entre le syndicat et I-SEC ont piétiné avant le pic des voyages de Noël en raison de désaccords sur les sanctions du personnel et un licenciement.",
-    "Le personnel de sécurité a renouvelé sa grève, entraînant de longues files d'attente de passagers dans les halls des terminaux au début de la période des fêtes de Noël."
+    "Le personnel de sécurité de l'aéroport de Barcelone-El Prat entame une grève pour les conditions de travail.",
+    "De longues files d'attente sont signalées aux points de contrôle de sécurité pendant les premiers jours de la grève.",
+    "Aena rapporte que les files d'attente étaient limitées à des moments précis et que les services minimums sont respectés.",
+    "Des réunions de médiation sont organisées au Département du Travail pour traiter le conflit en cours.",
+    "La grève reprend alors que les négociations stagnent sur les sanctions disciplinaires et les licenciements."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le syndicat affirme que l'entreprise utilise des heures supplémentaires excessives pour couvrir les manques de personnel, tandis que l'entreprise s'est concentrée sur la conclusion d'accords sur la planification."
+   ],
    "numbers": {}
   },
   "de": {
-   "title": "Sicherheitspersonal am Flughafen Barcelona streikt für bessere Arbeitsbedingungen",
-   "seoTitle": "Sicherheitsstreik am Flughafen Barcelona",
+   "title": "Sicherheitspersonal am Flughafen Barcelona streikt wegen Arbeitsbedingungen",
+   "seoTitle": "Streik des Sicherheitspersonals in Barcelona",
    "tea": {
-    "why": "Das Sicherheitspersonal am Flughafen Barcelona-El Prat protestiert gegen hohe Arbeitsbelastungen, übermäßige Überstunden und starre Urlaubsplanungen durch den Arbeitgeber.",
-    "want": "Die Demonstranten fordern proportionale Arbeitszeiten, eine transparente Schichtplanung, die Aufhebung von Sanktionen gegen Mitarbeiter und die Wiedereinstellung eines entlassenen Kollegen.",
-    "changed": "21. Dez.: Sicherheitskräfte nahmen ihren Streik über die Weihnachtsfeiertage wieder auf, nachdem Verhandlungen in letzter Minute an Disziplinarmaßnahmen gescheitert waren."
+    "why": "Die Beschäftigten protestieren gegen übermäßige Arbeitszeiten, mangelnde Transparenz bei der Schichtplanung und aufgezwungene Urlaubszeiten.",
+    "want": "Verhältnismäßige Arbeitszeiten, Recht auf Nichterreichbarkeit, kostenlose Parkplätze und die Aufhebung von Disziplinarmaßnahmen gegen das Personal.",
+    "changed": "21. Dezember: Der Streik wurde nach gescheiterten Vermittlungsversuchen bezüglich Disziplinarmaßnahmen und Entlassungen von Personal wieder aufgenommen."
    },
-   "summary": "Sicherheitskräfte am Flughafen Barcelona-El Prat begannen eine Reihe von Streiks wegen der Arbeitsbedingungen, was zu langen Warteschlangen und Staus während der Hauptreisezeiten führte. Die Arbeitskampfmaßnahme wurde von der Gewerkschaft CSIF organisiert, die etwa 600 BodenSicherheitskräfte vertritt, die beim Privatunternehmen I-SEC beschäftigt sind. Die Demonstranten machten auf Missstände bezüglich übermäßiger monatlicher Arbeitszeiten, erzwungener Urlaubszeiten und einer starken Abhängigkeit von Überstunden aufmerksam. Der Streik hatte bereits während des Brückenwochenendes der Verfassung im Dezember Störungen verursacht und wurde vor der Weihnachtssreisezeit wieder aufgenommen, nachdem Gespräche in letzter Minute den Streit um Arbeitnehmersanktionen und eine Entlassung nicht lösen konnten. Der spanische Flughafenbetreiber Aena und die Fluggesellschaften führten den Flugbetrieb normal weiter und rieten den Passagieren zu einer frühzeitigen Anreise, obwohl Mindestdienste von 90 Prozent vorgeschrieben waren.",
+   "summary": "Das Sicherheitspersonal am Flughafen Barcelona-El Prat, das bei der Firma I-SEC angestellt ist, begann am 4. Dezember 2026 einen Streik, um gegen die Arbeitsbedingungen zu protestieren. Die von der Gewerkschaft CSIF organisierten Arbeiter fordern Änderungen bei der Schichtplanung, ein Ende der übermäßigen Überstunden und eine bessere Urlaubsverwaltung. Der Streik verursachte während der Feiertage im Dezember erhebliche Warteschlangen und Passagieraufkommen. Während Aena, der Flughafenbetreiber, berichtete, dass der Flugbetrieb mit 90 % Mindestdienstleistung fortgesetzt wurde, erlebten viele Reisende Verspätungen. Die Verhandlungen zwischen der Gewerkschaft und I-SEC haben sich mit Zeitplan- und Urlaubsfragen befasst, stecken aber bei der Forderung der Gewerkschaft nach einer Amnestie bezüglich Disziplinarmaßnahmen und einer kürzlichen Entlassung fest. Der Streik soll bis zum 7. Januar 2027 intermittierend fortgesetzt werden, wobei weitere Vermittlungsbemühungen laufen.",
    "demands": [
-    "Beendigung übermäßiger Überstunden und hoher Arbeitsbelastungen",
-    "Faire und flexible Urlaubsplanung",
-    "Klare Schichtwechsel und Dienstpläne",
-    "Rücknahme von disziplinarischen Sanktionen gegen Mitarbeiter",
-    "Wiedereinstellung eines entlassenen Arbeitnehmers"
+    "Verhältnismäßige Arbeitszeiten",
+    "Recht auf Nichterreichbarkeit bei der Arbeit",
+    "Kostenlose Parkplätze",
+    "Verbesserte Schicht- und Urlaubsplanung",
+    "Amnestie für Disziplinarmaßnahmen"
    ],
-   "response": "Aena erklärte, dass die Flüge normal verkehrten und riet den Fluggästen, frühzeitig anzureisen. I-SEC erklärte, erhebliche Verhandlungsanstrengungen unternommen zu haben und für eine ausgewogene Einigung offen zu bleiben, hielt jedoch eine allgemeine Amnestie für disziplinierte Mitarbeiter für inakzeptabel, bot jedoch an, die damit verbundenen Sanktionen zu überprüfen.",
+   "response": "Aena erklärte, dass sie mit I-SEC zusammenarbeitet, um die Passagierströme zu steuern und Wartezeiten zu minimieren. Das Unternehmen I-SEC hält daran fest, dass es mit der Gewerkschaft verhandelt und eine grundsätzliche Einigung zu mehreren organisatorischen Fragen erzielt hat.",
    "updates": [
-    "Von der CSIF vertretenes Sicherheitspersonal trat am Flughafen Barcelona-El Prat wegen übermäßiger Arbeitszeiten und schlechter Bedingungen in den Streik.",
-    "Zu Beginn der Weihnachtsreisezeit bildeten sich an den Sicherheitskontrollen des Flughafens lange Warteschlangen und starker Passagierandrang.",
-    "Streikende Arbeiter hielten einen weiteren Aktionstag bei mäßigem Terminalverkehr ab, und Gewerkschaftsvertreter verwiesen auf laufende Vermittlungen.",
-    "Die Verhandlungen zwischen der Gewerkschaft und I-SEC gerieten vor dem Weihnachtsansturm wegen Meinungsverschiedenheiten über Personalsanktionen und eine Entlassung ins Stocken.",
-    "Sicherheitskräfte nahmen ihren Streik wieder auf, was zu Beginn der Weihnachtszeit zu langen Passagierschlangen in den Terminalhallen führte."
+    "Das Sicherheitspersonal am Flughafen Barcelona-El Prat beginnt einen Streik wegen der Arbeitsbedingungen.",
+    "An den Sicherheitskontrollen werden während der ersten Streiktage lange Warteschlangen gemeldet.",
+    "Aena berichtet, dass sich die Warteschlangen auf bestimmte Momente beschränkten und die Mindestdienste eingehalten werden.",
+    "Im Arbeitsministerium finden Vermittlungsgespräche statt, um den laufenden Streit beizulegen.",
+    "Der Streik wird wieder aufgenommen, da die Verhandlungen über Disziplinarmaßnahmen und Entlassungen ins Stocken geraten sind."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Gewerkschaft behauptet, dass das Unternehmen übermäßige Überstunden nutzt, um Personallücken zu decken, während sich das Unternehmen auf das Erreichen von Vereinbarungen zur Planung konzentriert hat."
+   ],
    "numbers": {}
   },
   "it": {
-   "title": "Il personale di sicurezza dell'aeroporto di Barcellona sciopera per le condizioni di lavoro",
-   "seoTitle": "Sciopero della sicurezza all'aeroporto di Barcellona",
+   "title": "Sciopero del personale di sicurezza dell'aeroporto di Barcellona per le condizioni di lavoro",
+   "seoTitle": "Sciopero sicurezza aeroporto Barcellona",
    "tea": {
-    "why": "Il personale di sicurezza dell'aeroporto di Barcellona-El Prat protesta contro i carichi di lavoro pesanti, gli straordinari eccessivi e la rigida pianificazione delle ferie da parte del datore di lavoro.",
-    "want": "I manifestanti chiedono orari di lavoro proporzionali, una pianificazione trasparente dei turni, l'annullamento delle sanzioni ai lavoratori e la riammissione di un collega licenziato.",
-    "changed": "21 dic.: Le guardie di sicurezza hanno ripreso lo sciopero durante il periodo delle festività natalizie dopo che le trattative dell'ultimo minuto si sono interrotte a causa dei provvedimenti disciplinari."
+    "why": "I lavoratori protestano contro gli orari di lavoro eccessivi, la mancanza di trasparenza nella pianificazione dei turni e i periodi di ferie imposti.",
+    "want": "Orari di lavoro proporzionali, diritto alla disconnessione, parcheggio gratuito e risoluzione delle sanzioni disciplinari contro il personale.",
+    "changed": "21 dicembre: Lo sciopero è ripreso dopo il fallimento dei tentativi di mediazione riguardanti le sanzioni disciplinari e i licenziamenti del personale."
    },
-   "summary": "Il personale di sicurezza dell'aeroporto di Barcellona-El Prat ha avviato una serie di scioperi sulle condizioni di lavoro, causando lunghe code e congestione durante i periodi di massimo traffico. L'azione sindacale è stata organizzata dal sindacato CSIF, che rappresenta circa 600 addetti alla sicurezza a terra impiegati dalla società privata I-SEC. I manifestanti hanno evidenziato problemi relativi a un eccessivo orario di lavoro mensile, a periodi di ferie imposti e a un forte ricorso agli straordinari. Lo sciopero aveva già causato disagi durante il ponte festivo della Costituzione a dicembre ed è ripreso alla vigilia della stagione dei viaggi di Natale dopo che i colloqui dell'ultimo minuto non sono riusciti a risolvere le controversie sulle sanzioni ai lavoratori e su un licenziamento. Il gestore aeroportuale spagnolo Aena e le compagnie aeree hanno mantenuto regolari operazioni di volo pur consigliando ai passeggeri di arrivare in anticipo, sebbene siano stati stabiliti livelli minimi di servizio al 90 per cento.",
+   "summary": "Il personale di sicurezza dell'aeroporto di Barcellona-El Prat, dipendente dell'azienda I-SEC, ha iniziato uno sciopero il 4 dicembre 2026 per protestare contro le condizioni di lavoro. Organizzati dal sindacato CSIF, i lavoratori chiedono modifiche alla pianificazione dei turni, la fine degli straordinari eccessivi e una migliore gestione delle ferie. Lo sciopero ha causato notevoli code e congestione di passeggeri durante il periodo festivo di dicembre. Sebbene Aena, l'operatore aeroportuale, abbia riferito che le operazioni di volo sono proseguite con servizi minimi al 90%, molti viaggiatori hanno subito ritardi. I negoziati tra il sindacato e I-SEC hanno affrontato le questioni relative a orari e ferie, ma rimangono in stallo sulla richiesta sindacale di un'amnistia riguardo alle sanzioni disciplinari e a un recente licenziamento. Lo sciopero è previsto proseguire a intermittenza fino al 7 gennaio 2027, con ulteriori sforzi di mediazione in corso.",
    "demands": [
-    "Porre fine agli straordinari eccessivi e ai pesanti carichi di lavoro",
-    "Pianificazione delle ferie equa e flessibile",
-    "Rotazioni dei turni e turni di lavoro chiari",
-    "Ritiro delle sanzioni disciplinari ai dipendenti",
-    "Riammissione di un lavoratore licenziato"
+    "Orari di lavoro proporzionali",
+    "Diritto alla disconnessione dal lavoro",
+    "Posti auto gratuiti",
+    "Miglioramento della pianificazione dei turni e delle ferie",
+    "Amnistia per le sanzioni disciplinari"
    ],
-   "response": "Aena ha dichiarato che i voli hanno operato regolarmente e ha consigliato ai passeggeri di arrivare in anticipo. I-SEC ha dichiarato di aver compiuto significativi sforzi di negoziazione e di rimanere aperta a un accordo equilibrato, ma ha ritenuto inaccettabile un'amnistia generale per il personale sanzionato, offrendosi tuttavia di rivedere le relative sanzioni.",
+   "response": "Aena ha dichiarato che sta collaborando con I-SEC per gestire i flussi di passeggeri e ridurre al minimo i tempi di attesa. L'azienda I-SEC sostiene di essere in trattativa con il sindacato e di aver raggiunto un principio di accordo su diverse questioni organizzative.",
    "updates": [
-    "Il personale di sicurezza rappresentato dal CSIF ha iniziato uno sciopero all'aeroporto di Barcellona-El Prat per orari di lavoro eccessivi e cattive condizioni.",
-    "Lunghe code e una forte congestione di passeggeri si sono accumulate ai controlli di sicurezza dell'aeroporto all'inizio del periodo di viaggi festivi.",
-    "I lavoratori in sciopero hanno tenuto un'altra giornata di mobilitazione con un traffico terminale moderato e i rappresentanti sindacali hanno fatto riferimento alla mediazione in corso.",
-    "I negoziati tra il sindacato e la I-SEC si sono arenati in vista della corsa ai viaggi di Natale a causa di disaccordi sulle sanzioni al personale e su un licenziamento.",
-    "Il personale di sicurezza ha rinnovato la sua azione di sciopero, provocando lunghe code di passeggeri nelle hall dei terminal con l'inizio del periodo delle vacanze di Natale."
+    "Il personale di sicurezza dell'aeroporto di Barcellona-El Prat inizia uno sciopero per le condizioni di lavoro.",
+    "Vengono segnalate lunghe code ai controlli di sicurezza durante i primi giorni di sciopero.",
+    "Aena riferisce che le code sono state limitate a momenti specifici e che i servizi minimi sono garantiti.",
+    "Si tengono incontri di mediazione presso il Dipartimento del Lavoro per affrontare la controversia in corso.",
+    "Lo sciopero riprende mentre i negoziati si bloccano sulle sanzioni disciplinari e sui licenziamenti."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Il sindacato sostiene che l'azienda utilizzi straordinari eccessivi per coprire le carenze di personale, mentre l'azienda si è concentrata sul raggiungimento di accordi sulla pianificazione."
+   ],
    "numbers": {}
   },
   "pt": {
    "title": "Pessoal de segurança do aeroporto de Barcelona em greve devido às condições de trabalho",
-   "seoTitle": "Greve de segurança no aeroporto de Barcelona",
+   "seoTitle": "Greve do pessoal de segurança de Barcelona",
    "tea": {
-    "why": "O pessoal de segurança do aeroporto de Barcelona-El Prat está a protestar contra as cargas de trabalho pesadas, as horas extraordinárias excessivas e a marcação rígida de férias por parte da entidade patronal.",
-    "want": "Os manifestantes exigem horários de trabalho proporcionais, uma marcação de turnos transparente, o cancelamento das sanções aos trabalhadores e a readmissão de um colega despedido.",
-    "changed": "21 de dez.: Os guardas de segurança retomaram a greve durante o período de férias de Natal após o fracasso das negociações de última hora devido a medidas disciplinares."
+    "why": "Os trabalhadores protestam contra horários de trabalho excessivos, falta de transparência na planificação de turnos e períodos de férias impostos.",
+    "want": "Horários de trabalho proporcionais, direito à desligação, estacionamento gratuito e resolução de sanções disciplinares contra o pessoal.",
+    "changed": "21 de dezembro: A greve foi retomada após o fracasso das tentativas de mediação relativas a sanções disciplinares e despedimentos de pessoal."
    },
-   "summary": "O pessoal de segurança do aeroporto de Barcelona-El Prat iniciou uma série de greves relativas às condições de trabalho, provocando longas filas e congestionamento durante os períodos de pico de viagens. A ação sindical foi organizada pelo sindicato CSIF, que representa aproximadamente 600 funcionários de segurança terrestre empregados pela empresa privada I-SEC. Os manifestantes destacaram queixas relativas ao excesso de horas de trabalho mensais, a períodos de férias forçados e a uma forte dependência de horas extraordinárias. A greve já tinha causado perturbações durante a ponte festiva da Constituição em dezembro e foi retomada antes da época de viagens de Natal, depois de conversações de última hora não terem conseguido resolver os diferendos sobre as sanções aos trabalhadores e um despedimento. A gestora aeroportuária espanhola Aena e as companhias aéreas mantiveram as operações de voo normais, aconselhando os passageiros a chegarem cedo, embora tenham sido decretados serviços mínimos de 90 por cento.",
+   "summary": "O pessoal de segurança do aeroporto de Barcelona-El Prat, empregado pela empresa I-SEC, iniciou uma greve a 4 de dezembro de 2026 para protestar contra as condições de trabalho. Organizados pelo sindicato CSIF, os trabalhadores exigem alterações na planificação de turnos, o fim das horas extraordinárias excessivas e uma melhor gestão das férias. A greve causou filas significativas e congestionamento de passageiros durante o período festivo de dezembro. Embora a Aena, a operadora aeroportuária, tenha reportado que as operações de voo continuaram com 90% de serviços mínimos, muitos viajantes sofreram atrasos. As negociações entre o sindicato e a I-SEC abordaram questões de horários e férias, mas permanecem num impasse sobre a exigência sindical de uma amnistia relativa a sanções disciplinares e a um despedimento recente. A greve está agendada para continuar de forma intermitente até 7 de janeiro de 2027, com esforços de mediação em curso.",
    "demands": [
-    "Pôr fim às horas extraordinárias excessivas e às cargas de trabalho pesadas",
-    "Marcação de férias justa e flexível",
-    "Rotações de turnos e escalas de trabalho claras",
-    "Retirada de sanções disciplinares aos trabalhadores",
-    "Readmissão de um trabalhador despedido"
+    "Horários de trabalho proporcionais",
+    "Direito à desligação do trabalho",
+    "Lugares de estacionamento gratuitos",
+    "Melhoria na planificação de turnos e férias",
+    "Amnistia para sanções disciplinares"
    ],
-   "response": "Aena afirmou que os voos operaram normalmente e aconselhou os passageiros a chegarem cedo. A I-SEC declarou que fez esforços significativos de negociação e que se mantém aberta a um acordo equilibrado, mas considerou inaceitável uma amnistia geral para o pessoal sancionado, oferecendo-se para rever as sanções conexas.",
+   "response": "A Aena declarou que está a colaborar com a I-SEC para gerir os fluxos de passageiros e minimizar os tempos de espera. A empresa I-SEC sustenta que está a negociar com o sindicato e que chegou a um princípio de acordo sobre várias questões organizacionais.",
    "updates": [
-    "O pessoal de segurança representado pelo CSIF iniciou uma greve no aeroporto de Barcelona-El Prat devido a horas de trabalho excessivas e más condições.",
-    "Formaram-se longas filas e um forte congestionamento de passageiros nos controlos de segurança do aeroporto no início do período de viagens festivas.",
-    "Os trabalhadores em greve realizaram mais um dia de protesto com tráfego moderado nos terminais, e os representantes sindicais apontaram para a mediação em curso.",
-    "As negociações entre o sindicato e a I-SEC estagnaram antes da corrida às viagens de Natal devido a desacordos sobre as sanções ao pessoal e um despedimento.",
-    "O pessoal de segurança renovou a sua greve, resultando em longas filas de passageiros nos átrios dos terminais à medida que o período de férias de Natal começava."
+    "O pessoal de segurança do aeroporto de Barcelona-El Prat inicia uma greve devido às condições de trabalho.",
+    "Longas filas são reportadas nos pontos de controlo de segurança durante os primeiros dias da greve.",
+    "A Aena reporta que as filas foram limitadas a momentos específicos e que os serviços mínimos estão a ser cumpridos.",
+    "Reuniões de mediação são realizadas no Departamento de Trabalho para abordar o conflito em curso.",
+    "A greve é retomada à medida que as negociações estagnam sobre sanções disciplinares e despedimentos."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "O sindicato alega que a empresa utiliza horas extraordinárias excessivas para cobrir lacunas de pessoal, enquanto a empresa se tem focado em alcançar acordos sobre a planificação."
+   ],
    "numbers": {}
   },
   "nl": {
-   "title": "Beveiligingspersoneel luchthaven Barcelona staakt om arbeidsomstandigheden",
-   "seoTitle": "Beveiligingsstaking luchthaven Barcelona",
+   "title": "Beveiligingspersoneel luchthaven Barcelona staakt vanwege arbeidsomstandigheden",
+   "seoTitle": "Staking beveiligingspersoneel Barcelona",
    "tea": {
-    "why": "Beveiligingspersoneel op de luchthaven Barcelona-El Prat protesteert tegen zware werkdruk, overmatige overwerkuren en een rigide vakantieplanning door hun werkgever.",
-    "want": "Demonstranten eisen proportionele werktijden, een transparante dienstenplanning, intrekking van disciplinaire maatregelen tegen werknemers en de heraanstelling van een ontslagen collega.",
-    "changed": "21 dec.: Beveiligers hervatten hun staking tijdens de kerstvakantie nadat onderhandelingen op het laatste moment spaak liepen over disciplinaire maatregelen."
+    "why": "Werknemers protesteren tegen buitensporige werktijden, gebrek aan transparantie in de roostering en opgelegde vakantieperiodes.",
+    "want": "Proportionele werktijden, recht op onbereikbaarheid, gratis parkeren en de oplossing van disciplinaire sancties tegen personeel.",
+    "changed": "21 december: De staking werd hervat na mislukte bemiddelingspogingen met betrekking tot disciplinaire sancties en ontslagen van personeel."
    },
-   "summary": "Beveiligingspersoneel op de luchthaven Barcelona-El Prat begon een reeks stakingen uit onvrede over de arbeidsomstandigheden, wat leidde tot lange wachtrijen en drukte tijdens piekperiodes. De actie werd georganiseerd door vakbond CSIF, die ongeveer 600 grondbeveiligers vertegenwoordigt die in dienst zijn bij het privébedrijf I-SEC. Demonstranten uitten klachten over buitensporige maandelijkse werktijden, opgelegde vakantieperiodes en een grote afhankelijkheid van overwerk. De staking veroorzaakte eerder al verstoringen tijdens het grondwetsweekend in december en werd hervat in de loop naar de kerstreisperiode nadat besprekingen op het laatste moment geen oplossing brachten voor conflicten over werknemerssancties en een ontslag. De Spaanse luchthavenuitbater Aena en luchtvaartmaatschappijen hielden de vluchtuitvoering normaal en adviseerden passagiers om op tijd aanwezig te zijn, hoewel er een minimumdienstverlening van 90 procent was opgelegd.",
+   "summary": "Beveiligingspersoneel op de luchthaven Barcelona-El Prat, in dienst van het bedrijf I-SEC, begon op 4 december 2026 met stakingsacties om te protesteren tegen de arbeidsomstandigheden. Georganiseerd door de vakbond CSIF, eisen de werknemers wijzigingen in de roostering, een einde aan buitensporige overuren en een beter vakantiebeheer. De staking veroorzaakte aanzienlijke wachtrijen en passagiersdrukte tijdens de vakantieperiode in december. Hoewel Aena, de luchthavenexploitant, meldde dat de vluchtoperaties doorgingen met 90% minimale diensten, ondervonden veel reizigers vertragingen. De onderhandelingen tussen de vakbond en I-SEC hebben zich gericht op rooster- en vakantiekwesties, maar blijven vastlopen op de eis van de vakbond voor een amnestie met betrekking tot disciplinaire sancties en een recent ontslag. De staking staat gepland om tot 7 januari 2027 met tussenpozen voort te duren, waarbij verdere bemiddelingspogingen gaande zijn.",
    "demands": [
-    "Een einde aan overmatig overwerk en een zware werkdruk",
-    "Een eerlijke en flexibele vakantieplanning",
-    "Duidelijke dienstroosters en werkroosters",
-    "Intrekking van disciplinaire sancties voor werknemers",
-    "Heraanstelling van een ontslagen werknemer"
+    "Proportionele werktijden",
+    "Recht op onbereikbaarheid buiten werktijd",
+    "Gratis parkeerplaatsen",
+    "Verbeterde rooster- en vakantieplanning",
+    "Amnestie voor disciplinaire sancties"
    ],
-   "response": "Aena liet weten dat vluchten normaal verliepen en adviseerde passagiers om vroeg te komen. I-SEC verklaarde aanzienlijke onderhandelingsinspanningen te hebben geleverd en open te staan voor een evenwichtig akkoord, maar achtte een algemene amnestie voor gesanctioneerd personeel onaanvaardbaar, al bood het aan om gerelateerde sancties te herzien.",
+   "response": "Aena verklaarde dat het samenwerkt met I-SEC om passagiersstromen te beheren en wachttijden te minimaliseren. Het bedrijf I-SEC houdt vol dat het onderhandelt met de vakbond en een principeakkoord heeft bereikt over verschillende organisatorische kwesties.",
    "updates": [
-    "Door CSIF vertegenwoordigd beveiligingspersoneel legde het werk neer op de luchthaven Barcelona-El Prat uit onvrede over te lange werktijden en slechte omstandigheden.",
-    "Lange wachtrijen en grote drukte onder passagiers ontstonden bij de beveiligingscontroles op de luchthaven bij de start van de vakantiereisperiode.",
-    "Stakende werknemers hielden opnieuw een actiedag bij een matige terminaldrukte, waarbij vakbondsvertegenwoordigers wezen op lopende bemiddeling.",
-    "De onderhandelingen tussen de vakbond en I-SEC liepen vast in aanloop naar de kerstreisdrukte door meningsverschillen over personeelssancties en een ontslag.",
-    "Beveiligingspersoneel hervatte de staking, wat leidde tot lange wachtrijen van passagiers in de terminalhallen bij het aanbreken van de kerstvakantie."
+    "Beveiligingspersoneel op de luchthaven Barcelona-El Prat begint een staking vanwege de arbeidsomstandigheden.",
+    "Lange wachtrijen worden gemeld bij de veiligheidscontroles tijdens de eerste dagen van de staking.",
+    "Aena meldt dat wachtrijen beperkt bleven tot specifieke momenten en dat aan de minimale diensten wordt voldaan.",
+    "Bemiddelingsvergaderingen worden gehouden bij het Departement van Arbeid om het lopende geschil aan te pakken.",
+    "De staking wordt hervat nu de onderhandelingen over disciplinaire sancties en ontslagen vastlopen."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "De vakbond beweert dat het bedrijf buitensporige overuren gebruikt om personeelstekorten op te vangen, terwijl het bedrijf zich heeft gericht op het bereiken van afspraken over de roostering."
+   ],
    "numbers": {}
   }
  }

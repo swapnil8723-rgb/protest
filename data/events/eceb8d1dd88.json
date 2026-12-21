@@ -13,7 +13,7 @@
   "citySlug": "tel-aviv",
   "regionSlug": "tel-aviv"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "anti-government",
   "governance"
@@ -25,29 +25,31 @@
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
-  "serious"
+  "serious",
+  "sources-disagree"
  ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the new government led by Gadi Eisenkot, specifically criticizing its reliance on Arab-Israeli political parties.",
-  "want": "The protesters demand the resignation of the Eisenkot government and the return of Benjamin Netanyahu to power.",
-  "changed": "Dec 20: Prime Minister Gadi Eisenkot condemned the violence and called for responsible conduct from the opposition."
+  "why": "Protesters oppose the new government led by Prime Minister Gadi Eisenkot, alleging it threatens Israel's Jewish identity and national security.",
+  "want": "The protesters demand the resignation of the current government and oppose its reliance on Arab parties for political support.",
+  "changed": "Dec 20: Prime Minister Gadi Eisenkot condemned the violence, while Defense Minister Avigdor Lieberman accused Benjamin Netanyahu of inciting unrest."
  },
- "summary": "On December 19, thousands of right-wing protesters gathered in Tel Aviv at the Kaplan-Begin intersection to demonstrate against the new government of Prime Minister Gadi Eisenkot. Organised by the Likud party and allied groups, the rally featured a livestreamed address by former Prime Minister Benjamin Netanyahu. Participants blocked the Ayalon motorway, lit fires, and engaged in clashes with police. Authorities reported that protesters threw stones, fireworks, and metal bars at officers. Police responded with water cannons, stun grenades, and mounted units to disperse the crowd. The demonstration, which saw significant violence, resulted in dozens of arrests and injuries to both police and protesters. The government has denounced the unrest, with Prime Minister Eisenkot calling for the opposition to act responsibly and condemning the incitement to violence.",
+ "summary": "On December 19, 2026, thousands of right-wing protesters gathered in Tel Aviv to demonstrate against the government of Prime Minister Gadi Eisenkot. Organised by supporters of former Prime Minister Benjamin Netanyahu, the rally saw participants block a major highway, ignite fires, and clash with police. Authorities deployed water cannons and mounted officers to disperse the crowd. According to reports, some protesters chanted slogans against Arab citizens. Prime Minister Eisenkot condemned the violence, stating that using unrest to advance a political agenda is dangerous. Public Security Minister Yair Golan accused the opposition of encouraging the violence. The protest, which was part of a series of demonstrations across Israel, resulted in multiple arrests and injuries to both police officers and protesters, with some individuals requiring hospitalisation.",
  "organizers": [
-  "Likud party"
+  "Likud Party"
  ],
  "demands": [
   "Resignation of the Eisenkot government",
-  "End of coalition reliance on Arab-Israeli parties"
+  "Protection of Israel's Jewish identity"
  ],
- "response": "Prime Minister Gadi Eisenkot condemned the violence, stating that those pushing for street unrest to advance a political agenda are acting dangerously. Police deployed water cannons and stun grenades to disperse the crowd.",
+ "response": "Prime Minister Gadi Eisenkot condemned the violence, stating it was a dangerous attempt to advance a political agenda. Public Security Minister Yair Golan accused the opposition of inciting the unrest.",
  "numbers": {
   "crowd": {
-   "value": 8000,
-   "text": "more than 8,000 people",
+   "value": 1000,
+   "text": "Thousands",
    "sources": [
+    2,
     6
    ]
   },
@@ -55,291 +57,297 @@
    "value": 51,
    "text": "51 protesters were arrested",
    "sources": [
-    7
+    8
    ]
   },
   "injuries": {
    "value": 43,
    "text": "43 police officers were injured",
    "sources": [
-    6
+    9
    ]
   }
  },
  "updates": [
   {
-   "at": "2026-12-11",
-   "text": "Benjamin Netanyahu calls on supporters to protest against the new government in Tel Aviv.",
-   "sources": [
-    1
-   ]
-  },
-  {
    "at": "2026-12-19",
-   "text": "Thousands gather in Tel Aviv for a right-wing protest that blocks the Ayalon motorway.",
+   "text": "Thousands of protesters gathered in Tel Aviv, blocking highways and clashing with police.",
    "sources": [
-    5
+    2,
+    6
    ]
   },
   {
    "at": "2026-12-20",
-   "text": "Authorities confirm 51 arrests and 43 injured police officers following the protest.",
+   "text": "Prime Minister Gadi Eisenkot condemned the violence during a cabinet meeting.",
    "sources": [
-    6,
+    4,
+    6
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "text": "Defense Minister Avigdor Lieberman accused Benjamin Netanyahu of wanting to see blood in the streets.",
+   "sources": [
     7
-   ]
-  },
-  {
-   "at": "2026-12-20",
-   "text": "Prime Minister Gadi Eisenkot condemns the violence and calls on the opposition to act responsibly.",
-   "sources": [
-    6,
-    8
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://radioj.media-j.com/article/77039/benyamin-netanyahou-appelle-ses-partisans-a-manifester-rue-kaplan-a-tel-aviv",
-   "publisher": "radioj.media-j.com",
-   "title": "Benyamin Netanyahou appelle ses partisans à manifester rue Kaplan à Tel Aviv",
-   "publishedAt": "2026-12-11T08:41:24.067Z"
+   "url": "https://www.tagesspiegel.de/internationales/dpa-netanjahu-mit-kampfansage-nach-machtwechsel-in-israel-zusammenstosse-bei-protesten-16401327.html",
+   "publisher": "tagesspiegel.de",
+   "title": "Netanjahu mit Kampfansage: Nach Machtwechsel in Israel: Zusammenstöße bei Protesten",
+   "publishedAt": "2026-12-13T03:16:57.000Z"
   },
   {
    "n": 2,
-   "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html",
-   "publisher": "zdfheute.de",
-   "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung",
-   "publishedAt": "2026-12-13T02:37:44.707Z"
+   "url": "https://www.latimes.com/world-nation/story/2026-12-19/thousands-gather-for-israels-biggest-protest-since-prime-minister-eisenkot-took-office",
+   "publisher": "latimes.com",
+   "title": "Thousands gather for Israel's biggest protest since Eisenkot took office",
+   "publishedAt": "2026-12-19T23:03:44.492Z"
   },
   {
    "n": 3,
-   "url": "https://444.hu/2026/12/13/netanjahu-az-eroszakos-tuntetes-utan-meg-csak-most-kezdtunk-bele",
-   "publisher": "444.hu",
-   "title": "Netanjahu az erőszakos tüntetés után: Még csak most kezdtünk bele",
-   "publishedAt": "2026-12-13T17:09:49.000Z"
+   "url": "https://www.brisbanetimes.com.au/national/pro-netanyahu-protesters-clash-with-police-in-israel-20261220-p61ntj.html",
+   "publisher": "brisbanetimes.com.au",
+   "title": "Pro-Netanyahu protesters clash with police in Israel",
+   "publishedAt": "2026-12-20T07:38:29.000Z"
   },
   {
    "n": 4,
-   "url": "https://www.lalibre.be/international/moyen-orient/2026/12/18/lopposition-de-droite-israelienne-appelle-a-une-manifestation-massive-contre-eisenkot-IMTJVSYDHNCOTGOUQISGNSKL2M/",
-   "publisher": "lalibre.be",
-   "title": "L'opposition de droite israélienne appelle à une manifestation massive contre Eisenkot",
-   "publishedAt": "2026-12-18T12:54:53.802Z"
+   "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+   "publisher": "thehindu.com",
+   "title": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+   "publishedAt": "2026-12-20T13:46:04.000Z"
   },
   {
    "n": 5,
-   "url": "https://www.guardian-series.co.uk/news/national/26832825.thousands-gather-israels-biggest-protest-since-eisenkot-took-office/",
-   "publisher": "guardian-series.co.uk",
-   "title": "Thousands gather for Israel’s biggest protest since Eisenkot took office",
-   "publishedAt": "2026-12-19T22:31:52.000Z"
+   "url": "https://theweek.com/politics/will-the-eisenkot-government-in-israel-survive",
+   "publisher": "theweek.com",
+   "title": "Will the Eisenkot government in Israel survive?",
+   "publishedAt": "2026-12-21T13:35:47.000Z"
   },
   {
    "n": 6,
-   "url": "https://www.ta3.com/zahranicie/clanok/1089255/v-izraeli-to-po-pade-netanjahua-vrie-na-proteste-v-tel-avive-lietali-kamene-aj-pyrotechnika",
-   "publisher": "ta3.com",
-   "title": "V Izraeli to po páde Netanjahua vrie. Na proteste v Tel Avive lietali kamene aj pyrotechnika | ta3",
-   "publishedAt": "2026-12-20T06:36:30.000Z"
+   "url": "http://eng.chinamil.com.cn/2025xb/W/N/16507225.html",
+   "publisher": "eng.chinamil.com.cn",
+   "title": "Israeli PM condemns violence at anti-government protest in Tel Aviv - China Military"
   },
   {
    "n": 7,
+   "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article/.premium/lieberman-netanyahu-wants-blood-in-the-streets-murder-only-a-matter-of-time/000001a2-98a0-ddc3-ade7-fae0f6240000",
+   "publisher": "haaretz.com",
+   "title": "Lieberman: Netanyahu 'wants blood in the streets,' murder only a matter of time",
+   "publishedAt": "2026-12-21T13:56:00.000Z"
+  },
+  {
+   "n": 8,
    "url": "https://www.lefigaro.fr/international/slogans-anti-arabes-policiers-blesses-a-tel-aviv-les-manifestations-des-partisans-de-benyamin-netanyahou-degenerent-20261220",
    "publisher": "lefigaro.fr",
    "title": "Slogans anti-Arabes, policiers blessés : à Tel Aviv, les manifestations des partisans de Benyamin Netanyahou dégénèrent",
    "publishedAt": "2026-12-20T12:28:00.000Z"
   },
   {
-   "n": 8,
-   "url": "https://tert.am/en/news/2026/12/21/Eisenkot%E2%80%99s%20new%20government/4294756",
-   "publisher": "tert.am",
-   "title": "Netanyahu takes the campaign against Eisenkot’s new government to the streets"
-  },
-  {
    "n": 9,
-   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-   "publisher": "aljazeera.com",
-   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-   "publishedAt": "2026-12-21T11:25:43.000Z"
-  },
-  {
-   "n": 10,
-   "url": "https://www.tagesspiegel.de/internationales/netanjahu-ruft-zum-sturz-der-regierung-auf-es-ist-ein-vollkommen-neues-ausmass-der-gewalt-zu-beobachten-16436423.html",
-   "publisher": "tagesspiegel.de",
-   "title": "Netanjahu ruft zum Sturz der Regierung auf: „Es ist ein vollkommen neues Ausmaß der Gewalt zu beobachten“",
-   "publishedAt": "2026-12-21T11:42:37.000Z"
+   "url": "https://www.ta3.com/zahranicie/clanok/1089255/v-izraeli-to-po-pade-netanjahua-vrie-na-proteste-v-tel-avive-lietali-kamene-aj-pyrotechnika",
+   "publisher": "ta3.com",
+   "title": "V Izraeli to po páde Netanjahua vrie. Na proteste v Tel Avive lietali kamene aj pyrotechnika | ta3",
+   "publishedAt": "2026-12-20T06:36:30.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.95,
- "publishers": 10,
- "reports24h": 41,
- "reportsPrev24h": 161,
- "reports48h": 202,
+ "conflicts": [
+  "Police reported 29 officers injured, while other reports stated 13 police officers were among 34 people hospitalized."
+ ],
+ "confidence": 0.8,
+ "publishers": 9,
+ "reports24h": 26,
+ "reportsPrev24h": 168,
+ "reports48h": 194,
  "firstSeenAt": "2026-12-11T08:55:39.892Z",
  "lastReportAt": "2026-12-21T13:56:00.000Z",
- "lastCheckedAt": "2026-12-21T15:55:54.740Z",
- "updatedAt": "2026-12-21T15:52:17.880Z",
+ "lastCheckedAt": "2026-12-21T19:55:36.060Z",
+ "updatedAt": "2026-12-21T19:52:01.043Z",
  "searchedAt": "2026-12-11T12:50:41.060Z",
  "responseSources": [
-  6,
-  8
+  4,
+  6
  ],
  "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-21T15:52:17.880Z",
+ "summarizedAt": "2026-12-21T19:52:01.043Z",
  "publishedAt": "2026-12-11T12:56:25.861Z",
  "i18n": {
-  "of": "25a51e2e7cece4e7",
-  "at": "2026-12-21T11:56:55.796Z",
+  "of": "c00ba4652b128176",
+  "at": "2026-12-21T19:57:21.531Z",
   "tries": 1,
   "es": {
-   "title": "Manifestantes de derecha se concentran en Tel Aviv contra el gobierno de Eisenkot",
-   "seoTitle": "Protesta de derecha en Tel Aviv contra Eisenkot",
+   "title": "Manifestantes de derecha se reúnen en Tel Aviv contra el gobierno de Eisenkot",
+   "seoTitle": "Protesta en Tel Aviv contra el gobierno de Eisenkot",
    "tea": {
-    "why": "Los partidarios de derecha están enfadados por la destitución de Benjamín Netanyahu y la formación del nuevo gobierno del primer ministro Gadi Eisenkot.",
-    "want": "Los manifestantes exigen la caída y la dimisión del gobierno de Eisenkot.",
-    "changed": "20 de diciembre: La policía informó de 45 detenciones y 43 agentes heridos tras violentos enfrentamientos y cortes de carreteras."
+    "why": "Los manifestantes se oponen al nuevo gobierno liderado por el primer ministro Gadi Eisenkot, alegando que amenaza la identidad judía y la seguridad nacional de Israel.",
+    "want": "Los manifestantes exigen la dimisión del gobierno actual y se oponen a su dependencia de los partidos árabes para obtener apoyo político.",
+    "changed": "20 de dic: El primer ministro Gadi Eisenkot condenó la violencia, mientras que el ministro de Defensa Avigdor Lieberman acusó a Benjamin Netanyahu de incitar a los disturbios."
    },
-   "summary": "Miles de manifestantes de derecha se concentraron en Tel Aviv el sábado 19 de diciembre de 2026 por la tarde para protestar contra el gobierno recién formado encabezado por el primer ministro Gadi Eisenkot. La manifestación fue convocada tras los llamamientos del ex primer ministro y líder de la oposición Benjamín Netanyahu, quien se dirigió a la multitud a través de una transmisión en directo. Los manifestantes marcharon hacia la autopista Ayalon, bloqueando el tráfico durante horas, prendiendo fuego, lanzando fuegos artificiales y enfrentándose con agentes de policía. Según las autoridades, los manifestantes lanzaron piedras y objetos metálicos a la policía, mientras que los agentes respondieron con cañones de agua y granadas aturdidoras. El ministro de Seguridad Pública, Yair Golan, condenó la violencia y acusó a Netanyahu de incitar al caos y al odio. Netanyahu, al tiempo que instaba a sus partidarios a seguir protestando hasta que caiga el gobierno, también les pidió que se abstuvieran de atacar a los agentes de policía.",
+   "summary": "El 19 de diciembre de 2026, miles de manifestantes de derecha se reunieron en Tel Aviv para protestar contra el gobierno del primer ministro Gadi Eisenkot. Organizada por partidarios del ex primer ministro Benjamin Netanyahu, la manifestación vio a los participantes bloquear una autopista principal, encender fuegos y enfrentarse a la policía. Las autoridades desplegaron cañones de agua y agentes a caballo para dispersar a la multitud. Según los informes, algunos manifestantes corearon consignas contra los ciudadanos árabes. El primer ministro Eisenkot condenó la violencia, afirmando que utilizar los disturbios para promover una agenda política es peligroso. El ministro de Seguridad Pública Yair Golan acusó a la oposición de fomentar la violencia. La protesta, que formó parte de una serie de manifestaciones en todo Israel, resultó en múltiples arrestos y lesiones tanto a agentes de policía como a manifestantes, requiriendo algunas personas hospitalización.",
    "demands": [
-    "Derrocar al gobierno de Eisenkot",
-    "Oponerse al apoyo parlamentario del gobierno por parte de partidos árabes"
+    "Dimisión del gobierno de Eisenkot",
+    "Protección de la identidad judía de Israel"
    ],
-   "response": "La policía desplegó cañones de agua, granadas aturdidoras y agentes a caballo, cerrando la autopista Ayalon. Las autoridades informaron de 45 detenciones y 43 agentes de policía heridos. El ministro de Seguridad Pública, Yair Golan, condenó la violencia y acusó a Netanyahu de incitar al caos.",
+   "response": "El primer ministro Gadi Eisenkot condenó la violencia, afirmando que era un intento peligroso de promover una agenda política. El ministro de Seguridad Pública Yair Golan acusó a la oposición de incitar a los disturbios.",
    "updates": [
-    "Miles de manifestantes de derecha se concentraron en Tel Aviv y bloquearon la autopista Ayalon tras los llamamientos de Benjamín Netanyahu.",
-    "La policía declaró que 43 agentes resultaron heridos y 45 personas fueron detenidas durante los enfrentamientos."
+    "Miles de manifestantes se reunieron en Tel Aviv, bloqueando autopistas y enfrentándose a la policía.",
+    "El primer ministro Gadi Eisenkot condenó la violencia durante una reunión del gabinete.",
+    "El ministro de Defensa Avigdor Lieberman acusó a Benjamin Netanyahu de querer ver sangre en las calles."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La policía informó de 29 agentes heridos, mientras que otros informes indicaron que 13 agentes de policía estaban entre las 34 personas hospitalizadas."
+   ],
    "numbers": {
     "crowd": "Miles",
-    "arrests": "51 manifestantes de derecha fueron detenidos según la policía",
-    "injuries": "43 agentes resultaron heridos"
+    "arrests": "51 manifestantes fueron arrestados",
+    "injuries": "43 agentes de policía resultaron heridos"
    }
   },
   "fr": {
    "title": "Des manifestants de droite se rassemblent à Tel-Aviv contre le gouvernement Eisenkot",
-   "seoTitle": "Manifestation de droite à Tel-Aviv contre Eisenkot",
+   "seoTitle": "Manifestation à Tel-Aviv contre le gouvernement Eisenkot",
    "tea": {
-    "why": "Les partisans de droite sont en colère suite à l'éviction de Benjamin Netanyahou et à la formation du nouveau gouvernement du Premier ministre Gadi Eisenkot.",
-    "want": "Les manifestants exigent la chute et la démission du gouvernement Eisenkot.",
-    "changed": "20 déc. : La police a fait état de 45 arrestations et de 43 policiers blessés à la suite de violents affrontements et de blocages d'autoroutes."
+    "why": "Les manifestants s'opposent au nouveau gouvernement dirigé par le Premier ministre Gadi Eisenkot, alléguant qu'il menace l'identité juive et la sécurité nationale d'Israël.",
+    "want": "Les manifestants exigent la démission du gouvernement actuel et s'opposent à sa dépendance vis-à-vis des partis arabes pour obtenir un soutien politique.",
+    "changed": "20 déc. : Le Premier ministre Gadi Eisenkot a condamné la violence, tandis que le ministre de la Défense Avigdor Lieberman a accusé Benjamin Netanyahu d'inciter aux troubles."
    },
-   "summary": "Des milliers de manifestants de droite se sont rassemés à Tel-Aviv le samedi 19 décembre 2026 au soir pour protester contre le gouvernement nouvellement formé dirigé par le Premier ministre Gadi Eisenkot. La manifestation a été organisée à l'appel de l'ancien Premier ministre et chef de l'opposition Benjamin Netanyahou, qui s'est adressé à la foule par diffusion en direct. Les manifestants ont marché sur l'autoroute Ayalon, bloquant la circulation pendant des heures, allumant des feux, tirant des feux d'artifice et s'affrontant avec des policiers. Selon les autorités, des manifestants ont lancé des pierres et des objets métalliques sur la police, tandis que les agents ont riposté avec des canons à eau et des grenades assourdissantes. Le ministre de la Sécurité publique, Yaïr Golan, a condamné la violence et accusé Netanyahou d'inciter au chaos et à la haine. Netanyahou, tout en exhortant ses partisans à continuer de protester jusqu'à la chute du gouvernement, leur a également demandé de s'abstenir d'attaquer les policiers.",
+   "summary": "Le 19 décembre 2026, des milliers de manifestants de droite se sont rassemblés à Tel-Aviv pour manifester contre le gouvernement du Premier ministre Gadi Eisenkot. Organisé par des partisans de l'ancien Premier ministre Benjamin Netanyahu, le rassemblement a vu des participants bloquer une autoroute majeure, allumer des feux et affronter la police. Les autorités ont déployé des canons à eau et des agents à cheval pour disperser la foule. Selon des rapports, certains manifestants ont scandé des slogans contre les citoyens arabes. Le Premier ministre Eisenkot a condamné la violence, déclarant qu'utiliser les troubles pour faire avancer un programme politique est dangereux. Le ministre de la Sécurité publique Yair Golan a accusé l'opposition d'encourager la violence. La manifestation, qui faisait partie d'une série de rassemblements à travers Israël, a entraîné de multiples arrestations et des blessures tant chez les policiers que chez les manifestants, certaines personnes nécessitant une hospitalisation.",
    "demands": [
-    "Faire tomber le gouvernement Eisenkot",
-    "S'opposer au soutien parlementaire des partis arabes au gouvernement"
+    "Démission du gouvernement Eisenkot",
+    "Protection de l'identité juive d'Israël"
    ],
-   "response": "La police a déployé des canons à eau, des grenades assourdissantes et des cavaliers, fermant l'autoroute Ayalon. Les autorités ont fait état de 45 arrestations et de 43 policiers blessés. Le ministre de la Sécurité publique, Yaïr Golan, a condamné la violence et accusé Netanyahou d'inciter au chaos.",
+   "response": "Le Premier ministre Gadi Eisenkot a condamné la violence, déclarant qu'il s'agissait d'une tentative dangereuse de faire avancer un programme politique. Le ministre de la Sécurité publique Yair Golan a accusé l'opposition d'inciter aux troubles.",
    "updates": [
-    "Des milliers de manifestants de droite se sont rassemblés à Tel-Aviv et ont bloqué l'autoroute Ayalon à l'appel de Benjamin Netanyahou.",
-    "La police a déclaré que 43 agents ont été blessés et 45 individus ont été arrêtés lors des affrontements."
+    "Des milliers de manifestants se sont rassemblés à Tel-Aviv, bloquant des autoroutes et affrontant la police.",
+    "Le Premier ministre Gadi Eisenkot a condamné la violence lors d'une réunion du cabinet.",
+    "Le ministre de la Défense Avigdor Lieberman a accusé Benjamin Netanyahu de vouloir voir du sang dans les rues."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La police a fait état de 29 agents blessés, tandis que d'autres rapports indiquaient que 13 policiers figuraient parmi les 34 personnes hospitalisées."
+   ],
    "numbers": {
     "crowd": "Des milliers",
-    "arrests": "51 manifestants de droite ont été arrêtés selon la police",
-    "injuries": "43 agents ont été blessés"
+    "arrests": "51 manifestants ont été arrêtés",
+    "injuries": "43 policiers ont été blessés"
    }
   },
   "de": {
-   "title": "Rechtsgerichtete Demonstranten versammeln sich in Tel Aviv gegen die Regierung Eisenkot",
-   "seoTitle": "Rechte Demonstration in Tel Aviv gegen Eisenkot",
+   "title": "Rechte Demonstranten versammeln sich in Tel Aviv gegen die Regierung Eisenkot",
+   "seoTitle": "Protest in Tel Aviv gegen die Regierung Eisenkot",
    "tea": {
-    "why": "Rechtsgerichtete Anhänger sind verärgert über die Absetzung von Benjamin Netanjahu und die Bildung der neuen Regierung von Premierminister Gadi Eisenkot.",
-    "want": "Demonstranten fordern den Sturz und den Rücktritt der Regierung Eisenkot.",
-    "changed": "20. Dez.: Die Polizei meldete 45 Festnahmen und 43 verletzte Beamte nach gewaltsamen Zusammenstößen und Autobahnsperrungen."
+    "why": "Die Demonstranten lehnen die neue Regierung unter Premierminister Gadi Eisenkot ab und behaupten, sie bedrohe Israels jüdische Identität und nationale Sicherheit.",
+    "want": "Die Demonstranten fordern den Rücktritt der aktuellen Regierung und lehnen deren Abhängigkeit von arabischen Parteien für politische Unterstützung ab.",
+    "changed": "20. Dez.: Premierminister Gadi Eisenkot verurteilte die Gewalt, während Verteidigungsminister Avigdor Lieberman Benjamin Netanjahu beschuldigte, Unruhen zu schüren."
    },
-   "summary": "Tausende rechtsgerichtete Demonstranten versammelten sich am Samstagabend, dem 19. Dezember 2026, in Tel Aviv, um gegen die neu gebildete Regierung unter Premierminister Gadi Eisenkot zu protestieren. Die Demonstration wurde nach Aufrufen des ehemaligen Premierministers und Oppositionsführers Benjamin Netanjahu organisiert, der sich per Livestream an die Menge wandte. Demonstranten marschierten auf die Ayalon-Autobahn, blockierten stundenlang den Verkehr, legten Brände, zündeten Feuerwerkskörper und lieferten sich Zusammenstöße mit Polizeibeamten. Nach Angaben der Behörden warfen Demonstranten Steine und Metallgegenstände auf die Polizei, während die Beamten mit Wasserwerfern und Blendgranaten reagierten. Minister für öffentliche Sicherheit Yair Golan verurteilte die Gewalt und warf Netanjahu vor, Chaos und Hass zu schüren. Netanjahu forderte seine Anhänger auf, weiter zu protestieren, bis die Regierung stürzt, rief sie jedoch gleichzeitig dazu auf, von Angriffen auf Polizeibeamte abzusehen.",
+   "summary": "Am 19. Dezember 2026 versammelten sich Tausende von rechten Demonstranten in Tel Aviv, um gegen die Regierung von Premierminister Gadi Eisenkot zu demonstrieren. Die von Anhängern des ehemaligen Premierministers Benjamin Netanjahu organisierte Kundgebung führte dazu, dass Teilnehmer eine Hauptverkehrsstraße blockierten, Feuer legten und mit der Polizei zusammenstießen. Die Behörden setzten Wasserwerfer und berittene Beamte ein, um die Menge aufzulösen. Berichten zufolge skandierten einige Demonstranten Parolen gegen arabische Bürger. Premierminister Eisenkot verurteilte die Gewalt und erklärte, dass die Nutzung von Unruhen zur Förderung einer politischen Agenda gefährlich sei. Der Minister für öffentliche Sicherheit Yair Golan beschuldigte die Opposition, die Gewalt zu fördern. Der Protest, der Teil einer Reihe von Demonstrationen in ganz Israel war, führte zu zahlreichen Festnahmen und Verletzungen bei sowohl Polizeibeamten als auch Demonstranten, wobei einige Personen ins Krankenhaus eingeliefert werden mussten.",
    "demands": [
-    "Die Regierung Eisenkot zu Fall bringen",
-    "Sich der parlamentarischen Unterstützung der Regierung durch arabische Parteien widersetzen"
+    "Rücktritt der Regierung Eisenkot",
+    "Schutz der jüdischen Identität Israels"
    ],
-   "response": "Die Polizei setzte Wasserwerfer, Blendgranaten und berittene Beamte ein und sperrte die Ayalon-Autobahn. Die Behörden meldeten 45 Festnahmen und 43 verletzte Polizeibeamte. Minister für öffentliche Sicherheit Yair Golan verurteilte die Gewalt und warf Netanjahu vor, Chaos zu schüren.",
+   "response": "Premierminister Gadi Eisenkot verurteilte die Gewalt und erklärte, es sei ein gefährlicher Versuch, eine politische Agenda voranzutreiben. Der Minister für öffentliche Sicherheit Yair Golan beschuldigte die Opposition, die Unruhen geschürt zu haben.",
    "updates": [
-    "Tausende rechtsgerichtete Demonstranten versammelten sich in Tel Aviv und blockierten die Ayalon-Autobahn nach Aufrufen von Benjamin Netanjahu.",
-    "Die Polizei gab an, dass bei den Zusammenstößen 43 Beamte verletzt und 45 Personen festgenommen wurden."
+    "Tausende Demonstranten versammelten sich in Tel Aviv, blockierten Autobahnen und stießen mit der Polizei zusammen.",
+    "Premierminister Gadi Eisenkot verurteilte die Gewalt während einer Kabinettssitzung.",
+    "Verteidigungsminister Avigdor Lieberman beschuldigte Benjamin Netanjahu, Blut auf den Straßen sehen zu wollen."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Polizei meldete 29 verletzte Beamte, während andere Berichte angaben, dass 13 Polizeibeamte unter den 34 hospitalisierten Personen waren."
+   ],
    "numbers": {
     "crowd": "Tausende",
-    "arrests": "51 rechtgerichtete Demonstranten wurden nach Angaben der Polizei festgenommen",
-    "injuries": "43 Beamte wurden verletzt"
+    "arrests": "51 Demonstranten wurden festgenommen",
+    "injuries": "43 Polizeibeamte wurden verletzt"
    }
   },
   "it": {
-   "title": "Manifestanti di destra protestano a Tel Aviv contro il governo Eisenkot",
-   "seoTitle": "Protesta di destra a Tel Aviv contro Eisenkot",
+   "title": "Manifestanti di destra si radunano a Tel Aviv contro il governo Eisenkot",
+   "seoTitle": "Protesta a Tel Aviv contro il governo Eisenkot",
    "tea": {
-    "why": "I sostenitori di destra sono arrabbiati per la cacciata di Benjamin Netanyahu e la formazione del nuovo governo del primo ministro Gadi Eisenkot.",
-    "want": "I manifestanti chiedono la caduta e le dimissioni del governo Eisenkot.",
-    "changed": "20 dic: La polizia ha segnalato 45 arresti e 43 agenti feriti in seguito a violenti scontri e blocchi autostradali."
+    "why": "I manifestanti si oppongono al nuovo governo guidato dal primo ministro Gadi Eisenkot, sostenendo che minacci l'identità ebraica e la sicurezza nazionale di Israele.",
+    "want": "I manifestanti chiedono le dimissioni dell'attuale governo e si oppongono alla sua dipendenza dai partiti arabi per il sostegno politico.",
+    "changed": "20 dic: Il primo ministro Gadi Eisenkot ha condannato la violenza, mentre il ministro della Difesa Avigdor Lieberman ha accusato Benjamin Netanyahu di incitare ai disordini."
    },
-   "summary": "Migliaia di manifestanti di destra si sono radunati a Tel Aviv sabato sera, 19 dicembre 2026, per protestare contro il governo di nuova formazione guidato dal primo ministro Gadi Eisenkot. La manifestazione è stata organizzata in seguito agli appelli dell'ex primo ministro e leader dell'opposizione Benjamin Netanyahu, che si è rivolto alla folla tramite streaming in diretta. I manifestanti hanno marciato sull'autostrada Ayalon, bloccando il traffico per ore, appiccando incendi, lanciando fuochi d'artificio e scontrandosi con gli agenti di polizia. Secondo le autorità, i manifestanti hanno lanciato pietre e oggetti metallici contro la polizia, mentre gli agenti hanno risposto con idranti e granate stordenti. Il ministro della Sicurezza pubblica Yair Golan ha condannato la violenza e ha accusato Netanyahu di istigare al caos e all'odio. Netanyahu, pur esortando i suoi sostenitori a continuare a protestare fino alla caduta del governo, ha anche chiesto loro di astenersi dall'attaccare gli agenti di polizia.",
+   "summary": "Il 19 dicembre 2026, migliaia di manifestanti di destra si sono riuniti a Tel Aviv per protestare contro il governo del primo ministro Gadi Eisenkot. Organizzata dai sostenitori dell'ex primo ministro Benjamin Netanyahu, la manifestazione ha visto i partecipanti bloccare un'autostrada principale, accendere fuochi e scontrarsi con la polizia. Le autorità hanno schierato idranti e agenti a cavallo per disperdere la folla. Secondo i rapporti, alcuni manifestanti hanno scandito slogan contro i cittadini arabi. Il primo ministro Eisenkot ha condannato la violenza, affermando che usare i disordini per promuovere un'agenda politica è pericoloso. Il ministro della Pubblica Sicurezza Yair Golan ha accusato l'opposizione di incoraggiare la violenza. La protesta, che faceva parte di una serie di manifestazioni in tutto Israele, ha provocato numerosi arresti e feriti sia tra gli agenti di polizia che tra i manifestanti, con alcune persone che hanno richiesto il ricovero in ospedale.",
    "demands": [
-    "Far cadere il governo Eisenkot",
-    "Opporsi al sostegno parlamentare al governo da parte dei partiti arabi"
+    "Dimissioni del governo Eisenkot",
+    "Protezione dell'identità ebraica di Israele"
    ],
-   "response": "La polizia ha impiegato idranti, granate stordenti e agenti a cavallo, chiudendo l'autostrada Ayalon. Le autorità hanno segnalato 45 arresti e 43 agenti di polizia feriti. Il ministro della Sicurezza pubblica Yair Golan ha condannato la violenza e ha accusato Netanyahu di istigare al caos.",
+   "response": "Il primo ministro Gadi Eisenkot ha condannato la violenza, dichiarando che si trattava di un pericoloso tentativo di promuovere un'agenda politica. Il ministro della Pubblica Sicurezza Yair Golan ha accusato l'opposizione di incitare ai disordini.",
    "updates": [
-    "Migliaia di manifestanti di destra si sono radunati a Tel Aviv e hanno bloccato l'autostrada Ayalon in seguito agli appelli di Benjamin Netanyahu.",
-    "La polizia ha dichiarato che 43 agenti sono rimasti feriti e 45 individui sono stati arrestati durante gli scontri."
+    "Migliaia di manifestanti si sono riuniti a Tel Aviv, bloccando le autostrade e scontrandosi con la polizia.",
+    "Il primo ministro Gadi Eisenkot ha condannato la violenza durante una riunione di gabinetto.",
+    "Il ministro della Difesa Avigdor Lieberman ha accusato Benjamin Netanyahu di voler vedere sangue nelle strade."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "La polizia ha riferito di 29 agenti feriti, mentre altri rapporti hanno indicato che 13 agenti di polizia erano tra le 34 persone ricoverate in ospedale."
+   ],
    "numbers": {
     "crowd": "Migliaia",
-    "arrests": "51 manifestanti di destra sono stati arrestati secondo la polizia",
-    "injuries": "43 agenti sono rimasti feriti"
+    "arrests": "51 manifestanti sono stati arrestati",
+    "injuries": "43 agenti di polizia sono rimasti feriti"
    }
   },
   "pt": {
-   "title": "Manifestantes de direita concentram-se em Telavive contra o governo Eisenkot",
-   "seoTitle": "Protesto de direita em Telavive contra Eisenkot",
+   "title": "Manifestantes de direita reúnem-se em Telavive contra o governo Eisenkot",
+   "seoTitle": "Protesto em Telavive contra o governo Eisenkot",
    "tea": {
-    "why": "Os apoiantes de direita estão irritados com a destituição de Benjamin Netanyahu e a formação do novo governo do primeiro-ministro Gadi Eisenkot.",
-    "want": "Os manifestantes exigem a queda e a demissão do governo Eisenkot.",
-    "changed": "20 dez.: A polícia relatou 45 detenções e 43 agentes feridos na sequência de confrontos violentos e bloqueios de autoestradas."
+    "why": "Os manifestantes opõem-se ao novo governo liderado pelo primeiro-ministro Gadi Eisenkot, alegando que este ameaça a identidade judaica e a segurança nacional de Israel.",
+    "want": "Os manifestantes exigem a demissão do atual governo e opõem-se à sua dependência de partidos árabes para obter apoio político.",
+    "changed": "20 de dez: O primeiro-ministro Gadi Eisenkot condenou a violência, enquanto o ministro da Defesa Avigdor Lieberman acusou Benjamin Netanyahu de incitar a distúrbios."
    },
-   "summary": "Milhares de manifestantes de direita concentraram-se em Telavive na noite de sábado, 19 de dezembro de 2026, para protestar contra o governo recém-formado liderado pelo primeiro-ministro Gadi Eisenkot. A manifestação foi organizada após apelos do antigo primeiro-ministro e líder da oposição Benjamin Netanyahu, que se dirigiu à multidão através de transmissão em direto. Os manifestantes marcharam para a Autoestrada Ayalon, bloqueando o trânsito durante horas, ateando fogos, lançando fogo de artifício e confrontando-se com agentes da polícia. Segundo as autoridades, os manifestantes atiraram pedras e objetos metálicos contra a polícia, enquanto os agentes responderam com canhões de água e granadas de atordoamento. O ministro da Segurança Pública, Yair Golan, condenou a violência e acusou Netanyahu de incitar ao caos e ao ódio. Netanyahu, ao mesmo tempo que exortava os seus apoiantes a continuarem a protestar até que o governo caia, também lhes pediu que se abstenham de atacar os agentes da polícia.",
+   "summary": "A 19 de dezembro de 2026, milhares de manifestantes de direita reuniram-se em Telavive para protestar contra o governo do primeiro-ministro Gadi Eisenkot. Organizada por apoiantes do antigo primeiro-ministro Benjamin Netanyahu, a manifestação viu os participantes bloquear uma autoestrada principal, atear fogos e entrar em confronto com a polícia. As autoridades destacaram canhões de água e agentes a cavalo para dispersar a multidão. Segundo relatos, alguns manifestantes entoaram slogans contra cidadãos árabes. O primeiro-ministro Eisenkot condenou a violência, afirmando que usar distúrbios para promover uma agenda política é perigoso. O ministro da Segurança Pública Yair Golan acusou a oposição de encorajar a violência. O protesto, que fez parte de uma série de manifestações por todo o Israel, resultou em múltiplas detenções e ferimentos tanto em agentes da polícia como em manifestantes, com algumas pessoas a necessitarem de hospitalização.",
    "demands": [
-    "Derrubar o governo Eisenkot",
-    "Opor-se ao apoio parlamentar ao governo por parte dos partidos árabes"
+    "Demissão do governo Eisenkot",
+    "Proteção da identidade judaica de Israel"
    ],
-   "response": "A polícia mobilizou canhões de água, granadas de atordoamento e agentes a cavalo, encerrando a Autoestrada Ayalon. As autoridades relataram 45 detenções e 43 agentes da polícia feridos. O ministro da Segurança Pública, Yair Golan, condenou a violência e acusou Netanyahu de incitar ao caos.",
+   "response": "O primeiro-ministro Gadi Eisenkot condenou a violência, afirmando que era uma tentativa perigosa de promover uma agenda política. O ministro da Segurança Pública Yair Golan acusou a oposição de incitar os distúrbios.",
    "updates": [
-    "Milhares de manifestantes de direita concentraram-se em Telavive e bloquearam a Autoestrada Ayalon na sequência de apelos de Benjamin Netanyahu.",
-    "A polícia afirmou que 43 agentes ficaram feridos e 45 indivíduos foram detidos durante os confrontos."
+    "Milhares de manifestantes reuniram-se em Telavive, bloqueando autoestradas e entrando em confronto com a polícia.",
+    "O primeiro-ministro Gadi Eisenkot condenou a violência durante uma reunião do gabinete.",
+    "O ministro da Defesa Avigdor Lieberman acusou Benjamin Netanyahu de querer ver sangue nas ruas."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "A polícia reportou 29 agentes feridos, enquanto outros relatos indicaram que 13 agentes da polícia estavam entre as 34 pessoas hospitalizadas."
+   ],
    "numbers": {
     "crowd": "Milhares",
-    "arrests": "51 manifestantes de direita foram detidos segundo a polícia",
-    "injuries": "43 agentes ficaram feridos"
+    "arrests": "51 manifestantes foram detidos",
+    "injuries": "43 agentes da polícia ficaram feridos"
    }
   },
   "nl": {
-   "title": "Rechts-radicale demonstranten betogen in Tel Aviv tegen regering-Eisenkot",
-   "seoTitle": "Rechtse protesten in Tel Aviv tegen Eisenkot",
+   "title": "Rechtse demonstranten verzamelen zich in Tel Aviv tegen de regering-Eisenkot",
+   "seoTitle": "Protest in Tel Aviv tegen de regering-Eisenkot",
    "tea": {
-    "why": "Rechtse supporters zijn boos over de afzetting van Benjamin Netanyahu en de vorming van de nieuwe regering van premier Gadi Eisenkot.",
-    "want": "Demonstranten eisen de val en het aftreden van de regering-Eisenkot.",
-    "changed": "20 dec.: De politie meldde 45 arrestaties en 43 gewonde agenten na heftige rellen en snelwegblokkades."
+    "why": "De demonstranten verzetten zich tegen de nieuwe regering onder leiding van premier Gadi Eisenkot en beweren dat deze de Joodse identiteit en nationale veiligheid van Israël bedreigt.",
+    "want": "De demonstranten eisen het aftreden van de huidige regering en verzetten zich tegen de afhankelijkheid van Arabische partijen voor politieke steun.",
+    "changed": "20 dec: Premier Gadi Eisenkot veroordeelde het geweld, terwijl minister van Defensie Avigdor Lieberman Benjamin Netanyahu beschuldigde van het aanzetten tot onrust."
    },
-   "summary": "Duizenden rechtse demonstranten kwamen op zaterdagavond 19 december 2026 bijeen in Tel Aviv om te protesteren tegen de nieuw gevormde regering onder leiding van premier Gadi Eisenkot. De demonstratie werd georganiseerd na oproepen van oud-premier en oppositieleider Benjamin Netanyahu, die de menigte toesprak via een livestream. Demonstranten marcheerden naar de Ayalon-snelweg, blokkeerden urenlang het verkeer, stichtten branden, staken vuurwerk af en raakten slaags met politieagenten. Volgens de autoriteiten bekogelden demonstranten de politie met stenen en metalen voorwerpen, terwijl agenten reageerden met waterkanonnen en stungranaten. Minister van Openbare Veiligheid Yair Golan veroordeelde het geweld en beschuldigde Netanyahu van het aanzetten tot chaos en haat. Netanyahu riep zijn supporters enerzijds op om te blijven protesteren tot de regering valt, maar verzocht hen anderzijds om geen politieagenten aan te vallen.",
+   "summary": "Op 19 december 2026 verzamelden duizenden rechtse demonstranten zich in Tel Aviv om te protesteren tegen de regering van premier Gadi Eisenkot. De demonstratie, georganiseerd door aanhangers van voormalig premier Benjamin Netanyahu, leidde ertoe dat deelnemers een belangrijke snelweg blokkeerden, branden stichtten en slaags raakten met de politie. De autoriteiten zetten waterkanonnen en bereden agenten in om de menigte uiteen te drijven. Volgens berichten scandeerden sommige demonstranten leuzen tegen Arabische burgers. Premier Eisenkot veroordeelde het geweld en stelde dat het gebruik van onrust om een politieke agenda te bevorderen gevaarlijk is. Minister van Openbare Veiligheid Yair Golan beschuldigde de oppositie ervan het geweld aan te moedigen. Het protest, dat deel uitmaakte van een reeks demonstraties in heel Israël, resulteerde in meerdere arrestaties en verwondingen bij zowel politieagenten als demonstranten, waarbij sommige personen in het ziekenhuis moesten worden opgenomen.",
    "demands": [
-    "De regering-Eisenkot ten val brengen",
-    "Zich verzetten tegen de parlementaire steun van Arabische partijen aan de regering"
+    "Aftreden van de regering-Eisenkot",
+    "Bescherming van de Joodse identiteit van Israël"
    ],
-   "response": "De politie zette waterkanonnen, stungranaten en te paard gemonteerde agenten in en sloot de Ayalon-snelweg af. De autoriteiten meldden 45 arrestaties en 43 gewonde politieagenten. Minister van Openbare Veiligheid Yair Golan veroordeelde het geweld en beschuldigde Netanyahu van het aanzetten tot chaos.",
+   "response": "Premier Gadi Eisenkot veroordeelde het geweld en stelde dat het een gevaarlijke poging was om een politieke agenda te bevorderen. Minister van Openbare Veiligheid Yair Golan beschuldigde de oppositie ervan de onrust te hebben aangewakkerd.",
    "updates": [
-    "Duizenden rechtse demonstranten betoogden in Tel Aviv en blokkeerden de Ayalon-snelweg na oproepen van Benjamin Netanyahu.",
-    "De politie verklaarde dat 43 agenten gewond raakten en 45 personen werden gearresteerd tijdens de confrontaties."
+    "Duizenden demonstranten verzamelden zich in Tel Aviv, blokkeerden snelwegen en raakten slaags met de politie.",
+    "Premier Gadi Eisenkot veroordeelde het geweld tijdens een kabinetsvergadering.",
+    "Minister van Defensie Avigdor Lieberman beschuldigde Benjamin Netanyahu ervan bloed op straat te willen zien."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "De politie meldde 29 gewonde agenten, terwijl andere berichten aangaven dat 13 politieagenten zich onder de 34 in het ziekenhuis opgenomen personen bevonden."
+   ],
    "numbers": {
     "crowd": "Duizenden",
-    "arrests": "51 rechtse demonstranten werden gearresteerd volgens de politie",
-    "injuries": "43 agenten raakten gewond"
+    "arrests": "51 demonstranten werden gearresteerd",
+    "injuries": "43 politieagenten raakten gewond"
    }
   }
  },
@@ -347,6 +355,6 @@
   "e448cf41d35",
   "ec6aee9ae38"
  ],
- "summaryOf": "4229f091ede5",
- "endedOn": "2026-12-20"
+ "summaryOf": "3588b7a37cf2",
+ "endedOn": "2026-12-19"
 }
