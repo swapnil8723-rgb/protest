@@ -1,9 +1,9 @@
 {
  "id": "e6dfc245091",
- "slug": "",
- "stage": "candidate",
+ "slug": "lyon-tcl-transport-strike-dec-2026",
+ "stage": "live",
  "title": "TCL transport workers strike in Lyon",
- "seoTitle": "",
+ "seoTitle": "Lyon TCL transport workers strike",
  "place": {
   "city": "Lyon",
   "region": "Auvergne-Rhône-Alpes",
@@ -18,36 +18,205 @@
   "labour",
   "transport"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-15",
+ "kind": "multi-day",
+ "startedOn": "2026-12-14",
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence"
+ ],
  "isOngoing": true,
- "published": false,
+ "published": true,
  "tea": {
-  "why": "",
-  "want": "",
-  "changed": ""
+  "why": "Workers are protesting over insufficient salary increases since 2022 and are seeking better working conditions.",
+  "want": "A monthly gross salary increase of 200 euros for all RATP Dev Lyon employees.",
+  "changed": "Dec 22: Negotiations between the union and management remain at a standstill, with further service disruptions reported on the TCL network."
  },
- "summary": "",
- "organizers": [],
- "demands": [],
- "response": "",
+ "summary": "Transport workers at RATP Dev Lyon have been engaged in a multi-day strike affecting the TCL network in Lyon. Organised by the CGT, the industrial action has caused recurring service disruptions on metro lines A, B, and D, as well as funicular lines F1 and F2. The strikers are demanding a monthly gross salary increase of 200 euros, citing inadequate wage growth since 2022. While the union reports that they have proposed compromise solutions, they claim the management has failed to provide concrete counter-proposals. Sytral Mobilités has stated that salary discussions should be deferred to the mandatory annual negotiations scheduled for February 2027, a timeline the union rejects as too distant. The strike is expected to continue, with a notice period currently extending until December 31.",
+ "organizers": [
+  "CGT"
+ ],
+ "demands": [
+  "200 euro gross monthly salary increase"
+ ],
+ "response": "Sytral Mobilités has indicated that salary negotiations should take place during the mandatory annual meetings scheduled for February 2027.",
  "numbers": {},
- "updates": [],
- "sources": [],
+ "updates": [
+  {
+   "at": "2026-12-16",
+   "text": "The CGT announced continued strike action for December 16 and 17, impacting metro lines A, B, D and funicular F1.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "at": "2026-12-22",
+   "text": "Ongoing strike action continues to disrupt metro and funicular services as negotiations between the union and management remain deadlocked.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.lyonmag.com/article/155476/greve-tcl-a-lyon-de-nouvelles-perturbations-dans-le-metro-mercredi-et-jeudi",
+   "publisher": "lyonmag.com",
+   "title": "Gr&egrave;ve TCL &agrave; Lyon : de nouvelles perturbations dans le m&eacute;tro mercredi et jeudi",
+   "publishedAt": "2026-12-16T07:09:00.000Z"
+  },
+  {
+   "n": 2,
+   "url": "https://www.lyoncapitale.fr/actualite/greve-tcl-a-lyon-de-nouvelles-interruptions-a-prevoir-ce-mardi-sur-les-metros-et-funiculaires",
+   "publisher": "lyoncapitale.fr",
+   "title": "Grève TCL à Lyon : de nouvelles interruptions à prévoir ce mardi",
+   "publishedAt": "2026-12-22T08:49:00.000Z"
+  }
+ ],
  "conflicts": [],
- "confidence": 0,
- "publishers": 0,
- "reports24h": 0,
+ "confidence": 0.7,
+ "publishers": 2,
+ "reports24h": 1,
  "reportsPrev24h": 0,
- "reports48h": 0,
+ "reports48h": 1,
  "firstSeenAt": "2026-12-15T15:53:12.487Z",
- "lastReportAt": "2026-12-15T15:53:12.487Z",
- "lastCheckedAt": "2026-12-15T15:53:12.487Z",
- "updatedAt": "2026-12-15T15:53:12.487Z",
- "searchedAt": "2026-12-16T11:50:43.790Z"
+ "lastReportAt": "2026-12-22T08:49:00.000Z",
+ "lastCheckedAt": "2026-12-22T11:54:46.786Z",
+ "updatedAt": "2026-12-22T11:54:33.139Z",
+ "searchedAt": "2026-12-16T11:50:43.790Z",
+ "responseSources": [
+  2
+ ],
+ "seriousInjuries": false,
+ "sensitive": false,
+ "summarizedAt": "2026-12-22T11:54:33.139Z",
+ "summaryOf": "c3c2e4f273d7",
+ "publishedAt": "2026-12-22T11:54:46.786Z",
+ "i18n": {
+  "of": "cac7612e513849ff",
+  "at": "2026-12-22T11:55:22.679Z",
+  "tries": 1,
+  "es": {
+   "title": "Huelga de trabajadores del transporte de TCL en Lyon",
+   "seoTitle": "Huelga de trabajadores del transporte de TCL en Lyon",
+   "tea": {
+    "why": "Los trabajadores protestan por los aumentos salariales insuficientes desde 2022 y buscan mejores condiciones laborales.",
+    "want": "Un aumento salarial bruto mensual de 200 euros para todos los empleados de RATP Dev Lyon.",
+    "changed": "22 de diciembre: Las negociaciones entre el sindicato y la dirección siguen estancadas, con más interrupciones del servicio reportadas en la red TCL."
+   },
+   "summary": "Los trabajadores del transporte de RATP Dev Lyon han participado en una huelga de varios días que afecta a la red TCL en Lyon. Organizada por la CGT, la acción industrial ha causado interrupciones recurrentes del servicio en las líneas A, B y D del metro, así como en las líneas de funicular F1 y F2. Los huelguistas exigen un aumento salarial bruto mensual de 200 euros, citando un crecimiento salarial inadecuado desde 2022. Aunque el sindicato informa que han propuesto soluciones de compromiso, afirman que la dirección no ha presentado contrapropuestas concretas. Sytral Mobilités ha declarado que las discusiones salariales deben posponerse hasta las negociaciones anuales obligatorias programadas para febrero de 2027, un cronograma que el sindicato rechaza por considerarlo demasiado lejano. Se espera que la huelga continúe, con un periodo de preaviso que se extiende actualmente hasta el 31 de diciembre.",
+   "demands": [
+    "Aumento salarial bruto mensual de 200 euros"
+   ],
+   "response": "Sytral Mobilités ha indicado que las negociaciones salariales deben tener lugar durante las reuniones anuales obligatorias programadas para febrero de 2027.",
+   "updates": [
+    "La CGT anunció la continuación de la huelga para el 16 y 17 de diciembre, afectando a las líneas de metro A, B, D y al funicular F1.",
+    "La huelga en curso sigue interrumpiendo los servicios de metro y funicular mientras las negociaciones entre el sindicato y la dirección permanecen estancadas."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "fr": {
+   "title": "Grève des travailleurs du transport TCL à Lyon",
+   "seoTitle": "Grève des travailleurs du transport TCL à Lyon",
+   "tea": {
+    "why": "Les travailleurs protestent contre des augmentations de salaire insuffisantes depuis 2022 et réclament de meilleures conditions de travail.",
+    "want": "Une augmentation du salaire brut mensuel de 200 euros pour tous les employés de RATP Dev Lyon.",
+    "changed": "22 décembre : Les négociations entre le syndicat et la direction restent au point mort, avec de nouvelles perturbations de service signalées sur le réseau TCL."
+   },
+   "summary": "Les travailleurs du transport de RATP Dev Lyon mènent une grève de plusieurs jours affectant le réseau TCL à Lyon. Organisée par la CGT, l'action syndicale a causé des perturbations récurrentes sur les lignes de métro A, B et D, ainsi que sur les lignes de funiculaire F1 et F2. Les grévistes exigent une augmentation du salaire brut mensuel de 200 euros, citant une croissance salariale inadéquate depuis 2022. Alors que le syndicat rapporte avoir proposé des solutions de compromis, il affirme que la direction n'a pas fourni de contre-propositions concrètes. Sytral Mobilités a déclaré que les discussions salariales devraient être reportées aux négociations annuelles obligatoires prévues pour février 2027, un calendrier que le syndicat rejette comme étant trop lointain. La grève devrait se poursuivre, avec un préavis s'étendant actuellement jusqu'au 31 décembre.",
+   "demands": [
+    "Augmentation du salaire brut mensuel de 200 euros"
+   ],
+   "response": "Sytral Mobilités a indiqué que les négociations salariales devraient avoir lieu lors des réunions annuelles obligatoires prévues pour février 2027.",
+   "updates": [
+    "La CGT a annoncé la poursuite de la grève pour les 16 et 17 décembre, impactant les lignes de métro A, B, D et le funiculaire F1.",
+    "La grève en cours continue de perturber les services de métro et de funiculaire alors que les négociations entre le syndicat et la direction restent dans l'impasse."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "de": {
+   "title": "Streik der TCL-Transportarbeiter in Lyon",
+   "seoTitle": "Streik der TCL-Transportarbeiter in Lyon",
+   "tea": {
+    "why": "Die Arbeiter protestieren gegen unzureichende Gehaltserhöhungen seit 2022 und fordern bessere Arbeitsbedingungen.",
+    "want": "Eine monatliche Bruttogehaltserhöhung von 200 Euro für alle Mitarbeiter von RATP Dev Lyon.",
+    "changed": "22. Dezember: Die Verhandlungen zwischen der Gewerkschaft und der Geschäftsführung befinden sich weiterhin in einer Sackgasse, wobei weitere Dienstunterbrechungen im TCL-Netz gemeldet wurden."
+   },
+   "summary": "Transportarbeiter bei RATP Dev Lyon befinden sich in einem mehrtägigen Streik, der das TCL-Netz in Lyon beeinträchtigt. Die von der CGT organisierte Arbeitskampfmaßnahme hat zu wiederkehrenden Dienstunterbrechungen auf den Metrolinien A, B und D sowie den Standseilbahnlinien F1 und F2 geführt. Die Streikenden fordern eine monatliche Bruttogehaltserhöhung von 200 Euro und verweisen auf das unzureichende Lohnwachstum seit 2022. Während die Gewerkschaft berichtet, Kompromisslösungen vorgeschlagen zu haben, behauptet sie, dass die Geschäftsführung keine konkreten Gegenvorschläge unterbreitet habe. Sytral Mobilités hat erklärt, dass Gehaltsgespräche auf die für Februar 2027 geplanten obligatorischen jährlichen Verhandlungen verschoben werden sollten, ein Zeitplan, den die Gewerkschaft als zu weit entfernt ablehnt. Es wird erwartet, dass der Streik andauert, wobei eine Ankündigungsfrist derzeit bis zum 31. Dezember läuft.",
+   "demands": [
+    "Monatliche Bruttogehaltserhöhung von 200 Euro"
+   ],
+   "response": "Sytral Mobilités hat darauf hingewiesen, dass Gehaltsverhandlungen während der für Februar 2027 geplanten obligatorischen jährlichen Treffen stattfinden sollten.",
+   "updates": [
+    "Die CGT kündigte die Fortsetzung des Streiks für den 16. und 17. Dezember an, was sich auf die Metrolinien A, B, D und die Standseilbahn F1 auswirkt.",
+    "Der laufende Streik stört weiterhin den U-Bahn- und Standseilbahnbetrieb, da die Verhandlungen zwischen Gewerkschaft und Geschäftsführung festgefahren sind."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "it": {
+   "title": "Sciopero dei lavoratori dei trasporti TCL a Lione",
+   "seoTitle": "Sciopero dei lavoratori dei trasporti TCL a Lione",
+   "tea": {
+    "why": "I lavoratori protestano per gli aumenti salariali insufficienti dal 2022 e cercano migliori condizioni di lavoro.",
+    "want": "Un aumento salariale lordo mensile di 200 euro per tutti i dipendenti di RATP Dev Lyon.",
+    "changed": "22 dicembre: Le trattative tra il sindacato e la direzione rimangono in una situazione di stallo, con ulteriori interruzioni del servizio segnalate sulla rete TCL."
+   },
+   "summary": "I lavoratori dei trasporti di RATP Dev Lyon sono impegnati in uno sciopero di più giorni che colpisce la rete TCL a Lione. Organizzata dalla CGT, l'azione sindacale ha causato ricorrenti interruzioni del servizio sulle linee della metropolitana A, B e D, nonché sulle linee della funicolare F1 e F2. Gli scioperanti chiedono un aumento salariale lordo mensile di 200 euro, citando un'inadeguata crescita salariale dal 2022. Mentre il sindacato riferisce di aver proposto soluzioni di compromesso, sostiene che la direzione non abbia fornito controproposte concrete. Sytral Mobilités ha dichiarato che le discussioni salariali dovrebbero essere rinviate alle negoziazioni annuali obbligatorie previste per febbraio 2027, una tempistica che il sindacato respinge perché troppo lontana. Si prevede che lo sciopero continui, con un periodo di preavviso attualmente esteso fino al 31 dicembre.",
+   "demands": [
+    "Aumento salariale lordo mensile di 200 euro"
+   ],
+   "response": "Sytral Mobilités ha indicato che le negoziazioni salariali dovrebbero svolgersi durante gli incontri annuali obbligatori previsti per febbraio 2027.",
+   "updates": [
+    "La CGT ha annunciato la continuazione dello sciopero per il 16 e 17 dicembre, con impatto sulle linee della metropolitana A, B, D e sulla funicolare F1.",
+    "L'azione di sciopero in corso continua a interrompere i servizi di metropolitana e funicolare mentre le trattative tra sindacato e direzione rimangono in una situazione di stallo."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "pt": {
+   "title": "Greve dos trabalhadores dos transportes da TCL em Lyon",
+   "seoTitle": "Greve dos trabalhadores dos transportes da TCL em Lyon",
+   "tea": {
+    "why": "Os trabalhadores protestam contra aumentos salariais insuficientes desde 2022 e procuram melhores condições de trabalho.",
+    "want": "Um aumento salarial bruto mensal de 200 euros para todos os funcionários da RATP Dev Lyon.",
+    "changed": "22 de dezembro: As negociações entre o sindicato e a direção permanecem num impasse, com mais perturbações no serviço reportadas na rede TCL."
+   },
+   "summary": "Os trabalhadores dos transportes da RATP Dev Lyon estão envolvidos numa greve de vários dias que afeta a rede TCL em Lyon. Organizada pela CGT, a ação industrial causou perturbações recorrentes nas linhas de metro A, B e D, bem como nas linhas de funicular F1 e F2. Os grevistas exigem um aumento salarial bruto mensal de 200 euros, citando um crescimento salarial inadequado desde 2022. Embora o sindicato informe que propôs soluções de compromisso, alega que a direção não apresentou contrapropostas concretas. A Sytral Mobilités declarou que as discussões salariais devem ser adiadas para as negociações anuais obrigatórias agendadas para fevereiro de 2027, um cronograma que o sindicato rejeita por ser demasiado distante. Espera-se que a greve continue, com um período de pré-aviso atualmente estendido até 31 de dezembro.",
+   "demands": [
+    "Aumento salarial bruto mensal de 200 euros"
+   ],
+   "response": "A Sytral Mobilités indicou que as negociações salariais devem ocorrer durante as reuniões anuais obrigatórias agendadas para fevereiro de 2027.",
+   "updates": [
+    "A CGT anunciou a continuação da greve para os dias 16 e 17 de dezembro, impactando as linhas de metro A, B, D e o funicular F1.",
+    "A greve em curso continua a perturbar os serviços de metro e funicular enquanto as negociações entre o sindicato e a direção permanecem num impasse."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "nl": {
+   "title": "Staking van TCL-vervoersmedewerkers in Lyon",
+   "seoTitle": "Staking van TCL-vervoersmedewerkers in Lyon",
+   "tea": {
+    "why": "Werknemers protesteren tegen onvoldoende loonsverhogingen sinds 2022 en streven naar betere arbeidsomstandigheden.",
+    "want": "Een maandelijkse bruto loonsverhoging van 200 euro voor alle werknemers van RATP Dev Lyon.",
+    "changed": "22 december: De onderhandelingen tussen de vakbond en het management blijven op een dood spoor, met verdere verstoringen van de dienstregeling op het TCL-netwerk."
+   },
+   "summary": "Vervoersmedewerkers bij RATP Dev Lyon voeren een meerdaagse staking die het TCL-netwerk in Lyon treft. De door de CGT georganiseerde actie heeft geleid tot terugkerende verstoringen op metrolijnen A, B en D, evenals op de kabelspoorlijnen F1 en F2. De stakers eisen een maandelijkse bruto loonsverhoging van 200 euro en wijzen op de ontoereikende loongroei sinds 2022. Hoewel de vakbond meldt dat zij compromisvoorstellen hebben gedaan, beweren zij dat het management geen concrete tegenvoorstellen heeft gedaan. Sytral Mobilités heeft verklaard dat loongesprekken moeten worden uitgesteld tot de verplichte jaarlijkse onderhandelingen die gepland staan voor februari 2027, een tijdlijn die de vakbond afwijst als te ver in de toekomst. De staking zal naar verwachting voortduren, met een opzegtermijn die momenteel loopt tot 31 december.",
+   "demands": [
+    "Maandelijkse bruto loonsverhoging van 200 euro"
+   ],
+   "response": "Sytral Mobilités heeft aangegeven dat loononderhandelingen moeten plaatsvinden tijdens de verplichte jaarlijkse vergaderingen die gepland staan voor februari 2027.",
+   "updates": [
+    "De CGT kondigde de voortzetting van de staking aan voor 16 en 17 december, wat gevolgen heeft voor metrolijnen A, B, D en kabelspoor F1.",
+    "De aanhoudende staking blijft de metro- en kabelspoorverbindingen verstoren terwijl de onderhandelingen tussen de vakbond en het management vastgelopen zijn."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  }
+ }
 }
