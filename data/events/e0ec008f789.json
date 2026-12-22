@@ -25,52 +25,66 @@
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
-  "serious",
-  "low-confidence"
+  "serious"
  ],
  "isOngoing": false,
- "published": false,
+ "published": true,
  "tea": {
-  "why": "Protesters gathered to oppose the increasing number of executions in Iran and to show support for political prisoners.",
-  "want": "The demonstrators aimed to protest the Iranian government's use of capital punishment.",
-  "changed": "Dec 19: Protesters reported being attacked by monarchists at Börsenplatz, resulting in injuries and police intervention."
+  "why": "Protesters gathered to oppose the increase in executions in Iran and to show support for political prisoners.",
+  "want": "They are demanding an end to executions in Iran and expressing solidarity with those fighting for freedom.",
+  "changed": "Dec 19: Supporters of the Iranian Resistance were reportedly attacked by monarchists during their rally in Frankfurt."
  },
- "summary": "On December 19, 2026, supporters of the Iranian Resistance held a rally at Börsenplatz in Frankfurt, Germany, to protest against the rising number of executions in Iran and to express solidarity with political prisoners. According to the National Council of Resistance of Iran (NCRI), the event was disrupted by an attack from individuals described as monarchists. The NCRI reported that several demonstrators were injured during the confrontation. Organizers stated that German police intervened and arrested some of the individuals involved in the attack. The incident follows similar reports of confrontations between these groups in other European cities. No official statement from the Frankfurt police regarding the specific number of arrests or injuries was provided in the available reports.",
+ "summary": "On December 19, 2026, supporters of the Iranian Resistance held a rally at Börsenplatz in Frankfurt, Germany, to protest against the rising number of executions in Iran. The event was intended to express solidarity with political prisoners and commemorate individuals killed in the struggle for freedom. According to the National Council of Resistance of Iran (NCRI), the gathering was disrupted by an attack from Iranian monarchists, which resulted in injuries to several demonstrators. The NCRI stated that German police intervened and arrested some of the individuals involved in the assault. The incident follows a series of reported confrontations between different Iranian political groups in various countries throughout 2026. No official statement from the Frankfurt police regarding the specific details of the arrests or the total number of participants was provided in the available reports.",
  "organizers": [
   "National Council of Resistance of Iran"
  ],
  "demands": [
   "End executions in Iran",
-  "Support for political prisoners"
+  "Support political prisoners"
  ],
- "response": "According to the NCRI, German police intervened in the confrontation and arrested some of the assailants.",
- "numbers": {},
+ "response": "According to the NCRI, German police intervened during the confrontation and arrested some of the alleged assailants.",
+ "numbers": {
+  "injuries": {
+   "value": 0,
+   "text": "The NCRI reported that several demonstrators were injured during the confrontation.",
+   "sources": [
+    3
+   ]
+  }
+ },
  "updates": [
   {
    "at": "2026-12-19",
-   "text": "Supporters of the Iranian Resistance gathered in Frankfurt to protest executions in Iran and were reportedly attacked by monarchists.",
+   "text": "Supporters of the Iranian Resistance held a rally in Frankfurt to protest executions in Iran.",
    "sources": [
-    2
+    3
    ]
   },
   {
    "at": "2026-12-19",
-   "text": "Organizers reported that German police intervened in the confrontation and arrested some of the attackers.",
+   "text": "The NCRI reported that monarchists attacked the rally, leading to injuries and police intervention.",
    "sources": [
-    2
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
+   "url": "https://t.co/GrApQ3lM7G",
+   "publisher": "t.co",
+   "title": "https://iranfreedom.org/en/iranian-communities/2026/12/iranian-resistance-supporters-rally-against-wave-of-executions-in-frankfurt-germany/94487/",
+   "publishedAt": "2026-12-20T09:05:21.000Z"
+  },
+  {
+   "n": 2,
    "url": "https://iranfreedom.org/en/iranian-communities/2026/12/iranian-resistance-supporters-rally-against-wave-of-executions-in-frankfurt-germany/94487/",
    "publisher": "iranfreedom.org",
    "title": "Iranian Resistance Supporters Rally Against Wave of Executions in Frankfurt, Germany - Iran Freedom",
    "publishedAt": "2026-12-20T09:05:21.000Z"
   },
   {
-   "n": 2,
+   "n": 3,
    "url": "https://www.ncr-iran.org/en/fake-opposition/frankfurt-attack-when-the-shahs-supporters-serve-the-mullahs-interests/",
    "publisher": "ncr-iran.org",
    "title": "Injured demonstrators and scenes of confrontation with police in Frankfurt, Germany, on December 19, 2026, following an attack by Iranian monarchists on a rally of NCRI supporters",
@@ -78,25 +92,169 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
+ "confidence": 0.8,
+ "publishers": 3,
  "reports24h": 0,
- "reportsPrev24h": 3,
- "reports48h": 3,
+ "reportsPrev24h": 4,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-20T15:53:17.951Z",
  "lastReportAt": "2026-12-20T19:54:59.000Z",
- "lastCheckedAt": "2026-12-21T23:53:42.844Z",
- "updatedAt": "2026-12-20T23:43:30.702Z",
+ "lastCheckedAt": "2026-12-22T03:53:33.124Z",
+ "updatedAt": "2026-12-22T03:53:19.432Z",
  "distinctFrom": [
   "ea7eb71aa82"
  ],
- "searchedAt": "2026-12-21T15:50:51.320Z",
+ "searchedAt": "2026-12-22T03:50:52.472Z",
  "endedOn": "2026-12-19",
  "responseSources": [
-  2
+  3
  ],
  "seriousInjuries": false,
  "sensitive": true,
- "summarizedAt": "2026-12-20T23:43:30.702Z",
- "summaryOf": "88404bcef00d"
+ "summarizedAt": "2026-12-22T03:53:19.432Z",
+ "summaryOf": "9859895ba15c",
+ "publishedAt": "2026-12-22T03:53:33.124Z",
+ "i18n": {
+  "of": "59bc5892186dc926",
+  "at": "2026-12-22T03:54:58.210Z",
+  "tries": 1,
+  "es": {
+   "title": "Partidarios de la Resistencia iraní se manifiestan en Fráncfort contra las ejecuciones",
+   "seoTitle": "Manifestación en Fráncfort contra ejecuciones en Irán",
+   "tea": {
+    "why": "Los manifestantes se reunieron para oponerse al aumento de las ejecuciones en Irán y mostrar su apoyo a los presos políticos.",
+    "want": "Exigen el fin de las ejecuciones en Irán y expresan su solidaridad con quienes luchan por la libertad.",
+    "changed": "19 de diciembre: Partidarios de la Resistencia iraní fueron supuestamente atacados por monárquicos durante su manifestación en Fráncfort."
+   },
+   "summary": "El 19 de diciembre de 2026, partidarios de la Resistencia iraní celebraron una manifestación en Börsenplatz, en Fráncfort (Alemania), para protestar contra el creciente número de ejecuciones en Irán. El acto tenía como objetivo expresar solidaridad con los presos políticos y conmemorar a las personas fallecidas en la lucha por la libertad. Según el Consejo Nacional de la Resistencia de Irán (CNRI), la concentración fue interrumpida por un ataque de monárquicos iraníes, que causó heridas a varios manifestantes. El CNRI declaró que la policía alemana intervino y detuvo a algunas de las personas implicadas en la agresión. El incidente sigue a una serie de enfrentamientos registrados entre diferentes grupos políticos iraníes en varios países a lo largo de 2026. No se facilitó ninguna declaración oficial de la policía de Fráncfort sobre los detalles específicos de las detenciones o el número total de participantes en los informes disponibles.",
+   "demands": [
+    "Poner fin a las ejecuciones en Irán",
+    "Apoyar a los presos políticos"
+   ],
+   "response": "Según el CNRI, la policía alemana intervino durante el enfrentamiento y detuvo a algunos de los presuntos agresores.",
+   "updates": [
+    "Partidarios de la Resistencia iraní celebraron una manifestación en Fráncfort para protestar contra las ejecuciones en Irán.",
+    "El CNRI informó de que monárquicos atacaron la manifestación, lo que provocó heridos y la intervención policial."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "El CNRI informó de que varios manifestantes resultaron heridos durante el enfrentamiento."
+   }
+  },
+  "fr": {
+   "title": "Des partisans de la Résistance iranienne manifestent à Francfort contre les exécutions",
+   "seoTitle": "Manifestation à Francfort contre les exécutions en Iran",
+   "tea": {
+    "why": "Les manifestants se sont rassemblés pour s'opposer à l'augmentation des exécutions en Iran et pour montrer leur soutien aux prisonniers politiques.",
+    "want": "Ils exigent la fin des exécutions en Iran et expriment leur solidarité avec ceux qui luttent pour la liberté.",
+    "changed": "19 décembre : Des partisans de la Résistance iranienne auraient été attaqués par des monarchistes lors de leur rassemblement à Francfort."
+   },
+   "summary": "Le 19 décembre 2026, des partisans de la Résistance iranienne ont tenu un rassemblement à la Börsenplatz de Francfort, en Allemagne, pour protester contre le nombre croissant d'exécutions en Iran. L'événement visait à exprimer la solidarité avec les prisonniers politiques et à commémorer les individus tués dans la lutte pour la liberté. Selon le Conseil national de la Résistance iranienne (CNRI), le rassemblement a été perturbé par une attaque de monarchistes iraniens, ce qui a entraîné des blessures chez plusieurs manifestants. Le CNRI a déclaré que la police allemande est intervenue et a arrêté certains des individus impliqués dans l'agression. L'incident fait suite à une série de confrontations signalées entre différents groupes politiques iraniens dans divers pays tout au long de l'année 2026. Aucune déclaration officielle de la police de Francfort concernant les détails spécifiques des arrestations ou le nombre total de participants n'a été fournie dans les rapports disponibles.",
+   "demands": [
+    "Mettre fin aux exécutions en Iran",
+    "Soutenir les prisonniers politiques"
+   ],
+   "response": "Selon le CNRI, la police allemande est intervenue lors de la confrontation et a arrêté certains des agresseurs présumés.",
+   "updates": [
+    "Des partisans de la Résistance iranienne ont tenu un rassemblement à Francfort pour protester contre les exécutions en Iran.",
+    "Le CNRI a rapporté que des monarchistes ont attaqué le rassemblement, entraînant des blessures et l'intervention de la police."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "Le CNRI a rapporté que plusieurs manifestants ont été blessés lors de la confrontation."
+   }
+  },
+  "de": {
+   "title": "Unterstützer des iranischen Widerstands demonstrieren in Frankfurt gegen Hinrichtungen",
+   "seoTitle": "Frankfurter Kundgebung gegen Hinrichtungen im Iran",
+   "tea": {
+    "why": "Die Demonstranten versammelten sich, um gegen die Zunahme von Hinrichtungen im Iran zu protestieren und ihre Unterstützung für politische Gefangene zu zeigen.",
+    "want": "Sie fordern ein Ende der Hinrichtungen im Iran und drücken ihre Solidarität mit denjenigen aus, die für Freiheit kämpfen.",
+    "changed": "19. Dezember: Unterstützer des iranischen Widerstands wurden Berichten zufolge während ihrer Kundgebung in Frankfurt von Monarchisten angegriffen."
+   },
+   "summary": "Am 19. Dezember 2026 hielten Unterstützer des iranischen Widerstands eine Kundgebung am Börsenplatz in Frankfurt, Deutschland, ab, um gegen die steigende Zahl von Hinrichtungen im Iran zu protestieren. Die Veranstaltung sollte Solidarität mit politischen Gefangenen ausdrücken und an Personen erinnern, die im Kampf für Freiheit getötet wurden. Nach Angaben des Nationalen Widerstandsrates des Iran (NWRI) wurde die Versammlung durch einen Angriff iranischer Monarchisten gestört, was zu Verletzungen bei mehreren Demonstranten führte. Der NWRI erklärte, dass die deutsche Polizei eingriff und einige der an dem Angriff beteiligten Personen festnahm. Der Vorfall folgt auf eine Reihe von gemeldeten Konfrontationen zwischen verschiedenen iranischen politischen Gruppen in verschiedenen Ländern im Laufe des Jahres 2026. Eine offizielle Stellungnahme der Frankfurter Polizei zu den Einzelheiten der Festnahmen oder der Gesamtzahl der Teilnehmer wurde in den verfügbaren Berichten nicht bereitgestellt.",
+   "demands": [
+    "Hinrichtungen im Iran beenden",
+    "Politische Gefangene unterstützen"
+   ],
+   "response": "Nach Angaben des NWRI griff die deutsche Polizei während der Konfrontation ein und nahm einige der mutmaßlichen Angreifer fest.",
+   "updates": [
+    "Unterstützer des iranischen Widerstands hielten eine Kundgebung in Frankfurt ab, um gegen Hinrichtungen im Iran zu protestieren.",
+    "Der NWRI berichtete, dass Monarchisten die Kundgebung angriffen, was zu Verletzungen und polizeilichem Eingreifen führte."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "Der NWRI berichtete, dass mehrere Demonstranten während der Konfrontation verletzt wurden."
+   }
+  },
+  "it": {
+   "title": "Sostenitori della Resistenza iraniana manifestano a Francoforte contro le esecuzioni",
+   "seoTitle": "Manifestazione a Francoforte contro le esecuzioni in Iran",
+   "tea": {
+    "why": "I manifestanti si sono riuniti per opporsi all'aumento delle esecuzioni in Iran e per mostrare sostegno ai prigionieri politici.",
+    "want": "Chiedono la fine delle esecuzioni in Iran ed esprimono solidarietà a coloro che lottano per la libertà.",
+    "changed": "19 dicembre: I sostenitori della Resistenza iraniana sarebbero stati attaccati da monarchici durante la loro manifestazione a Francoforte."
+   },
+   "summary": "Il 19 dicembre 2026, i sostenitori della Resistenza iraniana hanno tenuto una manifestazione presso Börsenplatz a Francoforte, in Germania, per protestare contro il crescente numero di esecuzioni in Iran. L'evento intendeva esprimere solidarietà ai prigionieri politici e commemorare gli individui uccisi nella lotta per la libertà. Secondo il Consiglio Nazionale della Resistenza Iraniana (CNRI), il raduno è stato interrotto da un attacco di monarchici iraniani, che ha provocato il ferimento di diversi manifestanti. Il CNRI ha dichiarato che la polizia tedesca è intervenuta e ha arrestato alcuni degli individui coinvolti nell'aggressione. L'incidente segue una serie di scontri segnalati tra diversi gruppi politici iraniani in vari paesi nel corso del 2026. Nessuna dichiarazione ufficiale della polizia di Francoforte riguardante i dettagli specifici degli arresti o il numero totale dei partecipanti è stata fornita nei rapporti disponibili.",
+   "demands": [
+    "Porre fine alle esecuzioni in Iran",
+    "Sostenere i prigionieri politici"
+   ],
+   "response": "Secondo il CNRI, la polizia tedesca è intervenuta durante lo scontro e ha arrestato alcuni dei presunti aggressori.",
+   "updates": [
+    "I sostenitori della Resistenza iraniana hanno tenuto una manifestazione a Francoforte per protestare contro le esecuzioni in Iran.",
+    "Il CNRI ha riferito che dei monarchici hanno attaccato la manifestazione, provocando feriti e l'intervento della polizia."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "Il CNRI ha riferito che diversi manifestanti sono rimasti feriti durante lo scontro."
+   }
+  },
+  "pt": {
+   "title": "Apoiantes da Resistência iraniana manifestam-se em Frankfurt contra execuções",
+   "seoTitle": "Manifestação em Frankfurt contra execuções no Irão",
+   "tea": {
+    "why": "Os manifestantes reuniram-se para se oporem ao aumento das execuções no Irão e para mostrarem apoio aos prisioneiros políticos.",
+    "want": "Exigem o fim das execuções no Irão e expressam solidariedade com aqueles que lutam pela liberdade.",
+    "changed": "19 de dezembro: Apoiantes da Resistência iraniana foram alegadamente atacados por monárquicos durante a sua manifestação em Frankfurt."
+   },
+   "summary": "No dia 19 de dezembro de 2026, apoiantes da Resistência iraniana realizaram uma manifestação na Börsenplatz em Frankfurt, na Alemanha, para protestar contra o número crescente de execuções no Irão. O evento destinava-se a expressar solidariedade com os prisioneiros políticos e a homenagear indivíduos mortos na luta pela liberdade. Segundo o Conselho Nacional da Resistência do Irão (CNRI), a concentração foi interrompida por um ataque de monárquicos iranianos, que resultou em ferimentos em vários manifestantes. O CNRI declarou que a polícia alemã interveio e deteve alguns dos indivíduos envolvidos na agressão. O incidente segue-se a uma série de confrontos relatados entre diferentes grupos políticos iranianos em vários países ao longo de 2026. Nenhuma declaração oficial da polícia de Frankfurt sobre os detalhes específicos das detenções ou o número total de participantes foi fornecida nos relatórios disponíveis.",
+   "demands": [
+    "Acabar com as execuções no Irão",
+    "Apoiar os prisioneiros políticos"
+   ],
+   "response": "Segundo o CNRI, a polícia alemã interveio durante o confronto e deteve alguns dos alegados agressores.",
+   "updates": [
+    "Apoiantes da Resistência iraniana realizaram uma manifestação em Frankfurt para protestar contra as execuções no Irão.",
+    "O CNRI relatou que monárquicos atacaram a manifestação, levando a ferimentos e à intervenção policial."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "O CNRI relatou que vários manifestantes ficaram feridos durante o confronto."
+   }
+  },
+  "nl": {
+   "title": "Aanhangers van het Iraanse verzet demonstreren in Frankfurt tegen executies",
+   "seoTitle": "Frankfurt demonstratie tegen executies in Iran",
+   "tea": {
+    "why": "De demonstranten kwamen samen om zich te verzetten tegen de toename van executies in Iran en om steun te betuigen aan politieke gevangenen.",
+    "want": "Zij eisen een einde aan de executies in Iran en uiten hun solidariteit met degenen die vechten voor vrijheid.",
+    "changed": "19 december: Aanhangers van het Iraanse verzet werden naar verluidt aangevallen door monarchisten tijdens hun demonstratie in Frankfurt."
+   },
+   "summary": "Op 19 december 2026 hielden aanhangers van het Iraanse verzet een demonstratie op de Börsenplatz in Frankfurt, Duitsland, om te protesteren tegen het stijgende aantal executies in Iran. Het evenement was bedoeld om solidariteit te tonen met politieke gevangenen en om individuen te herdenken die zijn omgekomen in de strijd voor vrijheid. Volgens de Nationale Raad van het Verzet van Iran (NCRI) werd de bijeenkomst verstoord door een aanval van Iraanse monarchisten, wat leidde tot verwondingen bij verschillende demonstranten. De NCRI verklaarde dat de Duitse politie ingreep en enkele van de betrokkenen bij de aanval arresteerde. Het incident volgt op een reeks gemelde confrontaties tussen verschillende Iraanse politieke groeperingen in diverse landen gedurende 2026. Er werd in de beschikbare rapporten geen officiële verklaring van de politie van Frankfurt gegeven over de specifieke details van de arrestaties of het totaal aantal deelnemers.",
+   "demands": [
+    "Beëindig executies in Iran",
+    "Steun politieke gevangenen"
+   ],
+   "response": "Volgens de NCRI greep de Duitse politie in tijdens de confrontatie en arresteerde zij enkele van de vermeende aanvallers.",
+   "updates": [
+    "Aanhangers van het Iraanse verzet hielden een demonstratie in Frankfurt om te protesteren tegen executies in Iran.",
+    "De NCRI meldde dat monarchisten de demonstratie aanvielen, wat leidde tot verwondingen en politieoptreden."
+   ],
+   "conflicts": [],
+   "numbers": {
+    "injuries": "De NCRI meldde dat verschillende demonstranten gewond raakten tijdens de confrontatie."
+   }
+  }
+ }
 }
