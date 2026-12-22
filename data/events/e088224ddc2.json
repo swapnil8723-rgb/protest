@@ -16,6 +16,7 @@
  "scope": "multi-city",
  "causes": [
   "labour",
+  "jobs",
   "infrastructure"
  ],
  "kind": "one-day",
@@ -23,34 +24,35 @@
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "pending",
- "reviewReasons": [
-  "low-confidence"
- ],
+ "review": "auto",
+ "reviewReasons": [],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Workers oppose a federal government plan to transfer airport operations to private investors, fearing job losses and higher consumer costs.",
-  "want": "The union demands the government maintain the current not-for-profit airport management model.",
-  "changed": "Dec 21: Workers held demonstrations at four major Canadian airports, including Toronto Pearson, to voice opposition to privatization plans."
+  "why": "Workers oppose a federal government plan to transfer airport operations to private investors for 40 to 50-year lease periods.",
+  "want": "To stop the privatization of Canadian airports and maintain the current not-for-profit management model.",
+  "changed": "Dec 21: Airport workers and community organizations held demonstrations at four major Canadian airports to raise awareness about privatization."
  },
- "summary": "On December 21, 2026, airport workers and community organizations held a day of action at four major Canadian airports, including Toronto Pearson International Airport, to protest federal plans for privatization. Organised by Unifor, the demonstrations aimed to highlight concerns that transferring airport operations to private investors could lead to higher ticket prices, reduced safety standards, and the replacement of human staff with automation. According to Unifor, the current not-for-profit model ensures that airport income is reinvested into operations. The federal government, led by Prime Minister Mark Carney, has stated that privatization would shift the financial burden of airport improvements from taxpayers to private owners, while the government would retain land ownership and oversight. Union representatives described the protests as informational rather than disruptive, intended to raise public awareness regarding the potential impacts of the proposed policy changes.",
+ "summary": "On December 21, 2026, airport workers and community organizations represented by the union Unifor held a day of action at four major Canadian airports, including Toronto Pearson International Airport, Montreal-Trudeau, Calgary, and Vancouver. The demonstrations were organized to oppose a federal government proposal, announced earlier by Prime Minister Mark Carney, to transition airport operations to private investors under long-term leases. Union representatives stated that the rallies were intended to inform the public about potential risks, including increased ticket prices, job losses, and reduced safety standards. Organizers emphasized that the actions were not designed to disrupt travel. The federal government has argued that private investment would generate significant revenue for infrastructure reinvestment, while maintaining federal ownership of the land. No disruptions to flights were reported during the events.",
  "organizers": [
   "Unifor"
  ],
  "demands": [
-  "Halt airport privatization plans",
-  "Maintain not-for-profit airport management"
+  "Stop airport privatization",
+  "Maintain not-for-profit airport management",
+  "Protect worker jobs and safety standards",
+  "Prevent increased travel costs for consumers"
  ],
- "response": "The federal government stated that privatized airport owners would be responsible for funding necessary improvements, rather than taxpayers, and noted that the government would retain ownership of the airport land.",
+ "response": "The federal government stated that privatized airport owners would be responsible for funding necessary improvements, and that Ottawa would retain ownership of the airport land. Prime Minister Mark Carney previously stated that private investment would unlock value for infrastructure.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-21",
-   "text": "Workers and community groups held demonstrations at four major Canadian airports to protest federal privatization plans.",
+   "text": "Unifor members and community groups held demonstrations at four major Canadian airports to protest against federal privatization plans.",
    "sources": [
     1,
-    2
+    2,
+    3
    ]
   }
  ],
@@ -68,48 +70,58 @@
    "publisher": "winnipegsun.com",
    "title": "Airport workers protest privatization at four major Canadian airports",
    "publishedAt": "2026-12-21T22:44:59.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://globalnews.ca/news/12202529/airport-protests-canada/",
+   "publisher": "globalnews.ca",
+   "title": "Workers rally against privatization at four major Canadian airports | Globalnews.ca",
+   "publishedAt": "2026-12-22T12:34:39.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 3,
+ "confidence": 0.8,
+ "publishers": 3,
+ "reports24h": 4,
  "reportsPrev24h": 0,
- "reports48h": 3,
+ "reports48h": 4,
  "firstSeenAt": "2026-12-21T19:53:59.080Z",
- "lastReportAt": "2026-12-21T22:44:59.000Z",
- "lastCheckedAt": "2026-12-22T11:54:46.786Z",
- "updatedAt": "2026-12-21T23:53:31.331Z",
+ "lastReportAt": "2026-12-22T12:34:39.000Z",
+ "lastCheckedAt": "2026-12-22T15:57:28.098Z",
+ "updatedAt": "2026-12-22T15:56:35.074Z",
  "searchedAt": "2026-12-21T23:50:49.531Z",
  "endedOn": "2026-12-21",
  "responseSources": [
-  1
+  1,
+  3
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-21T23:53:31.331Z",
- "summaryOf": "77ecbec64f42",
+ "summarizedAt": "2026-12-22T15:56:35.074Z",
+ "summaryOf": "25d94fc30c73",
  "publishedAt": "2026-12-21T23:53:42.844Z",
  "i18n": {
-  "of": "63f9955f54d9e2f7",
-  "at": "2026-12-21T23:54:52.710Z",
+  "of": "84b5011542df26cc",
+  "at": "2026-12-22T15:59:28.506Z",
   "tries": 1,
   "es": {
    "title": "Trabajadores aeroportuarios se manifiestan contra la privatización en cuatro importantes aeropuertos canadienses",
    "seoTitle": "Protesta de trabajadores aeroportuarios en Toronto",
    "tea": {
-    "why": "Los trabajadores se oponen a un plan del gobierno federal para transferir las operaciones aeroportuarias a inversores privados, ante el temor de pérdidas de empleo y mayores costes para el consumidor.",
-    "want": "El sindicato exige que el gobierno mantenga el actual modelo de gestión aeroportuaria sin ánimo de lucro.",
-    "changed": "21 de dic: Los trabajadores realizaron manifestaciones en cuatro importantes aeropuertos canadienses, incluido el Toronto Pearson, para expresar su oposición a los planes de privatización."
+    "why": "Los trabajadores se oponen a un plan del gobierno federal para transferir las operaciones aeroportuarias a inversores privados por períodos de arrendamiento de 40 a 50 años.",
+    "want": "Detener la privatización de los aeropuertos canadienses y mantener el actual modelo de gestión sin fines de lucro.",
+    "changed": "21 de dic: Trabajadores aeroportuarios y organizaciones comunitarias realizaron manifestaciones en cuatro importantes aeropuertos canadienses para crear conciencia sobre la privatización."
    },
-   "summary": "El 21 de diciembre de 2026, trabajadores aeroportuarios y organizaciones comunitarias llevaron a cabo una jornada de acción en cuatro importantes aeropuertos canadienses, incluido el Aeropuerto Internacional Toronto Pearson, para protestar contra los planes federales de privatización. Organizadas por Unifor, las manifestaciones tenían como objetivo resaltar la preocupación de que la transferencia de las operaciones aeroportuarias a inversores privados pudiera derivar en precios de billetes más altos, menores estándares de seguridad y la sustitución de personal humano por automatización. Según Unifor, el modelo actual sin ánimo de lucro garantiza que los ingresos del aeropuerto se reinviertan en las operaciones. El gobierno federal, dirigido por el primer ministro Mark Carney, ha declarado que la privatización trasladaría la carga financiera de las mejoras aeroportuarias de los contribuyentes a los propietarios privados, mientras que el gobierno conservaría la propiedad de los terrenos y la supervisión. Los representantes sindicales describieron las protestas como informativas en lugar de disruptivas, destinadas a crear conciencia pública sobre los posibles impactos de los cambios de política propuestos.",
+   "summary": "El 21 de diciembre de 2026, trabajadores aeroportuarios y organizaciones comunitarias representadas por el sindicato Unifor llevaron a cabo una jornada de acción en cuatro importantes aeropuertos canadienses, incluidos el Aeropuerto Internacional Toronto Pearson, Montreal-Trudeau, Calgary y Vancouver. Las manifestaciones se organizaron para oponerse a una propuesta del gobierno federal, anunciada anteriormente por el primer ministro Mark Carney, de transferir las operaciones aeroportuarias a inversores privados bajo contratos de arrendamiento a largo plazo. Los representantes sindicales declararon que las concentraciones tenían como objetivo informar al público sobre los riesgos potenciales, incluidos el aumento de los precios de los billetes, la pérdida de empleos y la reducción de los estándares de seguridad. Los organizadores enfatizaron que las acciones no estaban diseñadas para interrumpir los viajes. El gobierno federal ha argumentado que la inversión privada generaría ingresos significativos para la reinversión en infraestructura, manteniendo al mismo tiempo la propiedad federal de los terrenos. No se reportaron interrupciones en los vuelos durante los eventos.",
    "demands": [
-    "Detener los planes de privatización aeroportuaria",
-    "Mantener la gestión aeroportuaria sin ánimo de lucro"
+    "Detener la privatización de los aeropuertos",
+    "Mantener la gestión aeroportuaria sin fines de lucro",
+    "Proteger los empleos de los trabajadores y los estándares de seguridad",
+    "Evitar el aumento de los costos de viaje para los consumidores"
    ],
-   "response": "El gobierno federal declaró que los propietarios de aeropuertos privatizados serían responsables de financiar las mejoras necesarias, en lugar de los contribuyentes, y señaló que el gobierno conservaría la propiedad de los terrenos aeroportuarios.",
+   "response": "El gobierno federal declaró que los propietarios de aeropuertos privatizados serían responsables de financiar las mejoras necesarias, y que Ottawa conservaría la propiedad de los terrenos aeroportuarios. El primer ministro Mark Carney declaró anteriormente que la inversión privada desbloquearía valor para la infraestructura.",
    "updates": [
-    "Trabajadores y grupos comunitarios realizaron manifestaciones en cuatro importantes aeropuertos canadienses para protestar contra los planes federales de privatización."
+    "Miembros de Unifor y grupos comunitarios realizaron manifestaciones en cuatro importantes aeropuertos canadienses para protestar contra los planes federales de privatización."
    ],
    "conflicts": [],
    "numbers": {}
@@ -118,38 +130,42 @@
    "title": "Des travailleurs aéroportuaires manifestent contre la privatisation dans quatre grands aéroports canadiens",
    "seoTitle": "Manifestation des travailleurs aéroportuaires à Toronto",
    "tea": {
-    "why": "Les travailleurs s'opposent à un projet du gouvernement fédéral visant à transférer les opérations aéroportuaires à des investisseurs privés, craignant des pertes d'emplois et une hausse des coûts pour les consommateurs.",
-    "want": "Le syndicat exige que le gouvernement maintienne le modèle actuel de gestion aéroportuaire à but non lucratif.",
-    "changed": "21 déc. : Des travailleurs ont organisé des manifestations dans quatre grands aéroports canadiens, dont Toronto Pearson, pour exprimer leur opposition aux plans de privatisation."
+    "why": "Les travailleurs s'opposent à un projet du gouvernement fédéral visant à transférer les opérations aéroportuaires à des investisseurs privés pour des périodes de location de 40 à 50 ans.",
+    "want": "Arrêter la privatisation des aéroports canadiens et maintenir le modèle de gestion actuel à but non lucratif.",
+    "changed": "21 déc. : Des travailleurs aéroportuaires et des organisations communautaires ont tenu des manifestations dans quatre grands aéroports canadiens pour sensibiliser à la privatisation."
    },
-   "summary": "Le 21 décembre 2026, des travailleurs aéroportuaires et des organisations communautaires ont tenu une journée d'action dans quatre grands aéroports canadiens, dont l'aéroport international Toronto Pearson, pour protester contre les plans fédéraux de privatisation. Organisées par Unifor, les manifestations visaient à souligner les inquiétudes selon lesquelles le transfert des opérations aéroportuaires à des investisseurs privés pourrait entraîner une hausse du prix des billets, une réduction des normes de sécurité et le remplacement du personnel humain par l'automatisation. Selon Unifor, le modèle actuel à but non lucratif garantit que les revenus des aéroports sont réinvestis dans les opérations. Le gouvernement fédéral, dirigé par le Premier ministre Mark Carney, a déclaré que la privatisation transférerait le fardeau financier des améliorations aéroportuaires des contribuables vers les propriétaires privés, tandis que le gouvernement conserverait la propriété des terrains et la surveillance. Les représentants syndicaux ont décrit les manifestations comme étant informatives plutôt que perturbatrices, destinées à sensibiliser le public aux impacts potentiels des changements de politique proposés.",
+   "summary": "Le 21 décembre 2026, des travailleurs aéroportuaires et des organisations communautaires représentés par le syndicat Unifor ont tenu une journée d'action dans quatre grands aéroports canadiens, dont l'aéroport international Pearson de Toronto, Montréal-Trudeau, Calgary et Vancouver. Les manifestations ont été organisées pour s'opposer à une proposition du gouvernement fédéral, annoncée précédemment par le Premier ministre Mark Carney, de transférer les opérations aéroportuaires à des investisseurs privés dans le cadre de baux à long terme. Les représentants syndicaux ont déclaré que les rassemblements visaient à informer le public sur les risques potentiels, notamment l'augmentation du prix des billets, les pertes d'emplois et la réduction des normes de sécurité. Les organisateurs ont souligné que les actions n'étaient pas conçues pour perturber les voyages. Le gouvernement fédéral a fait valoir que l'investissement privé générerait des revenus importants pour le réinvestissement dans les infrastructures, tout en maintenant la propriété fédérale des terrains. Aucune perturbation des vols n'a été signalée pendant les événements.",
    "demands": [
-    "Arrêter les plans de privatisation des aéroports",
-    "Maintenir la gestion aéroportuaire à but non lucratif"
+    "Arrêter la privatisation des aéroports",
+    "Maintenir la gestion aéroportuaire à but non lucratif",
+    "Protéger les emplois des travailleurs et les normes de sécurité",
+    "Empêcher l'augmentation des coûts de voyage pour les consommateurs"
    ],
-   "response": "Le gouvernement fédéral a déclaré que les propriétaires d'aéroports privatisés seraient responsables du financement des améliorations nécessaires, plutôt que les contribuables, et a noté que le gouvernement conserverait la propriété des terrains aéroportuaires.",
+   "response": "Le gouvernement fédéral a déclaré que les propriétaires d'aéroports privatisés seraient responsables du financement des améliorations nécessaires, et qu'Ottawa conserverait la propriété des terrains aéroportuaires. Le Premier ministre Mark Carney a précédemment déclaré que l'investissement privé libérerait de la valeur pour les infrastructures.",
    "updates": [
-    "Des travailleurs et des groupes communautaires ont organisé des manifestations dans quatre grands aéroports canadiens pour protester contre les plans fédéraux de privatisation."
+    "Des membres d'Unifor et des groupes communautaires ont tenu des manifestations dans quatre grands aéroports canadiens pour protester contre les plans de privatisation fédéraux."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Flughafenbeschäftigte demonstrieren gegen Privatisierung an vier großen kanadischen Flughäfen",
-   "seoTitle": "Protest von Flughafenbeschäftigten in Toronto",
+   "title": "Flughafenmitarbeiter demonstrieren gegen Privatisierung an vier großen kanadischen Flughäfen",
+   "seoTitle": "Protest von Flughafenmitarbeitern in Toronto",
    "tea": {
-    "why": "Die Beschäftigten lehnen einen Plan der Bundesregierung ab, den Flughafenbetrieb an private Investoren zu übertragen, da sie Arbeitsplatzverluste und höhere Verbraucherkosten befürchten.",
-    "want": "Die Gewerkschaft fordert die Regierung auf, das derzeitige gemeinnützige Flughafenmanagementmodell beizubehalten.",
-    "changed": "21. Dez.: Beschäftigte hielten an vier großen kanadischen Flughäfen, darunter Toronto Pearson, Demonstrationen ab, um ihren Widerstand gegen die Privatisierungspläne zu äußern."
+    "why": "Die Beschäftigten lehnen einen Plan der Bundesregierung ab, den Flughafenbetrieb für Pachtzeiträume von 40 bis 50 Jahren an private Investoren zu übertragen.",
+    "want": "Die Privatisierung kanadischer Flughäfen stoppen und das derzeitige gemeinnützige Managementmodell beibehalten.",
+    "changed": "21. Dez.: Flughafenmitarbeiter und Gemeindeorganisationen hielten an vier großen kanadischen Flughäfen Demonstrationen ab, um auf die Privatisierung aufmerksam zu machen."
    },
-   "summary": "Am 21. Dezember 2026 hielten Flughafenbeschäftigte und Gemeindeorganisationen einen Aktionstag an vier großen kanadischen Flughäfen ab, darunter der Toronto Pearson International Airport, um gegen die Privatisierungspläne des Bundes zu protestieren. Die von Unifor organisierten Demonstrationen zielten darauf ab, die Bedenken hervorzuheben, dass die Übertragung des Flughafenbetriebs an private Investoren zu höheren Ticketpreisen, reduzierten Sicherheitsstandards und dem Ersatz von menschlichem Personal durch Automatisierung führen könnte. Laut Unifor stellt das derzeitige gemeinnützige Modell sicher, dass Flughafeneinnahmen in den Betrieb reinvestiert werden. Die Bundesregierung unter Premierminister Mark Carney hat erklärt, dass die Privatisierung die finanzielle Last für Flughafenverbesserungen von den Steuerzahlern auf private Eigentümer verlagern würde, während die Regierung das Landeigentum und die Aufsicht behalten würde. Gewerkschaftsvertreter beschrieben die Proteste als informativ statt störend, mit dem Ziel, das öffentliche Bewusstsein für die potenziellen Auswirkungen der vorgeschlagenen politischen Änderungen zu schärfen.",
+   "summary": "Am 21. Dezember 2026 hielten Flughafenmitarbeiter und Gemeindeorganisationen, die von der Gewerkschaft Unifor vertreten werden, einen Aktionstag an vier großen kanadischen Flughäfen ab, darunter der Toronto Pearson International Airport, Montreal-Trudeau, Calgary und Vancouver. Die Demonstrationen wurden organisiert, um sich gegen einen Vorschlag der Bundesregierung zu stellen, der zuvor von Premierminister Mark Carney angekündigt wurde, den Flughafenbetrieb im Rahmen langfristiger Pachtverträge an private Investoren zu übergeben. Gewerkschaftsvertreter erklärten, die Kundgebungen sollten die Öffentlichkeit über potenzielle Risiken informieren, darunter steigende Ticketpreise, Arbeitsplatzverluste und reduzierte Sicherheitsstandards. Die Organisatoren betonten, dass die Aktionen nicht darauf ausgelegt waren, den Reiseverkehr zu stören. Die Bundesregierung argumentierte, dass private Investitionen erhebliche Einnahmen für Reinvestitionen in die Infrastruktur generieren würden, während das Land im Eigentum des Bundes verbleibe. Während der Veranstaltungen wurden keine Flugstörungen gemeldet.",
    "demands": [
-    "Stopp der Flughafenprivatisierungspläne",
-    "Beibehaltung des gemeinnützigen Flughafenmanagements"
+    "Flughafenprivatisierung stoppen",
+    "Gemeinnütziges Flughafenmanagement beibehalten",
+    "Arbeitsplätze und Sicherheitsstandards schützen",
+    "Erhöhte Reisekosten für Verbraucher verhindern"
    ],
-   "response": "Die Bundesregierung erklärte, dass privatisierte Flughafeneigentümer für die Finanzierung notwendiger Verbesserungen verantwortlich wären, anstatt der Steuerzahler, und merkte an, dass die Regierung das Eigentum am Flughafengelände behalten würde.",
+   "response": "Die Bundesregierung erklärte, dass privatisierte Flughafeneigentümer für die Finanzierung notwendiger Verbesserungen verantwortlich wären und dass Ottawa das Eigentum an den Flughafenflächen behalten würde. Premierminister Mark Carney erklärte zuvor, dass private Investitionen Werte für die Infrastruktur freisetzen würden.",
    "updates": [
-    "Beschäftigte und Gemeindegruppen hielten an vier großen kanadischen Flughäfen Demonstrationen ab, um gegen die Privatisierungspläne des Bundes zu protestieren."
+    "Mitglieder von Unifor und Gemeindegruppen hielten an vier großen kanadischen Flughäfen Demonstrationen ab, um gegen die Privatisierungspläne des Bundes zu protestieren."
    ],
    "conflicts": [],
    "numbers": {}
@@ -158,18 +174,20 @@
    "title": "I lavoratori aeroportuali manifestano contro la privatizzazione in quattro grandi aeroporti canadesi",
    "seoTitle": "Protesta dei lavoratori aeroportuali a Toronto",
    "tea": {
-    "why": "I lavoratori si oppongono a un piano del governo federale per trasferire le operazioni aeroportuali a investitori privati, temendo perdite di posti di lavoro e costi più elevati per i consumatori.",
-    "want": "Il sindacato chiede che il governo mantenga l'attuale modello di gestione aeroportuale senza scopo di lucro.",
-    "changed": "21 dic: I lavoratori hanno tenuto manifestazioni in quattro grandi aeroporti canadesi, incluso il Toronto Pearson, per esprimere la loro opposizione ai piani di privatizzazione."
+    "why": "I lavoratori si oppongono a un piano del governo federale per trasferire le operazioni aeroportuali a investitori privati per periodi di locazione da 40 a 50 anni.",
+    "want": "Fermare la privatizzazione degli aeroporti canadesi e mantenere l'attuale modello di gestione senza scopo di lucro.",
+    "changed": "21 dic: I lavoratori aeroportuali e le organizzazioni comunitarie hanno tenuto manifestazioni in quattro grandi aeroporti canadesi per sensibilizzare sull'argomento della privatizzazione."
    },
-   "summary": "Il 21 dicembre 2026, i lavoratori aeroportuali e le organizzazioni comunitarie hanno tenuto una giornata di azione in quattro grandi aeroporti canadesi, incluso l'aeroporto internazionale Toronto Pearson, per protestare contro i piani federali di privatizzazione. Organizzate da Unifor, le manifestazioni miravano a evidenziare le preoccupazioni che il trasferimento delle operazioni aeroportuali a investitori privati potesse portare a prezzi dei biglietti più alti, standard di sicurezza ridotti e la sostituzione del personale umano con l'automazione. Secondo Unifor, l'attuale modello senza scopo di lucro garantisce che il reddito aeroportuale venga reinvestito nelle operazioni. Il governo federale, guidato dal primo ministro Mark Carney, ha dichiarato che la privatizzazione sposterebbe l'onere finanziario dei miglioramenti aeroportuali dai contribuenti ai proprietari privati, mentre il governo manterrebbe la proprietà del terreno e la supervisione. I rappresentanti sindacali hanno descritto le proteste come informative piuttosto che di disturbo, intese a sensibilizzare l'opinione pubblica sui potenziali impatti delle modifiche politiche proposte.",
+   "summary": "Il 21 dicembre 2026, i lavoratori aeroportuali e le organizzazioni comunitarie rappresentate dal sindacato Unifor hanno tenuto una giornata di azione in quattro grandi aeroporti canadesi, tra cui il Toronto Pearson International Airport, Montreal-Trudeau, Calgary e Vancouver. Le manifestazioni sono state organizzate per opporsi a una proposta del governo federale, annunciata in precedenza dal Primo Ministro Mark Carney, di trasferire le operazioni aeroportuali a investitori privati con contratti di locazione a lungo termine. I rappresentanti sindacali hanno dichiarato che i raduni intendevano informare il pubblico sui potenziali rischi, tra cui l'aumento dei prezzi dei biglietti, la perdita di posti di lavoro e la riduzione degli standard di sicurezza. Gli organizzatori hanno sottolineato che le azioni non erano progettate per interrompere i viaggi. Il governo federale ha sostenuto che l'investimento privato genererebbe entrate significative per il reinvestimento nelle infrastrutture, mantenendo al contempo la proprietà federale dei terreni. Non sono state segnalate interruzioni dei voli durante gli eventi.",
    "demands": [
-    "Fermare i piani di privatizzazione aeroportuale",
-    "Mantenere la gestione aeroportuale senza scopo di lucro"
+    "Fermare la privatizzazione degli aeroporti",
+    "Mantenere la gestione aeroportuale senza scopo di lucro",
+    "Proteggere i posti di lavoro e gli standard di sicurezza",
+    "Prevenire l'aumento dei costi di viaggio per i consumatori"
    ],
-   "response": "Il governo federale ha dichiarato che i proprietari degli aeroporti privatizzati sarebbero responsabili del finanziamento dei miglioramenti necessari, anziché i contribuenti, e ha osservato che il governo manterrebbe la proprietà del terreno aeroportuale.",
+   "response": "Il governo federale ha dichiarato che i proprietari degli aeroporti privatizzati sarebbero responsabili del finanziamento dei miglioramenti necessari e che Ottawa manterrebbe la proprietà dei terreni aeroportuali. Il Primo Ministro Mark Carney ha precedentemente dichiarato che l'investimento privato sbloccherebbe valore per le infrastrutture.",
    "updates": [
-    "Lavoratori e gruppi comunitari hanno tenuto manifestazioni in quattro grandi aeroporti canadesi per protestare contro i piani federali di privatizzazione."
+    "I membri di Unifor e i gruppi comunitari hanno tenuto manifestazioni in quattro grandi aeroporti canadesi per protestare contro i piani di privatizzazione federali."
    ],
    "conflicts": [],
    "numbers": {}
@@ -178,18 +196,20 @@
    "title": "Trabalhadores aeroportuários manifestam-se contra a privatização em quatro grandes aeroportos canadianos",
    "seoTitle": "Protesto de trabalhadores aeroportuários em Toronto",
    "tea": {
-    "why": "Os trabalhadores opõem-se a um plano do governo federal para transferir as operações aeroportuárias para investidores privados, receando perdas de postos de trabalho e custos mais elevados para os consumidores.",
-    "want": "O sindicato exige que o governo mantenha o atual modelo de gestão aeroportuária sem fins lucrativos.",
-    "changed": "21 de dez: Os trabalhadores realizaram manifestações em quatro grandes aeroportos canadianos, incluindo o Toronto Pearson, para expressar a sua oposição aos planos de privatização."
+    "why": "Os trabalhadores opõem-se a um plano do governo federal para transferir as operações aeroportuárias para investidores privados por períodos de arrendamento de 40 a 50 anos.",
+    "want": "Parar a privatização dos aeroportos canadianos e manter o atual modelo de gestão sem fins lucrativos.",
+    "changed": "21 de dez: Trabalhadores aeroportuários e organizações comunitárias realizaram manifestações em quatro grandes aeroportos canadianos para sensibilizar sobre a privatização."
    },
-   "summary": "No dia 21 de dezembro de 2026, trabalhadores aeroportuários e organizações comunitárias realizaram um dia de ação em quatro grandes aeroportos canadianos, incluindo o Aeroporto Internacional Toronto Pearson, para protestar contra os planos federais de privatização. Organizadas pela Unifor, as manifestações visavam destacar as preocupações de que a transferência das operações aeroportuárias para investidores privados pudesse levar a preços de bilhetes mais altos, padrões de segurança reduzidos e a substituição de pessoal humano por automatização. Segundo a Unifor, o atual modelo sem fins lucrativos garante que o rendimento do aeroporto seja reinvestido nas operações. O governo federal, liderado pelo primeiro-ministro Mark Carney, declarou que a privatização transferiria o ónus financeiro das melhorias aeroportuárias dos contribuintes para os proprietários privados, enquanto o governo manteria a propriedade do terreno e a supervisão. Os representantes sindicais descreveram os protestos como informativos em vez de disruptivos, destinados a aumentar a consciencialização pública sobre os potenciais impactos das alterações políticas propostas.",
+   "summary": "No dia 21 de dezembro de 2026, trabalhadores aeroportuários e organizações comunitárias representadas pelo sindicato Unifor realizaram um dia de ação em quatro grandes aeroportos canadianos, incluindo o Aeroporto Internacional Toronto Pearson, Montreal-Trudeau, Calgary e Vancouver. As manifestações foram organizadas para se oporem a uma proposta do governo federal, anunciada anteriormente pelo Primeiro-Ministro Mark Carney, de transitar as operações aeroportuárias para investidores privados sob contratos de arrendamento de longo prazo. Representantes sindicais declararam que os protestos pretendiam informar o público sobre riscos potenciais, incluindo o aumento dos preços dos bilhetes, perda de empregos e redução dos padrões de segurança. Os organizadores enfatizaram que as ações não foram concebidas para interromper as viagens. O governo federal argumentou que o investimento privado geraria receitas significativas para o reinvestimento em infraestruturas, mantendo a propriedade federal dos terrenos. Não foram reportadas interrupções nos voos durante os eventos.",
    "demands": [
-    "Parar os planos de privatização aeroportuária",
-    "Manter a gestão aeroportuária sem fins lucrativos"
+    "Parar a privatização dos aeroportos",
+    "Manter a gestão aeroportuária sem fins lucrativos",
+    "Proteger os empregos dos trabalhadores e os padrões de segurança",
+    "Prevenir o aumento dos custos de viagem para os consumidores"
    ],
-   "response": "O governo federal declarou que os proprietários de aeroportos privatizados seriam responsáveis pelo financiamento das melhorias necessárias, em vez dos contribuintes, e observou que o governo manteria a propriedade do terreno aeroportuário.",
+   "response": "O governo federal declarou que os proprietários dos aeroportos privatizados seriam responsáveis pelo financiamento das melhorias necessárias, e que Otava manteria a propriedade dos terrenos aeroportuários. O Primeiro-Ministro Mark Carney declarou anteriormente que o investimento privado desbloquearia valor para as infraestruturas.",
    "updates": [
-    "Trabalhadores e grupos comunitários realizaram manifestações em quatro grandes aeroportos canadianos para protestar contra os planos federais de privatização."
+    "Membros da Unifor e grupos comunitários realizaram manifestações em quatro grandes aeroportos canadianos para protestar contra os planos federais de privatização."
    ],
    "conflicts": [],
    "numbers": {}
@@ -198,18 +218,20 @@
    "title": "Luchthavenmedewerkers demonstreren tegen privatisering op vier grote Canadese luchthavens",
    "seoTitle": "Protest van luchthavenmedewerkers in Toronto",
    "tea": {
-    "why": "De medewerkers verzetten zich tegen een plan van de federale overheid om de luchthavenactiviteiten over te dragen aan private investeerders, uit vrees voor banenverlies en hogere consumentenkosten.",
-    "want": "De vakbond eist dat de overheid het huidige non-profitmodel voor luchthavenbeheer handhaaft.",
-    "changed": "21 dec: Medewerkers hielden demonstraties op vier grote Canadese luchthavens, waaronder Toronto Pearson, om hun verzet tegen de privatiseringsplannen te uiten."
+    "why": "Werknemers verzetten zich tegen een plan van de federale overheid om luchthavenactiviteiten over te dragen aan private investeerders voor leaseperiodes van 40 tot 50 jaar.",
+    "want": "De privatisering van Canadese luchthavens stoppen en het huidige non-profit managementmodel behouden.",
+    "changed": "21 dec: Luchthavenmedewerkers en maatschappelijke organisaties hielden demonstraties op vier grote Canadese luchthavens om bewustzijn te creëren over privatisering."
    },
-   "summary": "Op 21 december 2026 hielden luchthavenmedewerkers en maatschappelijke organisaties een actiedag op vier grote Canadese luchthavens, waaronder Toronto Pearson International Airport, om te protesteren tegen de federale privatiseringsplannen. De door Unifor georganiseerde demonstraties waren bedoeld om de zorgen te benadrukken dat het overdragen van luchthavenactiviteiten aan private investeerders zou kunnen leiden tot hogere ticketprijzen, lagere veiligheidsnormen en de vervanging van menselijk personeel door automatisering. Volgens Unifor zorgt het huidige non-profitmodel ervoor dat luchthaveninkomsten worden geherinvesteerd in de operaties. De federale overheid, onder leiding van premier Mark Carney, heeft verklaard dat privatisering de financiële last van luchthavenverbeteringen zou verschuiven van belastingbetalers naar private eigenaren, terwijl de overheid het grondeigendom en het toezicht zou behouden. Vakbondsvertegenwoordigers beschreven de protesten als informatief in plaats van ontwrichtend, bedoeld om het publieke bewustzijn te vergroten over de mogelijke gevolgen van de voorgestelde beleidswijzigingen.",
+   "summary": "Op 21 december 2026 hielden luchthavenmedewerkers en maatschappelijke organisaties, vertegenwoordigd door de vakbond Unifor, een actiedag op vier grote Canadese luchthavens, waaronder Toronto Pearson International Airport, Montreal-Trudeau, Calgary en Vancouver. De demonstraties werden georganiseerd om zich te verzetten tegen een voorstel van de federale overheid, eerder aangekondigd door premier Mark Carney, om luchthavenactiviteiten over te dragen aan private investeerders onder langetermijnleasecontracten. Vakbondsvertegenwoordigers verklaarden dat de bijeenkomsten bedoeld waren om het publiek te informeren over potentiële risico's, waaronder stijgende ticketprijzen, banenverlies en verlaagde veiligheidsnormen. De organisatoren benadrukten dat de acties niet bedoeld waren om het reizen te verstoren. De federale overheid heeft aangevoerd dat private investeringen aanzienlijke inkomsten zouden genereren voor herinvestering in infrastructuur, terwijl het federale eigendom van de grond behouden zou blijven. Er werden tijdens de evenementen geen verstoringen van vluchten gemeld.",
    "demands": [
-    "Stop de privatiseringsplannen voor luchthavens",
-    "Behoud het non-profit luchthavenbeheer"
+    "Stop de privatisering van luchthavens",
+    "Behoud het non-profit luchthavenmanagement",
+    "Bescherm banen van werknemers en veiligheidsnormen",
+    "Voorkom hogere reiskosten voor consumenten"
    ],
-   "response": "De federale overheid verklaarde dat geprivatiseerde luchthaveneigenaren verantwoordelijk zouden zijn voor het financieren van noodzakelijke verbeteringen, in plaats van belastingbetalers, en merkte op dat de overheid het eigendom van de luchthavengrond zou behouden.",
+   "response": "De federale overheid verklaarde dat geprivatiseerde luchthaveneigenaren verantwoordelijk zouden zijn voor het financieren van noodzakelijke verbeteringen, en dat Ottawa het eigendom van de luchthavengrond zou behouden. Premier Mark Carney verklaarde eerder dat private investeringen waarde voor infrastructuur zouden ontsluiten.",
    "updates": [
-    "Medewerkers en maatschappelijke groeperingen hielden demonstraties op vier grote Canadese luchthavens om te protesteren tegen de federale privatiseringsplannen."
+    "Leden van Unifor en maatschappelijke groeperingen hielden demonstraties op vier grote Canadese luchthavens om te protesteren tegen de federale privatiseringsplannen."
    ],
    "conflicts": [],
    "numbers": {}

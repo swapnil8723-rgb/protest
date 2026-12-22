@@ -15,121 +15,198 @@
  },
  "scope": "nationwide",
  "causes": [
-  "prices",
-  "labour"
+  "labour",
+  "education",
+  "prices"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-19",
- "status": "ended",
- "vibe": "wrapped-up",
+ "kind": "multi-day",
+ "startedOn": "2026-10-02",
+ "status": "ongoing",
+ "vibe": "tense",
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
   "serious",
+  "top-10",
   "sources-disagree"
  ],
- "isOngoing": false,
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters gathered to demonstrate against rising living costs, high inflation, and economic inequality.",
-  "want": "Demonstrators demanded government measures to relieve financial pressure from inflation and high living costs.",
-  "changed": "Dec 19: Police reported 662 arrests nationwide as turnout dropped compared to October rallies."
+  "why": "Protesters are demonstrating against rising living costs, poor educational conditions, teacher shortages, and government budget policies.",
+  "want": "Participants demand higher wages, improved public services, better educational funding, and action on the cost of living.",
+  "changed": "Dec 19: Nationwide protests occurred with 73,000 participants reported by the Interior Ministry, amid bans on city-centre marches."
  },
- "summary": "On December 19, 2026, demonstrators gathered in Paris and across France to protest the rising cost of living. In Paris, police banned the traditional march route and restricted protesters to a static gathering at Cours de Vincennes, where about 5,500 people assembled under heavy police presence. Nationwide turnout reached 73,000 according to the Interior Ministry, while the student union Union Étudiante estimated attendance at 100,000. The action was organized by student unions, trade unions, and activists. Authorities deployed 70,000 security personnel nationwide, resulting in 662 detentions after sporadic clashes and attempts to enter city centers.",
+ "summary": "Since early October 2026, France has experienced a series of nationwide protests and strikes involving students, labor unions, and activists. Initially sparked by concerns over school conditions and teacher shortages, the movement expanded to address broader economic grievances, including inflation, stagnant wages, and government budget priorities. Demonstrations have taken place across multiple cities, including Paris, Lyon, and Marseille. While many marches were peaceful, some events were marked by clashes with security forces, arson, and property damage. Authorities have deployed significant police presence, implemented protest bans in city centers, and reported thousands of arrests throughout the campaign. The government, led by President Emmanuel Macron, has condemned the violence while engaging in talks with unions and student representatives to address the underlying social and economic demands.",
  "organizers": [
-  "Union Étudiante"
+  "CGT",
+  "FSU Île-de-France",
+  "Union étudiante",
+  "Coordination nationale lycéenne",
+  "Interfac Île-de-France",
+  "Coordination régionale étudiante d'Île-de-France"
  ],
  "demands": [
-  "Address the rising cost of living"
+  "Higher wages",
+  "Improved public services",
+  "Better educational funding",
+  "Action on cost of living"
  ],
- "response": "Interior Minister Laurent Nuñez stated that security forces maintained order, noting 662 arrests nationwide. Police banned central march routes in Paris and several other cities.",
+ "response": "The government has deployed tens of thousands of police, implemented protest bans in several cities, and held emergency meetings with officials. Interior Minister Laurent Nuñez has condemned violence, while President Macron has vowed to hold those responsible for property damage accountable.",
  "numbers": {
   "crowd": {
-   "value": 100000,
-   "text": "100,000 nationwide according to Union Étudiante; 73,000 nationwide and 5,500 in Paris according to the Interior Ministry",
+   "value": 800000,
+   "text": "Organizers claimed 800,000 participants nationwide on October 17, while the Interior Ministry estimated 550,000.",
    "sources": [
-    1,
-    3
+    2
    ]
   },
   "arrests": {
    "value": 15000,
    "text": "police合計拘捕約1.5萬人",
    "sources": [
-    4
+    11
    ]
   },
   "injuries": {
    "value": 1144,
    "text": "The Interior Ministry reported 1,144 injured police officers during the peak of the unrest.",
    "sources": [
-    5
+    12
    ]
   },
   "deaths": {
    "value": 2,
    "text": "at least two deaths",
    "sources": [
-    6
+    13
    ]
   }
  },
  "updates": [
   {
-   "at": "2026-12-19",
-   "text": "Demonstrators rally at Cours de Vincennes in Paris and across France against rising living costs.",
+   "at": "2026-10-02",
+   "text": "Student protests over school conditions begin in the Paris region.",
    "sources": [
-    1,
-    3
+    1
+   ]
+  },
+  {
+   "at": "2026-10-17",
+   "text": "Large-scale nationwide protests occur, with turnout estimates ranging from 550,000 to 800,000.",
+   "sources": [
+    2,
+    8
+   ]
+  },
+  {
+   "at": "2026-11-05",
+   "text": "Unions join forces for nationwide strikes and demonstrations; 448 arrests reported.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "at": "2026-11-10",
+   "text": "Student unions organize further protests in Paris despite police-imposed route restrictions.",
+   "sources": [
+    6
    ]
   },
   {
    "at": "2026-12-19",
-   "text": "Police deploy 70,000 security personnel nationwide and arrest 662 people.",
+   "text": "Nationwide protests continue with 73,000 participants reported by the Interior Ministry.",
    "sources": [
-    1,
-    2
+    8
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://global.chinadaily.com.cn/a/202612/21/WS6b2883a1e4b03ebf851a37c4.html",
-   "publisher": "global.chinadaily.com.cn",
-   "title": "Protests erupt in France amid spiraling prices",
-   "publishedAt": "2026-12-21T01:40:47.000Z"
+   "url": "https://dailytrust.com/schools-shut-as-violent-protest-breaks-out-in-france/",
+   "publisher": "dailytrust.com",
+   "title": "Schools shut as violent protest breaks out in France",
+   "publishedAt": "2026-10-02T16:32:03.000Z"
   },
   {
    "n": 2,
-   "url": "https://news.am/en/news/1082557",
-   "publisher": "news.am",
-   "title": "France cleaning up after protests, shopkeepers report 50% drop in Christmas revenue",
-   "publishedAt": "2026-12-21T08:36:00.000Z"
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/macron-condemns-those-who-sought-to-bring-down-the-republic-after-rioting-mars-nationwide-protests/articleshow/135037382.cms",
+   "publisher": "economictimes.indiatimes.com",
+   "title": "Macron condemns those who",
+   "publishedAt": "2026-10-19T01:03:00.000Z"
   },
   {
    "n": 3,
+   "url": "https://www.moneycontrol.com/world/france-protests-nearly-1-000-arrested-as-4-1-lakh-take-to-streets-black-panther-captain-america-join-demonstrators-article-14059377.html",
+   "publisher": "moneycontrol.com",
+   "title": "France protests: Nearly 1,000 arrested as 4.1 lakh take to streets; ‘Black Panther’, ‘Captain America’ join demonstrators- Moneycontrol.com"
+  },
+  {
+   "n": 4,
+   "url": "https://www.bluewin.ch/en/news/riots-during-protests-in-europe-new-blockades-planned-li.3657011",
+   "publisher": "bluewin.ch",
+   "title": "Riots During Protests in Europe—New Blockades Planned",
+   "publishedAt": "2026-11-01T14:34:01.000Z"
+  },
+  {
+   "n": 5,
+   "url": "https://www.barryanddistrictnews.co.uk/news/national/26702283.hundreds-thousands-rally-unions-unite-nationwide-strikes-france/",
+   "publisher": "barryanddistrictnews.co.uk",
+   "title": "Hundreds of thousands rally as unions unite for nationwide strikes in France",
+   "publishedAt": "2026-11-05T16:22:17.000Z"
+  },
+  {
+   "n": 6,
+   "url": "https://www.sortiraparis.com/fi/uutiset/pariisissa/articles/357758-lakko-ja-mielenosoitus-pariisissa-tiistaina-10-marraskuuta-mika-on-kulkureitti",
+   "publisher": "sortiraparis.com",
+   "title": "Tiistain 10. marraskuuta lakko ja mielenosoitus Pariisissa: mikä on reitti?",
+   "publishedAt": "2026-11-09T09:31:15.000Z"
+  },
+  {
+   "n": 7,
+   "url": "https://socialistworker.co.uk/france-in-revolt/urgent-need-for-escalation-after-day-of-strikes-in-france/",
+   "publisher": "socialistworker.co.uk",
+   "title": "Urgent need for escalation after day of strikes in France",
+   "publishedAt": "2026-11-18T14:37:10.000Z"
+  },
+  {
+   "n": 8,
    "url": "https://www.riotimesonline.com/france-protest-turnout-falls-to-73000-arrests-662/",
    "publisher": "riotimesonline.com",
    "title": "France Protest Turnout Falls to 73,000",
    "publishedAt": "2026-12-21T09:28:04.000Z"
   },
   {
-   "n": 4,
+   "n": 9,
+   "url": "https://report.az/en/other-countries/french-retailers-suffer-40-sales-drop-as-protests-disrupt-shopping",
+   "publisher": "report.az",
+   "title": "French retailers suffer 40% sales drop as protests disrupt shopping",
+   "publishedAt": "2026-12-21T19:28:30.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-la-police-a-t-elle-utilise-des-chiens-pour-repousser-les-manifestants-du-19-decembre_8314710.html",
+   "publisher": "franceinfo.fr",
+   "title": "VRAI OU FAUX. La police a-t-elle utilis&eacute; des chiens pour repousser les manifestants du 19 d&eacute;cembre ?",
+   "publishedAt": "2026-12-22T08:32:40.000Z"
+  },
+  {
+   "n": 11,
    "url": "https://www.wenweipo.com/a/202611/19/AP6afe0813e4b028ec01949309.html",
    "publisher": "wenweipo.com",
    "title": "法示威浪潮累計1.5萬人被捕 195人直接收監 - 香港文匯報",
    "publishedAt": "2026-11-18T20:16:52.000Z"
   },
   {
-   "n": 5,
+   "n": 12,
    "url": "https://www.zdfheute.de/politik/ausland/frankreich-neue-proteste-demonstrationen-festnahmen-100.html",
    "publisher": "zdfheute.de",
    "title": "Proteste in Frankreich: Neue Ausschreitungen und 1.300 Festnahmen",
    "publishedAt": "2026-10-24T15:39:24.411Z"
   },
   {
-   "n": 6,
+   "n": 13,
    "url": "https://www.cnn.com/2026/10/24/europe/france-weekend-protests-detained-latam-intl",
    "publisher": "cnn.com",
    "title": "France sees another weekend of mass protests as thousands rally across Europe | CNN",
@@ -137,53 +214,62 @@
   }
  ],
  "conflicts": [
-  "The Interior Ministry reported a nationwide turnout of 73,000, while Union Étudiante estimated attendance at 100,000."
+  "Police estimated 550,000 protesters on October 17; organisers claimed 800,000.",
+  "The Interior Ministry reported 73,000 protesters on December 19; the Union étudiante claimed 100,000."
  ],
  "confidence": 0.8,
- "publishers": 6,
+ "publishers": 13,
  "reports24h": 2,
- "reportsPrev24h": 12,
- "reports48h": 14,
+ "reportsPrev24h": 6,
+ "reports48h": 8,
  "firstSeenAt": "2026-10-06T02:27:49.925Z",
  "lastReportAt": "2026-12-22T08:32:40.000Z",
- "lastCheckedAt": "2026-12-22T11:54:46.786Z",
- "updatedAt": "2026-12-22T11:46:00.268Z",
+ "lastCheckedAt": "2026-12-22T15:57:28.098Z",
+ "updatedAt": "2026-12-22T15:54:37.012Z",
  "responseSources": [
-  1,
   2,
-  3
+  3,
+  5,
+  8
  ],
- "seriousInjuries": false,
+ "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-22T11:46:00.268Z",
+ "summarizedAt": "2026-12-22T15:54:37.012Z",
  "publishedAt": "2026-10-20T04:29:54.302Z",
  "i18n": {
-  "of": "d7ca2179d3ac3c4b",
-  "at": "2026-12-22T11:56:31.505Z",
+  "of": "d36e205b6f704de8",
+  "at": "2026-12-22T15:58:47.501Z",
   "tries": 1,
   "hi": {
-   "title": "पेरिस और पूरे फ्रांस में बढ़ती जीवन-यापन लागत के खिलाफ प्रदर्शन",
+   "title": "पेरिस और पूरे फ्रांस में बढ़ती जीवन-यापन लागत के खिलाफ प्रदर्शनकारी लामबंद",
    "seoTitle": "बढ़ती जीवन-यापन लागत के खिलाफ पेरिस में रैली",
    "tea": {
-    "why": "प्रदर्शनकारी बढ़ती जीवन-यापन लागत, उच्च मुद्रास्फीति और आर्थिक असमानता के खिलाफ प्रदर्शन करने के लिए एकत्रित हुए।",
-    "want": "प्रदर्शनकारियों ने मुद्रास्फीति और उच्च जीवन-यापन लागत के वित्तीय दबाव को कम करने के लिए सरकारी उपायों की मांग की।",
-    "changed": "19 दिसंबर: पुलिस ने देश भर में 662 गिरफ्तारियों की सूचना दी, जबकि अक्टूबर की रैलियों की तुलना में उपस्थिति कम रही।"
+    "why": "प्रदर्शनकारी जीवन-यापन की बढ़ती लागत, खराब शैक्षिक स्थितियों, शिक्षकों की कमी और सरकारी बजट नीतियों के खिलाफ प्रदर्शन कर रहे हैं।",
+    "want": "प्रतिभागी उच्च वेतन, बेहतर सार्वजनिक सेवाओं, बेहतर शैक्षिक वित्तपोषण और जीवन-यापन की लागत पर कार्रवाई की मांग कर रहे हैं।",
+    "changed": "19 दिसंबर: गृह मंत्रालय द्वारा 73,000 प्रतिभागियों के साथ राष्ट्रव्यापी विरोध प्रदर्शन हुए, जबकि शहर के केंद्रों में मार्च पर प्रतिबंध लगा दिया गया था।"
    },
-   "summary": "19 दिसंबर, 2026 को, प्रदर्शनकारी पेरिस और पूरे फ्रांस में जीवन-यापन की बढ़ती लागत का विरोध करने के लिए एकत्रित हुए। पेरिस में, पुलिस ने पारंपरिक मार्च मार्ग पर प्रतिबंध लगा दिया और प्रदर्शनकारियों को कोर्स डी विन्सेनेस में एक स्थिर सभा तक सीमित कर दिया, जहाँ भारी पुलिस उपस्थिति के बीच लगभग 5,500 लोग एकत्रित हुए। गृह मंत्रालय के अनुसार देशव्यापी उपस्थिति 73,000 तक पहुंच गई, जबकि छात्र संघ यूनियन एट्यूडिएंट ने उपस्थिति का अनुमान 100,000 लगाया। यह कार्रवाई छात्र संघों, ट्रेड यूनियनों और कार्यकर्ताओं द्वारा आयोजित की गई थी। अधिकारियों ने देश भर में 70,000 सुरक्षा कर्मियों को तैनात किया, जिसके परिणामस्वरूप छिटपुट झड़पों और शहर के केंद्रों में प्रवेश करने के प्रयासों के बाद 662 लोगों को हिरासत में लिया गया।",
+   "summary": "अक्टूबर 2026 की शुरुआत से, फ्रांस ने छात्रों, श्रमिक संघों और कार्यकर्ताओं को शामिल करते हुए राष्ट्रव्यापी विरोध प्रदर्शनों और हड़तालों की एक श्रृंखला का अनुभव किया है। शुरुआत में स्कूल की स्थितियों और शिक्षकों की कमी को लेकर चिंताओं से प्रेरित, यह आंदोलन मुद्रास्फीति, स्थिर वेतन और सरकारी बजट प्राथमिकताओं सहित व्यापक आर्थिक शिकायतों को संबोधित करने के लिए विस्तारित हुआ। पेरिस, ल्योन और मार्सिले सहित कई शहरों में प्रदर्शन हुए हैं। हालांकि कई मार्च शांतिपूर्ण थे, कुछ घटनाएं सुरक्षा बलों के साथ झड़पों, आगजनी और संपत्ति के नुकसान द्वारा चिह्नित की गई थीं। अधिकारियों ने महत्वपूर्ण पुलिस बल तैनात किया है, शहर के केंद्रों में विरोध प्रदर्शनों पर प्रतिबंध लागू किया है, और पूरे अभियान के दौरान हजारों गिरफ्तारियों की सूचना दी है। राष्ट्रपति इमैनुएल मैक्रों के नेतृत्व वाली सरकार ने हिंसा की निंदा की है और साथ ही सामाजिक और आर्थिक मांगों को संबोधित करने के लिए संघों और छात्र प्रतिनिधियों के साथ बातचीत में लगी हुई है।",
    "demands": [
-    "जीवन-यापन की बढ़ती लागत का समाधान करें"
+    "उच्च वेतन",
+    "बेहतर सार्वजनिक सेवाएं",
+    "बेहतर शैक्षिक वित्तपोषण",
+    "जीवन-यापन की लागत पर कार्रवाई"
    ],
-   "response": "गृह मंत्री लॉरेंट नुनेज़ ने कहा कि सुरक्षा बलों ने व्यवस्था बनाए रखी और देश भर में 662 गिरफ्तारियों का उल्लेख किया। पुलिस ने पेरिस और कई अन्य शहरों में केंद्रीय मार्च मार्गों पर प्रतिबंध लगा दिया।",
+   "response": "सरकार ने हजारों पुलिसकर्मियों को तैनात किया है, कई शहरों में विरोध प्रदर्शनों पर प्रतिबंध लागू किया है, और अधिकारियों के साथ आपातकालीन बैठकें की हैं। गृह मंत्री लॉरेंट नुनेज़ ने हिंसा की निंदा की है, जबकि राष्ट्रपति मैक्रों ने संपत्ति के नुकसान के लिए जिम्मेदार लोगों को जवाबदेह ठहराने का संकल्प लिया है।",
    "updates": [
-    "प्रदर्शनकारी पेरिस में कोर्स डी विन्सेनेस और पूरे फ्रांस में बढ़ती जीवन-यापन लागत के खिलाफ रैली कर रहे हैं।",
-    "पुलिस ने देश भर में 70,000 सुरक्षा कर्मियों को तैनात किया और 662 लोगों को गिरफ्तार किया।"
+    "पेरिस क्षेत्र में स्कूल की स्थितियों को लेकर छात्र विरोध प्रदर्शन शुरू हुए।",
+    "बड़े पैमाने पर राष्ट्रव्यापी विरोध प्रदर्शन हुए, जिसमें उपस्थिति का अनुमान 550,000 से 800,000 के बीच रहा।",
+    "संघों ने राष्ट्रव्यापी हड़तालों और प्रदर्शनों के लिए हाथ मिलाया; 448 गिरफ्तारियों की सूचना मिली।",
+    "छात्र संघों ने पुलिस द्वारा लगाए गए मार्ग प्रतिबंधों के बावजूद पेरिस में और विरोध प्रदर्शन आयोजित किए।",
+    "गृह मंत्रालय द्वारा 73,000 प्रतिभागियों के साथ राष्ट्रव्यापी विरोध प्रदर्शन जारी रहे।"
    ],
    "conflicts": [
-    "गृह मंत्रालय ने 73,000 की देशव्यापी उपस्थिति दर्ज की, जबकि यूनियन एट्यूडिएंट ने उपस्थिति का अनुमान 100,000 लगाया।"
+    "पुलिस ने 17 अक्टूबर को 550,000 प्रदर्शनकारियों का अनुमान लगाया; आयोजकों ने 800,000 का दावा किया।",
+    "गृह मंत्रालय ने 19 दिसंबर को 73,000 प्रदर्शनकारियों की सूचना दी; यूनियन एट्यूडिएंट ने 100,000 का दावा किया।"
    ],
    "numbers": {
-    "crowd": "यूनियन एट्यूडिएंट के अनुसार देश भर में 100,000; गृह मंत्रालय के अनुसार देश भर में 73,000 और पेरिस में 5,500",
-    "arrests": "पुलिस ने कुल लगभग 15,000 लोगों को हिरासत में लिया",
+    "crowd": "आयोजकों ने 17 अक्टूबर को राष्ट्रव्यापी स्तर पर 800,000 प्रतिभागियों का दावा किया, जबकि गृह मंत्रालय ने 550,000 का अनुमान लगाया।",
+    "arrests": "पुलिस ने कुल मिलाकर लगभग 15,000 लोगों को हिरासत में लिया",
     "injuries": "गृह मंत्रालय ने अशांति के चरम के दौरान 1,144 पुलिस अधिकारियों के घायल होने की सूचना दी।",
     "deaths": "कम से कम दो मौतें"
    }
@@ -192,52 +278,66 @@
    "title": "पेरिस आणि संपूर्ण फ्रान्समध्ये वाढत्या महागाईविरुद्ध निदर्शने",
    "seoTitle": "वाढत्या महागाईविरुद्ध पेरिसमध्ये रॅली",
    "tea": {
-    "why": "वाढती महागाई, उच्च चलनवाढ आणि आर्थिक असमानतेच्या विरोधात निदर्शन करण्यासाठी आंदोलक एकत्र आले होते.",
-    "want": "चलनवाढ आणि वाढत्या महागाईमुळे निर्माण झालेला आर्थिक ताण कमी करण्यासाठी आंदोलकांनी सरकारी उपाययोजनांची मागणी केली.",
-    "changed": "१९ डिसेंबर: ऑक्टोबरच्या रॅलींच्या तुलनेत उपस्थिती कमी झाली असून, पोलिसांनी देशभरात ६६२ जणांना अटक केल्याची माहिती दिली."
+    "why": "निदर्शक वाढती महागाई, शिक्षणाची खराब स्थिती, शिक्षकांची कमतरता आणि सरकारी अर्थसंकल्पीय धोरणांविरुद्ध निदर्शने करत आहेत.",
+    "want": "सहभागी उच्च वेतन, सुधारित सार्वजनिक सेवा, शिक्षणासाठी अधिक निधी आणि महागाईवर कारवाईची मागणी करत आहेत.",
+    "changed": "१९ डिसेंबर: गृह मंत्रालयानुसार ७३,००० सहभागींसह देशव्यापी निदर्शने झाली, तर शहर केंद्रांमध्ये मोर्चांवर बंदी घालण्यात आली होती."
    },
-   "summary": "१९ डिसेंबर २०२६ रोजी, पेरिस आणि संपूर्ण फ्रान्समध्ये जीवनमानाचा वाढता खर्च याच्या निषेधार्थ आंदोलक एकत्र आले होते. पेरिसमध्ये, पोलिसांनी पारंपारिक मोर्चा मार्गावर बंदी घातली आणि आंदोलकांना कोर्स डी विन्सेनेस येथे एका ठिकाणी मर्यादित ठेवले, जिथे कडक पोलीस बंदोबस्तात सुमारे ५,५०० लोक जमले होते. गृह मंत्रालयाच्या माहितीनुसार देशभरातील उपस्थिती ७३,००० होती, तर विद्यार्थी संघटना युनियन एट्यूडिएंटने ही संख्या १,००,००० असल्याचे सांगितले. हे आंदोलन विद्यार्थी संघटना, कामगार संघटना आणि कार्यकर्त्यांनी आयोजित केले होते. अधिकाऱ्यांनी देशभरात ७०,००० सुरक्षा कर्मचारी तैनात केले होते, ज्यामध्ये किरकोळ चकमकी आणि शहर केंद्रांमध्ये प्रवेश करण्याच्या प्रयत्नांनंतर ६६२ जणांना ताब्यात घेण्यात आले.",
+   "summary": "ऑक्टोबर २०२६ च्या सुरुवातीपासून, फ्रान्समध्ये विद्यार्थी, कामगार संघटना आणि कार्यकर्त्यांचा समावेश असलेली देशव्यापी निदर्शने आणि संपांची मालिका सुरू आहे. सुरुवातीला शाळेची स्थिती आणि शिक्षकांच्या कमतरतेमुळे सुरू झालेले हे आंदोलन महागाई, स्थिर वेतन आणि सरकारी अर्थसंकल्पीय प्राधान्यांसह व्यापक आर्थिक समस्यांकडे वळले. पेरिस, ल्योन आणि मार्सिलेसह अनेक शहरांमध्ये निदर्शने झाली आहेत. अनेक मोर्चे शांततापूर्ण असले तरी, काही घटनांमध्ये सुरक्षा दलांशी संघर्ष, जाळपोळ आणि मालमत्तेचे नुकसान झाले आहे. प्रशासनाने मोठ्या प्रमाणात पोलीस तैनात केले आहेत, शहर केंद्रांमध्ये निदर्शनांवर बंदी घातली आहे आणि संपूर्ण मोहिमेदरम्यान हजारो अटकेची नोंद केली आहे. राष्ट्राध्यक्ष इमॅन्युएल मॅक्रॉन यांच्या नेतृत्वाखालील सरकारने हिंसाचाराचा निषेध केला असून सामाजिक आणि आर्थिक मागण्या पूर्ण करण्यासाठी संघटना आणि विद्यार्थी प्रतिनिधींशी चर्चा सुरू ठेवली आहे.",
    "demands": [
-    "वाढत्या महागाईवर उपाययोजना करा"
+    "उच्च वेतन",
+    "सुधारित सार्वजनिक सेवा",
+    "शिक्षणासाठी अधिक निधी",
+    "महागाईवर कारवाई"
    ],
-   "response": "गृहमंत्री लॉरेंट नुनेझ यांनी सांगितले की सुरक्षा दलांनी कायदा व सुव्यवस्था राखली असून देशभरात ६६२ जणांना अटक करण्यात आली आहे. पोलिसांनी पेरिस आणि इतर अनेक शहरांमधील मुख्य मोर्चा मार्गांवर बंदी घातली होती.",
+   "response": "सरकारने हजारो पोलीस तैनात केले आहेत, अनेक शहरांमध्ये निदर्शनांवर बंदी घातली आहे आणि अधिकाऱ्यांसोबत आपत्कालीन बैठका घेतल्या आहेत. गृहमंत्री लॉरेंट नुनेझ यांनी हिंसाचाराचा निषेध केला आहे, तर राष्ट्राध्यक्ष मॅक्रॉन यांनी मालमत्तेच्या नुकसानीसाठी जबाबदार असलेल्यांवर कारवाई करण्याचे आश्वासन दिले आहे.",
    "updates": [
-    "पेरिसमधील कोर्स डी विन्सेनेस आणि संपूर्ण फ्रान्समध्ये वाढत्या महागाईविरुद्ध आंदोलक रॅली काढत आहेत.",
-    "पोलिसांनी देशभरात ७०,००० सुरक्षा कर्मचारी तैनात केले आणि ६६२ जणांना अटक केली."
+    "पेरिस भागात शाळेच्या स्थितीवरून विद्यार्थी निदर्शने सुरू झाली.",
+    "मोठ्या प्रमाणावर देशव्यापी निदर्शने झाली, ज्यात उपस्थितीचा अंदाज ५,५०,००० ते ८,००,००० दरम्यान होता.",
+    "संघटनांनी देशव्यापी संप आणि निदर्शनांसाठी एकत्र येण्याचे आवाहन केले; ४४८ अटकेची नोंद झाली.",
+    "पोलीस-लादलेल्या मार्ग निर्बंधांनंतरही विद्यार्थी संघटनांनी पेरिसमध्ये पुढील निदर्शने आयोजित केली.",
+    "गृह मंत्रालयानुसार ७३,००० सहभागींसह देशव्यापी निदर्शने सुरू राहिली."
    ],
    "conflicts": [
-    "गृह मंत्रालयाने देशभरातील उपस्थिती ७३,००० असल्याचे नोंदवले, तर युनियन एट्यूडिएंटने ही संख्या १,००,००० असल्याचे सांगितले."
+    "पोलिसांनी १७ ऑक्टोबर रोजी ५,५०,००० निदर्शकांचा अंदाज वर्तवला; आयोजकांनी ८,००,००० चा दावा केला.",
+    "गृह मंत्रालयाने १९ डिसेंबर रोजी ७३,००० निदर्शकांची नोंद केली; युनियन एट्यूडिएंटने १,००,००० चा दावा केला."
    ],
    "numbers": {
-    "crowd": "युनियन एट्यूडिएंटनुसार देशभरात १,००,०००; गृह मंत्रालयानुसार देशभरात ७३,००० आणि पेरिसमध्ये ५,५००",
-    "arrests": "पोलिसांनी एकूण सुमारे १५,००० जणांना ताब्यात घेतले",
-    "injuries": "अशांततेच्या काळात १,१४४ पोलीस अधिकारी जखमी झाल्याची माहिती गृह मंत्रालयाने दिली.",
+    "crowd": "आयोजकांनी १७ ऑक्टोबर रोजी देशव्यापी ८,००,००० सहभागींचा दावा केला, तर गृह मंत्रालयाने ५,५०,००० चा अंदाज वर्तवला.",
+    "arrests": "पोलिसांनी एकूण सुमारे १५,००० लोकांना ताब्यात घेतले",
+    "injuries": "गृह मंत्रालयाने अशांततेच्या काळात १,१४४ पोलीस अधिकारी जखमी झाल्याची नोंद केली.",
     "deaths": "किमान दोन मृत्यू"
    }
   },
   "es": {
-   "title": "Manifestantes se reúnen en París y en toda Francia contra el aumento del coste de la vida",
+   "title": "Manifestantes se manifiestan en París y en toda Francia contra el aumento del coste de la vida",
    "seoTitle": "Manifestación en París contra el coste de la vida",
    "tea": {
-    "why": "Los manifestantes se reunieron para protestar contra el aumento del coste de la vida, la alta inflación y la desigualdad económica.",
-    "want": "Los manifestantes exigieron medidas gubernamentales para aliviar la presión financiera derivada de la inflación y el alto coste de la vida.",
-    "changed": "19 de diciembre: La policía informó de 662 detenciones en todo el país, mientras que la participación disminuyó en comparación con las manifestaciones de octubre."
+    "why": "Los manifestantes se manifiestan contra el aumento del coste de la vida, las malas condiciones educativas, la escasez de profesores y las políticas presupuestarias del gobierno.",
+    "want": "Los participantes exigen salarios más altos, mejores servicios públicos, mejor financiación educativa y medidas sobre el coste de la vida.",
+    "changed": "19 de diciembre: Se produjeron protestas a nivel nacional con 73.000 participantes según el Ministerio del Interior, en medio de prohibiciones de marchas en el centro de la ciudad."
    },
-   "summary": "El 19 de diciembre de 2026, los manifestantes se reunieron en París y en toda Francia para protestar por el aumento del coste de la vida. En París, la policía prohibió la ruta tradicional de la marcha y restringió a los manifestantes a una concentración estática en Cours de Vincennes, donde se reunieron unas 5.500 personas bajo una fuerte presencia policial. La participación a nivel nacional alcanzó las 73.000 personas según el Ministerio del Interior, mientras que el sindicato estudiantil Union Étudiante estimó la asistencia en 100.000. La acción fue organizada por sindicatos estudiantiles, sindicatos laborales y activistas. Las autoridades desplegaron 70.000 efectivos de seguridad en todo el país, lo que resultó en 662 detenciones tras enfrentamientos esporádicos e intentos de entrar en los centros de las ciudades.",
+   "summary": "Desde principios de octubre de 2026, Francia ha experimentado una serie de protestas y huelgas a nivel nacional que involucran a estudiantes, sindicatos y activistas. Inicialmente provocadas por preocupaciones sobre las condiciones escolares y la escasez de maestros, el movimiento se expandió para abordar agravios económicos más amplios, incluida la inflación, los salarios estancados y las prioridades presupuestarias del gobierno. Se han llevado a cabo manifestaciones en varias ciudades, incluidas París, Lyon y Marsella. Si bien muchas marchas fueron pacíficas, algunos eventos estuvieron marcados por enfrentamientos con las fuerzas de seguridad, incendios provocados y daños a la propiedad. Las autoridades han desplegado una importante presencia policial, han implementado prohibiciones de protesta en los centros de las ciudades y han informado de miles de arrestos a lo largo de la campaña. El gobierno, dirigido por el presidente Emmanuel Macron, ha condenado la violencia mientras mantiene conversaciones con sindicatos y representantes estudiantiles para abordar las demandas sociales y económicas subyacentes.",
    "demands": [
-    "Abordar el aumento del coste de la vida"
+    "Salarios más altos",
+    "Mejores servicios públicos",
+    "Mejor financiación educativa",
+    "Acción sobre el coste de la vida"
    ],
-   "response": "El ministro del Interior, Laurent Nuñez, declaró que las fuerzas de seguridad mantuvieron el orden, señalando 662 detenciones en todo el país. La policía prohibió las rutas centrales de marcha en París y varias otras ciudades.",
+   "response": "El gobierno ha desplegado decenas de miles de policías, ha implementado prohibiciones de protesta en varias ciudades y ha celebrado reuniones de emergencia con funcionarios. El ministro del Interior, Laurent Nuñez, ha condenado la violencia, mientras que el presidente Macron ha prometido hacer responsables a los culpables de los daños a la propiedad.",
    "updates": [
-    "Los manifestantes se reúnen en Cours de Vincennes en París y en toda Francia contra el aumento del coste de la vida.",
-    "La policía despliega 70.000 efectivos de seguridad en todo el país y detiene a 662 personas."
+    "Comienzan las protestas estudiantiles por las condiciones escolares en la región de París.",
+    "Se producen protestas a gran escala a nivel nacional, con estimaciones de participación que oscilan entre 550.000 y 800.000 personas.",
+    "Los sindicatos unen fuerzas para huelgas y manifestaciones a nivel nacional; se reportan 448 arrestos.",
+    "Los sindicatos estudiantiles organizan más protestas en París a pesar de las restricciones de ruta impuestas por la policía.",
+    "Continúan las protestas a nivel nacional con 73.000 participantes reportados por el Ministerio del Interior."
    ],
    "conflicts": [
-    "El Ministerio del Interior informó de una participación nacional de 73.000 personas, mientras que Union Étudiante estimó la asistencia en 100.000."
+    "La policía estimó 550.000 manifestantes el 17 de octubre; los organizadores afirmaron 800.000.",
+    "El Ministerio del Interior informó de 73.000 manifestantes el 19 de diciembre; la Union étudiante afirmó 100.000."
    ],
    "numbers": {
-    "crowd": "100.000 a nivel nacional según Union Étudiante; 73.000 a nivel nacional y 5.500 en París según el Ministerio del Interior",
-    "arrests": "la policía detuvo a un total de unas 15.000 personas",
+    "crowd": "Los organizadores afirmaron que hubo 800.000 participantes a nivel nacional el 17 de octubre, mientras que el Ministerio del Interior estimó 550.000.",
+    "arrests": "la policía detuvo a un total de aproximadamente 15.000 personas",
     "injuries": "El Ministerio del Interior informó de 1.144 agentes de policía heridos durante el punto álgido de los disturbios.",
     "deaths": "al menos dos muertes"
    }
@@ -246,26 +346,33 @@
    "title": "Manifestations à Paris et dans toute la France contre la hausse du coût de la vie",
    "seoTitle": "Manifestation à Paris contre le coût de la vie",
    "tea": {
-    "why": "Les manifestants se sont rassemblés pour protester contre la hausse du coût de la vie, l'inflation élevée et les inégalités économiques.",
-    "want": "Les manifestants ont exigé des mesures gouvernementales pour soulager la pression financière liée à l'inflation et au coût de la vie élevé.",
-    "changed": "19 décembre : La police a fait état de 662 arrestations dans tout le pays, alors que la participation a diminué par rapport aux manifestations d'octobre."
+    "why": "Les manifestants protestent contre la hausse du coût de la vie, les mauvaises conditions éducatives, la pénurie d'enseignants et les politiques budgétaires du gouvernement.",
+    "want": "Les participants exigent des salaires plus élevés, de meilleurs services publics, un meilleur financement de l'éducation et des mesures sur le coût de la vie.",
+    "changed": "19 décembre : Des manifestations nationales ont eu lieu avec 73 000 participants selon le ministère de l'Intérieur, dans un contexte d'interdiction des marches dans les centres-villes."
    },
-   "summary": "Le 19 décembre 2026, des manifestants se sont rassemblés à Paris et dans toute la France pour protester contre la hausse du coût de la vie. À Paris, la police a interdit le parcours traditionnel de la manifestation et a restreint les manifestants à un rassemblement statique au cours de Vincennes, où environ 5 500 personnes se sont réunies sous une forte présence policière. La participation nationale a atteint 73 000 personnes selon le ministère de l'Intérieur, tandis que le syndicat étudiant Union Étudiante a estimé la participation à 100 000 personnes. L'action a été organisée par des syndicats étudiants, des syndicats professionnels et des militants. Les autorités ont déployé 70 000 membres des forces de sécurité dans tout le pays, ce qui a entraîné 662 interpellations après des affrontements sporadiques et des tentatives d'entrer dans les centres-villes.",
+   "summary": "Depuis début octobre 2026, la France connaît une série de manifestations et de grèves nationales impliquant des étudiants, des syndicats et des militants. Initialement déclenché par des inquiétudes concernant les conditions scolaires et la pénurie d'enseignants, le mouvement s'est étendu pour aborder des griefs économiques plus larges, notamment l'inflation, la stagnation des salaires et les priorités budgétaires du gouvernement. Des manifestations ont eu lieu dans plusieurs villes, dont Paris, Lyon et Marseille. Si de nombreuses marches ont été pacifiques, certains événements ont été marqués par des affrontements avec les forces de sécurité, des incendies volontaires et des dégâts matériels. Les autorités ont déployé une présence policière importante, mis en œuvre des interdictions de manifester dans les centres-villes et signalé des milliers d'arrestations tout au long de la campagne. Le gouvernement, dirigé par le président Emmanuel Macron, a condamné la violence tout en engageant des discussions avec les syndicats et les représentants des étudiants pour répondre aux revendications sociales et économiques sous-jacentes.",
    "demands": [
-    "Lutter contre la hausse du coût de la vie"
+    "Salaires plus élevés",
+    "Meilleurs services publics",
+    "Meilleur financement de l'éducation",
+    "Action sur le coût de la vie"
    ],
-   "response": "Le ministre de l'Intérieur, Laurent Nuñez, a déclaré que les forces de sécurité ont maintenu l'ordre, notant 662 arrestations dans tout le pays. La police a interdit les itinéraires de marche centraux à Paris et dans plusieurs autres villes.",
+   "response": "Le gouvernement a déployé des dizaines de milliers de policiers, a mis en œuvre des interdictions de manifester dans plusieurs villes et a tenu des réunions d'urgence avec des responsables. Le ministre de l'Intérieur, Laurent Nuñez, a condamné la violence, tandis que le président Macron a promis de tenir pour responsables les auteurs de dégâts matériels.",
    "updates": [
-    "Les manifestants se rassemblent au cours de Vincennes à Paris et dans toute la France contre la hausse du coût de la vie.",
-    "La police déploie 70 000 membres des forces de sécurité dans tout le pays et arrête 662 personnes."
+    "Début des manifestations étudiantes sur les conditions scolaires dans la région parisienne.",
+    "Des manifestations nationales à grande échelle ont lieu, avec des estimations de participation allant de 550 000 à 800 000 personnes.",
+    "Les syndicats s'unissent pour des grèves et des manifestations nationales ; 448 arrestations signalées.",
+    "Les syndicats étudiants organisent d'autres manifestations à Paris malgré les restrictions d'itinéraire imposées par la police.",
+    "Les manifestations nationales se poursuivent avec 73 000 participants signalés par le ministère de l'Intérieur."
    ],
    "conflicts": [
-    "Le ministère de l'Intérieur a fait état d'une participation nationale de 73 000 personnes, tandis que l'Union Étudiante a estimé la participation à 100 000 personnes."
+    "La police a estimé à 550 000 le nombre de manifestants le 17 octobre ; les organisateurs en ont revendiqué 800 000.",
+    "Le ministère de l'Intérieur a fait état de 73 000 manifestants le 19 décembre ; l'Union étudiante en a revendiqué 100 000."
    ],
    "numbers": {
-    "crowd": "100 000 au niveau national selon l'Union Étudiante ; 73 000 au niveau national et 5 500 à Paris selon le ministère de l'Intérieur",
-    "arrests": "la police a procédé à un total d'environ 15 000 interpellations",
-    "injuries": "Le ministère de l'Intérieur a fait état de 1 144 policiers blessés lors du pic des troubles.",
+    "crowd": "Les organisateurs ont revendiqué 800 000 participants à l'échelle nationale le 17 octobre, tandis que le ministère de l'Intérieur en a estimé 550 000.",
+    "arrests": "la police a procédé à un total d'environ 15 000 arrestations",
+    "injuries": "Le ministère de l'Intérieur a signalé 1 144 policiers blessés pendant le pic des troubles.",
     "deaths": "au moins deux décès"
    }
   },
@@ -273,24 +380,31 @@
    "title": "Demonstrationen in Paris und ganz Frankreich gegen steigende Lebenshaltungskosten",
    "seoTitle": "Protest in Paris gegen Lebenshaltungskosten",
    "tea": {
-    "why": "Demonstranten versammelten sich, um gegen steigende Lebenshaltungskosten, hohe Inflation und wirtschaftliche Ungleichheit zu protestieren.",
-    "want": "Die Demonstranten forderten staatliche Maßnahmen zur Entlastung von dem finanziellen Druck durch Inflation und hohe Lebenshaltungskosten.",
-    "changed": "19. Dezember: Die Polizei meldete 662 Festnahmen landesweit, während die Teilnehmerzahlen im Vergleich zu den Protesten im Oktober zurückgingen."
+    "why": "Die Demonstranten protestieren gegen steigende Lebenshaltungskosten, schlechte Bildungsbedingungen, Lehrermangel und die Haushaltspolitik der Regierung.",
+    "want": "Die Teilnehmer fordern höhere Löhne, verbesserte öffentliche Dienste, eine bessere Bildungsfinanzierung und Maßnahmen gegen die Lebenshaltungskosten.",
+    "changed": "19. Dezember: Landesweite Proteste mit 73.000 Teilnehmern laut Innenministerium, inmitten von Verboten für Demonstrationen in Innenstädten."
    },
-   "summary": "Am 19. Dezember 2026 versammelten sich Demonstranten in Paris und ganz Frankreich, um gegen die steigenden Lebenshaltungskosten zu protestieren. In Paris verbot die Polizei die traditionelle Marschroute und beschränkte die Demonstranten auf eine statische Versammlung am Cours de Vincennes, wo sich etwa 5.500 Menschen unter starker Polizeipräsenz versammelten. Die landesweite Teilnehmerzahl erreichte laut Innenministerium 73.000, während die Studentenvereinigung Union Étudiante die Zahl auf 100.000 schätzte. Die Aktion wurde von Studentenvereinigungen, Gewerkschaften und Aktivisten organisiert. Die Behörden setzten landesweit 70.000 Sicherheitskräfte ein, was nach vereinzelten Zusammenstößen und Versuchen, in die Stadtzentren einzudringen, zu 662 Festnahmen führte.",
+   "summary": "Seit Anfang Oktober 2026 erlebt Frankreich eine Reihe landesweiter Proteste und Streiks, an denen Studenten, Gewerkschaften und Aktivisten beteiligt sind. Ursprünglich durch Sorgen über Schulbedingungen und Lehrermangel ausgelöst, weitete sich die Bewegung auf breitere wirtschaftliche Missstände aus, darunter Inflation, stagnierende Löhne und haushaltspolitische Prioritäten der Regierung. In mehreren Städten, darunter Paris, Lyon und Marseille, fanden Demonstrationen statt. Während viele Märsche friedlich verliefen, waren einige Ereignisse von Zusammenstößen mit Sicherheitskräften, Brandstiftung und Sachschäden geprägt. Die Behörden haben eine starke Polizeipräsenz eingesetzt, Protestverbote in Innenstädten verhängt und während der gesamten Kampagne von Tausenden Festnahmen berichtet. Die Regierung unter Präsident Emmanuel Macron hat die Gewalt verurteilt und gleichzeitig Gespräche mit Gewerkschaften und Studentenvertretern aufgenommen, um die zugrunde liegenden sozialen und wirtschaftlichen Forderungen anzugehen.",
    "demands": [
-    "Die steigenden Lebenshaltungskosten angehen"
+    "Höhere Löhne",
+    "Verbesserte öffentliche Dienste",
+    "Bessere Bildungsfinanzierung",
+    "Maßnahmen gegen Lebenshaltungskosten"
    ],
-   "response": "Innenminister Laurent Nuñez erklärte, dass die Sicherheitskräfte die Ordnung aufrechterhielten und verwies auf 662 Festnahmen landesweit. Die Polizei verbot zentrale Marschrouten in Paris und mehreren anderen Städten.",
+   "response": "Die Regierung hat Zehntausende Polizisten eingesetzt, in mehreren Städten Protestverbote verhängt und Notfalltreffen mit Beamten abgehalten. Innenminister Laurent Nuñez hat die Gewalt verurteilt, während Präsident Macron versprochen hat, die Verantwortlichen für Sachschäden zur Rechenschaft zu ziehen.",
    "updates": [
-    "Demonstranten versammeln sich am Cours de Vincennes in Paris und in ganz Frankreich gegen steigende Lebenshaltungskosten.",
-    "Die Polizei setzt landesweit 70.000 Sicherheitskräfte ein und nimmt 662 Personen fest."
+    "Studentenproteste wegen der Schulbedingungen beginnen in der Region Paris.",
+    "Groß angelegte landesweite Proteste finden statt, mit Teilnehmerzahlen zwischen 550.000 und 800.000.",
+    "Gewerkschaften schließen sich für landesweite Streiks und Demonstrationen zusammen; 448 Festnahmen gemeldet.",
+    "Studentenverbände organisieren trotz polizeilicher Routenbeschränkungen weitere Proteste in Paris.",
+    "Landesweite Proteste dauern an, mit 73.000 Teilnehmern laut Innenministerium."
    ],
    "conflicts": [
-    "Das Innenministerium meldete eine landesweite Teilnehmerzahl von 73.000, während die Union Étudiante die Zahl auf 100.000 schätzte."
+    "Die Polizei schätzte die Zahl der Demonstranten am 17. Oktober auf 550.000; die Organisatoren sprachen von 800.000.",
+    "Das Innenministerium meldete am 19. Dezember 73.000 Demonstranten; die Union étudiante sprach von 100.000."
    ],
    "numbers": {
-    "crowd": "100.000 landesweit laut Union Étudiante; 73.000 landesweit und 5.500 in Paris laut Innenministerium",
+    "crowd": "Die Organisatoren sprachen am 17. Oktober von 800.000 Teilnehmern landesweit, während das Innenministerium 550.000 schätzte.",
     "arrests": "die Polizei nahm insgesamt etwa 15.000 Personen fest",
     "injuries": "Das Innenministerium meldete 1.144 verletzte Polizeibeamte während des Höhepunkts der Unruhen.",
     "deaths": "mindestens zwei Todesfälle"
@@ -300,79 +414,100 @@
    "title": "Manifestazioni a Parigi e in tutta la Francia contro l'aumento del costo della vita",
    "seoTitle": "Protesta a Parigi contro il costo della vita",
    "tea": {
-    "why": "I manifestanti si sono riuniti per protestare contro l'aumento del costo della vita, l'inflazione elevata e la disuguaglianza economica.",
-    "want": "I manifestanti hanno chiesto misure governative per alleviare la pressione finanziaria derivante dall'inflazione e dall'alto costo della vita.",
-    "changed": "19 dicembre: La polizia ha riferito di 662 arresti a livello nazionale, mentre l'affluenza è diminuita rispetto alle manifestazioni di ottobre."
+    "why": "I manifestanti protestano contro l'aumento del costo della vita, le scarse condizioni educative, la carenza di insegnanti e le politiche di bilancio del governo.",
+    "want": "I partecipanti chiedono salari più alti, migliori servizi pubblici, migliori finanziamenti per l'istruzione e azioni sul costo della vita.",
+    "changed": "19 dicembre: Si sono verificate proteste a livello nazionale con 73.000 partecipanti secondo il Ministero dell'Interno, tra divieti di marcia nei centri cittadini."
    },
-   "summary": "Il 19 dicembre 2026, i manifestanti si sono riuniti a Parigi e in tutta la Francia per protestare contro l'aumento del costo della vita. A Parigi, la polizia ha vietato il percorso tradizionale del corteo e ha limitato i manifestanti a un raduno statico a Cours de Vincennes, dove si sono riunite circa 5.500 persone sotto una forte presenza della polizia. L'affluenza a livello nazionale ha raggiunto le 73.000 persone secondo il Ministero dell'Interno, mentre il sindacato studentesco Union Étudiante ha stimato la partecipazione a 100.000 persone. L'azione è stata organizzata da sindacati studenteschi, sindacati dei lavoratori e attivisti. Le autorità hanno dispiegato 70.000 agenti di sicurezza in tutto il paese, portando a 662 fermi dopo scontri sporadici e tentativi di entrare nei centri cittadini.",
+   "summary": "Dall'inizio di ottobre 2026, la Francia ha vissuto una serie di proteste e scioperi a livello nazionale che hanno coinvolto studenti, sindacati e attivisti. Inizialmente scatenato dalle preoccupazioni per le condizioni scolastiche e la carenza di insegnanti, il movimento si è esteso per affrontare rimostranze economiche più ampie, tra cui l'inflazione, la stagnazione dei salari e le priorità di bilancio del governo. Si sono svolte manifestazioni in diverse città, tra cui Parigi, Lione e Marsiglia. Sebbene molte marce siano state pacifiche, alcuni eventi sono stati segnati da scontri con le forze di sicurezza, incendi dolosi e danni alla proprietà. Le autorità hanno dispiegato una significativa presenza di polizia, hanno attuato divieti di protesta nei centri cittadini e hanno segnalato migliaia di arresti durante la campagna. Il governo, guidato dal presidente Emmanuel Macron, ha condannato la violenza mentre ha avviato colloqui con sindacati e rappresentanti degli studenti per affrontare le richieste sociali ed economiche sottostanti.",
    "demands": [
-    "Affrontare l'aumento del costo della vita"
+    "Salari più alti",
+    "Migliori servizi pubblici",
+    "Migliori finanziamenti per l'istruzione",
+    "Azione sul costo della vita"
    ],
-   "response": "Il ministro dell'Interno Laurent Nuñez ha dichiarato che le forze di sicurezza hanno mantenuto l'ordine, segnalando 662 arresti a livello nazionale. La polizia ha vietato i percorsi centrali dei cortei a Parigi e in diverse altre città.",
+   "response": "Il governo ha dispiegato decine di migliaia di poliziotti, ha attuato divieti di protesta in diverse città e ha tenuto riunioni di emergenza con i funzionari. Il ministro dell'Interno, Laurent Nuñez, ha condannato la violenza, mentre il presidente Macron ha promesso di ritenere responsabili i colpevoli dei danni alla proprietà.",
    "updates": [
-    "I manifestanti si radunano a Cours de Vincennes a Parigi e in tutta la Francia contro l'aumento del costo della vita.",
-    "La polizia dispiega 70.000 agenti di sicurezza a livello nazionale e arresta 662 persone."
+    "Iniziano le proteste studentesche sulle condizioni scolastiche nella regione di Parigi.",
+    "Si verificano proteste su larga scala a livello nazionale, con stime di partecipazione che vanno da 550.000 a 800.000 persone.",
+    "I sindacati uniscono le forze per scioperi e manifestazioni a livello nazionale; segnalati 448 arresti.",
+    "I sindacati studenteschi organizzano ulteriori proteste a Parigi nonostante le restrizioni di percorso imposte dalla polizia.",
+    "Le proteste a livello nazionale continuano con 73.000 partecipanti segnalati dal Ministero dell'Interno."
    ],
    "conflicts": [
-    "Il Ministero dell'Interno ha riportato un'affluenza nazionale di 73.000 persone, mentre l'Union Étudiante ha stimato la partecipazione a 100.000."
+    "La polizia ha stimato 550.000 manifestanti il 17 ottobre; gli organizzatori ne hanno rivendicati 800.000.",
+    "Il Ministero dell'Interno ha segnalato 73.000 manifestanti il 19 dicembre; l'Union étudiante ne ha rivendicati 100.000."
    ],
    "numbers": {
-    "crowd": "100.000 a livello nazionale secondo l'Union Étudiante; 73.000 a livello nazionale e 5.500 a Parigi secondo il Ministero dell'Interno",
-    "arrests": "la polizia ha fermato un totale di circa 15.000 persone",
-    "injuries": "Il Ministero dell'Interno ha riferito di 1.144 agenti di polizia feriti durante il picco dei disordini.",
+    "crowd": "Gli organizzatori hanno rivendicato 800.000 partecipanti a livello nazionale il 17 ottobre, mentre il Ministero dell'Interno ne ha stimati 550.000.",
+    "arrests": "la polizia ha arrestato un totale di circa 15.000 persone",
+    "injuries": "Il Ministero dell'Interno ha segnalato 1.144 agenti di polizia feriti durante il picco dei disordini.",
     "deaths": "almeno due morti"
    }
   },
   "pt": {
-   "title": "Manifestantes reúnem-se em Paris e em toda a França contra o aumento do custo de vida",
+   "title": "Manifestantes protestam em Paris e em toda a França contra o aumento do custo de vida",
    "seoTitle": "Protesto em Paris contra o custo de vida",
    "tea": {
-    "why": "Os manifestantes reuniram-se para protestar contra o aumento do custo de vida, a inflação elevada e a desigualdade económica.",
-    "want": "Os manifestantes exigiram medidas governamentais para aliviar a pressão financeira resultante da inflação e do elevado custo de vida.",
-    "changed": "19 de dezembro: A polícia informou sobre 662 detenções a nível nacional, enquanto a afluência diminuiu em comparação com as manifestações de outubro."
+    "why": "Os manifestantes estão a protestar contra o aumento do custo de vida, as más condições educativas, a escassez de professores e as políticas orçamentais do governo.",
+    "want": "Os participantes exigem salários mais altos, melhores serviços públicos, melhor financiamento educativo e medidas sobre o custo de vida.",
+    "changed": "19 de dezembro: Ocorreram protestos a nível nacional com 73.000 participantes reportados pelo Ministério do Interior, em meio a proibições de marchas nos centros das cidades."
    },
-   "summary": "A 19 de dezembro de 2026, manifestantes reuniram-se em Paris e em toda a França para protestar contra o aumento do custo de vida. Em Paris, a polícia proibiu o percurso tradicional da marcha e restringiu os manifestantes a uma concentração estática em Cours de Vincennes, onde cerca de 5.500 pessoas se reuniram sob uma forte presença policial. A afluência a nível nacional atingiu as 73.000 pessoas segundo o Ministério do Interior, enquanto o sindicato estudantil Union Étudiante estimou a participação em 100.000. A ação foi organizada por sindicatos estudantis, sindicatos laborais e ativistas. As autoridades destacaram 70.000 elementos das forças de segurança em todo o país, resultando em 662 detenções após confrontos esporádicos e tentativas de entrar nos centros das cidades.",
+   "summary": "Desde o início de outubro de 2026, a França tem vivido uma série de protestos e greves a nível nacional envolvendo estudantes, sindicatos e ativistas. Inicialmente desencadeado por preocupações sobre as condições escolares e a escassez de professores, o movimento expandiu-se para abordar queixas económicas mais amplas, incluindo a inflação, a estagnação dos salários e as prioridades orçamentais do governo. Realizaram-se manifestações em várias cidades, incluindo Paris, Lyon e Marselha. Embora muitas marchas tenham sido pacíficas, alguns eventos foram marcados por confrontos com as forças de segurança, incêndios postos e danos à propriedade. As autoridades destacaram uma presença policial significativa, implementaram proibições de protesto nos centros das cidades e reportaram milhares de detenções ao longo da campanha. O governo, liderado pelo presidente Emmanuel Macron, condenou a violência enquanto encetou conversações com sindicatos e representantes estudantis para abordar as exigências sociais e económicas subjacentes.",
    "demands": [
-    "Combater o aumento do custo de vida"
+    "Salários mais altos",
+    "Melhores serviços públicos",
+    "Melhor financiamento educativo",
+    "Ação sobre o custo de vida"
    ],
-   "response": "O ministro do Interior, Laurent Nuñez, declarou que as forças de segurança mantiveram a ordem, registando 662 detenções a nível nacional. A polícia proibiu os percursos centrais de marcha em Paris e em várias outras cidades.",
+   "response": "O governo destacou dezenas de milhares de polícias, implementou proibições de protesto em várias cidades e realizou reuniões de emergência com funcionários. O ministro do Interior, Laurent Nuñez, condenou a violência, enquanto o presidente Macron prometeu responsabilizar os culpados pelos danos à propriedade.",
    "updates": [
-    "Os manifestantes reúnem-se em Cours de Vincennes em Paris e em toda a França contra o aumento do custo de vida.",
-    "A polícia destaca 70.000 elementos das forças de segurança a nível nacional e detém 662 pessoas."
+    "Começam os protestos estudantis sobre as condições escolares na região de Paris.",
+    "Ocorrem protestos em grande escala a nível nacional, com estimativas de participação entre 550.000 e 800.000 pessoas.",
+    "Os sindicatos unem forças para greves e manifestações a nível nacional; 448 detenções reportadas.",
+    "Os sindicatos estudantis organizam mais protestos em Paris apesar das restrições de rota impostas pela polícia.",
+    "Os protestos a nível nacional continuam com 73.000 participantes reportados pelo Ministério do Interior."
    ],
    "conflicts": [
-    "O Ministério do Interior informou sobre uma afluência nacional de 73.000 pessoas, enquanto a Union Étudiante estimou a participação em 100.000."
+    "A polícia estimou 550.000 manifestantes a 17 de outubro; os organizadores reivindicaram 800.000.",
+    "O Ministério do Interior reportou 73.000 manifestantes a 19 de dezembro; a Union étudiante reivindicou 100.000."
    ],
    "numbers": {
-    "crowd": "100.000 a nível nacional segundo a Union Étudiante; 73.000 a nível nacional e 5.500 em Paris segundo o Ministério do Interior",
-    "arrests": "a polícia deteve um total de cerca de 15.000 pessoas",
-    "injuries": "O Ministério do Interior informou sobre 1.144 agentes da polícia feridos durante o pico dos distúrbios.",
+    "crowd": "Os organizadores reivindicaram 800.000 participantes a nível nacional a 17 de outubro, enquanto o Ministério do Interior estimou 550.000.",
+    "arrests": "a polícia deteve um total de aproximadamente 15.000 pessoas",
+    "injuries": "O Ministério do Interior reportou 1.144 agentes da polícia feridos durante o pico dos distúrbios.",
     "deaths": "pelo menos duas mortes"
    }
   },
   "nl": {
-   "title": "Demonstranten komen in Parijs en heel Frankrijk samen tegen stijgende kosten van levensonderhoud",
+   "title": "Demonstranten in Parijs en heel Frankrijk protesteren tegen stijgende kosten van levensonderhoud",
    "seoTitle": "Protest in Parijs tegen kosten van levensonderhoud",
    "tea": {
-    "why": "Demonstranten kwamen samen om te protesteren tegen de stijgende kosten van levensonderhoud, hoge inflatie en economische ongelijkheid.",
-    "want": "De demonstranten eisten overheidsmaatregelen om de financiële druk door inflatie en hoge kosten van levensonderhoud te verlichten.",
-    "changed": "19 december: De politie meldde 662 arrestaties landelijk, terwijl de opkomst lager was in vergelijking met de protesten in oktober."
+    "why": "De demonstranten protesteren tegen de stijgende kosten van levensonderhoud, slechte onderwijsomstandigheden, lerarentekorten en het begrotingsbeleid van de overheid.",
+    "want": "De deelnemers eisen hogere lonen, verbeterde openbare diensten, betere onderwijsfinanciering en actie tegen de kosten van levensonderhoud.",
+    "changed": "19 december: Landelijke protesten met 73.000 deelnemers volgens het ministerie van Binnenlandse Zaken, te midden van verboden op marsen in stadscentra."
    },
-   "summary": "Op 19 december 2026 kwamen demonstranten in Parijs en heel Frankrijk samen om te protesteren tegen de stijgende kosten van levensonderhoud. In Parijs verbood de politie de traditionele marsroute en beperkte de demonstranten tot een statische bijeenkomst op de Cours de Vincennes, waar ongeveer 5.500 mensen samenkwamen onder zware politiebewaking. De landelijke opkomst bereikte 73.000 volgens het ministerie van Binnenlandse Zaken, terwijl de studentenvakbond Union Étudiante de opkomst schatte op 100.000. De actie werd georganiseerd door studentenvakbonden, vakbonden en activisten. De autoriteiten zetten landelijk 70.000 veiligheidsmedewerkers in, wat na sporadische botsingen en pogingen om stadscentra binnen te dringen leidde tot 662 aanhoudingen.",
+   "summary": "Sinds begin oktober 2026 kent Frankrijk een reeks landelijke protesten en stakingen waarbij studenten, vakbonden en activisten betrokken zijn. De beweging, die aanvankelijk werd aangewakkerd door zorgen over de schoolomstandigheden en het lerarentekort, breidde zich uit naar bredere economische grieven, waaronder inflatie, stagnerende lonen en de begrotingsprioriteiten van de overheid. Er hebben demonstraties plaatsgevonden in verschillende steden, waaronder Parijs, Lyon en Marseille. Hoewel veel marsen vreedzaam verliepen, werden sommige evenementen gekenmerkt door botsingen met veiligheidstroepen, brandstichting en materiële schade. De autoriteiten hebben een aanzienlijke politieaanwezigheid ingezet, protestverboden in stadscentra ingevoerd en duizenden arrestaties gemeld tijdens de campagne. De regering, onder leiding van president Emmanuel Macron, heeft het geweld veroordeeld en voert gesprekken met vakbonden en studentenvertegenwoordigers om de onderliggende sociale en economische eisen aan te pakken.",
    "demands": [
-    "De stijgende kosten van levensonderhoud aanpakken"
+    "Hogere lonen",
+    "Verbeterde openbare diensten",
+    "Betere onderwijsfinanciering",
+    "Actie tegen kosten van levensonderhoud"
    ],
-   "response": "Minister van Binnenlandse Zaken Laurent Nuñez verklaarde dat de veiligheidstroepen de orde handhaafden en wees op 662 arrestaties landelijk. De politie verbood centrale marsroutes in Parijs en diverse andere steden.",
+   "response": "De regering heeft tienduizenden politieagenten ingezet, in verschillende steden protestverboden ingevoerd en spoedvergaderingen gehouden met functionarissen. Minister van Binnenlandse Zaken Laurent Nuñez heeft het geweld veroordeeld, terwijl president Macron heeft beloofd de verantwoordelijken voor materiële schade ter verantwoording te roepen.",
    "updates": [
-    "Demonstranten komen samen op de Cours de Vincennes in Parijs en in heel Frankrijk tegen de stijgende kosten van levensonderhoud.",
-    "De politie zet 70.000 veiligheidsmedewerkers landelijk in en arresteert 662 mensen."
+    "Studentenprotesten over schoolomstandigheden beginnen in de regio Parijs.",
+    "Er vinden grootschalige landelijke protesten plaats, met schattingen van de opkomst variërend van 550.000 tot 800.000.",
+    "Vakbonden bundelen de krachten voor landelijke stakingen en demonstraties; 448 arrestaties gemeld.",
+    "Studentenvakbonden organiseren verdere protesten in Parijs ondanks door de politie opgelegde routebeperkingen.",
+    "Landelijke protesten gaan door met 73.000 deelnemers gemeld door het ministerie van Binnenlandse Zaken."
    ],
    "conflicts": [
-    "Het ministerie van Binnenlandse Zaken meldde een landelijke opkomst van 73.000, terwijl de Union Étudiante de opkomst schatte op 100.000."
+    "De politie schatte het aantal demonstranten op 17 oktober op 550.000; de organisatoren claimden 800.000.",
+    "Het ministerie van Binnenlandse Zaken meldde 73.000 demonstranten op 19 december; de Union étudiante claimde 100.000."
    ],
    "numbers": {
-    "crowd": "100.000 landelijk volgens Union Étudiante; 73.000 landelijk en 5.500 in Parijs volgens het ministerie van Binnenlandse Zaken",
-    "arrests": "de politie hield in totaal ongeveer 15.000 mensen aan",
+    "crowd": "De organisatoren claimden op 17 oktober 800.000 deelnemers landelijk, terwijl het ministerie van Binnenlandse Zaken 550.000 schatte.",
+    "arrests": "de politie heeft in totaal ongeveer 15.000 mensen gearresteerd",
     "injuries": "Het ministerie van Binnenlandse Zaken meldde 1.144 gewonde politieagenten tijdens het hoogtepunt van de onrust.",
     "deaths": "ten minste twee doden"
    }
@@ -420,6 +555,5 @@
   "e19054c5f11",
   "e2ca91df694"
  ],
- "summaryOf": "839114472ad5",
- "endedOn": "2026-12-19"
+ "summaryOf": "8fd4f2df78f8"
 }
