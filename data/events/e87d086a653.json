@@ -15,49 +15,60 @@
  },
  "scope": "multi-city",
  "causes": [
-  "farmers",
   "labour",
-  "prices"
+  "farmers",
+  "governance"
  ],
  "kind": "multi-day",
  "startedOn": "2026-12-22",
  "status": "ongoing",
  "vibe": "cooling-down",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "top-10"
+ ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Sugar mills have suspended operations and stopped purchasing sugarcane, citing the government-fixed price of PKR 425 per maund as unviable.",
-  "want": "Farmers demand that mills resume crushing operations and purchase sugarcane at the government-mandated price of PKR 425 per maund.",
-  "changed": "Dec 22: Farmers across Punjab held protests and blocked roads, including the National Highway, following a 24-hour ultimatum to mill owners."
+  "why": "Sugar mills across Punjab have suspended operations and stopped purchasing sugarcane, citing the government-fixed price as economically unviable.",
+  "want": "Farmers demand that mills resume operations, purchase sugarcane at the government-fixed rate of Rs425 per maund, and ensure timely payments.",
+  "changed": "Dec 23: The Pakistan Tehreek-e-Insaf (PTI) announced it would join farmers in a protest movement against the Punjab government."
  },
- "summary": "Sugarcane farmers across Punjab have launched protests following the indefinite closure of sugar mills. The Pakistan Sugar Mills Association-North Zone announced the shutdown, rejecting the government-fixed procurement price of PKR 425 per maund as economically unviable. In response, farmers organised by the Pakistan Kisan Ittehad and other groups have staged demonstrations and sit-ins outside various mills and government offices. Protesters have blocked roads, including the National Highway, with tractor-trolleys loaded with crops. Farmers report that the suspension of crushing has left them unable to sell their harvest, leading to significant financial losses. While the Pakistan Kisan Ittehad has called for province-wide demonstrations, the opposition in the Punjab Assembly has also sought to address the crisis. No official resolution has been reached between the government and the mill owners as of December 22.",
+ "summary": "Sugarcane growers across Punjab have launched protests following the indefinite closure of sugar mills and the suspension of crop procurement. Farmers, represented by groups including the Pakistan Kisan Ittehad, have staged demonstrations and sit-ins outside various mills and government offices, blocking roads with tractor-trolleys in districts such as Mandi Bahauddin, Chiniot, and Rahim Yar Khan. The Pakistan Sugar Mills Association (PSMA-North Zone) declared the government-mandated price of Rs425 per maund unviable, leading to a standoff. While farmers urge the government to enforce the fixed price and ensure mill operations, the industry claims the market has collapsed and demands a price review. The Pakistan Tehreek-e-Insaf (PTI) has recently announced plans to support the farmers' movement, with preparations underway for further demonstrations at the district level and in Lahore.",
  "organizers": [
   "Pakistan Kisan Ittehad",
+  "Pakistan Tehreek-e-Insaf",
   "All Pakistan Kisan Foundation"
  ],
  "demands": [
   "Resume sugar mill operations",
-  "Enforce government-fixed price of PKR 425 per maund",
-  "Ensure timely payments to growers"
+  "Enforce government-fixed price of Rs425 per maund",
+  "Ensure timely payments to growers",
+  "Audit of sales tax deductions"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-20",
-   "text": "The Pakistan Sugar Mills Association-North Zone announced an indefinite closure of mills starting Monday due to pricing disputes.",
+   "text": "Pakistan Kissan Ittehad threatened road blockades across Punjab if mills remained closed during the peak crushing season.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-22",
-   "text": "Farmers across Punjab held protests and blocked roads, including the National Highway, to demand the resumption of sugarcane procurement.",
+   "text": "Farmers staged protests and blocked roads in multiple districts, including Mandi Bahauddin, Chiniot, and Rahim Yar Khan.",
    "sources": [
     3
+   ]
+  },
+  {
+   "at": "2026-12-23",
+   "text": "PTI announced it would launch a protest movement alongside farmers against the Punjab government.",
+   "sources": [
+    4
    ]
   }
  ],
@@ -82,47 +93,56 @@
    "publisher": "urdupoint.com",
    "title": "Sugarcane Growers Protest Across Punjab as Mills Shut, Queues Stretch for Miles",
    "publishedAt": "2026-12-22T10:47:15.000Z"
+  },
+  {
+   "n": 4,
+   "url": "https://en.dailypakistan.com.pk/23-Dec-2026/pti-announces-protest-movement-with-farmers-over-sugarcane-rate",
+   "publisher": "en.dailypakistan.com.pk",
+   "title": "PTI announces protest movement with farmers over sugarcane rate",
+   "publishedAt": "2026-12-23T11:22:51.000Z"
   }
  ],
  "conflicts": [],
- "confidence": 0.85,
- "publishers": 3,
- "reports24h": 0,
+ "confidence": 0.91,
+ "publishers": 4,
+ "reports24h": 1,
  "reportsPrev24h": 2,
- "reports48h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-22T11:52:36.607Z",
- "lastReportAt": "2026-12-22T10:47:15.000Z",
- "lastCheckedAt": "2026-12-23T15:55:02.832Z",
- "updatedAt": "2026-12-22T19:30:52.406Z",
+ "lastReportAt": "2026-12-23T11:22:51.000Z",
+ "lastCheckedAt": "2026-12-23T19:11:14.642Z",
+ "updatedAt": "2026-12-23T19:10:46.456Z",
  "searchedAt": "2026-12-22T19:26:33.495Z",
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-22T19:30:52.406Z",
- "summaryOf": "2180d1f32786",
+ "summarizedAt": "2026-12-23T19:10:46.456Z",
+ "summaryOf": "a49496a7ba52",
  "publishedAt": "2026-12-22T19:31:10.401Z",
  "i18n": {
-  "of": "9b5290f9c92da61d",
-  "at": "2026-12-22T19:32:19.607Z",
+  "of": "b3768b4762e73e5c",
+  "at": "2026-12-23T19:13:27.682Z",
   "tries": 1,
   "es": {
    "title": "Productores de caña de azúcar protestan en Punjab por el cierre de ingenios",
    "seoTitle": "Protesta de productores de caña en Lahore",
    "tea": {
-    "why": "Los ingenios azucareros han suspendido sus operaciones y han dejado de comprar caña de azúcar, argumentando que el precio fijado por el gobierno de 425 PKR por maund no es viable.",
-    "want": "Los agricultores exigen que los ingenios reanuden las operaciones de trituración y compren caña de azúcar al precio fijado por el gobierno de 425 PKR por maund.",
-    "changed": "22 de diciembre: Agricultores de todo Punjab realizaron protestas y bloquearon carreteras, incluida la Carretera Nacional, tras un ultimátum de 24 horas a los propietarios de los ingenios."
+    "why": "Los ingenios azucareros de todo Punjab han suspendido sus operaciones y han dejado de comprar caña de azúcar, alegando que el precio fijado por el gobierno no es económicamente viable.",
+    "want": "Los agricultores exigen que los ingenios reanuden sus operaciones, compren la caña de azúcar al precio fijado por el gobierno de 425 rupias por maund y garanticen los pagos puntuales.",
+    "changed": "23 de diciembre: El Pakistan Tehreek-e-Insaf (PTI) anunció que se uniría a los agricultores en un movimiento de protesta contra el gobierno de Punjab."
    },
-   "summary": "Los productores de caña de azúcar de todo Punjab han iniciado protestas tras el cierre indefinido de los ingenios azucareros. La Asociación de Ingenios Azucareros de Pakistán-Zona Norte anunció el cierre, rechazando el precio de adquisición fijado por el gobierno de 425 PKR por maund por considerarlo económicamente inviable. En respuesta, los agricultores organizados por el Pakistan Kisan Ittehad y otros grupos han organizado manifestaciones y sentadas frente a varios ingenios y oficinas gubernamentales. Los manifestantes han bloqueado carreteras, incluida la Carretera Nacional, con tractores cargados de cultivos. Los agricultores informan que la suspensión de la trituración les ha dejado sin poder vender su cosecha, lo que ha provocado importantes pérdidas económicas. Si bien el Pakistan Kisan Ittehad ha convocado manifestaciones en toda la provincia, la oposición en la Asamblea de Punjab también ha buscado abordar la crisis. No se ha llegado a ninguna resolución oficial entre el gobierno y los propietarios de los ingenios hasta el 22 de diciembre.",
+   "summary": "Los productores de caña de azúcar de todo Punjab han iniciado protestas tras el cierre indefinido de los ingenios azucareros y la suspensión de la adquisición de cultivos. Los agricultores, representados por grupos como el Pakistan Kisan Ittehad, han organizado manifestaciones y sentadas frente a varios ingenios y oficinas gubernamentales, bloqueando carreteras con tractores en distritos como Mandi Bahauddin, Chiniot y Rahim Yar Khan. La Pakistan Sugar Mills Association (PSMA-North Zone) declaró que el precio fijado por el gobierno de 425 rupias por maund no es viable, lo que ha provocado un estancamiento. Mientras los agricultores instan al gobierno a hacer cumplir el precio fijado y garantizar el funcionamiento de los ingenios, la industria afirma que el mercado ha colapsado y exige una revisión de los precios. El Pakistan Tehreek-e-Insaf (PTI) ha anunciado recientemente planes para apoyar el movimiento de los agricultores, con preparativos en marcha para nuevas manifestaciones a nivel de distrito y en Lahore.",
    "demands": [
     "Reanudar las operaciones de los ingenios azucareros",
-    "Hacer cumplir el precio fijado por el gobierno de 425 PKR por maund",
-    "Garantizar pagos puntuales a los productores"
+    "Hacer cumplir el precio fijado por el gobierno de 425 rupias por maund",
+    "Garantizar pagos puntuales a los productores",
+    "Auditoría de las deducciones del impuesto sobre las ventas"
    ],
    "response": "No se ha informado de ninguna respuesta oficial en las fuentes.",
    "updates": [
-    "La Asociación de Ingenios Azucareros de Pakistán-Zona Norte anunció un cierre indefinido de los ingenios a partir del lunes debido a disputas sobre precios.",
-    "Agricultores de todo Punjab realizaron protestas y bloquearon carreteras, incluida la Carretera Nacional, para exigir la reanudación de la compra de caña de azúcar."
+    "El Pakistan Kissan Ittehad amenazó con bloquear carreteras en todo Punjab si los ingenios permanecían cerrados durante la temporada alta de trituración.",
+    "Los agricultores organizaron protestas y bloquearon carreteras en varios distritos, incluidos Mandi Bahauddin, Chiniot y Rahim Yar Khan.",
+    "El PTI anunció que lanzaría un movimiento de protesta junto a los agricultores contra el gobierno de Punjab."
    ],
    "conflicts": [],
    "numbers": {}
@@ -131,64 +151,70 @@
    "title": "Les producteurs de canne à sucre manifestent au Pendjab contre la fermeture des sucreries",
    "seoTitle": "Manifestation des producteurs de canne à Lahore",
    "tea": {
-    "why": "Les sucreries ont suspendu leurs activités et cessé d'acheter de la canne à sucre, citant le prix fixé par le gouvernement de 425 PKR par maund comme non viable.",
-    "want": "Les agriculteurs exigent que les sucreries reprennent leurs opérations de broyage et achètent la canne à sucre au prix fixé par le gouvernement de 425 PKR par maund.",
-    "changed": "22 décembre : Les agriculteurs à travers le Pendjab ont organisé des manifestations et bloqué des routes, y compris la route nationale, suite à un ultimatum de 24 heures aux propriétaires des sucreries."
+    "why": "Les sucreries du Pendjab ont suspendu leurs activités et cessé d'acheter de la canne à sucre, invoquant le fait que le prix fixé par le gouvernement n'est pas économiquement viable.",
+    "want": "Les agriculteurs exigent que les sucreries reprennent leurs activités, achètent la canne à sucre au prix fixé par le gouvernement de 425 roupies par maund et assurent des paiements ponctuels.",
+    "changed": "23 décembre : Le Pakistan Tehreek-e-Insaf (PTI) a annoncé qu'il rejoindrait les agriculteurs dans un mouvement de protestation contre le gouvernement du Pendjab."
    },
-   "summary": "Les producteurs de canne à sucre à travers le Pendjab ont lancé des manifestations suite à la fermeture indéfinie des sucreries. La Pakistan Sugar Mills Association-North Zone a annoncé la fermeture, rejetant le prix d'achat fixé par le gouvernement de 425 PKR par maund comme économiquement non viable. En réponse, les agriculteurs organisés par le Pakistan Kisan Ittehad et d'autres groupes ont organisé des manifestations et des sit-ins devant diverses sucreries et bureaux gouvernementaux. Les manifestants ont bloqué des routes, y compris la route nationale, avec des tracteurs chargés de récoltes. Les agriculteurs signalent que la suspension du broyage les a laissés dans l'incapacité de vendre leur récolte, entraînant des pertes financières importantes. Alors que le Pakistan Kisan Ittehad a appelé à des manifestations à l'échelle de la province, l'opposition à l'Assemblée du Pendjab a également cherché à résoudre la crise. Aucune résolution officielle n'a été trouvée entre le gouvernement et les propriétaires des sucreries au 22 décembre.",
+   "summary": "Les producteurs de canne à sucre du Pendjab ont lancé des manifestations suite à la fermeture indéfinie des sucreries et à la suspension de l'achat des récoltes. Les agriculteurs, représentés par des groupes dont le Pakistan Kisan Ittehad, ont organisé des manifestations et des sit-in devant divers moulins et bureaux gouvernementaux, bloquant des routes avec des tracteurs dans des districts tels que Mandi Bahauddin, Chiniot et Rahim Yar Khan. La Pakistan Sugar Mills Association (PSMA-North Zone) a déclaré que le prix fixé par le gouvernement de 425 roupies par maund n'était pas viable, menant à une impasse. Alors que les agriculteurs exhortent le gouvernement à faire respecter le prix fixé et à assurer le fonctionnement des sucreries, l'industrie affirme que le marché s'est effondré et exige une révision des prix. Le Pakistan Tehreek-e-Insaf (PTI) a récemment annoncé son intention de soutenir le mouvement des agriculteurs, avec des préparatifs en cours pour d'autres manifestations au niveau des districts et à Lahore.",
    "demands": [
     "Reprendre les opérations des sucreries",
-    "Appliquer le prix fixé par le gouvernement de 425 PKR par maund",
-    "Assurer des paiements en temps opportun aux producteurs"
+    "Appliquer le prix fixé par le gouvernement de 425 roupies par maund",
+    "Assurer des paiements ponctuels aux producteurs",
+    "Audit des déductions de la taxe sur les ventes"
    ],
-   "response": "Aucune réponse officielle signalée dans les sources.",
+   "response": "Aucune réponse officielle n'a été rapportée dans les sources.",
    "updates": [
-    "La Pakistan Sugar Mills Association-North Zone a annoncé une fermeture indéfinie des sucreries à partir de lundi en raison de différends sur les prix.",
-    "Les agriculteurs à travers le Pendjab ont organisé des manifestations et bloqué des routes, y compris la route nationale, pour exiger la reprise de l'approvisionnement en canne à sucre."
+    "Le Pakistan Kissan Ittehad a menacé de bloquer les routes dans tout le Pendjab si les sucreries restaient fermées pendant la haute saison de broyage.",
+    "Les agriculteurs ont organisé des manifestations et bloqué des routes dans plusieurs districts, notamment Mandi Bahauddin, Chiniot et Rahim Yar Khan.",
+    "Le PTI a annoncé qu'il lancerait un mouvement de protestation aux côtés des agriculteurs contre le gouvernement du Pendjab."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Zuckerrohrbauern protestieren in Punjab gegen die Schließung von Mühlen",
+   "title": "Zuckerrohrbauern protestieren in Punjab gegen Fabrikschließungen",
    "seoTitle": "Protest der Zuckerrohrbauern in Lahore",
    "tea": {
-    "why": "Die Zuckermühlen haben den Betrieb eingestellt und den Ankauf von Zuckerrohr gestoppt, da sie den von der Regierung festgelegten Preis von 425 PKR pro Maund als nicht tragfähig bezeichnen.",
-    "want": "Die Landwirte fordern, dass die Mühlen den Mahlbetrieb wieder aufnehmen und Zuckerrohr zum staatlich festgelegten Preis von 425 PKR pro Maund ankaufen.",
-    "changed": "22. Dezember: Landwirte in ganz Punjab hielten Proteste ab und blockierten Straßen, einschließlich der Nationalstraße, nach einem 24-Stunden-Ultimatum an die Mühlenbesitzer."
+    "why": "Zuckerfabriken in ganz Punjab haben den Betrieb eingestellt und den Ankauf von Zuckerrohr gestoppt, da sie den von der Regierung festgelegten Preis als wirtschaftlich nicht tragfähig bezeichnen.",
+    "want": "Die Landwirte fordern, dass die Fabriken den Betrieb wieder aufnehmen, Zuckerrohr zum staatlich festgelegten Preis von 425 Rupien pro Maund kaufen und pünktliche Zahlungen sicherstellen.",
+    "changed": "23. Dezember: Die Pakistan Tehreek-e-Insaf (PTI) kündigte an, sich den Landwirten in einer Protestbewegung gegen die Regierung von Punjab anzuschließen."
    },
-   "summary": "Zuckerrohrbauern in ganz Punjab haben nach der unbefristeten Schließung von Zuckermühlen Proteste gestartet. Die Pakistan Sugar Mills Association-North Zone kündigte die Schließung an und lehnte den von der Regierung festgelegten Ankaufspreis von 425 PKR pro Maund als wirtschaftlich nicht tragfähig ab. Als Reaktion darauf haben Landwirte, die vom Pakistan Kisan Ittehad und anderen Gruppen organisiert wurden, Demonstrationen und Sitzstreiks vor verschiedenen Mühlen und Regierungsbüros abgehalten. Die Demonstranten blockierten Straßen, einschließlich der Nationalstraße, mit Traktoren, die mit Erntegut beladen waren. Die Landwirte berichten, dass die Aussetzung des Mahlbetriebs dazu geführt hat, dass sie ihre Ernte nicht verkaufen können, was zu erheblichen finanziellen Verlusten führt. Während der Pakistan Kisan Ittehad zu landesweiten Demonstrationen aufgerufen hat, hat auch die Opposition in der Punjab-Versammlung versucht, die Krise anzugehen. Bis zum 22. Dezember wurde keine offizielle Lösung zwischen der Regierung und den Mühlenbesitzern erzielt.",
+   "summary": "Zuckerrohranbauer in ganz Punjab haben nach der unbefristeten Schließung von Zuckerfabriken und der Aussetzung des Ernteankaufs Proteste gestartet. Die Landwirte, vertreten durch Gruppen wie das Pakistan Kisan Ittehad, haben Demonstrationen und Sitzstreiks vor verschiedenen Fabriken und Regierungsbüros abgehalten und in Bezirken wie Mandi Bahauddin, Chiniot und Rahim Yar Khan Straßen mit Traktoren blockiert. Die Pakistan Sugar Mills Association (PSMA-North Zone) erklärte den von der Regierung festgelegten Preis von 425 Rupien pro Maund für nicht tragfähig, was zu einer Pattsituation führte. Während die Landwirte die Regierung drängen, den festgelegten Preis durchzusetzen und den Fabrikbetrieb sicherzustellen, behauptet die Industrie, der Markt sei zusammengebrochen, und fordert eine Preisüberprüfung. Die Pakistan Tehreek-e-Insaf (PTI) hat kürzlich Pläne zur Unterstützung der Bauernbewegung angekündigt, wobei Vorbereitungen für weitere Demonstrationen auf Bezirksebene und in Lahore im Gange sind.",
    "demands": [
-    "Wiederaufnahme des Betriebs der Zuckermühlen",
-    "Durchsetzung des staatlich festgelegten Preises von 425 PKR pro Maund",
-    "Sicherstellung rechtzeitiger Zahlungen an die Erzeuger"
+    "Wiederaufnahme des Betriebs der Zuckerfabriken",
+    "Durchsetzung des staatlich festgelegten Preises von 425 Rupien pro Maund",
+    "Sicherstellung pünktlicher Zahlungen an die Erzeuger",
+    "Prüfung der Umsatzsteuerabzüge"
    ],
-   "response": "In den Quellen wurde keine offizielle Antwort gemeldet.",
+   "response": "In den Quellen wurde keine offizielle Reaktion gemeldet.",
    "updates": [
-    "Die Pakistan Sugar Mills Association-North Zone kündigte aufgrund von Preisstreitigkeiten eine unbefristete Schließung der Mühlen ab Montag an.",
-    "Landwirte in ganz Punjab hielten Proteste ab und blockierten Straßen, einschließlich der Nationalstraße, um die Wiederaufnahme des Zuckerrohrankaufs zu fordern."
+    "Das Pakistan Kissan Ittehad drohte mit Straßenblockaden in ganz Punjab, falls die Fabriken während der Hochsaison der Zuckerrohrverarbeitung geschlossen blieben.",
+    "Landwirte organisierten Proteste und blockierten Straßen in mehreren Bezirken, darunter Mandi Bahauddin, Chiniot und Rahim Yar Khan.",
+    "Die PTI kündigte an, gemeinsam mit den Landwirten eine Protestbewegung gegen die Regierung von Punjab zu starten."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "it": {
-   "title": "Gli agricoltori di canna da zucchero protestano in Punjab per la chiusura dei zuccherifici",
-   "seoTitle": "Protesta degli agricoltori di canna a Lahore",
+   "title": "Gli agricoltori di canna da zucchero protestano nel Punjab per la chiusura degli zuccherifici",
+   "seoTitle": "Protesta degli agricoltori a Lahore",
    "tea": {
-    "why": "I zuccherifici hanno sospeso le operazioni e interrotto l'acquisto di canna da zucchero, citando il prezzo fissato dal governo di 425 PKR per maund come non sostenibile.",
-    "want": "Gli agricoltori chiedono che i zuccherifici riprendano le operazioni di frantumazione e acquistino la canna da zucchero al prezzo fissato dal governo di 425 PKR per maund.",
-    "changed": "22 dicembre: Gli agricoltori in tutto il Punjab hanno tenuto proteste e bloccato le strade, inclusa la National Highway, a seguito di un ultimatum di 24 ore ai proprietari dei zuccherifici."
+    "why": "Gli zuccherifici in tutto il Punjab hanno sospeso le operazioni e interrotto l'acquisto di canna da zucchero, citando il prezzo fissato dal governo come economicamente non sostenibile.",
+    "want": "Gli agricoltori chiedono che gli zuccherifici riprendano le operazioni, acquistino la canna da zucchero al prezzo fissato dal governo di 425 rupie per maund e garantiscano pagamenti tempestivi.",
+    "changed": "23 dicembre: Il Pakistan Tehreek-e-Insaf (PTI) ha annunciato che si unirà agli agricoltori in un movimento di protesta contro il governo del Punjab."
    },
-   "summary": "Gli agricoltori di canna da zucchero in tutto il Punjab hanno lanciato proteste a seguito della chiusura a tempo indeterminato dei zuccherifici. La Pakistan Sugar Mills Association-North Zone ha annunciato la chiusura, respingendo il prezzo di acquisto fissato dal governo di 425 PKR per maund in quanto economicamente non sostenibile. In risposta, gli agricoltori organizzati dal Pakistan Kisan Ittehad e da altri gruppi hanno organizzato manifestazioni e sit-in davanti a vari zuccherifici e uffici governativi. I manifestanti hanno bloccato le strade, inclusa la National Highway, con trattori carichi di raccolti. Gli agricoltori riferiscono che la sospensione della frantumazione ha impedito loro di vendere il raccolto, portando a significative perdite finanziarie. Mentre il Pakistan Kisan Ittehad ha chiesto manifestazioni in tutta la provincia, anche l'opposizione nell'Assemblea del Punjab ha cercato di affrontare la crisi. Al 22 dicembre non è stata raggiunta alcuna risoluzione ufficiale tra il governo e i proprietari dei zuccherifici.",
+   "summary": "I coltivatori di canna da zucchero in tutto il Punjab hanno avviato proteste in seguito alla chiusura a tempo indeterminato degli zuccherifici e alla sospensione dell'approvvigionamento del raccolto. Gli agricoltori, rappresentati da gruppi tra cui il Pakistan Kisan Ittehad, hanno organizzato manifestazioni e sit-in davanti a vari zuccherifici e uffici governativi, bloccando le strade con trattori in distretti come Mandi Bahauddin, Chiniot e Rahim Yar Khan. La Pakistan Sugar Mills Association (PSMA-North Zone) ha dichiarato che il prezzo stabilito dal governo di 425 rupie per maund non è sostenibile, portando a una situazione di stallo. Mentre gli agricoltori esortano il governo a far rispettare il prezzo fissato e a garantire il funzionamento degli zuccherifici, l'industria sostiene che il mercato sia crollato e richiede una revisione dei prezzi. Il Pakistan Tehreek-e-Insaf (PTI) ha recentemente annunciato piani per sostenere il movimento degli agricoltori, con preparativi in corso per ulteriori manifestazioni a livello distrettuale e a Lahore.",
    "demands": [
-    "Riprendere le operazioni dei zuccherifici",
-    "Applicare il prezzo fissato dal governo di 425 PKR per maund",
-    "Garantire pagamenti tempestivi ai coltivatori"
+    "Riprendere le operazioni degli zuccherifici",
+    "Far rispettare il prezzo fissato dal governo di 425 rupie per maund",
+    "Garantire pagamenti tempestivi ai coltivatori",
+    "Revisione delle detrazioni dell'imposta sulle vendite"
    ],
    "response": "Nessuna risposta ufficiale riportata nelle fonti.",
    "updates": [
-    "La Pakistan Sugar Mills Association-North Zone ha annunciato una chiusura a tempo indeterminato dei zuccherifici a partire da lunedì a causa di controversie sui prezzi.",
-    "Gli agricoltori in tutto il Punjab hanno tenuto proteste e bloccato le strade, inclusa la National Highway, per chiedere la ripresa dell'approvvigionamento di canna da zucchero."
+    "Il Pakistan Kissan Ittehad ha minacciato blocchi stradali in tutto il Punjab se gli zuccherifici fossero rimasti chiusi durante l'alta stagione di lavorazione.",
+    "Gli agricoltori hanno organizzato proteste e bloccato strade in diversi distretti, tra cui Mandi Bahauddin, Chiniot e Rahim Yar Khan.",
+    "Il PTI ha annunciato che lancerà un movimento di protesta insieme agli agricoltori contro il governo del Punjab."
    ],
    "conflicts": [],
    "numbers": {}
@@ -197,20 +223,22 @@
    "title": "Agricultores de cana-de-açúcar protestam no Punjab devido ao encerramento de fábricas",
    "seoTitle": "Protesto de agricultores de cana em Lahore",
    "tea": {
-    "why": "As fábricas de açúcar suspenderam as operações e pararam de comprar cana-de-açúcar, citando o preço fixado pelo governo de 425 PKR por maund como inviável.",
-    "want": "Os agricultores exigem que as fábricas retomem as operações de trituração e comprem cana-de-açúcar ao preço fixado pelo governo de 425 PKR por maund.",
-    "changed": "22 de dezembro: Agricultores em todo o Punjab realizaram protestos e bloquearam estradas, incluindo a National Highway, após um ultimato de 24 horas aos proprietários das fábricas."
+    "why": "As fábricas de açúcar em todo o Punjab suspenderam as operações e pararam de comprar cana-de-açúcar, citando o preço fixado pelo governo como economicamente inviável.",
+    "want": "Os agricultores exigem que as fábricas retomem as operações, comprem a cana-de-açúcar ao preço fixado pelo governo de 425 rupias por maund e garantam pagamentos atempados.",
+    "changed": "23 de dezembro: O Pakistan Tehreek-e-Insaf (PTI) anunciou que se juntaria aos agricultores num movimento de protesto contra o governo do Punjab."
    },
-   "summary": "Os agricultores de cana-de-açúcar em todo o Punjab iniciaram protestos após o encerramento por tempo indeterminado das fábricas de açúcar. A Pakistan Sugar Mills Association-North Zone anunciou o encerramento, rejeitando o preço de aquisição fixado pelo governo de 425 PKR por maund por considerá-lo economicamente inviável. Em resposta, os agricultores organizados pelo Pakistan Kisan Ittehad e outros grupos realizaram manifestações e protestos sentados em frente a várias fábricas e escritórios governamentais. Os manifestantes bloquearam estradas, incluindo a National Highway, com tratores carregados de colheitas. Os agricultores relatam que a suspensão da trituração os deixou incapazes de vender a sua colheita, levando a perdas financeiras significativas. Embora o Pakistan Kisan Ittehad tenha convocado manifestações em toda a província, a oposição na Assembleia do Punjab também procurou abordar a crise. Não foi alcançada nenhuma resolução oficial entre o governo e os proprietários das fábricas até 22 de dezembro.",
+   "summary": "Os produtores de cana-de-açúcar em todo o Punjab iniciaram protestos após o encerramento indefinido das fábricas de açúcar e a suspensão da aquisição de colheitas. Os agricultores, representados por grupos incluindo o Pakistan Kisan Ittehad, organizaram manifestações e protestos sentados em frente a várias fábricas e escritórios governamentais, bloqueando estradas com tratores em distritos como Mandi Bahauddin, Chiniot e Rahim Yar Khan. A Pakistan Sugar Mills Association (PSMA-North Zone) declarou que o preço fixado pelo governo de 425 rupias por maund é inviável, levando a um impasse. Enquanto os agricultores instam o governo a aplicar o preço fixado e a garantir o funcionamento das fábricas, a indústria alega que o mercado colapsou e exige uma revisão dos preços. O Pakistan Tehreek-e-Insaf (PTI) anunciou recentemente planos para apoiar o movimento dos agricultores, com preparativos em curso para novas manifestações ao nível distrital e em Lahore.",
    "demands": [
     "Retomar as operações das fábricas de açúcar",
-    "Aplicar o preço fixado pelo governo de 425 PKR por maund",
-    "Garantir pagamentos atempados aos produtores"
+    "Aplicar o preço fixado pelo governo de 425 rupias por maund",
+    "Garantir pagamentos atempados aos produtores",
+    "Auditoria às deduções do imposto sobre vendas"
    ],
-   "response": "Nenhuma resposta oficial relatada nas fontes.",
+   "response": "Nenhuma resposta oficial reportada nas fontes.",
    "updates": [
-    "A Pakistan Sugar Mills Association-North Zone anunciou um encerramento por tempo indeterminado das fábricas a partir de segunda-feira devido a disputas de preços.",
-    "Agricultores em todo o Punjab realizaram protestos e bloquearam estradas, incluindo a National Highway, para exigir a retoma da aquisição de cana-de-açúcar."
+    "O Pakistan Kissan Ittehad ameaçou com bloqueios de estradas em todo o Punjab se as fábricas permanecessem fechadas durante a época alta de moagem.",
+    "Os agricultores organizaram protestos e bloquearam estradas em vários distritos, incluindo Mandi Bahauddin, Chiniot e Rahim Yar Khan.",
+    "O PTI anunciou que lançaria um movimento de protesto ao lado dos agricultores contra o governo do Punjab."
    ],
    "conflicts": [],
    "numbers": {}
@@ -219,20 +247,22 @@
    "title": "Suikerrietboeren protesteren in Punjab tegen sluiting van suikerfabrieken",
    "seoTitle": "Protest van suikerrietboeren in Lahore",
    "tea": {
-    "why": "Suikerfabrieken hebben hun activiteiten opgeschort en de inkoop van suikerriet stopgezet, omdat zij de door de overheid vastgestelde prijs van 425 PKR per maund als niet rendabel beschouwen.",
-    "want": "De boeren eisen dat de fabrieken de verwerking hervatten en suikerriet inkopen tegen de door de overheid vastgestelde prijs van 425 PKR per maund.",
-    "changed": "22 december: Boeren in heel Punjab hielden protesten en blokkeerden wegen, waaronder de National Highway, na een ultimatum van 24 uur aan de fabriekseigenaren."
+    "why": "Suikerfabrieken in heel Punjab hebben hun activiteiten opgeschort en zijn gestopt met het inkopen van suikerriet, omdat zij de door de overheid vastgestelde prijs economisch niet rendabel vinden.",
+    "want": "De boeren eisen dat de fabrieken hun activiteiten hervatten, suikerriet inkopen tegen de door de overheid vastgestelde prijs van 425 roepies per maund en zorgen voor tijdige betalingen.",
+    "changed": "23 december: De Pakistan Tehreek-e-Insaf (PTI) kondigde aan zich aan te sluiten bij de boeren in een protestbeweging tegen de regering van Punjab."
    },
-   "summary": "Suikerrietboeren in heel Punjab zijn protesten begonnen na de onbepaalde sluiting van suikerfabrieken. De Pakistan Sugar Mills Association-North Zone kondigde de sluiting aan en wees de door de overheid vastgestelde inkoopprijs van 425 PKR per maund af als economisch niet rendabel. Als reactie hierop hebben boeren, georganiseerd door de Pakistan Kisan Ittehad en andere groepen, demonstraties en sit-ins gehouden voor diverse fabrieken en overheidsgebouwen. De demonstranten blokkeerden wegen, waaronder de National Highway, met tractoren volgeladen met oogst. De boeren melden dat de opschorting van de verwerking hen verhindert hun oogst te verkopen, wat leidt tot aanzienlijke financiële verliezen. Terwijl de Pakistan Kisan Ittehad heeft opgeroepen tot provinciebrede demonstraties, heeft ook de oppositie in de Punjab-assemblee geprobeerd de crisis aan te pakken. Op 22 december was er nog geen officieel akkoord bereikt tussen de overheid en de fabriekseigenaren.",
+   "summary": "Suikerrietkwekers in heel Punjab zijn protesten begonnen na de onbepaalde sluiting van suikerfabrieken en de opschorting van de inkoop van gewassen. Boeren, vertegenwoordigd door groepen waaronder de Pakistan Kisan Ittehad, hebben demonstraties en sit-ins gehouden voor verschillende fabrieken en overheidsgebouwen, waarbij ze wegen blokkeerden met tractoren in districten zoals Mandi Bahauddin, Chiniot en Rahim Yar Khan. De Pakistan Sugar Mills Association (PSMA-North Zone) verklaarde dat de door de overheid vastgestelde prijs van 425 roepies per maund niet rendabel is, wat leidde tot een patstelling. Terwijl de boeren er bij de overheid op aandringen de vastgestelde prijs af te dwingen en de werking van de fabrieken te garanderen, beweert de industrie dat de markt is ingestort en eist zij een prijsherziening. De Pakistan Tehreek-e-Insaf (PTI) heeft onlangs plannen aangekondigd om de boerenbeweging te steunen, waarbij voorbereidingen worden getroffen voor verdere demonstraties op districtsniveau en in Lahore.",
    "demands": [
     "Hervatting van de activiteiten van de suikerfabrieken",
-    "Handhaving van de door de overheid vastgestelde prijs van 425 PKR per maund",
-    "Zorgen voor tijdige betalingen aan de telers"
+    "Handhaving van de door de overheid vastgestelde prijs van 425 roepies per maund",
+    "Zorgen voor tijdige betalingen aan de kwekers",
+    "Audit van de inhoudingen op de omzetbelasting"
    ],
    "response": "Geen officiële reactie gemeld in de bronnen.",
    "updates": [
-    "De Pakistan Sugar Mills Association-North Zone kondigde vanwege prijsgeschillen een onbepaalde sluiting van de fabrieken aan vanaf maandag.",
-    "Boeren in heel Punjab hielden protesten en blokkeerden wegen, waaronder de National Highway, om de hervatting van de suikerrietinkoop te eisen."
+    "De Pakistan Kissan Ittehad dreigde met wegblokkades in heel Punjab als de fabrieken gesloten zouden blijven tijdens het piekseizoen voor de verwerking.",
+    "Boeren organiseerden protesten en blokkeerden wegen in meerdere districten, waaronder Mandi Bahauddin, Chiniot en Rahim Yar Khan.",
+    "De PTI kondigde aan dat zij samen met de boeren een protestbeweging tegen de regering van Punjab zou starten."
    ],
    "conflicts": [],
    "numbers": {}
