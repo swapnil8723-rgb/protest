@@ -1,9 +1,9 @@
 {
  "id": "e4b0d5dc1d6",
- "slug": "",
- "stage": "candidate",
- "title": "OVHcloud employees strike over wages and working conditions",
- "seoTitle": "",
+ "slug": "gravelines-ovhcloud-wage-strike-dec-2026",
+ "stage": "live",
+ "title": "OVHcloud employees strike over wages and working conditions in Gravelines",
+ "seoTitle": "Gravelines OVHcloud staff strike",
  "place": {
   "city": "Gravelines",
   "region": "Hauts-de-France",
@@ -13,40 +13,253 @@
   "citySlug": "gravelines",
   "regionSlug": "hauts-de-france"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
-  "labour"
+  "labour",
+  "jobs"
  ],
- "kind": "one-day",
+ "kind": "multi-day",
  "startedOn": "2026-12-10",
  "status": "ongoing",
- "vibe": "heating-up",
+ "vibe": "cooling-down",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "top-10",
+  "low-confidence"
+ ],
  "isOngoing": true,
- "published": false,
+ "published": true,
  "tea": {
-  "why": "",
-  "want": "",
-  "changed": ""
+  "why": "OVHcloud staff went on strike following failed pay and working condition negotiations with management.",
+  "want": "Workers demand a general monthly pay rise, a baseline salary for non-managers, holiday bonuses, better night pay, and heat premiums.",
+  "changed": "Dec 23: CGT representatives reported negotiations reached an impasse with management ahead of the holiday season."
  },
- "summary": "",
- "organizers": [],
- "demands": [],
- "response": "",
+ "summary": "Employees at cloud hosting company OVHcloud initiated an unprecedented strike originating in Gravelines and extending to other sites including Roubaix, Strasbourg, Paris, and Rennes. Organised by the CGT union, the multi-day movement began after negotiations regarding wages and workplace conditions stalled. According to the sources, the strike is expected to continue through the holiday season. The workforce demands a gross monthly salary increase of 200 euros, a 2,500-euro floor for non-managerial staff, resumption of mandatory annual negotiations, improved compensation for night shifts, weekends, and holidays, guaranteed rest breaks, a 1,000-euro heat premium due to extreme temperatures in data centers, and additional recruitment to address chronic understaffing. The CGT stated that management rejected all demands during a Social and Economic Committee meeting, while management did not respond to requests for comment.",
+ "organizers": [
+  "CGT"
+ ],
+ "demands": [
+  "General monthly salary increase of 200 euros gross",
+  "Floor salary of 2,500 euros gross for non-management staff",
+  "Immediate reopening of mandatory annual negotiations",
+  "Exceptional 1,000-euro gross heat premium and better datacenter rest rooms",
+  "New recruitment to combat understaffing"
+ ],
+ "response": "According to the CGT, management stated during a meeting that they agreed on nothing regarding the demands, and OVHcloud has not responded to multiple requests for comment from AFP.",
  "numbers": {},
- "updates": [],
- "sources": [],
+ "updates": [
+  {
+   "at": "2026-12-10",
+   "text": "A strike movement was initiated by approximately thirty employees in Gravelines.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "text": "Negotiations around salaries and working conditions ended in failure, according to reports.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "at": "2026-12-23",
+   "text": "Union representatives stated that negotiations were at an impasse and the strike would continue through the holidays.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://www.channelnews.fr/pas-de-treve-pour-la-greve-chez-ovhcloud-160794",
+   "publisher": "channelnews.fr",
+   "title": "Pas de trêve pour la grève chez OVHcloud",
+   "publishedAt": "2026-12-23T06:39:33.000Z"
+  },
+  {
+   "n": 2,
+   "url": "https://www.boursorama.com/actualite-economique/actualites/greve-chez-ovhcloud-les-negociations-dans-l-impasse-avant-les-fetes-selon-la-cgt-1f1297eab0a5c3cb8e0655721224bc08",
+   "publisher": "boursorama.com",
+   "title": "Grève chez OVHcloud : les négociations dans l'impasse avant les fêtes, selon la CGT",
+   "publishedAt": "2026-12-23T13:56:49.000Z"
+  }
+ ],
  "conflicts": [],
- "confidence": 0,
- "publishers": 0,
+ "confidence": 0.7,
+ "publishers": 2,
  "reports24h": 0,
- "reportsPrev24h": 0,
- "reports48h": 0,
+ "reportsPrev24h": 2,
+ "reports48h": 2,
  "firstSeenAt": "2026-12-23T07:52:14.505Z",
- "lastReportAt": "2026-12-23T07:52:14.505Z",
- "lastCheckedAt": "2026-12-23T07:52:14.505Z",
- "updatedAt": "2026-12-23T07:52:14.505Z",
- "searchedAt": "2026-12-24T06:50:47.473Z"
+ "lastReportAt": "2026-12-23T13:56:49.000Z",
+ "lastCheckedAt": "2026-12-24T14:53:06.871Z",
+ "updatedAt": "2026-12-24T14:53:06.039Z",
+ "searchedAt": "2026-12-24T14:50:46.477Z",
+ "responseSources": [
+  2
+ ],
+ "seriousInjuries": false,
+ "sensitive": false,
+ "summarizedAt": "2026-12-24T14:53:06.039Z",
+ "summaryOf": "30810fe6a20d",
+ "publishedAt": "2026-12-24T14:53:06.871Z",
+ "i18n": {
+  "of": "a69de177f197f002",
+  "at": "2026-12-24T14:54:23.529Z",
+  "tries": 1,
+  "es": {
+   "title": "Empleados de OVHcloud se declaran en huelga por salarios y condiciones laborales en Gravelines",
+   "seoTitle": "Huelga de personal de OVHcloud en Gravelines",
+   "tea": {
+    "why": "El personal de OVHcloud se declaró en huelga tras el fracaso de las negociaciones sobre salarios y condiciones laborales con la dirección.",
+    "want": "Los trabajadores exigen un aumento salarial mensual general, un salario base para el personal no directivo, primas vacacionales, mejores pagos por trabajo nocturno y primas por calor.",
+    "changed": "23 de dic: Representantes de la CGT informaron que las negociaciones llegaron a un punto muerto con la dirección antes de la temporada festiva."
+   },
+   "summary": "Los empleados de la empresa de alojamiento en la nube OVHcloud iniciaron una huelga sin precedentes que comenzó en Gravelines y se extendió a otros centros, incluidos Roubaix, Estrasburgo, París y Rennes. Organizado por el sindicato CGT, el movimiento de varios días comenzó después de que se estancaran las negociaciones sobre salarios y condiciones laborales. Según las fuentes, se espera que la huelga continúe durante la temporada festiva. La plantilla exige un aumento del salario bruto mensual de 200 euros, un suelo de 2.500 euros para el personal no directivo, la reanudación de las negociaciones anuales obligatorias, una mejor compensación por turnos nocturnos, fines de semana y festivos, descansos garantizados, una prima por calor de 1.000 euros debido a las temperaturas extremas en los centros de datos y nuevas contrataciones para abordar la falta crónica de personal. La CGT declaró que la dirección rechazó todas las demandas durante una reunión del Comité Social y Económico, mientras que la dirección no respondió a las solicitudes de comentarios.",
+   "demands": [
+    "Aumento del salario bruto mensual general de 200 euros",
+    "Salario base de 2.500 euros brutos para el personal no directivo",
+    "Reapertura inmediata de las negociaciones anuales obligatorias",
+    "Prima excepcional por calor de 1.000 euros brutos y mejores salas de descanso en los centros de datos",
+    "Nuevas contrataciones para combatir la falta de personal"
+   ],
+   "response": "Según la CGT, la dirección declaró durante una reunión que no aceptaba nada respecto a las demandas, y OVHcloud no ha respondido a múltiples solicitudes de comentarios de la AFP.",
+   "updates": [
+    "Un movimiento de huelga fue iniciado por aproximadamente treinta empleados en Gravelines.",
+    "Las negociaciones sobre salarios y condiciones laborales terminaron en fracaso, según los informes.",
+    "Los representantes sindicales declararon que las negociaciones estaban en un punto muerto y que la huelga continuaría durante las fiestas."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "fr": {
+   "title": "Les employés d'OVHcloud en grève pour les salaires et les conditions de travail à Gravelines",
+   "seoTitle": "Grève du personnel d'OVHcloud à Gravelines",
+   "tea": {
+    "why": "Le personnel d'OVHcloud s'est mis en grève suite à l'échec des négociations sur les salaires et les conditions de travail avec la direction.",
+    "want": "Les travailleurs exigent une augmentation de salaire mensuelle générale, un salaire de base pour les non-cadres, des primes de vacances, une meilleure rémunération des heures de nuit et des primes de chaleur.",
+    "changed": "23 déc. : Les représentants de la CGT ont rapporté que les négociations étaient dans l'impasse avec la direction avant la période des fêtes."
+   },
+   "summary": "Les employés de la société d'hébergement cloud OVHcloud ont entamé une grève sans précédent originaire de Gravelines et s'étendant à d'autres sites, notamment Roubaix, Strasbourg, Paris et Rennes. Organisé par le syndicat CGT, le mouvement de plusieurs jours a débuté après le blocage des négociations concernant les salaires et les conditions de travail. Selon les sources, la grève devrait se poursuivre pendant la période des fêtes. Le personnel exige une augmentation du salaire mensuel brut de 200 euros, un plancher de 2 500 euros pour le personnel non-cadre, la reprise des négociations annuelles obligatoires, une meilleure rémunération des heures de nuit, des week-ends et des jours fériés, des pauses garanties, une prime de chaleur de 1 000 euros en raison des températures extrêmes dans les centres de données, et des recrutements supplémentaires pour remédier au sous-effectif chronique. La CGT a déclaré que la direction avait rejeté toutes les demandes lors d'une réunion du Comité Social et Économique, tandis que la direction n'a pas répondu aux demandes de commentaires.",
+   "demands": [
+    "Augmentation générale du salaire mensuel de 200 euros brut",
+    "Salaire plancher de 2 500 euros brut pour le personnel non-cadre",
+    "Réouverture immédiate des négociations annuelles obligatoires",
+    "Prime de chaleur exceptionnelle de 1 000 euros brut et meilleures salles de repos dans les centres de données",
+    "Nouveaux recrutements pour lutter contre le sous-effectif"
+   ],
+   "response": "Selon la CGT, la direction a déclaré lors d'une réunion qu'elle n'acceptait rien concernant les demandes, et OVHcloud n'a pas répondu aux multiples demandes de commentaires de l'AFP.",
+   "updates": [
+    "Un mouvement de grève a été initié par environ trente employés à Gravelines.",
+    "Les négociations sur les salaires et les conditions de travail se sont soldées par un échec, selon les rapports.",
+    "Les représentants syndicaux ont déclaré que les négociations étaient dans l'impasse et que la grève se poursuivrait pendant les fêtes."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "de": {
+   "title": "OVHcloud-Mitarbeiter streiken wegen Löhnen und Arbeitsbedingungen in Gravelines",
+   "seoTitle": "Streik des OVHcloud-Personals in Gravelines",
+   "tea": {
+    "why": "Das Personal von OVHcloud trat nach gescheiterten Verhandlungen über Löhne und Arbeitsbedingungen mit der Geschäftsführung in den Streik.",
+    "want": "Die Arbeiter fordern eine allgemeine monatliche Lohnerhöhung, ein Grundgehalt für Nicht-Führungskräfte, Urlaubsgelder, bessere Nachtzuschläge und Hitzeprämien.",
+    "changed": "23. Dez.: Vertreter der CGT berichteten, dass die Verhandlungen mit der Geschäftsführung vor der Ferienzeit in einer Sackgasse steckten."
+   },
+   "summary": "Mitarbeiter des Cloud-Hosting-Unternehmens OVHcloud initiierten einen beispiellosen Streik, der in Gravelines begann und sich auf andere Standorte ausweitete, darunter Roubaix, Straßburg, Paris und Rennes. Die von der Gewerkschaft CGT organisierte mehrtägige Bewegung begann, nachdem die Verhandlungen über Löhne und Arbeitsbedingungen ins Stocken geraten waren. Quellen zufolge wird erwartet, dass der Streik über die Feiertage andauern wird. Die Belegschaft fordert eine Erhöhung des monatlichen Bruttogehalts um 200 Euro, ein Mindestgehalt von 2.500 Euro für Nicht-Führungskräfte, die Wiederaufnahme der obligatorischen jährlichen Verhandlungen, eine verbesserte Vergütung für Nachtschichten, Wochenenden und Feiertage, garantierte Ruhepausen, eine Hitzeprämie von 1.000 Euro aufgrund extremer Temperaturen in den Rechenzentren sowie zusätzliche Einstellungen, um den chronischen Personalmangel zu beheben. Die CGT erklärte, dass die Geschäftsführung alle Forderungen während einer Sitzung des Sozial- und Wirtschaftsausschusses abgelehnt habe, während die Geschäftsführung auf Anfragen nach einer Stellungnahme nicht reagierte.",
+   "demands": [
+    "Allgemeine monatliche Lohnerhöhung von 200 Euro brutto",
+    "Mindestgehalt von 2.500 Euro brutto für Nicht-Führungskräfte",
+    "Sofortige Wiederaufnahme der obligatorischen jährlichen Verhandlungen",
+    "Außerordentliche Hitzeprämie von 1.000 Euro brutto und bessere Pausenräume in den Rechenzentren",
+    "Neue Einstellungen zur Bekämpfung des Personalmangels"
+   ],
+   "response": "Laut der CGT erklärte die Geschäftsführung während eines Treffens, dass sie den Forderungen in keinem Punkt zustimme, und OVHcloud hat auf mehrere Anfragen der AFP um Stellungnahme nicht reagiert.",
+   "updates": [
+    "Eine Streikbewegung wurde von etwa dreißig Mitarbeitern in Gravelines initiiert.",
+    "Berichten zufolge endeten die Verhandlungen über Löhne und Arbeitsbedingungen erfolglos.",
+    "Gewerkschaftsvertreter erklärten, dass die Verhandlungen in einer Sackgasse steckten und der Streik über die Feiertage fortgesetzt werde."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "it": {
+   "title": "Dipendenti di OVHcloud in sciopero per salari e condizioni di lavoro a Gravelines",
+   "seoTitle": "Sciopero del personale di OVHcloud a Gravelines",
+   "tea": {
+    "why": "Il personale di OVHcloud ha scioperato in seguito al fallimento delle trattative su salari e condizioni di lavoro con la direzione.",
+    "want": "I lavoratori chiedono un aumento salariale mensile generale, uno stipendio base per i non dirigenti, bonus per le vacanze, migliori paghe per il lavoro notturno e indennità per il caldo.",
+    "changed": "23 dic: I rappresentanti della CGT hanno riferito che le trattative con la direzione sono giunte a un punto morto prima delle festività."
+   },
+   "summary": "I dipendenti della società di cloud hosting OVHcloud hanno avviato uno sciopero senza precedenti iniziato a Gravelines e diffusosi in altri siti, tra cui Roubaix, Strasburgo, Parigi e Rennes. Organizzato dal sindacato CGT, il movimento di più giorni è iniziato dopo che le trattative riguardanti salari e condizioni di lavoro si sono bloccate. Secondo le fonti, si prevede che lo sciopero continuerà durante le festività. La forza lavoro richiede un aumento dello stipendio mensile lordo di 200 euro, una base di 2.500 euro per il personale non dirigenziale, la ripresa delle trattative annuali obbligatorie, un miglior compenso per i turni notturni, i fine settimana e i giorni festivi, pause garantite, un'indennità per il caldo di 1.000 euro a causa delle temperature estreme nei data center e nuove assunzioni per affrontare la cronica carenza di personale. La CGT ha dichiarato che la direzione ha respinto tutte le richieste durante una riunione del Comitato Sociale ed Economico, mentre la direzione non ha risposto alle richieste di commento.",
+   "demands": [
+    "Aumento generale dello stipendio mensile di 200 euro lordi",
+    "Stipendio base di 2.500 euro lordi per il personale non dirigenziale",
+    "Riapertura immediata delle trattative annuali obbligatorie",
+    "Indennità eccezionale per il caldo di 1.000 euro lordi e migliori sale di riposo nei data center",
+    "Nuove assunzioni per combattere la carenza di personale"
+   ],
+   "response": "Secondo la CGT, la direzione ha dichiarato durante una riunione di non aver accettato nulla riguardo alle richieste, e OVHcloud non ha risposto alle molteplici richieste di commento da parte dell'AFP.",
+   "updates": [
+    "Un movimento di sciopero è stato avviato da circa trenta dipendenti a Gravelines.",
+    "Le trattative su salari e condizioni di lavoro si sono concluse con un fallimento, secondo quanto riferito.",
+    "I rappresentanti sindacali hanno dichiarato che le trattative erano in una situazione di stallo e che lo sciopero sarebbe continuato durante le festività."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "pt": {
+   "title": "Funcionários da OVHcloud em greve por salários e condições de trabalho em Gravelines",
+   "seoTitle": "Greve do pessoal da OVHcloud em Gravelines",
+   "tea": {
+    "why": "O pessoal da OVHcloud entrou em greve após o fracasso das negociações sobre salários e condições de trabalho com a gestão.",
+    "want": "Os trabalhadores exigem um aumento salarial mensal geral, um salário base para não gestores, subsídios de férias, melhor remuneração por trabalho noturno e prémios de calor.",
+    "changed": "23 de dez: Representantes da CGT relataram que as negociações chegaram a um impasse com a gestão antes da época festiva."
+   },
+   "summary": "Os funcionários da empresa de alojamento em nuvem OVHcloud iniciaram uma greve sem precedentes, originada em Gravelines e estendendo-se a outros locais, incluindo Roubaix, Estrasburgo, Paris e Rennes. Organizado pelo sindicato CGT, o movimento de vários dias começou após o impasse nas negociações sobre salários e condições de trabalho. Segundo as fontes, espera-se que a greve continue durante a época festiva. A força de trabalho exige um aumento do salário mensal bruto de 200 euros, um piso de 2.500 euros para pessoal não gestor, a retoma das negociações anuais obrigatórias, melhor compensação por turnos noturnos, fins de semana e feriados, pausas garantidas, um prémio de calor de 1.000 euros devido às temperaturas extremas nos centros de dados e novas contratações para resolver a falta crónica de pessoal. A CGT declarou que a gestão rejeitou todas as exigências durante uma reunião do Comité Social e Económico, enquanto a gestão não respondeu aos pedidos de comentários.",
+   "demands": [
+    "Aumento geral do salário mensal de 200 euros brutos",
+    "Salário base de 2.500 euros brutos para pessoal não gestor",
+    "Reabertura imediata das negociações anuais obrigatórias",
+    "Prémio excecional de calor de 1.000 euros brutos e melhores salas de descanso nos centros de dados",
+    "Novas contratações para combater a falta de pessoal"
+   ],
+   "response": "Segundo a CGT, a gestão declarou durante uma reunião que não aceitou nada em relação às exigências, e a OVHcloud não respondeu a múltiplos pedidos de comentários da AFP.",
+   "updates": [
+    "Um movimento de greve foi iniciado por aproximadamente trinta funcionários em Gravelines.",
+    "As negociações sobre salários e condições de trabalho terminaram em fracasso, segundo relatos.",
+    "Representantes sindicais declararam que as negociações estavam num impasse e que a greve continuaria durante as festas."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  },
+  "nl": {
+   "title": "OVHcloud-medewerkers staken voor lonen en arbeidsomstandigheden in Gravelines",
+   "seoTitle": "Staking OVHcloud-personeel in Gravelines",
+   "tea": {
+    "why": "Het personeel van OVHcloud ging in staking na mislukte onderhandelingen over lonen en arbeidsomstandigheden met het management.",
+    "want": "Werknemers eisen een algemene maandelijkse loonsverhoging, een basissalaris voor niet-managers, vakantiebonussen, betere nachtvergoedingen en hittepremies.",
+    "changed": "23 dec: Vertegenwoordigers van de CGT meldden dat de onderhandelingen met het management in een impasse waren geraakt voor de feestdagen."
+   },
+   "summary": "Medewerkers van cloudhostingbedrijf OVHcloud zijn een ongekende staking begonnen die ontstond in Gravelines en zich uitbreidde naar andere locaties, waaronder Roubaix, Straatsburg, Parijs en Rennes. De meerdaagse beweging, georganiseerd door de vakbond CGT, begon nadat de onderhandelingen over lonen en arbeidsomstandigheden waren vastgelopen. Volgens bronnen zal de staking naar verwachting doorgaan tijdens de feestdagen. Het personeel eist een bruto maandsalarisverhoging van 200 euro, een bodem van 2.500 euro voor niet-leidinggevend personeel, hervatting van de verplichte jaarlijkse onderhandelingen, verbeterde vergoedingen voor nachtdiensten, weekenden en feestdagen, gegarandeerde rustpauzes, een hittepremie van 1.000 euro vanwege extreme temperaturen in datacenters, en extra werving om het chronische personeelstekort aan te pakken. De CGT verklaarde dat het management alle eisen afwees tijdens een vergadering van het Sociaal en Economisch Comité, terwijl het management niet reageerde op verzoeken om commentaar.",
+   "demands": [
+    "Algemene maandelijkse salarisverhoging van 200 euro bruto",
+    "Basissalaris van 2.500 euro bruto voor niet-leidinggevend personeel",
+    "Onmiddellijke heropening van de verplichte jaarlijkse onderhandelingen",
+    "Uitzonderlijke hittepremie van 1.000 euro bruto en betere rustruimtes in datacenters",
+    "Nieuwe werving om personeelstekort tegen te gaan"
+   ],
+   "response": "Volgens de CGT verklaarde het management tijdens een vergadering dat ze nergens mee instemden wat betreft de eisen, en OVHcloud heeft niet gereageerd op meerdere verzoeken om commentaar van de AFP.",
+   "updates": [
+    "Een stakingsbeweging werd geïnitieerd door ongeveer dertig medewerkers in Gravelines.",
+    "Onderhandelingen over salarissen en arbeidsomstandigheden eindigden in een mislukking, volgens rapporten.",
+    "Vakbondsvertegenwoordigers verklaarden dat de onderhandelingen in een impasse waren en dat de staking tijdens de feestdagen zou doorgaan."
+   ],
+   "conflicts": [],
+   "numbers": {}
+  }
+ }
 }
