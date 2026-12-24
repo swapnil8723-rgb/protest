@@ -2,8 +2,8 @@
  "id": "ec6fc69c35d",
  "slug": "san-francisco-hunger-strike-anthropic-nov-2026",
  "stage": "live",
- "title": "Activist ends hunger strike outside Anthropic headquarters in San Francisco",
- "seoTitle": "San Francisco activist ends hunger strike",
+ "title": "Activist ends 26-day hunger strike outside Anthropic headquarters in San Francisco",
+ "seoTitle": "San Francisco hunger strike at Anthropic",
  "place": {
   "city": "San Francisco",
   "region": "California",
@@ -15,8 +15,7 @@
  },
  "scope": "local",
  "causes": [
-  "governance",
-  "free-speech"
+  "governance"
  ],
  "kind": "multi-day",
  "startedOn": "2026-11-23",
@@ -30,49 +29,57 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters are concerned about the potential catastrophic risks and threats that advanced artificial intelligence poses to humanity.",
-  "want": "Demanding Anthropic include disclaimers on its products warning of AI risks and urging the government to stop recursive self-improvement.",
-  "changed": "Dec 18: The activist ended his hunger strike and sought hospital care due to worsening heart and health findings."
+  "why": "Concerns regarding the potential catastrophic risks of artificial intelligence, specifically recursive self-improvement models.",
+  "want": "Anthropic to include disclaimers on products about AI risks and for California to pass legislation preventing AI self-improvement.",
+  "changed": "Dec 18: The activist ended his hunger strike and was hospitalized due to worsening heart problems."
  },
- "summary": "An activist staged a multi-week hunger strike outside the San Francisco headquarters of AI company Anthropic to raise awareness about the potential existential threats of artificial intelligence. The demonstrator urged Anthropic to add product disclaimers warning users about catastrophic risks and called on the California government to halt recursive self-improvement in AI development. After more than three weeks of fasting, during which he was joined by other temporary fasters, the activist ended his strike following concerning electrocardiogram results and a hospital visit. According to reports, neither Anthropic nor its founder publicly commented on the demonstration.",
+ "summary": "A 22-year-old activist, Elliot Callender, conducted a 26-day hunger strike outside the San Francisco headquarters of the AI company Anthropic. Organised by the group Stop the AI Race, the protest aimed to highlight concerns about the development of artificial intelligence capable of recursive self-improvement, which the activist argued could pose existential threats to humanity. Demands included the implementation of product disclaimers warning users of catastrophic risks and legislative action to regulate AI development. The activist, who was joined by supporters at various times, ended his fast on December 18 following medical advice due to heart complications. According to Stop the AI Race, Anthropic has not issued a public statement or engaged in direct dialogue regarding the activist's concerns.",
  "organizers": [
   "Stop the AI Race"
  ],
  "demands": [
-  "Include product disclaimers warning users about catastrophic AI risks",
-  "Stop recursive self-improvement in artificial intelligence development"
+  "Include disclaimers on AI products regarding catastrophic risks",
+  "Pass legislation to prevent recursive self-improvement of AI"
  ],
- "response": "According to sources, neither Anthropic nor its founder directly addressed or commented on the demonstration.",
- "numbers": {},
+ "response": "No official response reported in the sources.",
+ "numbers": {
+  "crowd": {
+   "value": 1,
+   "text": "The primary activist was joined by at least six supporters who fasted beside him for a day or more.",
+   "sources": [
+    3
+   ]
+  },
+  "injuries": {
+   "value": 1,
+   "text": "The activist was hospitalized for cardiology and endocrinology care after 26 days.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ },
  "updates": [
   {
    "at": "2026-11-23",
-   "text": "An activist began a hunger strike outside Anthropic's San Francisco headquarters.",
+   "text": "The hunger strike began outside the Anthropic headquarters in San Francisco.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "at": "2026-12-17",
+   "text": "A rally to stop recursive self-improvement was held outside the headquarters.",
    "sources": [
     3
    ]
   },
   {
-   "at": "2026-12-08",
-   "text": "Microsoft president published a blog post warning about AI models becoming difficult to monitor.",
-   "sources": [
-    4
-   ]
-  },
-  {
-   "at": "2026-12-17",
-   "text": "Protesters gathered outside Anthropic's headquarters while the weakened activist lay on the ground.",
-   "sources": [
-    4
-   ]
-  },
-  {
    "at": "2026-12-18",
-   "text": "The activist paused his hunger strike and went to the hospital due to worsening medical findings.",
+   "text": "The activist ended his hunger strike and was hospitalized due to heart issues.",
    "sources": [
     3,
-    4,
-    5
+    4
    ]
   }
  ],
@@ -86,27 +93,20 @@
   },
   {
    "n": 2,
-   "url": "https://elpais.com/us/2026-12-16/en-la-sede-de-anthropic-con-jovenes-que-quieren-frenar-a-la-ia.html",
-   "publisher": "elpais.com",
-   "title": "En la sede de Anthropic con jóvenes que quieren frenar a la IA: “La casa está en llamas, hay que avisar a la gente”",
-   "publishedAt": "2026-12-16T09:30:00.000Z"
+   "url": "https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/",
+   "publisher": "missionlocal.org",
+   "title": "‘Late stage’: Anthropic hunger striker is down 28 pounds, and weaker",
+   "publishedAt": "2026-12-17T12:29:00.000Z"
   },
   {
    "n": 3,
-   "url": "https://missionlocal.org/2026/12/elliot-callender-anthropic-ai-safety-hunger-strike/",
-   "publisher": "missionlocal.org",
-   "title": "AI safety activist ends hunger strike outside Anthropic after 25 days",
-   "publishedAt": "2026-12-19T01:28:16.000Z"
-  },
-  {
-   "n": 4,
    "url": "https://www.ktvu.com/news/ai-safety-advocate-hospitalized-after-26-day-hunger-strike",
    "publisher": "ktvu.com",
    "title": "AI safety advocate hospitalized after 26-day hunger strike",
    "publishedAt": "2026-12-19T03:02:31.000Z"
   },
   {
-   "n": 5,
+   "n": 4,
    "url": "https://www.sfpublicpress.org/activist-was-on-hunger-strike-to-stop-ai/",
    "publisher": "sfpublicpress.org",
    "title": "Activist’s 26-Day Hunger Strike Targets Anthropic Over AI Risks - San Francisco Public Press",
@@ -114,171 +114,179 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.95,
- "publishers": 5,
- "reports24h": 1,
- "reportsPrev24h": 0,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 0,
+ "reportsPrev24h": 1,
  "reports48h": 1,
  "firstSeenAt": "2026-12-15T19:44:22.017Z",
  "lastReportAt": "2026-12-23T21:23:40.000Z",
- "lastCheckedAt": "2026-12-24T18:53:16.209Z",
- "updatedAt": "2026-12-24T02:56:26.754Z",
+ "lastCheckedAt": "2026-12-24T22:52:46.168Z",
+ "updatedAt": "2026-12-24T22:52:12.706Z",
  "distinctFrom": [
   "e1e4409367a",
   "e70afd58e72"
  ],
  "searchedAt": "2026-12-16T03:50:44.206Z",
- "responseSources": [
-  1,
-  3,
-  5
- ],
+ "responseSources": [],
  "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-24T02:56:26.754Z",
- "summaryOf": "1a01556d0448",
+ "summarizedAt": "2026-12-24T22:52:12.706Z",
+ "summaryOf": "359797bdc1af",
  "publishedAt": "2026-12-16T12:00:01.441Z",
  "i18n": {
-  "of": "8d9ff29cef0f4b0d",
-  "at": "2026-12-24T02:58:27.241Z",
+  "of": "3e10a9b1f8a0b6ad",
+  "at": "2026-12-24T22:53:36.133Z",
   "tries": 1,
   "es": {
-   "title": "Un activista termina su huelga de hambre frente a la sede de Anthropic en San Francisco",
-   "seoTitle": "Activista de San Francisco termina huelga de hambre",
+   "title": "Activista termina huelga de hambre de 26 días frente a la sede de Anthropic en San Francisco",
+   "seoTitle": "Huelga de hambre en Anthropic en San Francisco",
    "tea": {
-    "why": "Los manifestantes están preocupados por los posibles riesgos catastróficos y las amenazas que la inteligencia artificial avanzada representa para la humanidad.",
-    "want": "Exigen que Anthropic incluya advertencias en sus productos sobre los riesgos de la IA e instan al gobierno a detener la automejora recursiva.",
-    "changed": "18 de diciembre: El activista terminó su huelga de hambre y buscó atención hospitalaria debido al empeoramiento de los resultados cardíacos y de salud."
+    "why": "Preocupaciones sobre los posibles riesgos catastróficos de la inteligencia artificial, específicamente los modelos de automejora recursiva.",
+    "want": "Que Anthropic incluya avisos en sus productos sobre los riesgos de la IA y que California apruebe legislación para prevenir la automejora de la IA.",
+    "changed": "18 de diciembre: El activista terminó su huelga de hambre y fue hospitalizado debido al empeoramiento de problemas cardíacos."
    },
-   "summary": "Un activista llevó a cabo una huelga de hambre de varias semanas frente a la sede de la empresa de IA Anthropic en San Francisco para crear conciencia sobre las posibles amenazas existenciales de la inteligencia artificial. El manifestante instó a Anthropic a añadir advertencias en sus productos sobre los riesgos catastróficos y pidió al gobierno de California que detuviera la automejora recursiva en el desarrollo de la IA. Tras más de tres semanas de ayuno, durante las cuales se unieron otros ayunantes temporales, el activista terminó su huelga tras unos resultados preocupantes en un electrocardiograma y una visita al hospital. Según los informes, ni Anthropic ni su fundador comentaron públicamente sobre la manifestación.",
+   "summary": "Un activista de 22 años, Elliot Callender, llevó a cabo una huelga de hambre de 26 días frente a la sede en San Francisco de la empresa de IA Anthropic. Organizada por el grupo Stop the AI Race, la protesta buscaba resaltar las preocupaciones sobre el desarrollo de inteligencia artificial capaz de automejora recursiva, lo cual el activista argumentó que podría representar amenazas existenciales para la humanidad. Las demandas incluían la implementación de avisos en productos advirtiendo a los usuarios sobre riesgos catastróficos y acción legislativa para regular el desarrollo de la IA. El activista, quien fue acompañado por simpatizantes en varios momentos, terminó su ayuno el 18 de diciembre siguiendo consejo médico debido a complicaciones cardíacas. Según Stop the AI Race, Anthropic no ha emitido una declaración pública ni ha entablado diálogo directo sobre las preocupaciones del activista.",
    "demands": [
-    "Incluir advertencias en los productos sobre los riesgos catastróficos de la IA",
-    "Detener la automejora recursiva en el desarrollo de la inteligencia artificial"
+    "Incluir avisos en productos de IA sobre riesgos catastróficos",
+    "Aprobar legislación para prevenir la automejora recursiva de la IA"
    ],
-   "response": "Según las fuentes, ni Anthropic ni su fundador abordaron o comentaron directamente la manifestación.",
+   "response": "No se reportó respuesta oficial en las fuentes.",
    "updates": [
-    "Un activista comenzó una huelga de hambre frente a la sede de Anthropic en San Francisco.",
-    "El presidente de Microsoft publicó una entrada de blog advirtiendo sobre los modelos de IA que se vuelven difíciles de monitorear.",
-    "Los manifestantes se reunieron frente a la sede de Anthropic mientras el activista debilitado yacía en el suelo.",
-    "El activista pausó su huelga de hambre y fue al hospital debido al empeoramiento de los resultados médicos."
+    "La huelga de hambre comenzó frente a la sede de Anthropic en San Francisco.",
+    "Se realizó una manifestación para detener la automejora recursiva frente a la sede.",
+    "El activista terminó su huelga de hambre y fue hospitalizado debido a problemas cardíacos."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "El activista principal fue acompañado por al menos seis simpatizantes que ayunaron a su lado durante un día o más.",
+    "injuries": "El activista fue hospitalizado para recibir atención de cardiología y endocrinología después de 26 días."
+   }
   },
   "fr": {
-   "title": "Un militant met fin à sa grève de la faim devant le siège d'Anthropic à San Francisco",
-   "seoTitle": "Un militant de San Francisco met fin à sa grève de la faim",
+   "title": "Un militant met fin à une grève de la faim de 26 jours devant le siège d'Anthropic à San Francisco",
+   "seoTitle": "Grève de la faim à Anthropic à San Francisco",
    "tea": {
-    "why": "Les manifestants s'inquiètent des risques catastrophiques potentiels et des menaces que l'intelligence artificielle avancée fait peser sur l'humanité.",
-    "want": "Ils exigent qu'Anthropic inclue des avertissements sur ses produits concernant les risques liés à l'IA et exhortent le gouvernement à mettre fin à l'auto-amélioration récursive.",
-    "changed": "18 décembre : Le militant a mis fin à sa grève de la faim et a cherché des soins hospitaliers en raison de l'aggravation de ses résultats cardiaques et de santé."
+    "why": "Inquiétudes concernant les risques catastrophiques potentiels de l'intelligence artificielle, en particulier les modèles d'auto-amélioration récursive.",
+    "want": "Qu'Anthropic inclue des avertissements sur les produits concernant les risques liés à l'IA et que la Californie adopte une législation empêchant l'auto-amélioration de l'IA.",
+    "changed": "18 décembre : Le militant a mis fin à sa grève de la faim et a été hospitalisé en raison de l'aggravation de problèmes cardiaques."
    },
-   "summary": "Un militant a mené une grève de la faim de plusieurs semaines devant le siège de l'entreprise d'IA Anthropic à San Francisco pour sensibiliser aux menaces existentielles potentielles de l'intelligence artificielle. Le manifestant a exhorté Anthropic à ajouter des avertissements sur ses produits concernant les risques catastrophiques et a appelé le gouvernement de Californie à stopper l'auto-amélioration récursive dans le développement de l'IA. Après plus de trois semaines de jeûne, au cours desquelles il a été rejoint par d'autres jeûneurs temporaires, le militant a mis fin à sa grève suite à des résultats d'électrocardiogramme préoccupants et une visite à l'hôpital. Selon les rapports, ni Anthropic ni son fondateur n'ont commenté publiquement la manifestation.",
+   "summary": "Un militant de 22 ans, Elliot Callender, a mené une grève de la faim de 26 jours devant le siège de l'entreprise d'IA Anthropic à San Francisco. Organisée par le groupe Stop the AI Race, la manifestation visait à souligner les inquiétudes concernant le développement d'une intelligence artificielle capable d'auto-amélioration récursive, ce qui, selon le militant, pourrait poser des menaces existentielles pour l'humanité. Les revendications comprenaient la mise en œuvre d'avertissements sur les produits informant les utilisateurs des risques catastrophiques et une action législative pour réguler le développement de l'IA. Le militant, qui a été rejoint par des soutiens à divers moments, a mis fin à son jeûne le 18 décembre sur avis médical en raison de complications cardiaques. Selon Stop the AI Race, Anthropic n'a pas émis de déclaration publique ni engagé de dialogue direct concernant les préoccupations du militant.",
    "demands": [
-    "Inclure des avertissements sur les produits concernant les risques catastrophiques de l'IA",
-    "Stopper l'auto-amélioration récursive dans le développement de l'intelligence artificielle"
+    "Inclure des avertissements sur les produits d'IA concernant les risques catastrophiques",
+    "Adopter une législation pour empêcher l'auto-amélioration récursive de l'IA"
    ],
-   "response": "Selon des sources, ni Anthropic ni son fondateur n'ont directement abordé ou commenté la manifestation.",
+   "response": "Aucune réponse officielle signalée dans les sources.",
    "updates": [
-    "Un militant a commencé une grève de la faim devant le siège d'Anthropic à San Francisco.",
-    "Le président de Microsoft a publié un article de blog avertissant que les modèles d'IA deviennent difficiles à surveiller.",
-    "Des manifestants se sont rassemblés devant le siège d'Anthropic tandis que le militant affaibli était allongé au sol.",
-    "Le militant a suspendu sa grève de la faim et s'est rendu à l'hôpital en raison de l'aggravation de ses résultats médicaux."
+    "La grève de la faim a commencé devant le siège d'Anthropic à San Francisco.",
+    "Un rassemblement pour arrêter l'auto-amélioration récursive a eu lieu devant le siège.",
+    "Le militant a mis fin à sa grève de la faim et a été hospitalisé en raison de problèmes cardiaques."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Le militant principal a été rejoint par au moins six soutiens qui ont jeûné à ses côtés pendant un jour ou plus.",
+    "injuries": "Le militant a été hospitalisé pour des soins en cardiologie et en endocrinologie après 26 jours."
+   }
   },
   "de": {
-   "title": "Aktivist beendet Hungerstreik vor dem Hauptsitz von Anthropic in San Francisco",
-   "seoTitle": "Aktivist in San Francisco beendet Hungerstreik",
+   "title": "Aktivist beendet 26-tägigen Hungerstreik vor Anthropic-Zentrale in San Francisco",
+   "seoTitle": "Hungerstreik bei Anthropic in San Francisco",
    "tea": {
-    "why": "Die Demonstranten sind besorgt über die potenziellen katastrophalen Risiken und Bedrohungen, die fortschrittliche künstliche Intelligenz für die Menschheit darstellt.",
-    "want": "Sie fordern, dass Anthropic Warnhinweise auf seine Produkte setzt, die vor KI-Risiken warnen, und drängen die Regierung, die rekursive Selbstverbesserung zu stoppen.",
-    "changed": "18. Dezember: Der Aktivist beendete seinen Hungerstreik und suchte aufgrund sich verschlechternder Herz- und Gesundheitswerte ein Krankenhaus auf."
+    "why": "Bedenken hinsichtlich der potenziellen katastrophalen Risiken künstlicher Intelligenz, insbesondere bei Modellen zur rekursiven Selbstverbesserung.",
+    "want": "Anthropic soll Warnhinweise zu KI-Risiken auf Produkten anbringen und Kalifornien soll Gesetze zur Verhinderung von KI-Selbstverbesserung verabschieden.",
+    "changed": "18. Dezember: Der Aktivist beendete seinen Hungerstreik und wurde aufgrund sich verschlechternder Herzprobleme ins Krankenhaus eingeliefert."
    },
-   "summary": "Ein Aktivist führte einen mehrwöchigen Hungerstreik vor dem Hauptsitz des KI-Unternehmens Anthropic in San Francisco durch, um auf die potenziellen existenziellen Bedrohungen durch künstliche Intelligenz aufmerksam zu machen. Der Demonstrant forderte Anthropic auf, Warnhinweise auf Produkten anzubringen, die Nutzer vor katastrophalen Risiken warnen, und rief die Regierung von Kalifornien dazu auf, die rekursive Selbstverbesserung in der KI-Entwicklung zu stoppen. Nach mehr als drei Wochen des Fastens, während derer er sich anderen zeitweiligen Fastenden anschloss, beendete der Aktivist seinen Streik nach besorgniserregenden Elektrokardiogramm-Ergebnissen und einem Krankenhausbesuch. Berichten zufolge haben sich weder Anthropic noch dessen Gründer öffentlich zu der Demonstration geäußert.",
+   "summary": "Ein 22-jähriger Aktivist, Elliot Callender, führte einen 26-tägigen Hungerstreik vor der Zentrale des KI-Unternehmens Anthropic in San Francisco durch. Der von der Gruppe Stop the AI Race organisierte Protest zielte darauf ab, Bedenken hinsichtlich der Entwicklung künstlicher Intelligenz hervorzuheben, die zu rekursiver Selbstverbesserung fähig ist, was laut dem Aktivisten existenzielle Bedrohungen für die Menschheit darstellen könnte. Zu den Forderungen gehörten die Implementierung von Produkthinweisen, die Nutzer vor katastrophalen Risiken warnen, sowie gesetzgeberische Maßnahmen zur Regulierung der KI-Entwicklung. Der Aktivist, der zeitweise von Unterstützern begleitet wurde, beendete sein Fasten am 18. Dezember nach ärztlichem Rat aufgrund von Herzkomplikationen. Laut Stop the AI Race hat Anthropic keine öffentliche Stellungnahme abgegeben oder einen direkten Dialog zu den Bedenken des Aktivisten aufgenommen.",
    "demands": [
-    "Warnhinweise auf Produkten einfügen, die vor katastrophalen KI-Risiken warnen",
-    "Rekursive Selbstverbesserung in der Entwicklung künstlicher Intelligenz stoppen"
+    "Warnhinweise auf KI-Produkten bezüglich katastrophaler Risiken einfügen",
+    "Gesetzgebung zur Verhinderung rekursiver Selbstverbesserung von KI verabschieden"
    ],
-   "response": "Quellen zufolge haben weder Anthropic noch dessen Gründer die Demonstration direkt angesprochen oder kommentiert.",
+   "response": "In den Quellen wurde keine offizielle Antwort gemeldet.",
    "updates": [
-    "Ein Aktivist begann einen Hungerstreik vor dem Hauptsitz von Anthropic in San Francisco.",
-    "Der Präsident von Microsoft veröffentlichte einen Blogbeitrag, in dem er davor warnte, dass KI-Modelle schwer zu überwachen seien.",
-    "Demonstranten versammelten sich vor dem Hauptsitz von Anthropic, während der geschwächte Aktivist auf dem Boden lag.",
-    "Der Aktivist unterbrach seinen Hungerstreik und ging aufgrund sich verschlechternder medizinischer Befunde ins Krankenhaus."
+    "Der Hungerstreik begann vor der Anthropic-Zentrale in San Francisco.",
+    "Eine Kundgebung zum Stopp der rekursiven Selbstverbesserung fand vor der Zentrale statt.",
+    "Der Aktivist beendete seinen Hungerstreik und wurde wegen Herzproblemen ins Krankenhaus eingeliefert."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "Der Hauptaktivist wurde von mindestens sechs Unterstützern begleitet, die einen Tag oder länger neben ihm fasteten.",
+    "injuries": "Der Aktivist wurde nach 26 Tagen zur kardiologischen und endokrinologischen Behandlung ins Krankenhaus eingeliefert."
+   }
   },
   "it": {
-   "title": "Un attivista termina lo sciopero della fame davanti alla sede di Anthropic a San Francisco",
-   "seoTitle": "Attivista di San Francisco termina lo sciopero della fame",
+   "title": "Attivista termina sciopero della fame di 26 giorni davanti alla sede di Anthropic a San Francisco",
+   "seoTitle": "Sciopero della fame ad Anthropic a San Francisco",
    "tea": {
-    "why": "I manifestanti sono preoccupati per i potenziali rischi catastrofici e le minacce che l'intelligenza artificiale avanzata pone all'umanità.",
-    "want": "Richiedono che Anthropic includa avvertenze sui propri prodotti riguardo ai rischi dell'IA e sollecitano il governo a fermare l'auto-miglioramento ricorsivo.",
-    "changed": "18 dicembre: L'attivista ha terminato lo sciopero della fame e ha cercato cure ospedaliere a causa del peggioramento dei risultati cardiaci e di salute."
+    "why": "Preoccupazioni riguardanti i potenziali rischi catastrofici dell'intelligenza artificiale, specificamente i modelli di auto-miglioramento ricorsivo.",
+    "want": "Che Anthropic includa avvertenze sui prodotti riguardo ai rischi dell'IA e che la California approvi una legislazione per prevenire l'auto-miglioramento dell'IA.",
+    "changed": "18 dicembre: L'attivista ha terminato il suo sciopero della fame ed è stato ricoverato in ospedale a causa dell'aggravarsi di problemi cardiaci."
    },
-   "summary": "Un attivista ha messo in atto uno sciopero della fame di diverse settimane davanti alla sede dell'azienda di IA Anthropic a San Francisco per sensibilizzare sulle potenziali minacce esistenziali dell'intelligenza artificiale. Il manifestante ha esortato Anthropic ad aggiungere avvertenze sui prodotti per avvertire gli utenti dei rischi catastrofici e ha chiesto al governo della California di fermare l'auto-miglioramento ricorsivo nello sviluppo dell'IA. Dopo oltre tre settimane di digiuno, durante le quali è stato affiancato da altri digiunatori temporanei, l'attivista ha terminato lo sciopero in seguito a risultati preoccupanti dell'elettrocardiogramma e a una visita in ospedale. Secondo i rapporti, né Anthropic né il suo fondatore hanno commentato pubblicamente la manifestazione.",
+   "summary": "Un attivista di 22 anni, Elliot Callender, ha condotto uno sciopero della fame di 26 giorni davanti alla sede di San Francisco dell'azienda di IA Anthropic. Organizzata dal gruppo Stop the AI Race, la protesta mirava a evidenziare le preoccupazioni sullo sviluppo di intelligenza artificiale capace di auto-miglioramento ricorsivo, che secondo l'attivista potrebbe rappresentare minacce esistenziali per l'umanità. Le richieste includevano l'implementazione di avvertenze sui prodotti per avvertire gli utenti dei rischi catastrofici e un'azione legislativa per regolare lo sviluppo dell'IA. L'attivista, che è stato affiancato da sostenitori in vari momenti, ha terminato il suo digiuno il 18 dicembre su consiglio medico a causa di complicazioni cardiache. Secondo Stop the AI Race, Anthropic non ha rilasciato dichiarazioni pubbliche né ha avviato un dialogo diretto riguardo alle preoccupazioni dell'attivista.",
    "demands": [
-    "Includere avvertenze sui prodotti che avvertono gli utenti dei rischi catastrofici dell'IA",
-    "Fermare l'auto-miglioramento ricorsivo nello sviluppo dell'intelligenza artificiale"
+    "Includere avvertenze sui prodotti di IA riguardo ai rischi catastrofici",
+    "Approvare una legislazione per prevenire l'auto-miglioramento ricorsivo dell'IA"
    ],
-   "response": "Secondo le fonti, né Anthropic né il suo fondatore hanno affrontato o commentato direttamente la manifestazione.",
+   "response": "Nessuna risposta ufficiale riportata nelle fonti.",
    "updates": [
-    "Un attivista ha iniziato uno sciopero della fame davanti alla sede di Anthropic a San Francisco.",
-    "Il presidente di Microsoft ha pubblicato un post sul blog avvertendo che i modelli di IA stanno diventando difficili da monitorare.",
-    "I manifestanti si sono riuniti davanti alla sede di Anthropic mentre l'attivista indebolito giaceva a terra.",
-    "L'attivista ha sospeso lo sciopero della fame ed è andato in ospedale a causa del peggioramento dei risultati medici."
+    "Lo sciopero della fame è iniziato davanti alla sede di Anthropic a San Francisco.",
+    "Una manifestazione per fermare l'auto-miglioramento ricorsivo si è tenuta davanti alla sede.",
+    "L'attivista ha terminato il suo sciopero della fame ed è stato ricoverato per problemi cardiaci."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "L'attivista principale è stato affiancato da almeno sei sostenitori che hanno digiunato al suo fianco per un giorno o più.",
+    "injuries": "L'attivista è stato ricoverato per cure cardiologiche ed endocrinologiche dopo 26 giorni."
+   }
   },
   "pt": {
-   "title": "Ativista termina greve de fome em frente à sede da Anthropic em São Francisco",
-   "seoTitle": "Ativista de São Francisco termina greve de fome",
+   "title": "Ativista termina greve de fome de 26 dias em frente à sede da Anthropic em São Francisco",
+   "seoTitle": "Greve de fome na Anthropic em São Francisco",
    "tea": {
-    "why": "Os manifestantes estão preocupados com os potenciais riscos catastróficos e as ameaças que a inteligência artificial avançada representa para a humanidade.",
-    "want": "Exigem que a Anthropic inclua avisos nos seus produtos sobre os riscos da IA e instam o governo a parar a auto-melhoria recursiva.",
-    "changed": "18 de dezembro: O ativista terminou a sua greve de fome e procurou cuidados hospitalares devido ao agravamento dos resultados cardíacos e de saúde."
+    "why": "Preocupações relativas aos potenciais riscos catastróficos da inteligência artificial, especificamente modelos de auto-melhoria recursiva.",
+    "want": "Que a Anthropic inclua avisos nos produtos sobre os riscos da IA e que a Califórnia aprove legislação para prevenir a auto-melhoria da IA.",
+    "changed": "18 de dezembro: O ativista terminou a sua greve de fome e foi hospitalizado devido ao agravamento de problemas cardíacos."
    },
-   "summary": "Um ativista realizou uma greve de fome de várias semanas em frente à sede da empresa de IA Anthropic em São Francisco para aumentar a consciencialização sobre as potenciais ameaças existenciais da inteligência artificial. O manifestante instou a Anthropic a adicionar avisos nos produtos alertando os utilizadores sobre riscos catastróficos e apelou ao governo da Califórnia para que parasse a auto-melhoria recursiva no desenvolvimento da IA. Após mais de três semanas de jejum, durante as quais foi acompanhado por outros grevistas temporários, o ativista terminou a sua greve após resultados preocupantes de um eletrocardiograma e uma visita ao hospital. Segundo relatos, nem a Anthropic nem o seu fundador comentaram publicamente a manifestação.",
+   "summary": "Um ativista de 22 anos, Elliot Callender, realizou uma greve de fome de 26 dias em frente à sede da empresa de IA Anthropic em São Francisco. Organizado pelo grupo Stop the AI Race, o protesto visava destacar preocupações sobre o desenvolvimento de inteligência artificial capaz de auto-melhoria recursiva, o que o ativista argumentou que poderia representar ameaças existenciais para a humanidade. As exigências incluíam a implementação de avisos nos produtos alertando os utilizadores para riscos catastróficos e ação legislativa para regular o desenvolvimento da IA. O ativista, que foi acompanhado por apoiantes em vários momentos, terminou o seu jejum a 18 de dezembro seguindo aconselhamento médico devido a complicações cardíacas. Segundo o Stop the AI Race, a Anthropic não emitiu uma declaração pública nem iniciou um diálogo direto sobre as preocupações do ativista.",
    "demands": [
-    "Incluir avisos nos produtos alertando os utilizadores sobre riscos catastróficos da IA",
-    "Parar a auto-melhoria recursiva no desenvolvimento da inteligência artificial"
+    "Incluir avisos em produtos de IA sobre riscos catastróficos",
+    "Aprovar legislação para prevenir a auto-melhoria recursiva da IA"
    ],
-   "response": "Segundo fontes, nem a Anthropic nem o seu fundador abordaram ou comentaram diretamente a manifestação.",
+   "response": "Nenhuma resposta oficial reportada nas fontes.",
    "updates": [
-    "Um ativista começou uma greve de fome em frente à sede da Anthropic em São Francisco.",
-    "O presidente da Microsoft publicou uma entrada de blog alertando sobre modelos de IA que se tornam difíceis de monitorizar.",
-    "Manifestantes reuniram-se em frente à sede da Anthropic enquanto o ativista debilitado estava deitado no chão.",
-    "O ativista pausou a sua greve de fome e foi ao hospital devido ao agravamento dos resultados médicos."
+    "A greve de fome começou em frente à sede da Anthropic em São Francisco.",
+    "Uma manifestação para parar a auto-melhoria recursiva foi realizada em frente à sede.",
+    "O ativista terminou a sua greve de fome e foi hospitalizado devido a problemas cardíacos."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "O ativista principal foi acompanhado por pelo menos seis apoiantes que jejuaram ao seu lado durante um dia ou mais.",
+    "injuries": "O ativista foi hospitalizado para cuidados de cardiologia e endocrinologia após 26 dias."
+   }
   },
   "nl": {
-   "title": "Activist beëindigt hongerstaking voor hoofdkantoor van Anthropic in San Francisco",
-   "seoTitle": "Activist in San Francisco beëindigt hongerstaking",
+   "title": "Activist beëindigt 26-daagse hongerstaking voor hoofdkantoor Anthropic in San Francisco",
+   "seoTitle": "Hongerstaking bij Anthropic in San Francisco",
    "tea": {
-    "why": "Betogers maken zich zorgen over de potentiële catastrofale risico's en bedreigingen die geavanceerde kunstmatige intelligentie vormt voor de mensheid.",
-    "want": "Ze eisen dat Anthropic waarschuwingen op zijn producten plaatst over AI-risico's en dringen er bij de overheid op aan om recursieve zelfverbetering te stoppen.",
-    "changed": "18 december: De activist beëindigde zijn hongerstaking en zocht medische hulp in het ziekenhuis vanwege verslechterende hart- en gezondheidsresultaten."
+    "why": "Zorgen over de potentiële catastrofale risico's van kunstmatige intelligentie, specifiek modellen voor recursieve zelfverbetering.",
+    "want": "Dat Anthropic disclaimers op producten plaatst over AI-risico's en dat Californië wetgeving aanneemt die zelfverbetering van AI voorkomt.",
+    "changed": "18 december: De activist beëindigde zijn hongerstaking en werd opgenomen in het ziekenhuis vanwege verergerende hartproblemen."
    },
-   "summary": "Een activist hield een hongerstaking van meerdere weken voor het hoofdkantoor van het AI-bedrijf Anthropic in San Francisco om aandacht te vragen voor de potentiële existentiële bedreigingen van kunstmatige intelligentie. De demonstrant drong er bij Anthropic op aan om productwaarschuwingen toe te voegen over catastrofale risico's en riep de regering van Californië op om recursieve zelfverbetering in AI-ontwikkeling te stoppen. Na meer dan drie weken vasten, waarbij hij werd vergezeld door andere tijdelijke vasters, beëindigde de activist zijn staking na zorgwekkende resultaten van een elektrocardiogram en een ziekenhuisbezoek. Volgens berichten hebben noch Anthropic noch de oprichter publiekelijk gereageerd op de demonstratie.",
+   "summary": "Een 22-jarige activist, Elliot Callender, hield een 26-daagse hongerstaking voor het hoofdkantoor van het AI-bedrijf Anthropic in San Francisco. Het protest, georganiseerd door de groep Stop the AI Race, was bedoeld om zorgen te benadrukken over de ontwikkeling van kunstmatige intelligentie die in staat is tot recursieve zelfverbetering, wat volgens de activist existentiële bedreigingen voor de mensheid zou kunnen vormen. De eisen omvatten de implementatie van productdisclaimers die gebruikers waarschuwen voor catastrofale risico's en wetgevende actie om AI-ontwikkeling te reguleren. De activist, die op verschillende momenten werd vergezeld door supporters, beëindigde zijn vasten op 18 december op medisch advies vanwege hartcomplicaties. Volgens Stop the AI Race heeft Anthropic geen openbare verklaring afgegeven of een directe dialoog aangegaan over de zorgen van de activist.",
    "demands": [
-    "Productwaarschuwingen toevoegen die gebruikers waarschuwen voor catastrofale AI-risico's",
-    "Recursieve zelfverbetering in de ontwikkeling van kunstmatige intelligentie stoppen"
+    "Disclaimers op AI-producten opnemen over catastrofale risico's",
+    "Wetgeving aannemen om recursieve zelfverbetering van AI te voorkomen"
    ],
-   "response": "Volgens bronnen hebben noch Anthropic noch de oprichter direct gereageerd op of commentaar gegeven op de demonstratie.",
+   "response": "Geen officiële reactie gerapporteerd in de bronnen.",
    "updates": [
-    "Een activist begon een hongerstaking voor het hoofdkantoor van Anthropic in San Francisco.",
-    "De president van Microsoft publiceerde een blogpost waarin hij waarschuwde dat AI-modellen moeilijk te monitoren worden.",
-    "Betogers verzamelden zich voor het hoofdkantoor van Anthropic terwijl de verzwakte activist op de grond lag.",
-    "De activist pauzeerde zijn hongerstaking en ging naar het ziekenhuis vanwege verslechterende medische resultaten."
+    "De hongerstaking begon voor het hoofdkantoor van Anthropic in San Francisco.",
+    "Een demonstratie om recursieve zelfverbetering te stoppen werd gehouden voor het hoofdkantoor.",
+    "De activist beëindigde zijn hongerstaking en werd opgenomen in het ziekenhuis vanwege hartproblemen."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "De primaire activist werd vergezeld door ten minste zes supporters die een dag of langer naast hem vastten.",
+    "injuries": "De activist werd na 26 dagen opgenomen in het ziekenhuis voor cardiologische en endocrinologische zorg."
+   }
   }
  },
  "endedOn": "2026-12-18"
