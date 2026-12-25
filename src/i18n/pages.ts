@@ -32,7 +32,7 @@ const en: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) is an independent protest tracker published by FinTrack AI Solutions. Who runs it, how pages are made, how it is paid for and how to reach us.',
     eyebrow: 'Who is behind this',
     h1: 'About LOUD',
-    intro: 'LOUD is an independent, neutral tracker of protests, strikes and demonstrations. Every page says why people are protesting, what they want, how the authorities answered and whether it is still on, with a link to every source. It started in October 2026 and follows {countries} countries in nine languages.',
+    intro: 'LOUD is an independent, neutral tracker of protests, strikes and demonstrations. Every page says why people are protesting, what they want, how the authorities answered and whether it is still on, with a link to every source. It started in October 2026 and follows {countries} countries in seven languages.',
     sections: [
       {
         id: 'who',
@@ -159,7 +159,7 @@ const fr: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) est un suivi indépendant des manifestations, publié par FinTrack AI Solutions. Qui le gère, comment les pages sont faites, qui paie et comment nous écrire.',
     eyebrow: 'Qui est derrière',
     h1: 'À propos de LOUD',
-    intro: 'LOUD est un suivi indépendant et neutre des manifestations, des grèves et des rassemblements. Chaque page dit pourquoi les gens manifestent, ce qu’ils demandent, ce que les autorités ont répondu et si c’est toujours en cours, avec un lien vers chaque source. Le site a démarré en octobre 2026 et suit {countries} pays en neuf langues.',
+    intro: 'LOUD est un suivi indépendant et neutre des manifestations, des grèves et des rassemblements. Chaque page dit pourquoi les gens manifestent, ce qu’ils demandent, ce que les autorités ont répondu et si c’est toujours en cours, avec un lien vers chaque source. Le site a démarré en octobre 2026 et suit {countries} pays en sept langues.',
     sections: [
       {
         id: 'who',
@@ -286,7 +286,7 @@ const de: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) ist ein unabhängiger Protest-Tracker von FinTrack AI Solutions. Wer ihn betreibt, wie die Seiten entstehen, wer bezahlt und wie du uns erreichst.',
     eyebrow: 'Wer dahintersteht',
     h1: 'Über LOUD',
-    intro: 'LOUD ist ein unabhängiger, neutraler Tracker für Proteste, Streiks und Demos. Jede Seite sagt, warum Menschen protestieren, was sie fordern, wie die Behörden reagiert haben und ob es noch läuft, mit einem Link zu jeder Quelle. LOUD ist im Oktober 2026 gestartet und verfolgt {countries} Länder in neun Sprachen.',
+    intro: 'LOUD ist ein unabhängiger, neutraler Tracker für Proteste, Streiks und Demos. Jede Seite sagt, warum Menschen protestieren, was sie fordern, wie die Behörden reagiert haben und ob es noch läuft, mit einem Link zu jeder Quelle. LOUD ist im Oktober 2026 gestartet und verfolgt {countries} Länder in sieben Sprachen.',
     sections: [
       {
         id: 'who',
@@ -413,7 +413,7 @@ const es: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) es un rastreador de protestas independiente, publicado por FinTrack AI Solutions. Quién lo lleva, cómo se hacen las páginas, quién lo paga y cómo escribirnos.',
     eyebrow: 'Quién está detrás',
     h1: 'Sobre LOUD',
-    intro: 'LOUD es un rastreador independiente y neutral de protestas, huelgas y manifestaciones. Cada página dice por qué protesta la gente, qué pide, qué respondieron las autoridades y si sigue en marcha, con un enlace a cada fuente. Empezó en octubre de 2026 y sigue {countries} países en nueve idiomas.',
+    intro: 'LOUD es un rastreador independiente y neutral de protestas, huelgas y manifestaciones. Cada página dice por qué protesta la gente, qué pide, qué respondieron las autoridades y si sigue en marcha, con un enlace a cada fuente. Empezó en octubre de 2026 y sigue {countries} países en siete idiomas.',
     sections: [
       {
         id: 'who',
@@ -540,7 +540,7 @@ const it: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) è un tracker indipendente delle proteste pubblicato da FinTrack AI Solutions. Chi lo gestisce, come nascono le pagine, chi lo paga e come contattarci.',
     eyebrow: 'Chi c’è dietro',
     h1: 'Chi siamo',
-    intro: 'LOUD è un tracker indipendente e neutrale di proteste, scioperi e manifestazioni. Ogni pagina dice perché le persone protestano, cosa chiedono, come hanno risposto le autorità e se è ancora in corso, con un link a ogni fonte. È nato nell’ottobre 2026 e segue {countries} paesi in nove lingue.',
+    intro: 'LOUD è un tracker indipendente e neutrale di proteste, scioperi e manifestazioni. Ogni pagina dice perché le persone protestano, cosa chiedono, come hanno risposto le autorità e se è ancora in corso, con un link a ogni fonte. È nato nell’ottobre 2026 e segue {countries} paesi in sette lingue.',
     sections: [
       {
         id: 'who',
@@ -667,7 +667,7 @@ const pt: Record<InfoKey, InfoContent> = {
     description: 'O LOUD (protesttracker.online) é um rastreador independente de protestos publicado pela FinTrack AI Solutions. Quem o gere, como são feitas as páginas, quem paga e como nos contactar.',
     eyebrow: 'Quem está por trás',
     h1: 'Sobre o LOUD',
-    intro: 'O LOUD é um rastreador independente e neutro de protestos, greves e manifestações. Cada página diz porque as pessoas protestam, o que exigem, como responderam as autoridades e se ainda está a decorrer, com um link para cada fonte. Começou em outubro de 2026 e acompanha {countries} países em nove línguas.',
+    intro: 'O LOUD é um rastreador independente e neutro de protestos, greves e manifestações. Cada página diz porque as pessoas protestam, o que exigem, como responderam as autoridades e se ainda está a decorrer, com um link para cada fonte. Começou em outubro de 2026 e acompanha {countries} países em sete línguas.',
     sections: [
       {
         id: 'who',
@@ -794,7 +794,7 @@ const nl: Record<InfoKey, InfoContent> = {
     description: 'LOUD (protesttracker.online) is een onafhankelijke protesttracker, uitgegeven door FinTrack AI Solutions. Wie hem maakt, hoe de pagina’s ontstaan, wie betaalt en hoe je ons bereikt.',
     eyebrow: 'Wie erachter zit',
     h1: 'Over LOUD',
-    intro: 'LOUD is een onafhankelijke, neutrale tracker van protesten, stakingen en demonstraties. Elke pagina vertelt waarom mensen protesteren, wat ze willen, hoe de autoriteiten reageerden en of het nog bezig is, met een link naar elke bron. LOUD begon in oktober 2026 en volgt {countries} landen in negen talen.',
+    intro: 'LOUD is een onafhankelijke, neutrale tracker van protesten, stakingen en demonstraties. Elke pagina vertelt waarom mensen protesteren, wat ze willen, hoe de autoriteiten reageerden en of het nog bezig is, met een link naar elke bron. LOUD begon in oktober 2026 en volgt {countries} landen in zeven talen.',
     sections: [
       {
         id: 'who',
