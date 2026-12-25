@@ -1,8 +1,8 @@
 // Writes pipeline/trimmed.json: the pages taken down or hidden on 25 Dec 2026.
 //   node scripts/trim-list.ts <visits.json> [now]
 // visits.json: { "<path>": { "v": visits, "c": page views } }, every path Cloudflare Web Analytics
-// recorded since 28 Oct 2026, plus every page Bing Webmaster Tools had shown in its results
-// (Cloudflare samples visits; Bing's list saved 16 pages). Run once by hand; the pipeline never rewrites the list.
+// recorded since 28 Oct 2026, plus every page Bing Webmaster Tools listed as shown in search or cited by Copilot
+// (Cloudflare samples visits; Bing's lists saved 46 pages). Run once by hand; the pipeline never rewrites the list.
 //   translations: quiet events outside the language's own countries, page never opened
 //   hidden:       quiet English pages with two newsrooms, never opened in any language
 import fs from 'node:fs';
