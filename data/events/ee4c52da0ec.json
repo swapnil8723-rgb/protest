@@ -15,9 +15,9 @@
  },
  "scope": "local",
  "causes": [
-  "justice",
   "governance",
-  "anti-government"
+  "anti-government",
+  "justice"
  ],
  "kind": "multi-day",
  "startedOn": "2026-09-01",
@@ -31,67 +31,75 @@
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters object to what they describe as the unlawful and forcible takeover of the Constitutional Tribunal by the current government.",
-  "want": "To maintain their protest camp and rallies opposing the government's actions concerning the judiciary.",
-  "changed": "Dec 24: Telewizja Republika and the truck owner offered conflicting accounts regarding the purchase of a truck delivering residential containers to the protest site."
+  "why": "Protesters object to the government's actions regarding the Constitutional Tribunal and the suspension of certain officials.",
+  "want": "They demand the protection of the Constitutional Tribunal and have attempted to bring residential containers for winter warmth.",
+  "changed": "Dec 24: A delivery truck with residential containers was checked by police and municipal authorities, leading to symbolic protests including placing a tent over a…"
  },
- "summary": "Since September, demonstrators have maintained a protest camp featuring tents and a stage outside the Constitutional Tribunal in Warsaw's Szucha Avenue. Organised with involvement from groups such as Gazeta Polska clubs and supported by Telewizja Republika and Law and Justice politicians, participants oppose what they term the forcible takeover of the tribunal. Warsaw's mayor refused to extend the protest permit due to traffic disruptions, blocked access for emergency services, and complaints, but the Warsaw District Court and Court of Appeal overturned the ban, permitting the gathering until January 5. The demonstration has featured rallies with prominent opposition figures, alongside ongoing controversies involving attempts to deliver residential containers to the site and on-site sales broadcasts.",
+ "summary": "Supporters of the opposition and right-wing media circles have maintained a multi-week protest camp outside the Constitutional Tribunal in Warsaw, opposing what they call the forcible takeover of the court by the current administration. Organised in part by groups like Gazeta Polska clubs and supported by Telewizja Republika, the demonstration features a tent camp, a stage, and frequent political speeches. Although the Warsaw city administration initially refused to extend permission for the gathering due to traffic disruption and complaints, the Warsaw District Court and Court of Appeal overturned the ban, permitting the assembly to continue until January 5, 2027. Recently, participants attempted to deliver residential containers to improve winter conditions, prompting police and municipal interventions.",
  "organizers": [
-  "Kluby Gazety Polska",
+  "Kluby Gazety Polskiej",
   "Ruch Obrony Granic",
-  "Prawo i Sprawiedliwość",
-  "Telewizja Republika"
+  "Prawo i Sprawiedliwość"
  ],
  "demands": [
-  "Defend the Constitutional Tribunal",
-  "Oppose the government's takeover of judicial institutions"
+  "Protect the Constitutional Tribunal from government takeover",
+  "Reverse the suspension of Tribunal officials",
+  "Allow the installation of heated residential containers for protesters"
  ],
- "response": "Warsaw mayor Rafał Trzaskowski initially refused to extend the protest permit, citing blocked streets and disruption to emergency services. Following court rulings that overturned the ban, police and municipal inspectors have continued to monitor the site, intervening regarding attempts to bring residential containers onto the road.",
- "numbers": {},
+ "response": "According to sources, Warsaw city authorities initially denied a permit extension citing traffic blocks and emergency access issues, but courts overturned the ban. Police and municipal services subsequently inspected and blocked attempts to deliver residential containers to the protest site.",
+ "numbers": {
+  "crowd": {
+   "value": 25,
+   "text": "doliczyłem się 25 osób",
+   "sources": [
+    3
+   ]
+  }
+ },
  "updates": [
   {
-   "at": "2026-11-25",
-   "text": "Warsaw municipality refused to extend the protest permit beyond November 30, citing disruptions to traffic and emergency services.",
-   "sources": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
    "at": "2026-11-26",
-   "text": "The Warsaw District Court overturned the mayor's ban, allowing the protest to continue following an appeal by organizers.",
+   "text": "The Warsaw District Court overturned the city's ban on extending the protest camp.",
    "sources": [
-    3,
-    4
+    3
    ]
   },
   {
    "at": "2026-11-28",
-   "text": "The Warsaw Court of Appeal dismissed an appeal by the city mayor against the previous court ruling permitting the demonstration.",
+   "text": "The Warsaw Court of Appeal dismissed the city's appeal, allowing the protest to continue until January 5.",
    "sources": [
     4
    ]
   },
   {
    "at": "2026-11-29",
-   "text": "A rally was held outside the tribunal featuring opposition figures including Jarosław Kaczyński and Przemysław Czarnek.",
+   "text": "Politicians including Jarosław Kaczyński and Przemysław Czarnek attended a rally at the camp.",
    "sources": [
     5
    ]
   },
   {
-   "at": "2026-12-22",
-   "text": "A truck carrying residential containers arrived at the protest site, prompting checks by police and municipal authorities.",
+   "at": "2026-12-21",
+   "text": "Protesters made their first attempt to bring residential containers to the site, but the truck left after authorities intervened.",
    "sources": [
-    7
+    7,
+    8
+   ]
+  },
+  {
+   "at": "2026-12-23",
+   "text": "A second attempt to deliver containers led to inspections by police, firefighters, and municipal construction supervisors.",
+   "sources": [
+    7,
+    8
    ]
   },
   {
    "at": "2026-12-24",
-   "text": "Conflicting claims emerged between Telewizja Republika and the truck owner regarding the purchase of the vehicle carrying containers to the camp.",
+   "text": "Protesters symbolically placed a tent over a police vehicle during a dispute over the blocked container delivery truck.",
    "sources": [
-    10
+    8,
+    9
    ]
   }
  ],
@@ -154,29 +162,29 @@
   },
   {
    "n": 9,
-   "url": "https://tvn24.pl/polska/marek-siwiec-skomentowal-protest-przed-trybunalem-konstytucyjnym-mowil-o-bakiewiczu-st9403392",
-   "publisher": "tvn24.pl",
-   "title": "Marek Siwiec \"wzruszony\" protestem przed Trybunałem Konstytucyjnym. \"Trzeba pomidory zasadzić\"",
-   "publishedAt": "2026-12-23T19:37:40.000Z"
-  },
-  {
-   "n": 10,
    "url": "https://www.polsatnews.pl/wiadomosc/2026-12-24/zamieszanie-ws-ciezarowki-pod-tk-pojawily-sie-sprzeczne-wersje/",
    "publisher": "polsatnews.pl",
    "title": "Ciężarówka pod TK. Sprzeczne wersje ws. zakupu pojazdu",
    "publishedAt": "2026-12-24T15:30:00.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://tvn24.pl/polska/protesty-przed-trybunalem-konstytucyjnym-i-przepychanki-o-kontener-mieszkalny-st9405049",
+   "publisher": "tvn24.pl",
+   "title": "Protesty przed Trybunałem Konstytucyjnym i przepychanki o kontener mieszkalny",
+   "publishedAt": "2026-12-25T06:03:15.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.9,
  "publishers": 10,
- "reports24h": 1,
- "reportsPrev24h": 7,
- "reports48h": 8,
+ "reports24h": 2,
+ "reportsPrev24h": 5,
+ "reports48h": 7,
  "firstSeenAt": "2026-11-25T22:54:52.080Z",
- "lastReportAt": "2026-12-24T15:30:00.000Z",
- "lastCheckedAt": "2026-12-25T06:53:35.972Z",
- "updatedAt": "2026-12-24T18:52:10.604Z",
+ "lastReportAt": "2026-12-25T06:03:15.000Z",
+ "lastCheckedAt": "2026-12-25T11:00:00.997Z",
+ "updatedAt": "2026-12-25T10:59:27.532Z",
  "distinctFrom": [
   "e128e3df10d",
   "e443f9c475e",
@@ -201,166 +209,184 @@
   3,
   4,
   7,
-  10
+  8
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-24T18:52:10.604Z",
- "summaryOf": "6ecf8ed46bb6",
+ "summarizedAt": "2026-12-25T10:59:27.532Z",
+ "summaryOf": "cd3f3a0225e3",
  "publishedAt": "2026-11-26T10:55:03.011Z",
  "i18n": {
-  "of": "2d701eefef976109",
-  "at": "2026-12-24T18:54:34.668Z",
+  "of": "4359e774a51ad394",
+  "at": "2026-12-25T11:01:01.859Z",
   "tries": 1,
   "es": {
-   "title": "Manifestantes mantienen campamento y realizan concentraciones frente al Tribunal Constitucional",
-   "seoTitle": "Concentración en Varsovia ante el Tribunal Constitucional",
+   "title": "Los manifestantes mantienen el campamento de tiendas y realizan mítines frente al Tribunal Constitucional",
+   "seoTitle": "Mitin en Varsovia ante el Tribunal Constitucional",
    "tea": {
-    "why": "Los manifestantes se oponen a lo que describen como la toma ilegal y forzosa del Tribunal Constitucional por parte del gobierno actual.",
-    "want": "Mantener su campamento de protesta y las concentraciones en contra de las acciones del gobierno respecto al poder judicial.",
-    "changed": "24 de diciembre: Telewizja Republika y el propietario del camión ofrecieron versiones contradictorias sobre la compra de un camión que transportaba contenedores residenciales al lugar de la protesta."
+    "why": "Los manifestantes se oponen a las acciones del gobierno en relación con el Tribunal Constitucional y la suspensión de determinados funcionarios.",
+    "want": "Exigen la protección del Tribunal Constitucional y han intentado introducir contenedores residenciales para calentarse en invierno.",
+    "changed": "24 de dic.: Un camión de reparto con contenedores residenciales fue inspeccionado por la policía y las autoridades municipales, lo que dio lugar a protestas simbólicas que incluyeron la colocación de una tienda sobre un..."
    },
-   "summary": "Desde septiembre, los manifestantes han mantenido un campamento de protesta con tiendas de campaña y un escenario frente al Tribunal Constitucional en la Avenida Szucha de Varsovia. Organizada con la participación de grupos como los clubes Gazeta Polska y apoyada por Telewizja Republika y políticos de Ley y Justicia, los participantes se oponen a lo que denominan la toma forzosa del tribunal. El alcalde de Varsovia se negó a prorrogar el permiso de protesta debido a las interrupciones del tráfico, el bloqueo del acceso a los servicios de emergencia y las quejas, pero el Tribunal de Distrito de Varsovia y el Tribunal de Apelación anularon la prohibición, permitiendo la reunión hasta el 5 de enero. La manifestación ha contado con concentraciones con figuras destacadas de la oposición, junto con controversias en curso relacionadas con los intentos de entregar contenedores residenciales al lugar y emisiones de ventas in situ.",
+   "summary": "Simpatizantes de la oposición y de círculos de medios de derechas mantienen un campamento de protesta de varias semanas de duración frente al Tribunal Constitucional en Varsovia, oponiéndose a lo que denominan la toma por la fuerza del tribunal por parte de la actual administración. Organizada en parte por grupos como los clubes de Gazeta Polska y respaldada por Telewizja Republika, la manifestación cuenta con un campamento de tiendas, un escenario y frecuentes discursos políticos. Aunque la administración municipal de Varsovia se negó inicialmente a prorrogar el permiso para la concentración debido a las alteraciones del tráfico y las quejas, el Tribunal de Distrito y el Tribunal de Apelación de Varsovia anularon la prohibición, permitiendo que la concentración continuara hasta el 5 de enero de 2027. Recientemente, los participantes intentaron entregar contenedores residenciales para mejorar las condiciones invernales, lo que provocó intervenciones policiales y municipales.",
    "demands": [
-    "Defender el Tribunal Constitucional",
-    "Oponerse a la toma de las instituciones judiciales por parte del gobierno"
+    "Proteger al Tribunal Constitucional de la toma de control por parte del gobierno",
+    "Revocar la suspensión de los funcionarios del Tribunal",
+    "Permitir la instalación de contenedores residenciales calefactados para los manifestantes"
    ],
-   "response": "El alcalde de Varsovia, Rafał Trzaskowski, se negó inicialmente a prorrogar el permiso de protesta, citando calles bloqueadas y la interrupción de los servicios de emergencia. Tras las sentencias judiciales que anularon la prohibición, la policía y los inspectores municipales han seguido vigilando el lugar, interviniendo en los intentos de introducir contenedores residenciales en la vía.",
+   "response": "Según las fuentes, las autoridades municipales de Varsovia denegaron inicialmente una prórroga del permiso alegando cortes de tráfico y problemas de acceso de emergencia, pero los tribunales anularon la prohibición. Posteriormente, la policía y los servicios municipales inspeccionaron y bloquearon los intentos de entregar contenedores residenciales en el lugar de la protesta.",
    "updates": [
-    "El municipio de Varsovia se negó a prorrogar el permiso de protesta más allá del 30 de noviembre, citando interrupciones en el tráfico y los servicios de emergencia.",
-    "El Tribunal de Distrito de Varsovia anuló la prohibición del alcalde, permitiendo que la protesta continuara tras un recurso de los organizadores.",
-    "El Tribunal de Apelación de Varsovia desestimó un recurso del alcalde de la ciudad contra la sentencia judicial anterior que permitía la manifestación.",
-    "Se celebró una concentración frente al tribunal con figuras de la oposición, entre ellas Jarosław Kaczyński y Przemysław Czarnek.",
-    "Un camión que transportaba contenedores residenciales llegó al lugar de la protesta, lo que provocó controles por parte de la policía y las autoridades municipales.",
-    "Surgieron versiones contradictorias entre Telewizja Republika y el propietario del camión sobre la compra del vehículo que transportaba los contenedores al campamento."
+    "El Tribunal de Distrito de Varsovia anuló la prohibición municipal de prorrogar el campamento de protesta.",
+    "El Tribunal de Apelación de Varsovia desestimó el recurso del ayuntamiento, permitiendo que la protesta continúe hasta el 5 de enero.",
+    "Políticos como Jarosław Kaczyński y Przemysław Czarnek asistieron a un mitin en el campamento.",
+    "Los manifestantes realizaron su primer intento de llevar contenedores residenciales al lugar, pero el camión se marchó tras la intervención de las autoridades.",
+    "Un segundo intento de entregar contenedores dio lugar a inspecciones por parte de la policía, los bomberos y los supervisores de construcción municipales.",
+    "Los manifestantes colocaron simbólicamente una tienda sobre un vehículo policial durante una disputa por el camión de reparto de contenedores bloqueado."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   },
   "fr": {
-   "title": "Des manifestants maintiennent un campement et organisent des rassemblements devant le Tribunal constitutionnel",
+   "title": "Des manifestants maintiennent leur campement de tentes et tiennent des rassemblements devant le Tribunal constitutionnel",
    "seoTitle": "Rassemblement à Varsovie devant le Tribunal constitutionnel",
    "tea": {
-    "why": "Les manifestants s'opposent à ce qu'ils décrivent comme la prise de contrôle illégale et forcée du Tribunal constitutionnel par le gouvernement actuel.",
-    "want": "Maintenir leur campement de protestation et leurs rassemblements contre les actions du gouvernement concernant le pouvoir judiciaire.",
-    "changed": "24 décembre : Telewizja Republika et le propriétaire du camion ont fourni des récits contradictoires concernant l'achat d'un camion livrant des conteneurs résidentiels sur le site de la manifestation."
+    "why": "Des manifestants s'opposent aux actions du gouvernement concernant le Tribunal constitutionnel et la suspension de certains fonctionnaires.",
+    "want": "Ils exigent la protection du Tribunal constitutionnel et ont tenté d'apporter des conteneurs résidentiels pour se chauffer en hiver.",
+    "changed": "24 déc. : Un camion de livraison transportant des conteneurs résidentiels a été contrôlé par la police et les autorités municipales, entraînant des manifestations symboliques, notamment l'installation d'une tentes sur un..."
    },
-   "summary": "Depuis septembre, des manifestants maintiennent un campement de protestation composé de tentes et d'une estrade devant le Tribunal constitutionnel sur l'avenue Szucha à Varsovie. Organisée avec la participation de groupes tels que les clubs Gazeta Polska et soutenue par Telewizja Republika et des politiciens de Droit et Justice, les participants s'opposent à ce qu'ils qualifient de prise de contrôle forcée du tribunal. Le maire de Varsovie a refusé de prolonger l'autorisation de manifester en raison de perturbations de la circulation, du blocage de l'accès aux services d'urgence et de plaintes, mais le tribunal de district de Varsovie et la cour d'appel ont annulé l'interdiction, autorisant le rassemblement jusqu'au 5 janvier. La manifestation a été marquée par des rassemblements avec des figures éminentes de l'opposition, ainsi que par des controverses en cours impliquant des tentatives de livraison de conteneurs résidentiels sur le site et des diffusions de ventes sur place.",
+   "summary": "Des partisans de l'opposition et des cercles médiatiques de droite maintiennent un camp de protestation de plusieurs semaines devant le Tribunal constitutionnel à Varsovie, s'opposant à ce qu'ils qualifient de prise de contrôle forcée de la cour par l'administration actuelle. Organisée en partie par des groupes tels que les clubs Gazeta Polska et soutenue par Telewizja Republika, la manifestation comprend un campement de tentes, une estagse et de fréquents discours politiques. Bien que l'administration municipale de Varsovie ait initialement refusé de prolonger l'autorisation du rassemblement en raison de perturbations de la circulation et de plaintes, le tribunal de district de Varsovie et la cour d'appel ont annulé l'interdiction, permettant à l'assemblée de se poursuivre jusqu'au 5 janvier 2027. Récemment, des participants ont tenté de livrer des conteneurs résidentiels pour améliorer les conditions hivernales, ce qui a provoqué des interventions policières et municipales.",
    "demands": [
-    "Défendre le Tribunal constitutionnel",
-    "S'opposer à la prise de contrôle des institutions judiciaires par le gouvernement"
+    "Protéger le Tribunal constitutionnel contre une prise de contrôle par le gouvernement",
+    "Annuler la suspension des fonctionnaires du Tribunal",
+    "Permettre l'installation de conteneurs résidentiels chauffés pour les manifestants"
    ],
-   "response": "Le maire de Varsovie, Rafał Trzaskowski, a initialement refusé de prolonger l'autorisation de manifester, citant des rues bloquées et des perturbations des services d'urgence. Suite aux décisions de justice annulant l'interdiction, la police et les inspecteurs municipaux ont continué à surveiller le site, intervenant concernant les tentatives d'amener des conteneurs résidentiels sur la route.",
+   "response": "Selon des sources, les autorités municipales de Varsovie ont initialement refusé une prolongation de permis en invoquant des blocages de circulation et des problèmes d'accès d'urgence, mais les tribunaux ont annulé l'interdiction. La police et les services municipaux ont ensuite inspecté et bloqué les tentatives de livraison de conteneurs résidentiels sur le site de la manifestation.",
    "updates": [
-    "La municipalité de Varsovie a refusé de prolonger l'autorisation de manifester au-delà du 30 novembre, citant des perturbations de la circulation et des services d'urgence.",
-    "Le tribunal de district de Varsovie a annulé l'interdiction du maire, permettant à la manifestation de se poursuivre suite à un appel des organisateurs.",
-    "La cour d'appel de Varsovie a rejeté un appel du maire de la ville contre la décision de justice précédente autorisant la manifestation.",
-    "Un rassemblement a eu lieu devant le tribunal avec des figures de l'opposition, notamment Jarosław Kaczyński et Przemysław Czarnek.",
-    "Un camion transportant des conteneurs résidentiels est arrivé sur le site de la manifestation, provoquant des contrôles par la police et les autorités municipales.",
-    "Des affirmations contradictoires ont émergé entre Telewizja Republika et le propriétaire du camion concernant l'achat du véhicule transportant les conteneurs vers le campement."
+    "Le tribunal de district de Varsovie a annulé l'interdiction municipale de prolonger le camp de protestation.",
+    "La cour d'appel de Varsovie a rejeté le recours de la ville, permettant à la manifestation de se poursuivre jusqu'au 5 janvier.",
+    "Des personnalités politiques, dont Jarosław Kaczyński et Przemysław Czarnek, ont assisté à un rassemblement au camp.",
+    "Les manifestants ont fait une première tentative pour amener des conteneurs résidentiels sur le site, mais le camion est parti après l'intervention des autorités.",
+    "Une deuxième tentative de livraison de conteneurs a entraîné des inspections par la police, les pompiers et les inspecteurs de la construction municipale.",
+    "Les manifestants ont symboliquement placé une tente sur un véhicule de police lors d'un différend au sujet du camion de livraison de conteneurs bloqué."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   },
   "de": {
    "title": "Demonstranten halten Zeltlager aufrecht und halten Kundgebungen vor dem Verfassungsgericht ab",
    "seoTitle": "Kundgebung in Warschau vor dem Verfassungsgericht",
    "tea": {
-    "why": "Die Demonstranten protestieren gegen das, was sie als rechtswidrige und gewaltsame Übernahme des Verfassungsgerichts durch die derzeitige Regierung bezeichnen.",
-    "want": "Ihr Protestlager und ihre Kundgebungen gegen die Maßnahmen der Regierung im Justizwesen aufrechtzuerhalten.",
-    "changed": "24. Dezember: Telewizja Republika und der Lkw-Besitzer machten widersprüchliche Angaben zum Kauf eines Lastwagens, der Wohncontainer zum Protestgelände lieferte."
+    "why": "Demonstranten kritisieren das Vorgehen der Regierung in Bezug auf das Verfassungsgericht und die Suspendierung bestimmter Beamter.",
+    "want": "Sie fordern den Schutz des Verfassungsgerichts und haben versucht, Wohncontainer für die Winterwärme herbeizuschaffen.",
+    "changed": "24. Dez.: Ein Lieferwagen mit Wohncontainer wurde von Polizei und Behörden kontrolliert, was zu symbolischen Protesten führte, darunter das Aufstellen eines Zeltes über einem..."
    },
-   "summary": "Seit September unterhalten Demonstranten ein Protestlager mit Zelten und einer Bühne vor dem Verfassungsgericht in der Szucha-Allee in Warschau. Die Teilnehmer, die unter Beteiligung von Gruppen wie den Gazeta-Polska-Clubs organisiert wurden und von Telewizja Republika sowie Politikern der Partei Recht und Gerechtigkeit unterstützt werden, lehnen die ihrer Meinung nach gewaltsame Übernahme des Gerichts ab. Der Warschauer Bürgermeister weigerte sich, die Protestgenehmigung aufgrund von Verkehrsbehinderungen, blockierten Zufahrten für Rettungsdienste und Beschwerden zu verlängern, aber das Bezirksgericht Warschau und das Berufungsgericht hoben das Verbot auf und erlaubten die Versammlung bis zum 5. Januar. Die Demonstration umfasste Kundgebungen mit prominenten Oppositionsfiguren sowie laufende Kontroversen um Versuche, Wohncontainer zum Standort zu liefern, und Verkaufsübertragungen vor Ort.",
+   "summary": "Anhänger der Opposition und rechtsextremer beziehungsweise rechtsgerichteter Medienkreise unterhalten ein mehrwöchiges Protestlager vor dem Verfassungsgericht in Warschau und wenden sich gegen eine aus ihrer Sicht gewaltsame Übernahme des Gerichts durch die amtierende Regierung. Die teilweise von Gruppen wie den Gazeta-Polska-Clubs organisierte und von Telewizja Republika unterstützte Demonstration umfasst ein Zeltlager, eine Bühne und häufige politische Reden. Obwohl die Stadtverwaltung von Warschau die Verlängerung der Genehmigung für die Versammlung zunächst wegen Verkehrsbehinderungen und Beschwerden verweigert hatte, hoben das Bezirksgericht und das Berufungsgericht in Warschau das Verbot auf und erlaubten die Fortsetzung der Versammlung bis zum 5. Januar 2027. Kürzlich versuchten Teilnehmer, Wohncontainer zu liefern, um die winterlichen Bedingungen zu verbessern, was Polizeieinsätze und städtische Interventionen auslöste.",
    "demands": [
-    "Das Verfassungsgericht verteidigen",
-    "Gegen die Übernahme der Justizinstitutionen durch die Regierung protestieren"
+    "Das Verfassungsgericht vor einer Regierungsübernahme schützen",
+    "Die Suspendierung von Gerichtsbeamten rückgängig machen",
+    "Die Aufstellung beheizter Wohncontainer für Demonstranten erlauben"
    ],
-   "response": "Der Warschauer Bürgermeister Rafał Trzaskowski weigerte sich zunächst, die Protestgenehmigung zu verlängern, unter Berufung auf blockierte Straßen und Störungen der Rettungsdienste. Nach Gerichtsurteilen, die das Verbot aufhoben, haben Polizei und städtische Inspektoren den Standort weiterhin überwacht und bei Versuchen, Wohncontainer auf die Straße zu bringen, interveniert.",
+   "response": "Quellen zufolge lehnten die Warschauer Stadtbehörden eine Verlängerung der Genehmigung zunächst unter Verweis auf Verkehrsbehinderungen und Probleme bei Rettungswegen ab, doch Gerichte kippten das Verbot. Polizei und städtische Dienste kontrollierten und blockierten daraufhin Versuche, Wohncontainer zum Protestort zu liefern.",
    "updates": [
-    "Die Stadtverwaltung von Warschau weigerte sich, die Protestgenehmigung über den 30. November hinaus zu verlängern, unter Berufung auf Störungen des Verkehrs und der Rettungsdienste.",
-    "Das Bezirksgericht Warschau hob das Verbot des Bürgermeisters auf und erlaubte die Fortsetzung des Protests nach einem Einspruch der Organisatoren.",
-    "Das Berufungsgericht Warschau wies einen Einspruch des Bürgermeisters gegen das vorherige Gerichtsurteil, das die Demonstration erlaubte, ab.",
-    "Vor dem Gericht fand eine Kundgebung mit Oppositionsfiguren statt, darunter Jarosław Kaczyński und Przemysław Czarnek.",
-    "Ein Lastwagen mit Wohncontainern traf am Proteststandort ein, was zu Kontrollen durch Polizei und städtische Behörden führte.",
-    "Zwischen Telewizja Republika und dem Lkw-Besitzer gab es widersprüchliche Angaben zum Kauf des Fahrzeugs, das die Container zum Lager transportierte."
+    "Das Bezirksgericht Warschau hob das städtische Verbot zur Verlängerung des Protestlagers auf.",
+    "Das Berufungsgericht Warschau wies die Berufung der Stadt ab und erlaubte die Fortsetzung des Protests bis zum 5. Januar.",
+    "Politiker wie Jarosław Kaczyński und Przemysław Czarnek nahmen an einer Kundgebung im Lager teil.",
+    "Demonstranten unternahmen einen ersten Versuch, Wohncontainer zum Standort zu bringen, aber der Lastwagen fuhr nach dem Einschreiten der Behörden ab.",
+    "Ein zweiter Versuch zur Lieferung von Containern führte zu Inspektionen durch Polizei, Feuerwehr und städtische Baubehörden.",
+    "Demonstranten stellten im Zuge eines Streits über den blockierten Container-Lkw symbolisch ein Zelt über ein Polizeifahrzeug."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   },
   "it": {
-   "title": "I manifestanti mantengono il campo tendato e tengono raduni davanti al Tribunale Costituzionale",
-   "seoTitle": "Raduno a Varsavia davanti al Tribunale Costituzionale",
+   "title": "I manifestanti mantengono l'accampamento di tende e tengono comizi fuori dal Tribunale costituzionale",
+   "seoTitle": "Raduno a Varsavia davanti al Tribunale costituzionale",
    "tea": {
-    "why": "I manifestanti si oppongono a quella che descrivono come la presa di controllo illegale e forzata del Tribunale Costituzionale da parte dell'attuale governo.",
-    "want": "Mantenere il loro campo di protesta e i raduni contro le azioni del governo riguardanti il potere giudiziario.",
-    "changed": "24 dicembre: Telewizja Republika e il proprietario del camion hanno fornito resoconti contrastanti riguardo all'acquisto di un camion che trasportava container residenziali nel luogo della protesta."
+    "why": "I manifestanti contestano le azioni del governo in merito al Tribunale costituzionale e alla sospensione di determinati funzionari.",
+    "want": "Chiedono la protezione del Tribunale costituzionale e hanno tentato di introdurre container residenziali per il riscaldamento invernale.",
+    "changed": "24 dic.: Un camion di consegna con container residenziali è stato controllato dalla polizia e dalle autorità municipali, portando a proteste simboliche tra cui il posizionamento di una tenda sopra un..."
    },
-   "summary": "Da settembre, i manifestanti hanno mantenuto un campo di protesta con tende e un palco davanti al Tribunale Costituzionale in viale Szucha a Varsavia. Organizzata con il coinvolgimento di gruppi come i club Gazeta Polska e sostenuta da Telewizja Republika e dai politici di Diritto e Giustizia, i partecipanti si oppongono a quella che definiscono la presa di controllo forzata del tribunale. Il sindaco di Varsavia ha rifiutato di estendere il permesso di protesta a causa di interruzioni del traffico, blocchi dell'accesso ai servizi di emergenza e reclami, ma il Tribunale Distrettuale di Varsavia e la Corte d'Appello hanno annullato il divieto, consentendo il raduno fino al 5 gennaio. La manifestazione ha visto raduni con figure di spicco dell'opposizione, insieme a controversie in corso che coinvolgono tentativi di consegnare container residenziali al sito e trasmissioni di vendite in loco.",
+   "summary": "Sostenitori dell'opposizione e di circoli mediatici di destra mantengono un accampamento di protesta durato settimane fuori dal Tribunale costituzionale a Varsavia, opponendosi a quella che definiscono la presa di potere forzata del tribunale da parte dell'attuale amministrazione. Organizzata in parte da gruppi come i club di Gazeta Polska e sostenuta da Telewizja Republika, la manifestazione comprende un accampamento di tende, un palco e frequenti interventi politici. Sebbene l'amministrazione comunale di Varsavia avesse inizialmente rifiutato di prorogare il permesso per il raduno a causa di disagi al traffico e lamentele, il tribunale distrettuale e la corte d'appello di Varsavia hanno ribaltato il divieto, consentendo all'assemblea di proseguire fino al 5 gennaio 2027. Di recente, i partecipanti hanno tentato di consegnare container residenziali per migliorare le condizioni invernali, provocando interventi di polizia e municipali.",
    "demands": [
-    "Difendere il Tribunale Costituzionale",
-    "Opporsi alla presa di controllo delle istituzioni giudiziarie da parte del governo"
+    "Proteggere il Tribunale costituzionale dalla presa di controllo del governo",
+    "Revocare la sospensione dei funzionari del Tribunale",
+    "Consentire l'installazione di container residenziali riscaldati per i manifestanti"
    ],
-   "response": "Il sindaco di Varsavia, Rafał Trzaskowski, ha inizialmente rifiutato di estendere il permesso di protesta, citando strade bloccate e interruzioni ai servizi di emergenza. A seguito delle sentenze giudiziarie che hanno annullato il divieto, la polizia e gli ispettori municipali hanno continuato a monitorare il sito, intervenendo riguardo ai tentativi di portare container residenziali sulla strada.",
+   "response": "Secondo fonti, le autorità comunali di Varsavia hanno inizialmente negato una proroga del permesso citando blocchi del traffico e problemi di accesso di emergenza, ma i tribunali hanno ribaltato il divieto. Polizia e servizi municipali hanno successivamente ispezionato e bloccato i tentativi di consegnare container residenziali al sito della protesta.",
    "updates": [
-    "Il comune di Varsavia ha rifiutato di estendere il permesso di protesta oltre il 30 novembre, citando interruzioni al traffico e ai servizi di emergenza.",
-    "Il Tribunale Distrettuale di Varsavia ha annullato il divieto del sindaco, consentendo alla protesta di continuare a seguito di un ricorso degli organizzatori.",
-    "La Corte d'Appello di Varsavia ha respinto un ricorso del sindaco della città contro la precedente sentenza del tribunale che consentiva la manifestazione.",
-    "Si è tenuto un raduno davanti al tribunale con figure dell'opposizione, tra cui Jarosław Kaczyński e Przemysław Czarnek.",
-    "Un camion che trasportava container residenziali è arrivato nel luogo della protesta, provocando controlli da parte della polizia e delle autorità municipali.",
-    "Sono emerse affermazioni contrastanti tra Telewizja Republika e il proprietario del camion riguardo all'acquisto del veicolo che trasportava i container al campo."
+    "Il tribunale distrettuale di Varsavia ha ribaltato il divieto della città di prorogare l'accampamento di protesta.",
+    "La corte d'appello di Varsavia ha respinto il ricorso della città, consentendo alla protesta di proseguire fino al 5 gennaio.",
+    "Politici tra cui Jarosław Kaczyński e Przemysław Czarnek hanno partecipato a un comizio presso l'accampamento.",
+    "I manifestanti hanno fatto un primo tentativo di portare container residenziali sul sito, ma il camion è partito dopo l'intervento delle autorità.",
+    "Un secondo tentativo di consegnare i container ha portato a ispezioni da parte di polizia, vigili del fuoco e supervisori edili comunali.",
+    "I manifestanti hanno posizionato simbolicamente una tenda sopra un veicolo della polizia durante una disputa sul camion di consegna dei container bloccato."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   },
   "pt": {
-   "title": "Manifestantes mantêm acampamento e realizam comícios em frente ao Tribunal Constitucional",
-   "seoTitle": "Comício em Varsóvia em frente ao Tribunal Constitucional",
+   "title": "Manifestantes mantêm acampamento de tendas e realizam comícios junto ao Tribunal Constitucional",
+   "seoTitle": "Comício em Varsóvia junto ao Tribunal Constitucional",
    "tea": {
-    "why": "Os manifestantes opõem-se ao que descrevem como a tomada ilegal e forçada do Tribunal Constitucional pelo atual governo.",
-    "want": "Manter o seu acampamento de protesto e os comícios contra as ações do governo relativas ao poder judicial.",
-    "changed": "24 de dezembro: A Telewizja Republika e o proprietário do camião apresentaram relatos contraditórios sobre a compra de um camião que transportava contentores residenciais para o local do protesto."
+    "why": "Os manifestantes contestam as ações do governo relativamente ao Tribunal Constitucional e à suspensão de determinados funcionários.",
+    "want": "Exigem a proteção do Tribunal Constitucional e tentaram introduzir contentores residenciais para o aquecimento de inverno.",
+    "changed": "24 dez.: Um camião de entrega com contentores residenciais foi fiscalizado pela polícia e pelas autoridades municipais, dando origem a protestos simbólicos que incluíram a colocação de uma tenda sobre um..."
    },
-   "summary": "Desde setembro, os manifestantes mantêm um acampamento de protesto com tendas e um palco em frente ao Tribunal Constitucional, na Avenida Szucha, em Varsóvia. Organizada com o envolvimento de grupos como os clubes Gazeta Polska e apoiada pela Telewizja Republika e por políticos do partido Lei e Justiça, os participantes opõem-se ao que denominam a tomada forçada do tribunal. O presidente da câmara de Varsóvia recusou-se a prolongar a autorização de protesto devido a perturbações no trânsito, bloqueio do acesso aos serviços de emergência e queixas, mas o Tribunal Distrital de Varsóvia e o Tribunal de Recurso anularam a proibição, permitindo a reunião até 5 de janeiro. A manifestação contou com comícios com figuras proeminentes da oposição, juntamente com controvérsias em curso envolvendo tentativas de entrega de contentores residenciais no local e transmissões de vendas no local.",
+   "summary": "Apoiantes da oposição e de círculos mediáticos de direita mantêm um acampamento de protesto com várias semanas de duração junto ao Tribunal Constitucional em Varsóvia, opondo-se ao que designam como a tomada pela força do tribunal por parte da atual administração. Organizada em parte por grupos como os clubes Gazeta Polska e apoiada pela Telewizja Republika, a manifestação inclui um acampamento de tendas, um palco e frequentes discursos políticos. Embora a administração municipal de Varsóvia tenha inicialmente recusado prolongar a autorização para a concentração devido a perturbações no trânsito e queixas, o Tribunal Distrital e o Tribunal da Relação de Varsóvia anularam a proibição, permitindo que a concentração continuasse até 5 de janeiro de 2027. Recentemente, os participantes tentaram entregar contentores residenciais para melhorar as condições de inverno, o que motivou intervenções policiais e municipais.",
    "demands": [
-    "Defender o Tribunal Constitucional",
-    "Opor-se à tomada das instituições judiciais pelo governo"
+    "Proteger o Tribunal Constitucional da tomada de controlo pelo governo",
+    "Reverter a suspensão de funcionários do Tribunal",
+    "Permitir a instalação de contentores residenciais aquecidos para os manifestantes"
    ],
-   "response": "O presidente da câmara de Varsóvia, Rafał Trzaskowski, recusou inicialmente prolongar a autorização de protesto, citando ruas bloqueadas e perturbações nos serviços de emergência. Após as decisões judiciais que anularam a proibição, a polícia e os inspetores municipais continuaram a monitorizar o local, intervindo nas tentativas de levar contentores residenciais para a estrada.",
+   "response": "Segundo fontes, as autoridades municipais de Varsóvia negaram inicialmente uma prorrogação da licença invocando bloqueios de trânsito e problemas de acesso de emergência, mas os tribunais anularam a proibição. Posteriormente, a polícia e os serviços municipais inspecionaram e bloquearam as tentativas de entregar contentores residenciais no local do protesto.",
    "updates": [
-    "O município de Varsóvia recusou-se a prolongar a autorização de protesto para além de 30 de novembro, citando perturbações no trânsito e nos serviços de emergência.",
-    "O Tribunal Distrital de Varsóvia anulou a proibição do presidente da câmara, permitindo que o protesto continuasse após um recurso dos organizadores.",
-    "O Tribunal de Recurso de Varsóvia rejeitou um recurso do presidente da câmara da cidade contra a decisão judicial anterior que permitia a manifestação.",
-    "Realizou-se um comício em frente ao tribunal com figuras da oposição, incluindo Jarosław Kaczyński e Przemysław Czarnek.",
-    "Um camião que transportava contentores residenciais chegou ao local do protesto, provocando verificações por parte da polícia e das autoridades municipais.",
-    "Surgiram alegações contraditórias entre a Telewizja Republika e o proprietário do camião sobre a compra do veículo que transportava os contentores para o acampamento."
+    "O Tribunal Distrital de Varsóvia anulou a proibição municipal de prolongar o acampamento de protesto.",
+    "O Tribunal da Relação de Varsóvia rejeitou o recurso da cidade, permitindo que o protesto continue até 5 de janeiro.",
+    "Políticos como Jarosław Kaczyński e Przemysław Czarnek participaram num comício no acampamento.",
+    "Os manifestantes fizeram uma primeira tentativa de levar contentores residenciais para o local, mas o camião partiu após a intervenção das autoridades.",
+    "Uma segunda tentativa de entrega de contentores levou a inspeções por parte da polícia, bombeiros e supervisores de construção municipais.",
+    "Os manifestantes colocaram simbolicamente uma tenda sobre um veículo policial durante uma disputa sobre o camião de entrega de contentores bloqueado."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   },
   "nl": {
-   "title": "Betogers houden tentenkamp in stand en houden bijeenkomsten buiten het Constitutioneel Tribunaal",
-   "seoTitle": "Bijeenkomst in Warschau buiten Constitutioneel Tribunaal",
+   "title": "Demonstranten handhaven tentenkamp en houden bijeenkomsten buiten het Constitutioneel Tribunaal",
+   "seoTitle": "Demonstratie in Warschau bij het Constitutioneel Tribunaal",
    "tea": {
-    "why": "Betogers maken bezwaar tegen wat zij omschrijven als de onrechtmatige en gedwongen overname van het Constitutioneel Tribunaal door de huidige regering.",
-    "want": "Hun protestkamp en bijeenkomsten tegen de acties van de regering met betrekking tot de rechterlijke macht in stand houden.",
-    "changed": "24 december: Telewizja Republika en de eigenaar van de vrachtwagen boden tegenstrijdige verslagen over de aankoop van een vrachtwagen die wooncontainers naar de protestlocatie bracht."
+    "why": "Demonstranten maken bezwaar tegen het optreden van de regering met betrekking tot het Constitutioneel Tribunaal en de schorsing van bepaalde functionarissen.",
+    "want": "Zij eisen de bescherming van het Constitutioneel Tribunaal en hebben geprobeerd wooncontainers te brengen voor winterse warmte.",
+    "changed": "24 dec.: Een vrachtwagen met wooncontainers werd gecontroleerd door de politie en de gemeentelijke autoriteiten, wat leidde tot symbolische protesten, waaronder het plaatsen van een tent over een..."
    },
-   "summary": "Sinds september houden demonstranten een protestkamp met tenten en een podium buiten het Constitutioneel Tribunaal aan de Szucha-laan in Warschau. Georganiseerd met betrokkenheid van groepen zoals Gazeta Polska-clubs en gesteund door Telewizja Republika en politici van Recht en Rechtvaardigheid, verzetten deelnemers zich tegen wat zij de gedwongen overname van het tribunaal noemen. De burgemeester van Warschau weigerde de protestvergunning te verlengen vanwege verkeershinder, geblokkeerde toegang voor hulpdiensten en klachten, maar de districtsrechtbank van Warschau en het hof van beroep vernietigden het verbod, waardoor de bijeenkomst tot 5 januari was toegestaan. De demonstratie omvatte bijeenkomsten met prominente oppositiefiguren, naast aanhoudende controverses over pogingen om wooncontainers naar de locatie te brengen en verkoopuitzendingen ter plaatse.",
+   "summary": "Aanhangers van de oppositie en rechts-oriënteerde mediakringen onderhouden al wekenlang een protestkamp buiten het Constitutioneel Tribunaal in Warschau, als verzet tegen wat zij een gedwongen overname van de rechtbank door de huidige administratie noemen. De demonstratie, deels georganiseerd door groepen zoals de Gazeta Polska-clubs en gesteund door Telewizja Republika, omvat een tentenkamp, een podium en frequente politieke toespraken. Hoewel het stadsbestuur van Warschau aanvankelijk weigerde de vergunning voor de bijeenkomst te verlengen vanwege verkeershinder en klachten, hebben de districtsrechtbank en het gerechtshof van Warschau het verbod vernietigd, waardoor de bijeenkomst mag doorgaan tot 5 januari 2027. Onlangs probeerden deelnemers wooncontainers af te leveren om de winterse omstandigheden te verbeteren, wat leidde tot ingrijpen door de politie en de gemeente.",
    "demands": [
-    "Het Constitutioneel Tribunaal verdedigen",
-    "Zich verzetten tegen de overname van rechterlijke instellingen door de regering"
+    "Het Constitutioneel Tribunaal beschermen tegen een overname door de regering",
+    "De schorsing van tribunaalfunctionarissen terugdraaien",
+    "De installatie van verwarmde wooncontainers voor demonstranten toestaan"
    ],
-   "response": "De burgemeester van Warschau, Rafał Trzaskowski, weigerde aanvankelijk de protestvergunning te verlengen, onder verwijzing naar geblokkeerde straten en verstoring van hulpdiensten. Na rechterlijke uitspraken die het verbod vernietigden, zijn de politie en gemeentelijke inspecteurs de locatie blijven controleren en hebben zij ingegrepen bij pogingen om wooncontainers op de weg te brengen.",
+   "response": "Volgens bronnen weigerden de stadsautoriteiten van Warschau aanvankelijk een vergunningsverlenging onder verwijzing naar verkeersblokkades en problemen met de noodevacuatie, maar de rechtbanken vernietigden het verbod. Politie en gemeentelijke diensten inspecteerden en blokkeerden vervolgens pogingen om wooncontainers af te leveren bij de protestlocatie.",
    "updates": [
-    "De gemeente Warschau weigerde de protestvergunning na 30 november te verlengen, onder verwijzing naar verkeershinder en verstoring van hulpdiensten.",
-    "De districtsrechtbank van Warschau vernietigde het verbod van de burgemeester, waardoor het protest kon worden voortgezet na een beroep van de organisatoren.",
-    "Het hof van beroep van Warschau wees een beroep van de burgemeester tegen de eerdere rechterlijke uitspraak die de demonstratie toestond af.",
-    "Er werd een bijeenkomst gehouden buiten het tribunaal met oppositiefiguren, waaronder Jarosław Kaczyński en Przemysław Czarnek.",
-    "Een vrachtwagen met wooncontainers arriveerde op de protestlocatie, wat leidde tot controles door de politie en gemeentelijke autoriteiten.",
-    "Er ontstonden tegenstrijdige beweringen tussen Telewizja Republika en de eigenaar van de vrachtwagen over de aankoop van het voertuig dat de containers naar het kamp vervoerde."
+    "De districtsrechtbank van Warschau vernietigde het verbod van de stad op de verlenging van het protestkamp.",
+    "Het gerechtshof van Warschau verwierp het beroep van de stad, waardoor het protest kan doorgaan tot 5 januari.",
+    "Politici onder wie Jarosław Kaczyński en Przemysław Czarnek woonden een bijeenkomst bij in het kamp.",
+    "Demonstranten deden een eerste poging om wooncontainers naar de locatie te brengen, maar de vrachtwagen vertrok nadat autoriteiten hadden ingegrepen.",
+    "Een tweede poging om containers af te leveren leidde tot inspecties door de politie, brandweer en gemeentelijke bouwtoezichthouders.",
+    "Demonstranten plaatsten symbolisch een tent over een politievo voertuig tijdens een conflict over de geblokkeerde vrachtwagen met containers."
    ],
    "conflicts": [],
-   "numbers": {}
+   "numbers": {
+    "crowd": "doliczyłem się 25 osób"
+   }
   }
  }
 }
