@@ -35,6 +35,9 @@ export function toCloudflareRedirects(redirects: VercelRedirect[]): { text: stri
   // The groups never overlap: patterns are the old /<cc>/... city URLs and the clean-URL rules.
   const fixed: string[] = [...CLEAN_URLS_FIXED, ...RETIRED_FIXED];
   const patterns: string[] = [...RETIRED_PATTERNS];
+  // Cloudflare refuses the whole deploy over one repeated path (error 100324, 25 Dec 2026):
+  // vercel.json and the merged events can both list a page, so the first rule is kept.
+  const seen = new Set([...fixed, ...patterns].map((l) => l.split(' ')[0]));
   for (const r of redirects) {
     // Host-based rules (protesttracker.vercel.app → the real domain) only mean something on Vercel.
     if (r.has) continue;
@@ -56,6 +59,8 @@ export function toCloudflareRedirects(redirects: VercelRedirect[]): { text: stri
       for (const p of destination.match(/:\w+/g) ?? []) {
         if (!params.includes(p)) throw new Error(`redirect ${r.source}: ${p} is not in the source`);
       }
+      if (seen.has(source)) continue;
+      seen.add(source);
       const line = `${source} ${destination} 308`;
       if (line.length > LIMITS.lineLength) throw new Error(`redirect ${r.source}: line longer than ${LIMITS.lineLength}`);
       (params.length ? patterns : fixed).push(line);

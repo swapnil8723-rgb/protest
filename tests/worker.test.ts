@@ -9,7 +9,9 @@ import worker from '../worker/index.ts';
 import * as inbox from '../worker/inbox.ts';
 import { tick } from '../worker/tick.ts';
 import type { D1Database, D1PreparedStatement, Env } from '../worker/types.ts';
-import { toCloudflareRedirects } from '../scripts/redirects.ts';
+import { mergedRedirects, toCloudflareRedirects } from '../scripts/redirects.ts';
+import { TRANSLATE_TO } from '../pipeline/config.ts';
+import { loadEvents } from '../pipeline/store.ts';
 
 /** D1's API over node:sqlite, with the real schema. */
 function fakeD1(): D1Database {
@@ -200,4 +202,15 @@ test('_redirects: every vercel.json redirect is copied as a 308, lang groups wri
   assert.throws(() => toCloudflareRedirects([{ source: '/a', destination: '/b', permanent: false }]), /permanent/);
   assert.throws(() => toCloudflareRedirects([{ source: '/:a(x|y)/:b(z|w)', destination: '/c', permanent: true }]), /more than one/);
   assert.throws(() => toCloudflareRedirects([{ source: '/a', destination: '/:x', permanent: true }]), /not in the source/);
+});
+
+test('_redirects: with the real merged events, no path is listed twice (Cloudflare rejects the deploy)', () => {
+  const listed = JSON.parse(fs.readFileSync('vercel.json', 'utf8')).redirects;
+  const merged = mergedRedirects(loadEvents(), TRANSLATE_TO.map((l) => l.code), () => 'x');
+  const paths = toCloudflareRedirects([...listed, ...merged]).text.trim().split('\n').map((l) => l.split(' ')[0]);
+  assert.equal(new Set(paths).size, paths.length);
+  // The rule that comes first wins, as it did when Cloudflare read both.
+  const twice = [{ source: '/a', destination: '/b', permanent: true }, { source: '/a', destination: '/c', permanent: true }];
+  assert.match(toCloudflareRedirects(twice).text, /^\/a \/b 308$/m);
+  assert.doesNotMatch(toCloudflareRedirects(twice).text, /\/a \/c/);
 });
