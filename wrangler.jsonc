@@ -11,8 +11,10 @@
     // Same URLs as Vercel's cleanUrls + trailingSlash:false: /today serves today.html,
     // /today/ and /today.html redirect to /today.
     "html_handling": "drop-trailing-slash",
-    "not_found_handling": "404-page",
-    // Only the API runs code; every other request is a free static-asset request.
+    // "none": a URL with no file runs worker/missing.ts, which redirects removed translations
+    // to English and serves the 404 page. "404-page" would answer browsers before that code.
+    "not_found_handling": "none",
+    // Only the API and missing URLs run code; every page that exists is a free static-asset request.
     "run_worker_first": ["/api/*"]
   },
   "d1_databases": [

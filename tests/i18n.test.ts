@@ -1,15 +1,14 @@
 // Languages: the pipeline's translation step and the site's language helpers.
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import test from 'node:test';
 import type { Ai } from '../pipeline/ai.ts';
 import { newEvent } from '../pipeline/events.ts';
 import { resolvePlace } from '../pipeline/geo.ts';
-import { englishHash, needsTranslation, toEventText, translate } from '../pipeline/translate.ts';
+import { englishHash, needsTranslation, toEventText, translate, wantedLangs } from '../pipeline/translate.ts';
 import type { ProtestEvent } from '../pipeline/types.ts';
 import { basePath, fmtDate, href, inCountry, langOf, useT } from '../src/i18n/index.ts';
 import en from '../src/i18n/en.ts';
-import hi from '../src/i18n/hi.ts';
-import mr from '../src/i18n/mr.ts';
 import es from '../src/i18n/es.ts';
 import fr from '../src/i18n/fr.ts';
 import de from '../src/i18n/de.ts';
@@ -17,7 +16,8 @@ import it from '../src/i18n/it.ts';
 import pt from '../src/i18n/pt.ts';
 import nl from '../src/i18n/nl.ts';
 import { howContent } from '../src/i18n/how.ts';
-import { loc } from '../src/i18n/event.ts';
+import { hasLang, loc } from '../src/i18n/event.ts';
+import { isHidden, isQuiet } from '../pipeline/trim.ts';
 import { infoContent } from '../src/i18n/pages.ts';
 
 function liveEvent(): ProtestEvent {
@@ -53,7 +53,7 @@ test('translation: lines up with the English or is dropped', () => {
 });
 
 test('translation: runs once per English version, keeps good languages', async () => {
-  const e = liveEvent();
+  const e = { ...liveEvent(), publishers: 5 }; // enough newsrooms for every language
   const events = new Map([[e.id, e]]);
   let calls = 0;
   const asked: string[][] = [];
@@ -61,7 +61,7 @@ test('translation: runs once per English version, keeps good languages', async (
   assert.equal(needsTranslation(e), true);
   await translate(ai, events, () => {});
   assert.equal(calls, 2); // one call for every language, one retry for the language that did not line up
-  assert.deepEqual(asked[0].sort(), ['de', 'es', 'fr', 'it', 'nl', 'pt']); // new events: no Hindi or Marathi (owner, 11 Nov 2026)
+  assert.deepEqual(asked[0].sort(), ['de', 'es', 'fr', 'it', 'nl', 'pt']); // no Hindi or Marathi
   assert.ok(e.i18n?.fr && e.i18n.it && e.i18n.pt && e.i18n.nl);
   assert.equal(e.i18n?.hi, undefined);
   assert.equal(e.i18n?.de, undefined); // still misaligned after the retry: German page stays English
@@ -79,53 +79,80 @@ test('translation: runs once per English version, keeps good languages', async (
   assert.equal(needsTranslation(e), true);
 });
 
-test('translation: Hindi/Marathi stay where they were, old pages never lose their text', async () => {
-  const now = Date.parse('2026-11-20T00:00:00Z');
-  // An October event that already had Hindi, wrapped up long ago.
-  const old = liveEvent();
-  Object.assign(old, { firstSeenAt: '2026-10-05T08:00:00Z', publishedAt: '2026-10-05T09:00:00Z', lastReportAt: '2026-10-06T08:00:00Z', isOngoing: false, status: 'ended' });
-  old.i18n = { of: 'older-english', at: '2026-10-06T00:00:00Z', hi: toEventText(old, card())!, fr: toEventText(old, card({ title: 'Ancien titre' }))! };
-  const { wantedLangs } = await import('../pipeline/translate.ts');
-  assert.deepEqual(wantedLangs(old, now).map((l) => l.code), ['hi', 'es', 'fr', 'de']); // keeps Hindi; no Italian/Portuguese/Dutch for the archive
-  // The same event while it is still live gets the new languages too.
-  assert.deepEqual(wantedLangs({ ...old, isOngoing: true }, now).map((l) => l.code), ['hi', 'es', 'fr', 'de', 'it', 'pt', 'nl']);
+test('translation: only languages spoken there, or all for a big event; old pages keep their text', async () => {
+  const now = Date.parse('2026-12-26T00:00:00Z');
+  const codes = (e: ProtestEvent) => wantedLangs(e, now).map((l) => l.code);
+  const at = (country: string, publishers: number, over: object = {}) => {
+    const e = liveEvent();
+    return Object.assign(e, { firstSeenAt: '2026-12-25T08:00:00Z', publishedAt: '2026-12-25T09:00:00Z', lastReportAt: '2026-12-25T08:00:00Z', publishers, place: { ...e.place, country } }, over);
+  };
+  assert.deepEqual(codes(at('in', 2)), []);
+  assert.equal(needsTranslation(at('in', 2), now), false); // no language wanted → no AI call
+  assert.deepEqual(codes(at('ch', 2)), ['fr', 'de', 'it']);
+  assert.deepEqual(codes(at('be', 4)), ['fr', 'de', 'nl']);
+  assert.deepEqual(codes(at('in', 5)), ['es', 'fr', 'de', 'it', 'pt', 'nl']);
 
-  // The English changed and French comes back misaligned: the old French stays up (marked missing), Hindi updates.
+  // An October event with French and Hindi on file: French stays up to date, Hindi is left alone.
+  const old = at('in', 2, { firstSeenAt: '2026-10-05T08:00:00Z', publishedAt: '2026-10-05T09:00:00Z', lastReportAt: '2026-10-06T08:00:00Z', isOngoing: false, status: 'ended' });
+  old.i18n = { of: 'older-english', at: '2026-10-06T00:00:00Z', hi: toEventText(old, card())!, fr: toEventText(old, card({ title: 'Ancien titre' }))! };
+  assert.deepEqual(codes(old), ['fr']);
   const asked: string[][] = [];
-  const ai = { name: 'fake', calls: 0, async json(_t: string, _s: string, _p: string, schema: any) { asked.push(Object.keys(schema.properties)); return { hi: card({ title: 'नया शीर्षक' }), es: card(), fr: card({ updates: [] }), de: card() } as any; } } as unknown as Ai;
+  const ai = { name: 'fake', calls: 0, async json(_t: string, _s: string, _p: string, schema: any) { asked.push(Object.keys(schema.properties)); return { fr: card({ updates: [] }) } as any; } } as unknown as Ai;
   await translate(ai, new Map([[old.id, old]]), () => {});
-  assert.deepEqual(asked[0].sort(), ['de', 'es', 'fr', 'hi']);
-  assert.equal(old.i18n?.hi?.title, 'नया शीर्षक');
-  assert.equal(old.i18n?.fr?.title, 'Ancien titre'); // kept: /fr/p/... must not turn into a 404
-  assert.deepEqual(old.i18n?.missing, ['fr']); // ...and asked for again next run
-  assert.equal(old.i18n?.of, englishHash(old));
+  assert.deepEqual(asked[0], ['fr']);
+  assert.equal(old.i18n?.fr?.title, 'Ancien titre'); // a misaligned answer never takes a page down
+  assert.deepEqual(old.i18n?.missing, ['fr']); // ...and it is asked for again next run
+  assert.ok(old.i18n?.hi);
+});
+
+test('trim: taken-down translations, hidden pages and quiet events', () => {
+  const list = JSON.parse(fs.readFileSync('pipeline/trimmed.json', 'utf8'));
+  const lang = Object.keys(list.translations).find((l) => list.translations[l].length)! as 'de';
+  const e = liveEvent();
+  e.slug = list.translations[lang][0];
+  e.i18n = { of: 'x', at: '', [lang]: toEventText(e, card())! };
+  assert.equal(hasLang(e, lang), false);
+  assert.equal(hasLang(e, 'en'), true);
+  assert.equal(hasLang({ ...e, slug: 'some-other-event' }, lang), true);
+  assert.ok(!wantedLangs({ ...e, publishers: 9 }).some((l) => l.code === lang)); // not translated again either
+
+  const h = Object.assign(liveEvent(), { slug: list.hidden[0], publishers: 2, isOngoing: false });
+  assert.equal(isHidden(h), true);
+  assert.equal(isHidden({ ...h, publishers: 3 }), false); // a third newsroom brings it back
+  assert.equal(isHidden({ ...h, isOngoing: true }), false);
+
+  const now = Date.parse('2026-12-25T00:00:00Z');
+  const q = Object.assign(liveEvent(), { isOngoing: false, status: 'ended', lastReportAt: '2026-12-01T00:00:00Z' });
+  assert.equal(isQuiet(q, now), true);
+  assert.equal(isQuiet({ ...q, lastReportAt: '2026-12-20T00:00:00Z' }, now), false);
+  assert.equal(isQuiet({ ...q, status: 'scheduled' }, now), false);
 });
 
 test('site: localized event keeps facts, numbers and the English figure phrasing', () => {
   const e = liveEvent();
-  e.i18n = { of: 'x', at: '2026-10-06T00:00:00Z', hi: toEventText(e, card())! };
-  const h = loc(e, 'hi');
+  e.i18n = { of: 'x', at: '2026-10-06T00:00:00Z', fr: toEventText(e, card())! };
+  const h = loc(e, 'fr');
   assert.equal(h.title, 'पुणे में किसानों का मार्च');
   assert.equal(h.numbers.crowd!.value, 100);
   assert.equal(h.numbers.crowd!.en, 'hundreds of farmers'); // drives "100+" instead of an exact 100
   assert.deepEqual(h.updates[0].sources, [1]);
-  assert.equal(loc(e, 'mr'), e); // no Marathi yet → English
+  assert.equal(loc(e, 'de'), e); // no German yet → English
 });
 
 test('site: URLs, prefixes and country phrases', () => {
-  assert.equal(langOf('/hi/today'), 'hi');
+  assert.equal(langOf('/fr/today'), 'fr');
+  assert.equal(langOf('/hi/today'), 'en'); // retired: redirects to English
   assert.equal(langOf('/today'), 'en');
-  assert.equal(langOf('/hi.html'), 'hi');
+  assert.equal(langOf('/fr.html'), 'fr');
   assert.equal(langOf('/de'), 'de');
   assert.equal(langOf('/city/in/maharashtra/pune'), 'en');
   assert.equal(href('de', '/'), '/de');
   assert.equal(href('fr', '/p/x'), '/fr/p/x');
-  assert.equal(basePath('/mr/country/india'), '/country/india');
+  assert.equal(basePath('/nl/country/india'), '/country/india');
   assert.equal(inCountry('us', 'en', 'United States'), 'in the United States');
   assert.equal(inCountry('us', 'fr', 'United States'), 'aux États-Unis');
   assert.equal(inCountry('in', 'fr', 'India'), 'en Inde');
   assert.equal(inCountry('gb', 'de', 'United Kingdom'), 'im Vereinigten Königreich');
-  assert.equal(inCountry('in', 'hi', 'India'), 'भारत में');
   assert.equal(inCountry('nl', 'en', 'Netherlands'), 'in the Netherlands');
   assert.equal(inCountry('nl', 'fr', 'Netherlands'), 'aux Pays-Bas');
   assert.equal(inCountry('it', 'fr', 'Italy'), 'en Italie');
@@ -142,15 +169,14 @@ test('site: URLs, prefixes and country phrases', () => {
   assert.equal(inCountry('lb', 'fr', 'Lebanon'), 'au Liban');
   assert.equal(inCountry('iq', 'de', 'Iraq'), 'im Irak');
   assert.equal(inCountry('ps', 'fr', 'Palestine'), 'en Palestine'); // not "Territoires palestiniens"
-  assert.equal(inCountry('ps', 'hi', 'Palestine'), 'फ़िलिस्तीन में');
-  assert.match(fmtDate('2026-10-04', 'hi'), /4/);
+  assert.match(fmtDate('2026-10-04', 'fr'), /4/);
   assert.equal(useT('es')('today.count', { n: 1 }), '1 protesta');
   assert.equal(useT('es')('today.count', { n: 3 }), '3 protestas');
 });
 
 test('dictionaries: every language has every key, placeholders match', () => {
   const ph = (v: unknown) => [...JSON.stringify(v).matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(',');
-  for (const [name, d] of Object.entries({ hi, mr, es, fr, de, it, pt, nl })) {
+  for (const [name, d] of Object.entries({ es, fr, de, it, pt, nl })) {
     for (const k of Object.keys(en) as (keyof typeof en)[]) {
       assert.ok(k in d, `${name} is missing ${k}`);
       // A translation may drop {country} for {in} (or the reverse) but no other placeholder.
@@ -164,7 +190,7 @@ test('about and privacy: every language has the same sections and links', () => 
   const ph = (v: unknown) => [...new Set([...JSON.stringify(v).matchAll(/{(w+)}/g)].map((m) => m[1]))].sort().join(',');
   for (const page of ['about', 'privacy'] as const) {
     const base = infoContent(page, 'en');
-    for (const lang of ['hi', 'mr', 'es', 'fr', 'de', 'it', 'pt', 'nl'] as const) {
+    for (const lang of ['es', 'fr', 'de', 'it', 'pt', 'nl'] as const) {
       const c = infoContent(page, lang);
       assert.deepEqual(c.sections.map((x) => x.id), base.sections.map((x) => x.id), `${lang} ${page} sections`);
       base.sections.forEach((b, i) => {
@@ -181,7 +207,7 @@ test('about and privacy: every language has the same sections and links', () => 
 
 test('method page: every language has the same steps, stickers and rules', () => {
   const base = howContent('en');
-  for (const lang of ['hi', 'mr', 'es', 'fr', 'de', 'it', 'pt', 'nl'] as const) {
+  for (const lang of ['es', 'fr', 'de', 'it', 'pt', 'nl'] as const) {
     const h = howContent(lang);
     for (const k of ['steps', 'vibes', 'confidence', 'reader', 'rules', 'credits'] as const) assert.equal(h[k].length, base[k].length, `${lang} ${k}`);
     assert.deepEqual(h.vibes.map((v) => v[1]), base.vibes.map((v) => v[1]), `${lang} sticker classes`);

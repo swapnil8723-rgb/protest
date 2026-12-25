@@ -54,8 +54,8 @@ workflow if no run started in the last 150 minutes. It needs one Vercel env var:
 Settings → Developer settings → Fine-grained tokens → only this repo → Actions: Read and write).
 
 ## Languages
-English, हिन्दी, मराठी, Español, Français, Deutsch. Interface text lives in `src/i18n/`; protest cards are translated by the
-pipeline (one AI call per changed card, all five languages at once) from the already-checked English. A card shows in
+English, Español, Français, Deutsch, Italiano, Português, Nederlands (Hindi and Marathi were removed on 25 Dec 2026). Interface text lives in `src/i18n/`; protest cards are translated by the
+pipeline (one AI call per changed card, only into languages worth it: `pipeline/trim.ts`) from the already-checked English. A card shows in
 English on a language page until its translation exists. Add a language: a dictionary in `src/i18n/`, an entry in
 `LANGS`/`LANG_INFO`, `pipeline/config.ts` `TRANSLATE_TO`, and `src/i18n/how.ts`.
 

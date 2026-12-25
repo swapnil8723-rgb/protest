@@ -1,9 +1,11 @@
 // An event in the page language: the pipeline's translation laid over the English,
 // so components keep reading e.title, e.tea... Untranslated events stay English.
 import type { ProtestEvent } from '../../pipeline/types.ts';
+import { isTrimmed } from '../../pipeline/trim.ts';
 import type { Lang } from './index.ts';
 
-export const hasLang = (e: ProtestEvent, lang: Lang) => lang === 'en' || !!e.i18n?.[lang];
+/** Is there a page for this event in this language? (Taken-down ones redirect to English.) */
+export const hasLang = (e: ProtestEvent, lang: Lang) => lang === 'en' || (!!e.i18n?.[lang] && !isTrimmed(e, lang));
 
 export function loc(e: ProtestEvent, lang: Lang): ProtestEvent {
   if (lang === 'en') return e;

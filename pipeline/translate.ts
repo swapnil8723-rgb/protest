@@ -7,6 +7,7 @@ import type { Ai } from './ai.ts';
 import { OverBudget, Pending } from './ai.ts';
 import { RULES, TRANSLATE_TO } from './config.ts';
 import { SYSTEM, translatePrompt, translateSchema, type TranslatedCard } from './prompts.ts';
+import { isTrimmed, worthTranslating } from './trim.ts';
 import type { EventText, ProtestEvent, TransLang } from './types.ts';
 import { nowIso, pool, sha } from './util.ts';
 
@@ -43,16 +44,17 @@ const MAX_TRIES = 3;
 /** Shown on the site and not yet (fully) translated from its current English. */
 export const needsTranslation = (e: ProtestEvent, now = Date.now()) =>
   e.published && !!e.slug && (e.stage === 'live' || e.origin === 'reader') &&
-  (e.i18n?.of !== englishHash(e) || (absent(e, now).length > 0 && (e.i18n.tries ?? 1) < MAX_TRIES));
+  wantedLangs(e, now).length > 0 && (e.i18n?.of !== englishHash(e) || (absent(e, now).length > 0 && (e.i18n.tries ?? 1) < MAX_TRIES));
 
 type Target = (typeof TRANSLATE_TO)[number];
 const has = (e: ProtestEvent, l: Target) => !!e.i18n?.[l.code];
 /** Live, upcoming or reported in the last week: worth a newly added language. */
 const current = (e: ProtestEvent, now: number) => e.isOngoing || e.status === 'scheduled' || now - Date.parse(e.lastReportAt || e.firstSeenAt) < 7 * 864e5;
 
-/** The languages this event is translated into (see TRANSLATE_TO: legacy and since). */
+/** The languages this event is translated into (owner, 25 Dec 2026): those it
+ *  already has, unless taken down; new ones only where the language is spoken or the event is big. */
 export const wantedLangs = (e: ProtestEvent, now = Date.now()) =>
-  TRANSLATE_TO.filter((l) => has(e, l) || (!l.legacy && (!l.since || (e.publishedAt ?? e.firstSeenAt) >= l.since || current(e, now))));
+  TRANSLATE_TO.filter((l) => !isTrimmed(e, l.code) && (has(e, l) || (worthTranslating(e, l.code) && (!l.since || (e.publishedAt ?? e.firstSeenAt) >= l.since || current(e, now)))));
 
 /** Wanted languages with no translation of the current English yet (never made, or kept from
  *  an older English after a failed retry, see `missing`). */
@@ -142,7 +144,7 @@ export async function translate(ai: Ai, events: Map<string, ProtestEvent>, log: 
     // answer does not line up keeps its previous text (marked missing, so it is asked again)
     // instead of losing its page: dropping it turned live /hi/p/... URLs into 404s.
     const next: NonNullable<ProtestEvent['i18n']> = again ? { ...e.i18n!, at: nowIso(), tries: (e.i18n!.tries ?? 1) + 1 } : { ...e.i18n, of: hash, at: nowIso(), tries: 1 };
-    const missing = new Set<TransLang>(again ? (e.i18n!.missing ?? []).filter((c) => !codes.includes(c)) : []);
+    const missing = new Set<TransLang>(again ? (e.i18n!.missing ?? []).filter((c) => !(codes as string[]).includes(c)) : []);
     const bad: string[] = [];
     for (const code of codes) {
       const text = toEventText(e, out?.[code]);

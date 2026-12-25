@@ -4,6 +4,7 @@ import { activeCountries, cities, COUNTRIES, HUBS, verified as events } from '..
 import { stories } from '../lib/stories';
 import { href, LANGS, type Lang } from '../i18n';
 import { hasLang } from '../i18n/event';
+import { isHidden } from '../../pipeline/trim.ts';
 import { INFO_UPDATED } from '../i18n/pages';
 
 export const getStaticPaths: GetStaticPaths = () => [{ params: { name: 'pages' } }, ...COUNTRIES.map((c) => ({ params: { name: c.slug } }))];
@@ -29,7 +30,8 @@ export const GET: APIRoute = ({ params }) => {
       stories.map((s) => url(`/story/${s.slug}`, s.updatedAt, undefined, ['en'])).join('');
   } else {
     const c = COUNTRIES.find((x) => x.slug === params.name)!;
-    body = events.filter((e) => e.place.country === c.iso).map((e) => url(`/p/${e.slug}`, e.updatedAt, `/cards/${e.slug}-og.png`, LANGS.filter((l) => hasLang(e, l)))).join('');
+    // Hidden pages are noindex (pipeline/trim.ts): Google flags those in a sitemap.
+    body = events.filter((e) => e.place.country === c.iso && !isHidden(e)).map((e) => url(`/p/${e.slug}`, e.updatedAt, `/cards/${e.slug}-og.png`, LANGS.filter((l) => hasLang(e, l)))).join('');
     for (const [key, list] of cities) if (key.startsWith(c.iso + '/')) body += url(`/city/${key}`, newest(list));
   }
   return new Response(

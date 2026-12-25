@@ -139,24 +139,24 @@ export const LIMITS = {
 };
 
 /** Languages the site is published in besides English (src/i18n has the interface text).
- *  legacy: kept up to date only on events that already have it (owner, 11 Nov 2026: Hindi and
- *  Marathi brought 3 search impressions in 36 days), so no live page loses its text.
+ *  Hindi and Marathi were taken off on 25 Dec 2026 (54 visits in two months; pipeline/trim.ts).
+ *  Which of these an event gets: worthTranslating() in pipeline/trim.ts.
  *  since: added that day; events reported before it get the language only while they are live,
  *  upcoming or in the news (translating the whole archive would use the AI calls publishing needs). */
 export const TRANSLATE_TO = [
-  { code: 'hi', name: 'Hindi', note: 'Devanagari script, neutral standard Hindi as in Hindi newspapers', legacy: true, since: '' },
-  { code: 'mr', name: 'Marathi', note: 'Devanagari script, standard Marathi as in Marathi newspapers', legacy: true, since: '' },
-  { code: 'es', name: 'Spanish', note: 'neutral international Spanish', legacy: false, since: '' },
-  { code: 'fr', name: 'French', note: 'standard French with French typography (space before : ; ? !)', legacy: false, since: '' },
-  { code: 'de', name: 'German', note: 'standard German', legacy: false, since: '' },
-  { code: 'it', name: 'Italian', note: 'standard Italian as in Italian newspapers', legacy: false, since: '2026-11-11' },
-  { code: 'pt', name: 'Portuguese', note: 'European Portuguese as in Portuguese newspapers (not Brazilian)', legacy: false, since: '2026-11-11' },
-  { code: 'nl', name: 'Dutch', note: 'standard Dutch as in Dutch newspapers', legacy: false, since: '2026-11-11' },
+  { code: 'es', name: 'Spanish', note: 'neutral international Spanish', since: '' },
+  { code: 'fr', name: 'French', note: 'standard French with French typography (space before : ; ? !)', since: '' },
+  { code: 'de', name: 'German', note: 'standard German', since: '' },
+  { code: 'it', name: 'Italian', note: 'standard Italian as in Italian newspapers', since: '2026-11-11' },
+  { code: 'pt', name: 'Portuguese', note: 'European Portuguese as in Portuguese newspapers (not Brazilian)', since: '2026-11-11' },
+  { code: 'nl', name: 'Dutch', note: 'standard Dutch as in Dutch newspapers', since: '2026-11-11' },
 ] as const;
 
 /** Rules the score/publish steps apply. Mirrors /how-we-know — change both together. */
 export const RULES = {
   minPublishers: 2, // independent publishers before an event can be shown
+  translateAllPublishers: 5, // an event with this many newsrooms is translated into every language; others only into the languages spoken there
+  quietDays: 14, // no news for this long: the Instagram story image and its button go
   wrapAfterHours: 48, // no new reports → Wrapped up
   massArrests: 100, // arrests at or above this count switch on Serious Mode
   massInjuries: 20, // so do reported injuries at or above this count, police included (owner, 5 Nov 2026)

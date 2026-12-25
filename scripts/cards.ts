@@ -10,7 +10,8 @@ import { createRequire } from 'node:module';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { byIso } from '../pipeline/config.ts';
-import { loadEvents } from '../pipeline/store.ts';
+import { loadEvents, loadState } from '../pipeline/store.ts';
+import { isQuiet } from '../pipeline/trim.ts';
 import type { ProtestEvent } from '../pipeline/types.ts';
 import { sha } from '../pipeline/util.ts';
 
@@ -130,13 +131,15 @@ async function cached(key: string, make: () => Promise<Buffer>, dest: string) {
 const t0 = Date.now();
 // Unconfirmed reader reports get no share card (their pages use the generic image).
 const events = [...loadEvents().values()].filter((e) => e.published && e.slug && e.stage === 'live');
+const checkedAt = Date.parse(loadState().lastRunAt ?? new Date().toISOString());
 let drawn = 0;
 for (const e of events) {
   const content = JSON.stringify([VERSION, SITE_HOST, e.title, e.tea, e.vibe, e.status, e.isOngoing, e.severity, e.publishers, e.confidence, e.place.city, e.startedOn, e.kind]);
   const h1 = sha(content, 16);
   const before = fs.readdirSync(cacheDir).length;
   await cached(`og-${h1}`, () => render(og(e), 1200, 630), path.join(outDir, `${e.slug}-og.png`));
-  await cached(`story-${h1}`, () => render(story(e), 1080, 1920), path.join(outDir, `${e.slug}-story.png`));
+  // Same clock as the page's share button (src/lib/data.ts hasStoryImage).
+  if (!isQuiet(e, checkedAt)) await cached(`story-${h1}`, () => render(story(e), 1080, 1920), path.join(outDir, `${e.slug}-story.png`));
   drawn += fs.readdirSync(cacheDir).length - before;
 }
 await cached(`generic-${VERSION}-${sha(SITE_HOST, 6)}`, () => render(generic(), 1200, 630), path.resolve('public/og-default.png'));

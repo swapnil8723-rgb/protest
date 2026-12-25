@@ -1,10 +1,8 @@
-// Languages. English lives at the root (/today); the others under a prefix (/hi/today).
+// Languages. English lives at the root (/today); the others under a prefix (/fr/today).
 // Components read the language from the URL (langOf(Astro.url)), so nothing has to
 // pass a `lang` prop down. Event text comes from the pipeline's translations
 // (pipeline/translate.ts → e.i18n); interface text from the dictionaries here.
 import en, { type Dict } from './en.ts';
-import hi from './hi.ts';
-import mr from './mr.ts';
 import es from './es.ts';
 import fr from './fr.ts';
 import de from './de.ts';
@@ -12,15 +10,13 @@ import it from './it.ts';
 import pt from './pt.ts';
 import nl from './nl.ts';
 
-export const LANGS = ['en', 'hi', 'mr', 'es', 'fr', 'de', 'it', 'pt', 'nl'] as const;
+export const LANGS = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl'] as const;
 export type Lang = (typeof LANGS)[number];
 export type OtherLang = Exclude<Lang, 'en'>;
 export const OTHER_LANGS = LANGS.filter((l): l is OtherLang => l !== 'en');
 
 export const LANG_INFO: Record<Lang, { native: string; english: string; locale: string; og: string }> = {
   en: { native: 'English', english: 'English', locale: 'en-US', og: 'en_US' },
-  hi: { native: 'हिन्दी', english: 'Hindi', locale: 'hi-IN-u-nu-latn', og: 'hi_IN' },
-  mr: { native: 'मराठी', english: 'Marathi', locale: 'mr-IN-u-nu-latn', og: 'mr_IN' },
   es: { native: 'Español', english: 'Spanish', locale: 'es-ES', og: 'es_ES' },
   fr: { native: 'Français', english: 'French', locale: 'fr-FR', og: 'fr_FR' },
   de: { native: 'Deutsch', english: 'German', locale: 'de-DE', og: 'de_DE' },
@@ -29,22 +25,22 @@ export const LANG_INFO: Record<Lang, { native: string; english: string; locale: 
   nl: { native: 'Nederlands', english: 'Dutch', locale: 'nl-NL', og: 'nl_NL' },
 };
 
-const DICTS: Record<Lang, Dict> = { en, hi, mr, es, fr, de, it, pt, nl };
+const DICTS: Record<Lang, Dict> = { en, es, fr, de, it, pt, nl };
 
-/** The page's language from its URL: /hi/... → 'hi', anything else → 'en'. */
+/** The page's language from its URL: /fr/... → 'fr', anything else → 'en'. */
 export function langOf(url: URL | string): Lang {
   const path = typeof url === 'string' ? url : url.pathname;
-  const first = (path.split('/')[1] ?? '').replace(/\.html$/, '') as Lang; // static build: /hi → /hi.html
+  const first = (path.split('/')[1] ?? '').replace(/\.html$/, '') as Lang; // static build: /fr → /fr.html
   return (OTHER_LANGS as readonly string[]).includes(first) ? first : 'en';
 }
 
-/** A root-relative English path in the given language: ('hi', '/today') → '/hi/today'. */
+/** A root-relative English path in the given language: ('fr', '/today') → '/fr/today'. */
 export function href(lang: Lang, path: string): string {
   if (lang === 'en') return path;
   return path === '/' ? `/${lang}` : `/${lang}${path}`;
 }
 
-/** The English path behind a localized one: '/hi/today' → '/today'. */
+/** The English path behind a localized one: '/fr/today' → '/today'. */
 export function basePath(path: string): string {
   const lang = langOf(path);
   if (lang === 'en') return path || '/';
@@ -73,7 +69,7 @@ export function useT(lang: Lang) {
 
 /** Intl calls PS "Palestinian Territories"; the site (and India's MEA) says "Palestine". */
 const NAME_OVERRIDES: Record<string, Partial<Record<Lang, string>>> = {
-  ps: { fr: 'Palestine', de: 'Palästina', es: 'Palestina', hi: 'फ़िलिस्तीन', mr: 'पॅलेस्टाईन', it: 'Palestina', pt: 'Palestina', nl: 'Palestina' },
+  ps: { fr: 'Palestine', de: 'Palästina', es: 'Palestina', it: 'Palestina', pt: 'Palestina', nl: 'Palestina' },
 };
 
 /** Country name in the page language (Intl knows them all). */
@@ -87,7 +83,7 @@ export function countryName(iso: string, lang: Lang, fallback: string): string {
   }
 }
 
-/** "in India" / "in the United States" / "aux États-Unis" / "im Vereinigten Königreich" / "भारत में". */
+/** "in India" / "in the United States" / "aux États-Unis" / "im Vereinigten Königreich". */
 export function inCountry(iso: string, lang: Lang, fallback: string): string {
   const name = countryName(iso, lang, fallback);
   switch (lang) {
@@ -95,8 +91,6 @@ export function inCountry(iso: string, lang: Lang, fallback: string): string {
     case 'es': return `en ${name}`;
     case 'fr': return ({ us: 'aux États-Unis', gb: 'au Royaume-Uni', pk: 'au Pakistan', bd: 'au Bangladesh', np: 'au Népal', ke: 'au Kenya', nl: 'aux Pays-Bas', pt: 'au Portugal', dk: 'au Danemark', me: 'au Monténégro', cy: 'à Chypre', lb: 'au Liban', ma: 'au Maroc', ca: 'au Canada', jp: 'au Japon', lu: 'au Luxembourg', mt: 'à Malte' } as Record<string, string>)[iso] ?? `en ${name}`;
     case 'de': return ({ us: 'in den USA', gb: 'im Vereinigten Königreich', nl: 'in den Niederlanden', ch: 'in der Schweiz', tr: 'in der Türkei', ua: 'in der Ukraine', sk: 'in der Slowakei', md: 'in der Republik Moldau', lb: 'im Libanon', iq: 'im Irak', ir: 'im Iran' } as Record<string, string>)[iso] ?? `in ${name}`;
-    case 'hi': return `${name} में`;
-    case 'mr': return `${name} मध्ये`;
     case 'it': return ({ us: 'negli Stati Uniti', gb: 'nel Regno Unito', nl: 'nei Paesi Bassi', cy: 'a Cipro', mt: 'a Malta' } as Record<string, string>)[iso] ?? `in ${name}`;
     case 'nl': return ({ us: 'in de Verenigde Staten', gb: 'in het Verenigd Koninkrijk' } as Record<string, string>)[iso] ?? `in ${name}`;
     case 'pt': {

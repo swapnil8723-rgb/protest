@@ -6,6 +6,7 @@
 // - Anything that cannot be expressed exactly throws, failing the build: a wrong redirect
 //   is worse than no deploy.
 
+import { RETIRED_LANGS } from '../pipeline/trim.ts';
 import type { ProtestEvent } from '../pipeline/types.ts';
 
 export interface VercelRedirect {
@@ -21,6 +22,10 @@ export const LIMITS = { static: 2000, dynamic: 100, lineLength: 1000 };
 // Vercel's cleanUrls + trailingSlash:false answer /today/ and /today.html with a 308 to
 // /today. Cloudflare's html_handling would send 307 (temporary), so these say 308 first.
 const CLEAN_URLS_FIXED = ['/index.html / 308'];
+// Hindi and Marathi went on 25 Dec 2026: every one of their URLs goes to the same English page,
+// so their variants of the rules below are not written out.
+const RETIRED_FIXED = RETIRED_LANGS.map((l) => `/${l} / 308`);
+const RETIRED_PATTERNS = RETIRED_LANGS.map((l) => `/${l}/* /:splat 308`);
 const CLEAN_URLS_PATTERNS = ['/*/ /:splat 308', '/*.html /:splat 308'];
 
 export function toCloudflareRedirects(redirects: VercelRedirect[]): { text: string; static: number; dynamic: number } {
@@ -28,8 +33,8 @@ export function toCloudflareRedirects(redirects: VercelRedirect[]): { text: stri
   // every line after the first pattern as a pattern, and stops reading after 100 of them
   // (with the city patterns first, 287 redirects were silently dropped in testing).
   // The groups never overlap: patterns are the old /<cc>/... city URLs and the clean-URL rules.
-  const fixed: string[] = [...CLEAN_URLS_FIXED];
-  const patterns: string[] = [];
+  const fixed: string[] = [...CLEAN_URLS_FIXED, ...RETIRED_FIXED];
+  const patterns: string[] = [...RETIRED_PATTERNS];
   for (const r of redirects) {
     // Host-based rules (protesttracker.vercel.app → the real domain) only mean something on Vercel.
     if (r.has) continue;
@@ -37,7 +42,7 @@ export function toCloudflareRedirects(redirects: VercelRedirect[]): { text: stri
     const groups = [...r.source.matchAll(/:(\w+)\(([^)]+)\)/g)];
     if (groups.length > 1) throw new Error(`redirect ${r.source}: more than one (a|b) group`);
     const variants = groups.length
-      ? groups[0][2].split('|').map((v) => {
+      ? groups[0][2].split('|').filter((v) => !(RETIRED_LANGS as readonly string[]).includes(v)).map((v) => {
           if (!/^[a-z0-9-]+$/.test(v)) throw new Error(`redirect ${r.source}: unsupported group value ${v}`);
           return { source: r.source.replace(groups[0][0], v), destination: r.destination.replaceAll(`:${groups[0][1]}`, v) };
         })

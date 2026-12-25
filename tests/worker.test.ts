@@ -143,14 +143,46 @@ test('worker: the ad counter keeps totals only, and only from our own pages', as
   ]);
 });
 
+test('worker: removed pages redirect to English, unknown ones get the 404 page', async () => {
+  const files = new Set(['/p/kept-event', '/cards/kept-event-og.png', '/404']);
+  const e = env();
+  e.ASSETS.fetch = async (r) => {
+    const p = new URL(r.url).pathname;
+    if (p === '/p/merged-event') return new Response(null, { status: 308, headers: { location: '/p/kept-event' } });
+    return files.has(p) ? new Response(`file ${p}`, { headers: { 'content-type': 'text/html' } }) : new Response(null, { status: 404 });
+  };
+  const get = (p: string, method = 'GET') => worker.fetch(new Request(`https://x${p}`, { method }), e);
+  for (const [from, to] of [
+    ['/de/p/kept-event', '/p/kept-event'],
+    ['/nl/p/kept-event?utm=1', '/p/kept-event?utm=1'],
+    ['/fr/p/merged-event', '/p/kept-event'],
+    ['/cards/kept-event-story.png', '/cards/kept-event-og.png'],
+  ]) {
+    const r = await get(from);
+    assert.equal(r.status, 308, from);
+    assert.equal(r.headers.get('location'), to);
+  }
+  for (const p of ['/de/p/never-existed', '/p/never-existed', '/wp-login.php', '/xx/p/kept-event', '/api/nope', '/cards/nope-story.png']) {
+    const r = await get(p);
+    assert.equal(r.status, 404, p);
+    assert.equal(await r.text(), 'file /404');
+  }
+  const head = await get('/nope', 'HEAD');
+  assert.equal(head.status, 404);
+  assert.equal(await head.text(), '');
+});
+
 test('_redirects: every vercel.json redirect is copied as a 308, lang groups written out', () => {
   const { redirects } = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
   const out = toCloudflareRedirects(redirects);
   const lines = out.text.trim().split('\n');
   assert.ok(lines.every((l) => / 308$/.test(l) && l.split(' ').length === 3), 'every line is "<from> <to> 308"');
   assert.ok(!/[()|]/.test(out.text), 'no regex left');
-  const expected = redirects.filter((r: any) => !r.has).reduce((n: number, r: any) => n + (/:\w+\(([^)]+)\)/.exec(r.source)?.[1].split('|').length ?? 1), 0);
-  assert.equal(lines.length, expected + 3); // + the 3 clean-URL rules
+  const live = (g: string) => g.split('|').filter((l) => l !== 'hi' && l !== 'mr').length; // covered by /hi/* and /mr/*
+  const expected = redirects.filter((r: any) => !r.has).reduce((n: number, r: any) => n + (/:\w+\(([^)]+)\)/.exec(r.source) ? live(/:\w+\(([^)]+)\)/.exec(r.source)![1]) : 1), 0);
+  assert.equal(lines.length, expected + 3 + 4); // + the 3 clean-URL rules + 2 per retired language
+  assert.ok(lines.includes('/hi / 308') && lines.includes('/mr / 308'));
+  assert.equal(lines[lines.findIndex((l) => l.includes('*') || l.split(' ')[0].includes(':'))], '/hi/* /:splat 308'); // before any other pattern
   assert.equal(out.static + out.dynamic, lines.length);
   // Cloudflare treats every line after the first pattern as a pattern (max 100), so all
   // fixed lines must come first.

@@ -1,6 +1,7 @@
 // The Cloudflare Worker for protesttracker.online. Pages, maps and images are static
-// assets (dist/) served by Cloudflare without running this code; wrangler.jsonc sends
-// only /api/* here (run_worker_first). The hourly Cron Trigger runs the pipeline backup.
+// assets (dist/) served by Cloudflare without running this code; only /api/*
+// (run_worker_first) and URLs with no file behind them (missing.ts) get here. The hourly Cron Trigger runs the pipeline backup.
+import { missing } from './missing.ts';
 import * as inbox from './inbox.ts';
 import * as promo from './promo.ts';
 import * as report from './report.ts';
@@ -27,8 +28,8 @@ export default {
       if (request.method === 'POST') return promo.POST(request, env);
       return methodNotAllowed();
     }
-    // Anything else (e.g. an unknown /api/ path) gets the site's own 404 page, as on Vercel.
-    return env.ASSETS.fetch(request);
+    // No file matched (or an unknown /api/ path): an old link to a removed page, or a 404.
+    return missing(request, env);
   },
 
   async scheduled(_event: unknown, env: Env, ctx: ExecutionContext): Promise<void> {

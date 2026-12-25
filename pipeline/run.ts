@@ -7,6 +7,7 @@ import { SITE } from '../src/site.ts';
 import { makeAi, OverBudget } from './ai.ts';
 import { fetchPage, type Page } from './article.ts';
 import { byIso, LIMITS, TRANSLATE_TO } from './config.ts';
+import { isTrimmed } from './trim.ts';
 import { classify } from './classify.ts';
 import { dedupe } from './dedupe.ts';
 import { corroborate } from './corroborate.ts';
@@ -272,7 +273,7 @@ try {
       const cc = byIso.get(e.place.country)!;
       const paths = [`/p/${e.slug}`, `/country/${cc.slug}`, `/city/${cc.iso}/${e.place.regionSlug}/${e.place.citySlug}`];
       changed.push(...paths);
-      for (const l of TRANSLATE_TO) if (e.i18n?.[l.code]) changed.push(...paths.map((p) => `/${l.code}${p}`));
+      for (const l of TRANSLATE_TO) if (e.i18n?.[l.code] && !isTrimmed(e, l.code)) changed.push(...paths.map((p) => `/${l.code}${p}`));
     }
   }
   changed.push(...storyPaths);

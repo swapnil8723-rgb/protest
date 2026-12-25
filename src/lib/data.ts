@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { byIso, COUNTRIES, EUROPE, MIDDLE_EAST, type Country } from '../../pipeline/config.ts';
 import { loadEvents } from '../../pipeline/store.ts';
+import { isQuiet } from '../../pipeline/trim.ts';
 import type { ProtestEvent, State } from '../../pipeline/types.ts';
 import { countryName, href, type Lang } from '../i18n/index.ts';
 import { hasLang } from '../i18n/event.ts';
@@ -55,6 +56,9 @@ export const builtAt = new Date().toISOString();
 export const sourcesChecked24h = (state.runs ?? [])
   .filter((r) => Date.now() - Date.parse(r.at) < 864e5)
   .reduce((n, r) => n + r.fetched, 0);
+
+/** Instagram story image: newsroom-verified events still in the news (scripts/cards.ts draws the same set). */
+export const hasStoryImage = (e: ProtestEvent) => !isUnverified(e) && !isQuiet(e, Date.parse(lastRunAt));
 
 export const country = (iso: string) => byIso.get(iso)!;
 export const countryOf = (e: ProtestEvent) => byIso.get(e.place.country)!;

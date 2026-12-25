@@ -477,7 +477,7 @@ export function translatePrompt(source: object, langs: readonly { code: string; 
 Rules:
 - Translate faithfully. Add nothing, drop nothing, keep every number, date and attribution ("police said", "according to") exactly.
 - Keep the same neutral, plain tone. No adjectives the English does not have.
-- Names of people, organisations, parties and places: use the usual spelling in that language's press (for Hindi/Marathi, the usual Devanagari spelling; keep well-known acronyms like BJP, AAP, ECI in Latin letters if that is how that press writes them).
+- Names of people, organisations, parties and places: use the usual spelling in that language's press (keep well-known acronyms like BJP, AAP, ECI in Latin letters if that is how that press writes them).
 - Arrays must have exactly the same number of items, in the same order, as the English.
 - Keep it short: titles stay headline length, "seo_title" ≤ 60 characters.
 - Write numbers with Western digits (0-9) in every language.
