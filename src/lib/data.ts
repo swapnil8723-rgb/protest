@@ -5,6 +5,7 @@ import path from 'node:path';
 import { byIso, COUNTRIES, EUROPE, MIDDLE_EAST, type Country } from '../../pipeline/config.ts';
 import { loadEvents } from '../../pipeline/store.ts';
 import { isQuiet } from '../../pipeline/trim.ts';
+import { isUpcoming } from '../../pipeline/upcoming.ts';
 import type { ProtestEvent, State } from '../../pipeline/types.ts';
 import { countryName, href, type Lang } from '../i18n/index.ts';
 import { hasLang } from '../i18n/event.ts';
@@ -40,6 +41,8 @@ export const verified = events.filter((e) => !isUnverified(e));
 export const readerReports = events.filter(isUnverified);
 export const live = events.filter((e) => e.isOngoing);
 export const liveVerified = verified.filter((e) => e.isOngoing);
+/** Announced for today or later, soonest first. */
+export const upcomingIn = (list: ProtestEvent[]) => list.filter((e) => isUpcoming(e)).sort((a, b) => (a.startedOn < b.startedOn ? -1 : 1));
 export const wrapped = events.filter((e) => !e.isOngoing);
 
 const state: Partial<State> = (() => {

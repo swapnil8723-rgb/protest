@@ -1,7 +1,8 @@
 import type { ProtestEvent } from '../../pipeline/types.ts';
+import { isUnconfirmedPast, isUpcoming } from '../../pipeline/upcoming.ts';
 import { fmtDate, fmtMonth, fmtNumber, useT, type Lang } from '../i18n/index.ts';
 
-export const vibeClass = (e: ProtestEvent) => (e.status === 'scheduled' ? 'soon' : e.vibe);
+export const vibeClass = (e: ProtestEvent) => (isUpcoming(e) ? 'soon' : isUnconfirmedPast(e) ? 'wrapped-up' : e.vibe);
 export const vibeLabel = (e: ProtestEvent, lang: Lang = 'en') => useT(lang)(`vibe.${vibeClass(e)}` as 'vibe.soon');
 export const isSerious = (e: ProtestEvent) => e.severity === 'serious';
 
@@ -31,7 +32,9 @@ export function tilt(slug: string): string {
 export function stillOn(e: ProtestEvent, lang: Lang = 'en'): { verdict: string; kind: 'YES' | 'NO' | 'SOON'; line: string } {
   const t = useT(lang);
   const d = (day: string) => fmtDay(day, false, lang);
-  if (e.status === 'scheduled') return { kind: 'SOON', verdict: t('still.soon'), line: t('still.announced', { date: d(e.startedOn) }) };
+  const line1 = (s: string) => s.replace(/\.\./g, '.'); // "4. Okt." + full stop
+  if (isUpcoming(e)) return { kind: 'SOON', verdict: t('still.soon'), line: line1(t('still.announced', { date: d(e.startedOn) })) };
+  if (isUnconfirmedPast(e)) return { kind: 'NO', verdict: t('still.unsure'), line: line1(t('still.planned', { date: d(e.startedOn) })) };
   if (e.isOngoing) {
     return {
       kind: 'YES',

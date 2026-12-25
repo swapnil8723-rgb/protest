@@ -61,6 +61,8 @@ const nl: Dict = {
   'still.no': 'NEE',
   'still.soon': 'STRAKS',
   'still.announced': 'Aangekondigd voor {date}. Nog niet begonnen.',
+  'still.unsure': 'ONZEKER',
+  'still.planned': 'Gepland voor {date}. We hebben geen bevestigd bericht dat het doorging.',
   'still.dayN': 'Dag {n} en het gaat door, sinds {date}.',
   'still.today': 'Vindt vandaag plaats, {date}.',
   'still.calledOff': 'De organisatoren hebben het afgeblazen.',

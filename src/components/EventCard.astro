@@ -2,7 +2,8 @@
 import Vibe from './Vibe.astro';
 import Meter from './Meter.astro';
 import { cname, countryOf, eventUrl, isUnverified, loudness, type ProtestEvent } from '../lib/data';
-import { fmtDay, isSerious, pct, tilt } from '../lib/format';
+import { fmtDay, isSerious, pct, tilt, vibeClass } from '../lib/format';
+import { isUpcoming } from '../../pipeline/upcoming.ts';
 import { langOf, useT } from '../i18n';
 import { loc } from '../i18n/event';
 interface Props { e: ProtestEvent; tiltCard?: boolean; headingLevel?: 'h2' | 'h3' }
@@ -18,12 +19,12 @@ const textLang = lang !== 'en' && e === raw ? 'en' : undefined;
 const c = (s: string) => t(`cause.${s}` as 'cause.water'); // the .cause sticker adds the #
 ---
 <article
-  class:list={['card lift flex h-full flex-col p-5', reader ? 'reader v-reader' : `v-${e.vibe}`, { serious, tilt: tiltCard && !serious }]}
+  class:list={['card lift flex h-full flex-col p-5', reader ? 'reader v-reader' : `v-${vibeClass(e)}`, { serious, tilt: tiltCard && !serious }]}
   style={serious ? undefined : `--tilt: ${tilt(e.slug)}`}
 >
   <div class="flex items-center justify-between gap-3">
     <Vibe e={e} />
-    {reader ? <span class="mono text-muted">{e.isOngoing ? t('card.readerOn') : e.status === 'scheduled' ? t('card.readerSoon') : t('card.readerEnded')}</span> : <Meter level={loudness(e)} />}
+    {reader ? <span class="mono text-muted">{e.isOngoing ? t('card.readerOn') : isUpcoming(e) ? t('card.readerSoon') : t('card.readerEnded')}</span> : <Meter level={loudness(e)} />}
   </div>
   <H class="mt-4 text-[22px] leading-[1.05]" lang={textLang}>
     <a href={eventUrl(raw, lang)} class="no-underline after:absolute after:inset-0 after:content-['']">{e.title}</a>

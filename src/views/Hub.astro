@@ -3,8 +3,9 @@
 // page, gathered over several countries. Empty hubs are noindex until the pipeline fills them.
 import Base from '../layouts/Base.astro';
 import EventCard from '../components/EventCard.astro';
+import Upcoming from '../components/Upcoming.astro';
 import LocatorMap from '../components/LocatorMap.astro';
-import { byIso, cname, countryUrl, HUBS, hubUrl, isUnverified, lastRunAt, type Hub } from '../lib/data';
+import { byIso, cname, countryUrl, HUBS, hubUrl, isUnverified, lastRunAt, upcomingIn, type Hub } from '../lib/data';
 import { fmtDay, metaDesc, monthYear } from '../lib/format';
 import { breadcrumbs, itemList } from '../lib/seo';
 import { href, langOf, useT } from '../i18n';
@@ -15,7 +16,8 @@ const lang = langOf(Astro.url);
 const t = useT(lang);
 const k = h.key as 'europe'; // every hub has the same set of hub.<key>.* strings
 const live = h.list.filter((e) => e.isOngoing);
-const past = h.list.filter((e) => !e.isOngoing);
+const upcoming = upcomingIn(h.list);
+const past = h.list.filter((e) => !e.isOngoing && !upcoming.includes(e));
 const month = monthYear(new Date().toISOString().slice(0, 10), lang);
 const byCountry = [...new Set(h.list.map((e) => e.place.country))]
   .map((iso) => ({ c: byIso.get(iso)!, n: h.list.filter((e) => e.place.country === iso).length, live: live.filter((e) => e.place.country === iso).length }))
@@ -25,7 +27,7 @@ const lede = live.length
   ? t(`hub.${k}.lede`, { n: live.length, countries: liveCountries.slice(0, 5).join(', ') + (liveCountries.length > 5 ? t('country.andMore', { n: liveCountries.length - 5 }) : ''), top: loc(live[0], lang).title })
   : t(`hub.${k}.quiet`);
 // Search snippet: the latest checked protest instead of the "quiet" line (see Country.astro).
-const latest = past.find((e) => !isUnverified(e));
+const latest = [...upcoming, ...past].find((e) => !isUnverified(e));
 const snippet = live.length ? lede : latest ? t('meta.latest', { top: loc(latest, lang).title, date: fmtDay(latest.startedOn, false, lang) }) : lede;
 const others = HUBS.filter((o) => o.key !== h.key && o.list.length > 0);
 const title = t(`hub.${k}.h1`);
@@ -73,6 +75,8 @@ const title = t(`hub.${k}.h1`);
         <p class="mt-4 text-[18px] text-muted">{t(`hub.${k}.quiet`)}</p>
       )}
     </section>
+
+    <Upcoming list={upcoming} />
 
     {past.length > 0 && (
       <section class="mt-16" aria-labelledby="past">

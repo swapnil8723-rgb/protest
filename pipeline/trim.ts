@@ -5,6 +5,7 @@
 // brings its page back, because the event's data (and its translation) is never removed.
 import { RULES } from './config.ts';
 import type { ProtestEvent, TransLang } from './types.ts';
+import { isUpcoming } from './upcoming.ts';
 import list from './trimmed.json' with { type: 'json' };
 
 /** Countries where each language is spoken: small events are only translated into these. */
@@ -35,4 +36,4 @@ export const isHidden = (e: ProtestEvent) => !!e.slug && hidden.has(e.slug) && !
 
 /** No news for a while, not running and not coming up. */
 export const isQuiet = (e: ProtestEvent, now: number) =>
-  !e.isOngoing && e.status !== 'scheduled' && now - Date.parse(e.lastReportAt || e.firstSeenAt) > RULES.quietDays * 864e5;
+  !e.isOngoing && !isUpcoming(e, now) && now - Date.parse(e.lastReportAt || e.firstSeenAt) > RULES.quietDays * 864e5;

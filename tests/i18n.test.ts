@@ -18,6 +18,8 @@ import nl from '../src/i18n/nl.ts';
 import { howContent } from '../src/i18n/how.ts';
 import { hasLang, loc } from '../src/i18n/event.ts';
 import { isHidden, isQuiet } from '../pipeline/trim.ts';
+import { isUpcoming } from '../pipeline/upcoming.ts';
+import { stillOn, vibeClass } from '../src/lib/format.ts';
 import { infoContent } from '../src/i18n/pages.ts';
 
 function liveEvent(): ProtestEvent {
@@ -125,7 +127,27 @@ test('trim: taken-down translations, hidden pages and quiet events', () => {
   const q = Object.assign(liveEvent(), { isOngoing: false, status: 'ended', lastReportAt: '2026-12-01T00:00:00Z' });
   assert.equal(isQuiet(q, now), true);
   assert.equal(isQuiet({ ...q, lastReportAt: '2026-12-20T00:00:00Z' }, now), false);
-  assert.equal(isQuiet({ ...q, status: 'scheduled' }, now), false);
+  assert.equal(isQuiet({ ...q, status: 'scheduled', startedOn: '2027-01-15' }, now), false); // still to come
+  assert.equal(isQuiet({ ...q, status: 'scheduled', startedOn: '2026-12-02' }, now), true); // its day has passed
+});
+
+test('"Coming up" expires when the announced day has passed (local time)', () => {
+  const day = (n: number) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+  const planned = (startedOn: string) => Object.assign(liveEvent(), { status: 'scheduled' as const, isOngoing: false, vibe: 'heating-up' as const, startedOn });
+  assert.equal(isUpcoming(planned(day(3))), true);
+  assert.equal(isUpcoming(planned(day(-3))), false);
+  // The day itself still counts, in the protest's own time zone (India is 5.5 h ahead of UTC).
+  const lateUtc = Date.parse('2026-12-31T20:00:00Z'); // already 1 Jan in India
+  assert.equal(isUpcoming(planned('2026-12-31'), lateUtc), false);
+  assert.equal(isUpcoming(planned('2027-01-01'), lateUtc), true);
+  assert.equal(vibeClass(planned(day(3))), 'soon');
+  assert.equal(vibeClass(planned(day(-3))), 'wrapped-up');
+  assert.equal(stillOn(planned(day(3))).kind, 'SOON');
+  for (const lang of ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl'] as const) {
+    const s = stillOn(planned('2026-11-16'), lang);
+    assert.notEqual(s.verdict, stillOn({ ...planned('2026-11-16'), status: 'ended' }, lang).verdict); // unclear, not a flat "no"
+    assert.ok(!s.line.includes('{') && !s.line.includes('..'), s.line);
+  }
 });
 
 test('site: localized event keeps facts, numbers and the English figure phrasing', () => {

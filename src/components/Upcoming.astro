@@ -1,0 +1,15 @@
+---
+// "Coming up": announced protests and strikes, soonest first (country, city and hub pages).
+import EventCard from './EventCard.astro';
+import type { ProtestEvent } from '../lib/data';
+import { langOf, useT } from '../i18n';
+interface Props { list: ProtestEvent[] }
+const { list } = Astro.props;
+const t = useT(langOf(Astro.url));
+---
+{list.length > 0 && (
+  <section class="mt-16" aria-labelledby="upcoming">
+    <h2 id="upcoming" class="text-[32px] sm:text-[40px]">{t('vibe.soon')}</h2>
+    <div class="mt-7 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">{list.slice(0, 24).map((e) => <EventCard e={e} tiltCard={false} />)}</div>
+  </section>
+)}

@@ -65,6 +65,8 @@ const en = {
   'still.no': 'NO',
   'still.soon': 'SOON',
   'still.announced': 'Announced for {date}. Not started yet.',
+  'still.unsure': 'UNCLEAR',
+  'still.planned': 'It was planned for {date}. We have no confirmed report that it went ahead.',
   'still.dayN': 'Day {n} and counting, since {date}.',
   'still.today': 'Happening today, {date}.',
   'still.calledOff': 'Organisers called it off.',

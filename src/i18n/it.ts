@@ -61,6 +61,8 @@ const it: Dict = {
   'still.no': 'NO',
   'still.soon': 'PRESTO',
   'still.announced': 'Annunciata per il {date}. Non è ancora iniziata.',
+  'still.unsure': 'INCERTO',
+  'still.planned': 'Era prevista per il {date}. Non abbiamo notizie confermate che si sia svolta.',
   'still.dayN': 'Giorno {n}, ancora in corso, dal {date}.',
   'still.today': 'Si svolge oggi, {date}.',
   'still.calledOff': 'Gli organizzatori l’hanno annullata.',

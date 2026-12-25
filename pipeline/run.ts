@@ -61,6 +61,7 @@ reserveSlugs(events.values());
 const ai = makeAi(state);
 const snap = (e: ProtestEvent) => JSON.stringify([visible(e), e.published, e.vibe, e.isOngoing, e.i18n?.of]);
 const before = new Map([...events.values()].map((e) => [e.id, snap(e)]));
+const wasUp = new Set([...events.values()].filter((e) => e.published && e.slug).map((e) => e.id));
 const run: RunLog = { at: nowIso(), ms: 0, discovered: 0, fetched: 0, classified: 0, protests: 0, summarized: 0, published: 0, live: 0, aiCalls: 0, notes };
 const summarized: string[] = [];
 const summarizedIds = new Set<string>();
@@ -274,6 +275,9 @@ try {
       const paths = [`/p/${e.slug}`, `/country/${cc.slug}`, `/city/${cc.iso}/${e.place.regionSlug}/${e.place.citySlug}`];
       changed.push(...paths);
       for (const l of TRANSLATE_TO) if (e.i18n?.[l.code] && !isTrimmed(e, l.code)) changed.push(...paths.map((p) => `/${l.code}${p}`));
+    } else if (e.slug && wasUp.has(e.id)) {
+      // Merged or taken down in this run: tell search engines its pages moved or are gone.
+      changed.push(`/p/${e.slug}`, ...TRANSLATE_TO.filter((l) => e.i18n?.[l.code] && !isTrimmed(e, l.code)).map((l) => `/${l.code}/p/${e.slug}`));
     }
   }
   changed.push(...storyPaths);

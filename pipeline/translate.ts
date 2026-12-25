@@ -8,6 +8,7 @@ import { OverBudget, Pending } from './ai.ts';
 import { RULES, TRANSLATE_TO } from './config.ts';
 import { SYSTEM, translatePrompt, translateSchema, type TranslatedCard } from './prompts.ts';
 import { isTrimmed, worthTranslating } from './trim.ts';
+import { isUpcoming } from './upcoming.ts';
 import type { EventText, ProtestEvent, TransLang } from './types.ts';
 import { nowIso, pool, sha } from './util.ts';
 
@@ -49,7 +50,7 @@ export const needsTranslation = (e: ProtestEvent, now = Date.now()) =>
 type Target = (typeof TRANSLATE_TO)[number];
 const has = (e: ProtestEvent, l: Target) => !!e.i18n?.[l.code];
 /** Live, upcoming or reported in the last week: worth a newly added language. */
-const current = (e: ProtestEvent, now: number) => e.isOngoing || e.status === 'scheduled' || now - Date.parse(e.lastReportAt || e.firstSeenAt) < 7 * 864e5;
+const current = (e: ProtestEvent, now: number) => e.isOngoing || isUpcoming(e, now) || now - Date.parse(e.lastReportAt || e.firstSeenAt) < 7 * 864e5;
 
 /** The languages this event is translated into (owner, 25 Dec 2026): those it
  *  already has, unless taken down; new ones only where the language is spoken or the event is big. */

@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import EventCard from '../components/EventCard.astro';
+import Upcoming from '../components/Upcoming.astro';
 import LocatorMap from '../components/LocatorMap.astro';
-import { cities, cname, countryUrl, hubsFor, hubUrl, inCountry, isUnverified, lastRunAt, type Country } from '../lib/data';
+import { cities, cname, countryUrl, hubsFor, hubUrl, inCountry, isUnverified, lastRunAt, upcomingIn, type Country } from '../lib/data';
 import { fmtDay, metaDesc, monthYear } from '../lib/format';
 import { breadcrumbs, itemList } from '../lib/seo';
 import { href, inCountry as inC, langOf, useT } from '../i18n';
@@ -15,7 +16,8 @@ const country = cname(c, lang);
 const inPhrase = inC(c.iso, lang, c.name);
 const all = inCountry(c.iso);
 const live = all.filter((e) => e.isOngoing);
-const past = all.filter((e) => !e.isOngoing);
+const upcoming = upcomingIn(all);
+const past = all.filter((e) => !e.isOngoing && !upcoming.includes(e));
 const month = monthYear(new Date().toISOString().slice(0, 10), lang);
 const cityList = [...cities]
   .filter(([k]) => k.startsWith(c.iso + '/'))
@@ -30,7 +32,7 @@ const lede = live.length
   ? t('country.ledeLive', { ...vars, n: live.length, where, top: loc(live[0], lang).title })
   : `${t('country.ledeQuiet', vars)} ${past.length ? t('country.ledePast', { n: past.length }) : ''}`.trim();
 // The search snippet leads with the latest checked protest, not the "quiet" joke (it read as an empty page in Google).
-const latest = past.find((e) => !isUnverified(e));
+const latest = [...upcoming, ...past].find((e) => !isUnverified(e));
 const snippet = live.length ? lede : latest ? t('meta.latest', { top: loc(latest, lang).title, date: fmtDay(latest.startedOn, false, lang) }) : '';
 // Breadcrumb goes through the country's region hub (Europe / Middle East) once it has protests.
 const hubs = hubsFor(c.iso);
@@ -81,6 +83,8 @@ crumbs.push([country, countryUrl(c, lang)]);
         <p class="mt-4 text-[18px] text-muted">{t('today.empty')}</p>
       )}
     </section>
+
+    <Upcoming list={upcoming} />
 
     {past.length > 0 && (
       <section class="mt-16" aria-labelledby="past">

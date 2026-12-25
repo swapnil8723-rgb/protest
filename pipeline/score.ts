@@ -4,6 +4,7 @@
 import { byIso, RULES } from './config.ts';
 import { independentGroups, reportedAt } from './events.ts';
 import type { Article, ProtestEvent } from './types.ts';
+import { isUpcoming } from './upcoming.ts';
 import { dayIn, hoursSince, publisherOf } from './util.ts';
 
 /** National/wire newsrooms with corrections policies; a source from one adds a small bonus. */
@@ -92,7 +93,7 @@ export function score(events: Map<string, ProtestEvent>, articles: Map<string, A
       e.published = false; // folded into another event or withdrawn; its URL redirects (vercel.json)
       continue;
     }
-    if (e.status === 'scheduled') e.vibe = 'heating-up';
+    if (isUpcoming(e, now)) e.vibe = 'heating-up';
     else if (!e.isOngoing) e.vibe = 'wrapped-up';
     else if (e.severity === 'serious') e.vibe = 'tense';
     else if (peak.has(e.id)) e.vibe = 'peak-loud';

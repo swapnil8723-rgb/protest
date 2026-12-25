@@ -1,7 +1,8 @@
 // Tell Bing/Yandex/Seznam (IndexNow) which pages changed in this run. Google has no
 // ping API; it reads the sitemaps (lastmod) instead.
 // Runs at the end of `npm run build` on Cloudflare Workers Builds, where dist/ exists, so
-// only pages that this build actually made are sent (the pipeline workflow never builds).
+// only pages that this build actually made are sent (the pipeline workflow never builds),
+// plus event pages that were merged or taken down, so Bing drops or follows them quickly.
 // It never fails the build.
 import fs from 'node:fs';
 import { INDEXNOW_KEY, SITE } from '../src/site.ts';
@@ -13,8 +14,9 @@ const { at, paths = [] } = (() => {
     return {};
   }
 })() as { at?: string; paths?: string[] };
-// Only ping URLs that exist in this build (city pages need >= 2 events).
-const exists = (p: string) => p === '/' || fs.existsSync(`dist${p}.html`) || fs.existsSync(`dist${p}/index.html`);
+// Only ping URLs that exist in this build (city pages need >= 2 events); an event page in the
+// list without a file was just removed, and IndexNow wants to hear about those too.
+const exists = (p: string) => p === '/' || /^(\/[a-z]{2})?\/p\//.test(p) || fs.existsSync(`dist${p}.html`) || fs.existsSync(`dist${p}/index.html`);
 const urls = paths.filter(exists).map((p) => SITE + (p === '/' ? '' : p));
 // A code push rebuilds with the last run's list; only a fresh pipeline commit pings.
 const fresh = !!at && Date.now() - Date.parse(at) < 30 * 60e3;

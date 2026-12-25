@@ -12,6 +12,7 @@ import { Resvg } from '@resvg/resvg-js';
 import { byIso } from '../pipeline/config.ts';
 import { loadEvents, loadState } from '../pipeline/store.ts';
 import { isQuiet } from '../pipeline/trim.ts';
+import { isUnconfirmedPast, isUpcoming } from '../pipeline/upcoming.ts';
 import type { ProtestEvent } from '../pipeline/types.ts';
 import { sha } from '../pipeline/util.ts';
 
@@ -37,10 +38,10 @@ function h(type: string, style: Record<string, unknown>, ...children: (Node | st
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const day = (d: string) => `${MON[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}, ${d.slice(0, 4)}`;
-const vibeColor = (e: ProtestEvent) => (e.vibe === 'cooling-down' ? C.cyan : e.vibe === 'wrapped-up' ? C.lime : e.status === 'scheduled' ? C.yellow : C.pink);
+const vibeColor = (e: ProtestEvent) => (e.vibe === 'cooling-down' ? C.cyan : e.vibe === 'wrapped-up' || isUnconfirmedPast(e, checkedAt) ? C.lime : isUpcoming(e, checkedAt) ? C.yellow : C.pink);
 const vibeWord = (e: ProtestEvent) =>
-  e.status === 'scheduled' ? 'COMING UP' : ({ 'heating-up': 'HEATING UP', 'peak-loud': 'PEAK LOUD', 'cooling-down': 'COOLING DOWN', 'wrapped-up': 'WRAPPED UP', tense: 'SERIOUS' } as const)[e.vibe];
-const verdict = (e: ProtestEvent) => (e.status === 'scheduled' ? 'SOON' : e.isOngoing ? 'YES' : 'NO');
+  isUpcoming(e, checkedAt) ? 'COMING UP' : isUnconfirmedPast(e, checkedAt) ? 'WRAPPED UP' : ({ 'heating-up': 'HEATING UP', 'peak-loud': 'PEAK LOUD', 'cooling-down': 'COOLING DOWN', 'wrapped-up': 'WRAPPED UP', tense: 'SERIOUS' } as const)[e.vibe];
+const verdict = (e: ProtestEvent) => (isUpcoming(e, checkedAt) ? 'SOON' : isUnconfirmedPast(e, checkedAt) ? 'UNCLEAR' : e.isOngoing ? 'YES' : 'NO');
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
 function logo(size: number, serious: boolean) {
@@ -134,7 +135,7 @@ const events = [...loadEvents().values()].filter((e) => e.published && e.slug &&
 const checkedAt = Date.parse(loadState().lastRunAt ?? new Date().toISOString());
 let drawn = 0;
 for (const e of events) {
-  const content = JSON.stringify([VERSION, SITE_HOST, e.title, e.tea, e.vibe, e.status, e.isOngoing, e.severity, e.publishers, e.confidence, e.place.city, e.startedOn, e.kind]);
+  const content = JSON.stringify([VERSION, SITE_HOST, e.title, e.tea, e.vibe, e.status, e.isOngoing, e.severity, e.publishers, e.confidence, e.place.city, e.startedOn, e.kind, ...(isUnconfirmedPast(e, checkedAt) ? ['date passed'] : [])]);
   const h1 = sha(content, 16);
   const before = fs.readdirSync(cacheDir).length;
   await cached(`og-${h1}`, () => render(og(e), 1200, 630), path.join(outDir, `${e.slug}-og.png`));
