@@ -30,7 +30,7 @@ const c = (s: string) => t(`cause.${s}` as 'cause.water'); // the .cause sticker
     <a href={eventUrl(raw, lang)} class="no-underline after:absolute after:inset-0 after:content-['']">{e.title}</a>
   </H>
   <p class="muted mt-2 text-[14px] font-semibold text-muted">
-    {e.place.city}, {cname(countryOf(e), lang)} · {e.kind === 'multi-day' ? t('card.since', { date: fmtDay(e.startedOn, false, lang) }) : fmtDay(e.startedOn, false, lang)}
+    {e.place.city}, {cname(countryOf(e), lang)} · {e.kind === 'multi-day' && !isUpcoming(e) ? t('card.since', { date: fmtDay(e.startedOn, false, lang) }) : fmtDay(e.startedOn, false, lang)}
   </p>
   <p class="mt-3 line-clamp-3 text-[15px] leading-snug" lang={textLang}>{e.tea.why}</p>
   <div class="mt-auto pt-4">

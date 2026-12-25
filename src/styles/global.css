@@ -302,4 +302,4 @@
 :is(:lang(hi), :lang(mr)) :is(h1, h2, h3, .display, .hero) { letter-spacing: 0 !important; line-height: 1.22 !important; }
 :is(:lang(hi), :lang(mr)) .sticker { letter-spacing: 0; text-transform: none; }
 :is(:lang(hi), :lang(mr)) .eyebrow { letter-spacing: 0.02em; }
-:is(:lang(de), :lang(fr), :lang(es)) :is(h1, h2, h3) { hyphens: auto; overflow-wrap: break-word; }
+:is(:lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt), :lang(nl)) :is(h1, h2, h3) { hyphens: auto; overflow-wrap: break-word; }
