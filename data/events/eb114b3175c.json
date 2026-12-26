@@ -15,8 +15,9 @@
  },
  "scope": "local",
  "causes": [
+  "education",
   "labour",
-  "education"
+  "governance"
  ],
  "kind": "multi-day",
  "startedOn": "2026-10-14",
@@ -25,35 +26,37 @@
  "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "top-10"
+  "top-10",
+  "sources-disagree"
  ],
  "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Public school teachers in Madrid are striking over deteriorating working conditions, lack of resources, and new government neutrality rules.",
-  "want": "They demand smaller class sizes, reduced teaching hours, salary increases, and direct negotiations with the regional government.",
-  "changed": "Dec 25: The regional government ordered striking teachers to submit pending first-term student grades by January 12."
+  "why": "Teachers in Madrid are striking over deteriorating working conditions, heavy workloads, and a lack of dialogue from regional authorities.",
+  "want": "They demand reduced teaching hours, lower student-teacher ratios, salary increases, and better educational resources.",
+  "changed": "Dec 25: The regional education department required teachers to submit pending student evaluations by January 12."
  },
- "summary": "Public school teachers in Madrid have maintained an indefinite strike since October 14, 2026, demanding better working conditions, increased funding for public education, and smaller class sizes. Organised by several teacher unions including CC OO, UGT, STEM, and CGT, the movement has involved repeated street demonstrations, rallies, and school walkouts. Protesters have strongly criticized regional education authorities, led by Mercedes Zarzalejo, for refusing to negotiate with the strike committee and for issuing controversial neutrality guidelines restricting political and protest-related discussions in schools. The regional government has defended its policies as necessary to maintain educational neutrality, while dismissing union demands and ordering educators to submit pending student evaluations.",
+ "summary": "Public school teachers in Madrid have maintained an indefinite strike since October 14, 2026, protesting against working conditions, high student-to-teacher ratios, and heavy teaching hours. Organised by various unions and platforms including CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde, and CSIF, the movement has involved daily protests, street rallies, and union elections. Organizers estimated tens of thousands participated in recent demonstrations, while regional authorities claimed lower strike participation rates. The regional government, led by Isabel Díaz Ayuso, and Education Minister Mercedes Zarzalejo have defended their stance, maintained strict minimum services, opened disciplinary files under neutrality rules, and introduced technological measures such as artificial intelligence platforms to support students during the prolonged walkout while refusing direct negotiations with the strike committee.",
  "organizers": [
   "CC OO",
   "UGT",
-  "STEM",
+  "CNT",
   "CGT",
-  "co.bas"
+  "Menos Lectivas",
+  "Marea Verde"
  ],
  "demands": [
-  "Reduce weekly teaching hours to 17 in Secondary and FP and 22 in Primary",
-  "Lower student-to-teacher ratios",
-  "Increase salaries by 600 euros per month",
-  "Enhance diversity support and special education resources",
-  "Withdraw neutrality instructions and open direct negotiations"
+  "Reduce weekly teaching hours",
+  "Lower student-teacher ratios",
+  "Increase salaries and retributive equalization",
+  "Improve resources and support for diverse educational needs",
+  "Retirement of instructional neutrality rules"
  ],
- "response": "According to the sources, the regional education authorities have refused to meet with the strike committee, labeling demands unaffordable and maintaining that talks must occur through the official sectoral table. The government also issued instructions enforcing institutional neutrality and ordered teachers to complete student…",
+ "response": "According to the sources, the regional government led by Isabel Díaz Ayuso and Education Minister Mercedes Zarzalejo defended its policies, refused to negotiate with the strike committee, enforced minimum services, issued neutrality instructions resulting in disciplinary files, and launched AI-assisted learning tools.",
  "numbers": {
   "crowd": {
    "value": 30000,
-   "text": "más de 30.000 asistentes",
+   "text": "The government stated around 30,000 people took part, while organizers estimated the turnout at 70,000.",
    "sources": [
     5
    ]
@@ -68,49 +71,62 @@
  },
  "updates": [
   {
-   "at": "2026-11-20",
-   "text": "Thousands of teachers and supporters marched through Gran Vía in Madrid to protest against regional neutrality guidelines.",
+   "at": "2026-10-14",
+   "text": "The indefinite strike of public school teachers commenced in Madrid following unresolved demands.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "at": "2026-11-04",
+   "text": "Public universities joined the strike action with two days of walkouts.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-03",
-   "text": "Unions supporting the indefinite strike gained a strong majority in teacher elections, securing 162 of 227 delegates.",
+   "text": "Union elections showed a leftward shift, with CGT emerging as a major union force.",
    "sources": [
     3
    ]
   },
   {
    "at": "2026-12-13",
-   "text": "Over 30,000 people marched through central Madrid on the eve of the strike's two-month anniversary.",
+   "text": "Tens of thousands of protesters marched in Madrid to defend public education amid the ongoing strike.",
    "sources": [
     5
    ]
   },
   {
-   "at": "2026-12-23",
-   "text": "Demonstrators gathered outside the Human Resources Directorate as unions rejected sectoral talks without committee negotiations.",
+   "at": "2026-12-15",
+   "text": "The regional education department opened roughly 50 disciplinary files against teachers under institutional neutrality rules.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "at": "2026-12-25",
+   "text": "Education Minister Mercedes Zarzalejo presented an AI educational platform while refusing to meet with the strike committee.",
    "sources": [
     8
    ]
   },
   {
    "at": "2026-12-25",
-   "text": "The regional government ordered striking educators to finish entering first-term student grades by January 12.",
+   "text": "The regional government issued a formal requirement demanding teachers submit pending student evaluations by January 12.",
    "sources": [
-    9,
-    10
+    9
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.eldiario.es/madrid/marea-verde-profesores-inunda-madrid-orden-ayuso-centros-mantener-neutralidad_1_13681667.html",
-   "publisher": "eldiario.es",
-   "title": "Una marea verde de profesores inunda Madrid tras la orden de Ayuso a los centros para mantener la \"neutralidad\"",
-   "publishedAt": "2026-11-20T17:31:32.000Z"
+   "url": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-enquista-tras-40-dias-reclamaciones-dialogo-frustradas-miles-clases-perdidas_7061807_0.html",
+   "publisher": "20minutos.es",
+   "title": "La huelga de profesores de Madrid se enquista tras 40 días de reclamaciones de diálogo frustradas y miles de clases perdidas",
+   "publishedAt": "2026-11-23T03:55:00.000Z"
   },
   {
    "n": 2,
@@ -135,10 +151,10 @@
   },
   {
    "n": 5,
-   "url": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html",
-   "publisher": "europapress.es",
-   "title": "Más de 30.000 personas secundan una marcha por la educación pública la víspera de cumplirse dos meses de huelga",
-   "publishedAt": "2026-12-13T15:25:52.000Z"
+   "url": "https://sud.ua/uk/news/abroad/380260-u-madrydi-desiatky-tysiach-liudei-vyishly-na-protest-cherez-umovy-osvity-choho-vymahaiut-uchyteli",
+   "publisher": "sud.ua",
+   "title": "У Мадриді десятки тисяч людей вийшли на протест через умови освіти: чого вимагають учителі - sud.ua",
+   "publishedAt": "2026-12-13T17:17:00.000Z"
   },
   {
    "n": 6,
@@ -156,24 +172,24 @@
   },
   {
    "n": 8,
-   "url": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
-   "publisher": "20minutos.es",
-   "title": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores y avisan de bloqueo si Zarzalejo no negocia con el Comité",
-   "publishedAt": "2026-12-23T19:42:26.000Z"
+   "url": "https://www.publico.es/sociedad/educacion/ayuso-lleva-ia-aulas-plena-huelga-docente-pretenden-sustituir-profesorado-maquinas.html",
+   "publisher": "publico.es",
+   "title": "Ayuso lleva la IA a las aulas en plena huelga docente: \"Pretenden sustituir al profesorado por máquinas\"",
+   "publishedAt": "2026-12-25T14:11:55.000Z"
   },
   {
    "n": 9,
-   "url": "https://www.publico.es/sociedad/educacion/ayuso-exige-docentes-huelga-madrid-poner-notas-12-enero.html",
-   "publisher": "publico.es",
-   "title": "Ayuso recrudece su pulso con los docentes en huelga y les exige poner las notas antes del 12 de enero",
-   "publishedAt": "2026-12-25T11:54:32.000Z"
-  },
-  {
-   "n": 10,
    "url": "https://www.lasexta.com/noticias/nacional/nuevo-choque-educativo-madrid-ayuso-obliga-ahora-docentes-huelga-poner-notas-antes-12-enero_202612256b2ebf90187d0d4959bf774a.html",
    "publisher": "lasexta.com",
    "title": "Nuevo choque educativo en Madrid: Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero",
    "publishedAt": "2026-12-25T19:10:08.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://www.eldiario.es/sociedad/mejores-protestas-educativas-2026-10-culpa-creatividad-resistencia_129_13757740.html",
+   "publisher": "eldiario.es",
+   "title": "Las mejores protestas educativas de 2026: 10 en Culpa, Creatividad y Resistencia",
+   "publishedAt": "2026-12-25T20:55:17.000Z"
   },
   {
    "n": 11,
@@ -183,179 +199,202 @@
    "publishedAt": "2026-12-20T20:24:08.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.95,
+ "conflicts": [
+  "The regional government stated strike participation dropped to 6.4% and below 3%, whereas organizers and unions asserted much higher engagement and pointed to large demonstration turnouts."
+ ],
+ "confidence": 0.8,
  "publishers": 10,
- "reports24h": 2,
+ "reports24h": 4,
  "reportsPrev24h": 0,
- "reports48h": 2,
+ "reports48h": 4,
  "firstSeenAt": "2026-11-16T12:55:04.304Z",
- "lastReportAt": "2026-12-25T19:10:08.000Z",
- "lastCheckedAt": "2026-12-26T02:51:36.108Z",
- "updatedAt": "2026-12-25T22:52:22.885Z",
+ "lastReportAt": "2026-12-25T20:55:17.000Z",
+ "lastCheckedAt": "2026-12-26T06:10:54.486Z",
+ "updatedAt": "2026-12-26T06:09:28.817Z",
  "searchedAt": "2026-11-16T16:50:41.598Z",
  "responseSources": [
-  3,
+  1,
+  2,
   4,
-  5,
-  9,
-  10
+  6,
+  8,
+  9
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-25T22:52:22.885Z",
+ "summarizedAt": "2026-12-26T06:09:28.817Z",
  "publishedAt": "2026-11-16T21:00:12.585Z",
  "i18n": {
-  "of": "959e527c863950c3",
-  "at": "2026-12-25T22:53:03.165Z",
+  "of": "a9f77ad164d728fb",
+  "at": "2026-12-26T06:11:22.223Z",
   "tries": 1,
   "es": {
-   "title": "Los profesores de Madrid continúan la huelga indefinida por las condiciones laborales",
+   "title": "Profesores de Madrid continúan huelga indefinida por condiciones laborales",
    "seoTitle": "Profesores de Madrid continúan huelga indefinida",
    "tea": {
-    "why": "Los profesores de la escuela pública en Madrid están en huelga por el deterioro de las condiciones laborales, la falta de recursos y las nuevas normas gubernamentales de neutralidad.",
-    "want": "Exigen clases con menos alumnos, reducción de las horas lectivas, aumentos salariales y negociaciones directas con el gobierno regional.",
-    "changed": "25 de diciembre: El gobierno regional ordenó a los profesores en huelga que presenten las calificaciones pendientes del primer trimestre antes del 12 de enero."
+    "why": "Los profesores de Madrid están en huelga por el deterioro de las condiciones laborales, las elevadas cargas de trabajo y la falta de diálogo por parte de las autoridades regionales.",
+    "want": "Exigen una reducción de las horas lectivas, ratios alumno-profesor más bajas, aumentos salariales y mejores recursos educativos.",
+    "changed": "25 de dic: La consejería regional de educación exigió a los profesores entregar las evaluaciones de los alumnos pendientes para el 12 de enero."
    },
-   "summary": "Los profesores de la escuela pública de Madrid mantienen una huelga indefinida desde el 14 de octubre de 2026 para exigir mejores condiciones laborales, mayor financiación para la educación pública y aulas con menos alumnos. Organizado por varios sindicatos de profesores, entre ellos CC OO, UGT, STEM y CGT, el movimiento ha protagonizado repetidas manifestaciones callejeras, concentraciones y paros en los centros escolares. Los manifestantes han criticado con dureza a las autoridades educativas regionales, encabezadas por Mercedes Zarzalejo, por negarse a negociar con el comité de huelga y por dictar unas controvertidas directrices de neutralidad que restringen los debates políticos y reivindicativos en los colegios. El gobierno regional ha defendido sus medidas por considerarlas necesarias para mantener la neutralidad educativa, al tiempo que ha rechazado las reivindicaciones sindicales y ha ordenado a los docentes que entreguen las evaluaciones de los alumnos pendientes.",
+   "summary": "Los profesores de la escuela pública en Madrid mantienen una huelga indefinida desde el 14 de octubre de 2026, protestando contra las condiciones laborales, las elevadas ratios de alumnos por profesor y las pesadas horas lectivas. Organizado por varios sindicatos y plataformas entre los que se incluyen CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde y CSIF, el movimiento ha implicado protestas diarias, concentraciones en la calle y elecciones sindicales. Los organizadores estimaron que decenas de miles participaron en las recientes manifestaciones, mientras que las autoridades regionales afirmaron tasas de participación en la huelga más bajas. El gobierno regional, dirigido por Isabel Díaz Ayuso, y la conseja de Educación Mercedes Zarzalejo han defendido su postura, mantenido unos servicios mínimos estrictos, abierto expedientes disciplinarios bajo normas de neutralidad e introducido medidas tecnológicas como plataformas de inteligencia artificial para apoyar a los estudiantes durante el prolongado paro a la vez que rechazan las negociaciones directas con el comité de huelga.",
    "demands": [
-    "Reducir las horas lectivas semanales a 17 en Secundaria y FP y a 22 en Primaria",
-    "Reducir las ratios de alumnos por profesor",
-    "Aumentar los salarios en 600 euros al mes",
-    "Mejorar el apoyo a la diversidad y los recursos de educación especial",
-    "Retirar las instrucciones de neutralidad y abrir negociaciones directas"
+    "Reducir las horas lectivas semanales",
+    "Bajar las ratios alumno-profesor",
+    "Aumentar los salarios y la equiparación retributiva",
+    "Mejorar los recursos y el apoyo a la diversidad de necesidades educativas",
+    "Retirada de las normas de neutralidad en la enseñanza"
    ],
-   "response": "Según las fuentes, las autoridades educativas regionales se han negado a reunirse con el comité de huelga, han calificado las exigencias de inasumibles y han sostenido que las conversaciones deben producirse a través de la mesa sectorial oficial. El gobierno también dictó instrucciones para hacer cumplir la neutralidad institucional y ordenó a los profesores que completen los expedientes de los alumnos...",
+   "response": "Según las fuentes, el gobierno regional dirigido por Isabel Díaz Ayuso y la conseja de Educación Mercedes Zarzalejo defendió sus políticas, se negó a negociar con el comité de huelga, aplicó servicios mínimos, dictó instrucciones de neutralidad que resultaron en expedientes disciplinarios y lanzó herramientas de aprendizaje asistidas por IA.",
    "updates": [
-    "Miles de profesores y simpatizantes marcharon por la Gran Vía de Madrid para protestar contra las directrices regionales de neutralidad.",
-    "Los sindicatos que apoyan la huelga indefinida obtuvieron una clara mayoría en las elecciones sindicales docentes, al hacerse con 162 de los 227 delegados.",
-    "Más de 30.000 personas marcharon por el centro de Madrid en la víspera del segundo mes de huelga.",
-    "Los manifestantes se concentraron ante la Dirección General de Recursos Humanos mientras los sindicatos rechazaban las conversaciones sectoriales sin negociaciones con el comité.",
-    "El gobierno regional ordenó a los docentes en huelga que terminen de introducir las calificaciones de los alumnos del primer trimestre antes del 12 de enero."
+    "La huelga indefinida de profesores de la escuela pública comenzó en Madrid tras no resolverse las demandas.",
+    "Las universidades públicas se sumaron a la acción de huelga con dos jornadas de paros.",
+    "Las elecciones sindicales mostraron un giro a la izquierda, emergiendo CGT como una fuerza sindical importante.",
+    "Decenas de miles de manifestantes marcharon en Madrid para defender la educación pública en medio de la huelga en curso.",
+    "La consejería regional de educación abrió aproximadamente 50 expedientes disciplinarios a profesores bajo normas de neutralidad institucional.",
+    "La conseja de Educación Mercedes Zarzalejo presentó una plataforma educativa de IA a la vez que se negaba a reunirse con el comité de huelga.",
+    "El gobierno regional emitió un requerimiento formal exigiendo a los profesores que entreguen las evaluaciones de los alumnos pendientes para el 12 de enero."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "El gobierno regional afirmó que la participación en la huelga descendió al 6.4% y por debajo del 3%, mientras que los organizadores y sindicatos afirmaron una participación mucho mayor y señalaron la gran afluencia a las manifestaciones."
+   ],
    "numbers": {
-    "crowd": "más de 30.000 asistentes",
+    "crowd": "El gobierno afirmó que cerca de 30 000 personas participaron, mientras que los organizadores estimaron la asistencia en 70 000.",
     "arrests": "tres docentes detenidos"
    }
   },
   "fr": {
    "title": "Les enseignants de Madrid poursuivent la grève illimitée pour leurs conditions de travail",
-   "seoTitle": "Les enseignants de Madrid continuent la grève illimitée",
+   "seoTitle": "Les enseignants de Madrid poursuivent la grève illimitée",
    "tea": {
-    "why": "Les enseignants des écoles publiques de Madrid sont en grève pour protester contre la détérioration des conditions de travail, le manque de ressources et les nouvelles règles gouvernementales de neutralité.",
-    "want": "Ils réclament des classes moins chargées, une diminution du temps de travail, des augmentations de salaire et des négociations directes avec le gouvernement régional.",
-    "changed": "25 déc. : Le gouvernement régional a ordonné aux enseignants grévistes de soumettre les bulletins du premier trimestre en suspens d'ici le 12 janvier."
+    "why": "Les enseignants de Madrid font grève pour protester contre la dégradation des conditions de travail, la lourdeur des charges de travail et le manque de dialogue de la part des autorités régionales.",
+    "want": "Ils réclament une réduction du temps de travail, des ratios élèves-professeur plus faibles, des augmentations de salaire et de meilleures ressources éducatives.",
+    "changed": "25 déc. : Le département régional de l'éducation a exigé que les enseignants soumettent les évaluations d'élèves en suspens d'ici le 12 janvier."
    },
-   "summary": "Les enseignants des écoles publiques de Madrid maintiennent une grève illimitée depuis le 14 octobre 2026 pour exiger de meilleures conditions de travail, un financement accru de l'éducation publique et des classes moins chargées. Organisé par plusieurs syndicats d'enseignants dont CC OO, UGT, STEM et CGT, le mouvement s'est traduit par des manifestations de rue répétées, des rassemblements et des arrêts de travail dans les établissements. Les manifestants ont vivement critiqué les autorités éducatives régionales, dirigées par Mercedes Zarzalejo, pour leur refus de négocier avec le comité de grève et pour la publication de directives de neutralité controversées qui limitent les discussions politiques et revendicatives dans les écoles. Le gouvernement régional a défendu ses politiques en les jugeant nécessaires pour préserver la neutralité éducative, tout en rejetant les demandes syndicales et en ordonnant aux éducateurs de remettre les évaluations d'élèves en suspens.",
+   "summary": "Les enseignants des écoles publiques à Madrid maintiennent une grève illimitée depuis le 14 octobre 2026, pour protester contre les conditions de travail, les ratios élevés d'élèves par enseignant et les heures de cours chargées. Organisé par divers syndicats et plateformes, dont CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde et CSIF, le mouvement a donné lieu à des manifestations quotidiennes, des rassemblements dans la rue et des élections syndicales. Les organisateurs ont estimé que des dizaines de milliers de personnes ont participé aux récentes manifestations, tandis que les autorités régionales ont affirmé que les taux de participation à la grève étaient plus faibles. Le gouvernement régional, dirigé par Isabel Díaz Ayuso, et la ministre de l'Éducation Mercedes Zarzalejo ont défendu leur position, maintenu des services minimums stricts, ouvert des dossiers disciplinaires au titre des règles de neutralité et introduit des mesures technologiques telles que des plateformes d'intelligence artificielle pour soutenir les élèves pendant la grève prolongée tout en refusant les négociations directes avec le comité de grève.",
    "demands": [
-    "Réduire le temps de travail hebdomadaire à 17 heures dans le secondaire et la formation professionnelle et à 22 heures dans le primaire",
-    "Diminuer le nombre d'élèves par enseignant",
-    "Augmenter les salaires de 600 euros par mois",
-    "Renforcer l'aide à la diversité et les ressources pour l'éducation spécialisée",
-    "Retirer les instructions sur la neutralité et ouvrir des négociations directes"
+    "Réduire les heures de cours hebdomadaires",
+    "Abaissez les ratios élèves-professeur",
+    "Augmenter les salaires et l'égalisation rétributive",
+    "Améliorer les ressources et le soutien pour les divers besoins éducatifs",
+    "Retrait des règles de neutralité pédagogique"
    ],
-   "response": "Selon les sources, les autorités éducatives régionales ont refusé de rencontrer le comité de grève, qualifiant les revendications d'inabordables et maintenant que les discussions doivent avoir lieu par le biais de la table sectorielle officielle. Le gouvernement a également émis des consignes faisant respecter la neutralité institutionnelle et a ordonné aux enseignants de terminer les...",
+   "response": "Selon les sources, le gouvernement régional dirigé par Isabel Díaz Ayuso et la ministre de l'Éducation Mercedes Zarzalejo a défendu sa politique, refusé de négocier avec le comité de grève, appliqué des services minimums, émis des consignes de neutralité ayant entraîné des dossiers disciplinaires et lancé des outils d'apprentissage assistés par IA.",
    "updates": [
-    "Des milliers d'enseignants et de sympathisants ont défilé sur la Gran Vía à Madrid pour protester contre les consignes régionales de neutralité.",
-    "Les syndicats soutenant la grève illimitée ont remporté une forte majorité lors des élections professionnelles, obtenant 162 délégués sur 227.",
-    "Plus de 30 000 personnes ont manifesté dans le centre de Madrid à la veille du deuxième mois de grève.",
-    "Des manifestants se sont rassemblés devant la direction des ressources humaines alors que les syndicats rejetaient les discussions sectorielles sans négociation avec le comité.",
-    "Le gouvernement régional a ordonné aux éducateurs grévistes de terminer la saisie des notes du premier trimestre avant le 12 janvier."
+    "La grève illimitée des enseignants des écoles publiques a débuté à Madrid à la suite de revendications restées sans réponse.",
+    "Les universités publiques se sont jointes au mouvement de grève par deux journées de débrayage.",
+    "Les élections syndicales ont révélé un virage à gauche, la CGT s'affirmant comme une force syndicale majeure.",
+    "Des dizaines de milliers de manifestants ont défilé à Madrid pour défendre l'éducation publique au milieu de la grève en cours.",
+    "Le département régional de l'éducation a ouvert environ 50 dossiers disciplinaires à l'encontre d'enseignants au titre des règles de neutralité institutionnelle.",
+    "La ministre de l'Éducation Mercedes Zarzalejo a présenté une plateforme éducative d'IA tout en refusant de rencontrer le comité de grève.",
+    "Le gouvernement régional a émis une exigence formelle demandant aux enseignants de soumettre les évaluations d'élèves en suspens d'ici le 12 janvier."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Le gouvernement régional a déclaré que la participation à la grève était tombée à 6,4 % et en dessous de 3 %, tandis que les organisateurs et les syndicats ont affirmé un engagement beaucoup plus élevé et ont souligné l'affluence nombreuse aux manifestations."
+   ],
    "numbers": {
-    "crowd": "plus de 30 000 personnes",
+    "crowd": "Le gouvernement a déclaré qu'environ 30 000 personnes y ont pris part, tandis que les organisateurs ont estimé la participation à 70 000.",
     "arrests": "trois enseignants arrêtés"
    }
   },
   "de": {
-   "title": "Madrider Lehrkräfte setzen unbefristeten Streik wegen Arbeitsbedingungen fort",
-   "seoTitle": "Madrider Lehrkräfte setzen unbefristeten Streik fort",
+   "title": "Madrid: Lehrkräfte setzen unbefristeten Streik wegen Arbeitsbedingungen fort",
+   "seoTitle": "Madrid: Lehrkräfte setzen unbefristeten Streik fort",
    "tea": {
-    "why": "Öffentliche Lehrkräfte in Madrid streiken wegen verschlechterter Arbeitsbedingungen, mangelnder Ressourcen und neuer behördlicher Neutralitätsregeln.",
-    "want": "Sie fordern kleinere Klassen, reduzierte Unterrichtsstunden, Gehaltserhöhungen und direkte Verhandlungen mit der Regionalregierung.",
-    "changed": "25. Dez.: Die Regionalregierung wies streikende Lehrkräfte an, ausstehende Zeugnisnoten des ersten Trimesters bis zum 12. Januar einzureichen."
+    "why": "Lehrkräfte in Madrid streiken aufgrund verschlechterter Arbeitsbedingungen, hoher Arbeitsbelastung und mangelnden Dialogs seitens der Regionalbehörden.",
+    "want": "Sie fordern reduzierte Unterrichtsstunden, ein niedrigeres Schüler-Lehrer-Verhältnis, Gehaltserhöhungen und bessere Bildungsressourcen.",
+    "changed": "25. Dez.: Die regionale Bildungsbehörde verlangte von den Lehrkräften, ausstehende Schülerbeurteilungen bis zum 12. Januar einzureichen."
    },
-   "summary": "Öffentliche Lehrkräfte in Madrid führen seit dem 14. Oktober 2026 einen unbefristeten Streik fort, um bessere Arbeitsbedingungen, eine erhöhte Finanzierung der öffentlichen Bildung und kleinere Klassen zu fordern. Organisiert von mehreren Lehrerergewerkschaften wie CC OO, UGT, STEM und CGT, ging die Bewegung mit wiederholten Straßenkundgebungen, Versammlungen und Schulstreiks einher. Die Demonstrierenden übten schwere Kritik an den regionalen Bildungsbehörden unter der Leitung von Mercedes Zarzalejo, weil diese Verhandlungen mit dem Streikkomitee verweigerten und umstrittene Neutralitätsrichtlinien erließen, die politische und protestbezogene Debatten an Schulen einschränken. Die Regionalregierung verteidigte ihre Maßnahmen als notwendig zur Wahrung der bildungspolitischen Neutralität, wies gleichzeitig die Gewerkschaftsforderungen zurück und ordnete an, dass Lehrkräfte ausstehende Leistungsbewertungen vorlegen.",
+   "summary": "Lehrkräfte an öffentlichen Schulen in Madrid führen seit dem 14. Oktober 2026 einen unbefristeten Streik fort und protestieren gegen Arbeitsbedingungen, hohe Schüler-Lehrer-Verhältnisse und eine hohe Stundenzahl. Organisiert von verschiedenen Gewerkschaften und Plattformen wie CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde und CSIF, umfasste die Bewegung tägliche Proteste, Straßenkundgebungen und Gewerkschaftswahlen. Organisatoren schätzten die Teilnehmerzahl bei jüngsten Demonstrationen auf Zehntausende, während Regionalbehörden niedrigere Streikbeteiligungsraten angaben. Die von Isabel Díaz Ayuso geführte Regionalregierung und Bildungsministerin Mercedes Zarzalejo haben ihren Standpunkt verteidigt, strenge Mindestdienste aufrechterhalten, Disziplinarverfahren im Rahmen von Neutralitätsregeln eingeleitet und technologische Maßnahmen wie Plattformen für künstliche Intelligenz zur Unterstützung der Schüler während des langwierigen Ausstands eingeführt, während sie direkte Verhandlungen mit dem Streikkomitee ablehnen.",
    "demands": [
-    "Senkung der wöchentlichen Unterrichtszeit auf 17 Stunden in der Sekundarstufe und Berufsbildung sowie auf 22 Stunden in der Primarstufe",
-    "Verringerung des Schüler-Lehrer-Verhältnisses",
-    "Gehaltserhöhung um 600 Euro pro Monat",
-    "Verstärkung der Vielfaltsförderung und der Ressourcen für Sonderpädagogik",
-    "Rücknahme der Neutralitätsanweisungen und Aufnahme direkter Verhandlungen"
+    "Wöchentliche Unterrichtsstunden reduzieren",
+    "Schüler-Lehrer-Verhältnis senken",
+    "Gehälter und besoldungsmäßige Angleichung erhöhen",
+    "Ressourcen und Unterstützung für diverse Bildungsbedürfnisse verbessern",
+    "Rücknahme der unterrichtlichen Neutralitätsregeln"
    ],
-   "response": "Quellen zufolge haben die regionalen Bildungsbehörden ein Treffen mit dem Streikkomitee abgelehnt, die Forderungen als unbezahlbar bezeichnet und darauf beharrt, dass Gespräche über den offiziellen Brischetisch stattfinden müssen. Die Regierung erließ zudem Anweisungen zur Durchsetzung institutioneller Neutralität und wies Lehrkräfte an, die Schüler...",
+   "response": "Den Quellen zufolge verteidigte die von Isabel Díaz Ayuso geführte Regionalregierung und Bildungsministerin Mercedes Zarzalejo ihre Politik, lehnte Verhandlungen mit dem Streikkomitee ab, setzte Mindestdienste durch, erließ Neutralitätsanweisungen, die zu Disziplinarverfahren führten, und brachte KI-gestützte Lernwerkzeuge auf den Weg.",
    "updates": [
-    "Tausende Lehrkräfte und Unterstützer zogen durch die Gran Vía in Madrid, um gegen die regionalen Neutralitätsrichtlinien zu demonstrieren.",
-    "Gewerkschaften, die den unbefristeten Streik unterstützen, errangen bei Lehrerauswahlen eine starke Mehrheit und sicherten sich 162 von 227 Delegierten.",
-    "Über 30 000 Menschen marschierten am Vorabend des zweimonatigen Streikjubiläums durch das Zentrum von Madrid.",
-    "Demonstranten versammelten sich vor der Personaldirektion, während Gewerkschaften sektoralen Gespräche ohne Kommissionsverhandlungen ablehnten.",
-    "Die Regionalregierung wies streikende Lehrkräfte an, die Eingabe der Noten für das erste Trimester bis zum 12. Januar abzuschließen."
+    "Der unbefristete Streik der Lehrkräfte an öffentlichen Schulen begann in Madrid nach ungelösten Forderungen.",
+    "Öffentliche Universitäten schlossen sich der Streikaktion mit zweitägigen Arbeitsniederlegungen an.",
+    "Gewerkschaftswahlen zeigten eine Verschiebung nach links, wobei die CGT als bedeutende Gewerkschaftskraft hervorging.",
+    "Zehntausende Demonstranten marschierten in Madrid, um angesichts des anhaltenden Streiks die öffentliche Bildung zu verteidigen.",
+    "Die regionale Bildungsbehörde eröffnete rund 50 Disziplinarverfahren gegen Lehrkräfte im Rahmen institutioneller Neutralitätsregeln.",
+    "Bildungsministerin Mercedes Zarzalejo stellte eine KI-Bildungsplattform vor und lehnte gleichzeitig ein Treffen mit dem Streikkomitee ab.",
+    "Die Regionalregierung erließ eine formelle Forderung, wonach Lehrkräfte ausstehende Schülerbeurteilungen bis zum 12. Januar einreichen müssen."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Die Regionalregierung erklärte, die Streikbeteiligung sei auf 6,4 % und unter 3 % gesunken, wohingegen Organisatoren und Gewerkschaften ein viel höheres Engagement betonten und auf hohe Demonstrationszahlen verwiesen."
+   ],
    "numbers": {
-    "crowd": "mehr als 30.000 Teilnehmer",
-    "arrests": "drei festgenommene Lehrkräfte"
+    "crowd": "Nach Angaben der Regierung nahmen etwa 30 000 Personen teil, während Organisatoren die Zahl auf 70 000 schätzten.",
+    "arrests": "drei Lehrkräfte festgenommen"
    }
   },
   "it": {
-   "title": "Gli insegnanti di Madrid continuano lo sciopero a tempo indeterminato sulle condizioni di lavoro",
-   "seoTitle": "Insegnanti di Madrid continuano sciopero a tempo indeterminato",
+   "title": "I docenti di Madrid continuano lo sciopero a tempo indeterminato per le condizioni di lavoro",
+   "seoTitle": "I docenti di Madrid continuano lo sciopero a tempo indeterminato",
    "tea": {
-    "why": "Gli insegnanti delle scuole pubbliche di Madrid sono in sciopero per il peggioramento delle condizioni di lavoro, la mancanza di risorse e le nuove norme governative sulla neutralità.",
-    "want": "Chiedono classi meno numerose, una riduzione dell'orario di insegnamento, aumenti salariali e negoziati diretti con il governo regionale.",
-    "changed": "25 dic: Il governo regionale ha ordinato agli insegnanti in sciopero di consegnare le valutazioni del primo trimestre in sospeso entro il 12 gennaio."
+    "why": "Gli insegnanti di Madrid sono in sciopero a causa del peggioramento delle condizioni di lavoro, dei carichi di lavoro pesanti e della mancanza di dialogo da parte delle autorità regionali.",
+    "want": "Richiedono una riduzione delle ore di insegnamento, rapporti alunni-docente inferiori, aumenti salariali e migliori risorse educative.",
+    "changed": "25 dic: Il dipartimento dell'istruzione regionale ha imposto agli insegnanti di presentare le valutazioni degli studenti in sospeso entro il 12 gennaio."
    },
-   "summary": "Gli insegnanti delle scuole pubbliche di Madrid mantengono uno sciopero a tempo indeterminato dal 14 ottobre 2026, chiedendo migliori condizioni di lavoro, maggiori finanziamenti per l'istruzione pubblica e classi meno numerose. Organizzato da diversi sindacati degli insegnanti tra cui CC OO, UGT, STEM e CGT, il movimento ha visto ripetute manifestazioni di piazza, comizi e scioperi scolastici. I manifestanti hanno criticato aspramente le autorità educative regionali, guidate da Mercedes Zarzalejo, per essersi rifiutate di negoziare con il comitato di sciopero e per aver emesso linee guida di neutralità controverse che limitano le discussioni politiche e di protesta nelle scuole. Il governo regionale ha difeso le proprie politiche definendole necessarie per mantenere la neutralità educativa, respingendo al contempo le richieste sindacali e ordinando agli educatori di presentare le valutazioni degli studenti in sospeso.",
+   "summary": "Gli insegnanti delle scuole pubbliche di Madrid mantengono uno sciopero a tempo indeterminato dal 14 ottobre 2026, protestando contro le condizioni di lavoro, gli elevati rapporti alunni-docente e i pesanti orari di insegnamento. Organizzato da vari sindacati e piattaforme tra cui CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde e CSIF, il movimento ha comportato proteste quotidiane, manifestazioni di piazza ed elezioni sindacali. Gli organizzatori hanno stimato decine di migliaia di partecipanti alle recenti manifestazioni, mentre le autorità regionali hanno rivendicato tassi di partecipazione allo sciopero inferiori. Il governo regionale, guidato da Isabel Díaz Ayuso, e la ministra dell'Istruzione Mercedes Zarzalejo hanno difeso la loro posizione, mantenuto rigidi servizi minimi, aperto fascicoli disciplinari ai sensi delle norme sulla neutralità e introdotto misure tecnologiche come piattaforme di intelligenza artificiale per supportare gli studenti durante la prolungata astensione dal lavoro, rifiutando al contempo trattative dirette con il comitato di sciopero.",
    "demands": [
-    "Ridurre le ore di insegnamento settimanali a 17 nelle scuole secondarie e di formazione professionale e a 22 nelle primarie",
-    "Abbassare il rapporto studenti-insegnante",
-    "Aumentare gli stipendi di 600 euro al mese",
-    "Potenziare il supporto alla diversità e le risorse per l'educazione speciale",
-    "Ritirare le istruzioni sulla neutralità e avviare negoziati diretti"
+    "Ridurre le ore di insegnamento settimanali",
+    "Abbassare i rapporti alunni-docente",
+    "Aumentare gli stipendi e l'equiparazione retributiva",
+    "Migliorare le risorse e il supporto per le diverse esigenze educative",
+    "Ritiro delle norme di neutralità didattica"
    ],
-   "response": "Secondo le fonti, le autorità educative regionali si sono rifiutate di incontrare il comitato di sciopero, definendo le richieste inaffrontabili e sostenendo che i colloqui devono avvenire tramite il tavolo settoriale ufficiale. Il governo ha anche emanato disposizioni per far rispettare la neutralità istituzionale e ha ordinato agli insegnanti di completare gli...",
+   "response": "Secondo le fonti, il governo regionale guidato da Isabel Díaz Ayuso e la ministra dell'Istruzione Mercedes Zarzalejo ha difeso le proprie politiche, si è rifiutato di trattare con il comitato di sciopero, ha applicato i servizi minimi, ha emesso disposizioni di neutralità che hanno comportato procedimenti disciplinari e ha lanciato strumenti di apprendimento assistiti dall'intelligenza artificiale.",
    "updates": [
-    "Migliaia di insegnanti e sostenitori hanno sfilato lungo la Gran Vía a Madrid per protestare contro le linee guida regionali sulla neutralità.",
-    "I sindacati a sostegno dello sciopero a tempo indeterminato hanno conquistato una forte maggioranza nelle elezioni dei docenti, ottenendo 162 delegati su 227.",
-    "Oltre 30.000 persone hanno sfilato nel centro di Madrid alla vigilia del secondo mese di sciopero.",
-    "I manifestanti si sono radunati fuori dalla Direzione delle risorse umane mentre i sindacati rifiutavano i colloqui settoriali senza negoziati con il comitato.",
-    "Il governo regionale ha ordinato agli educatori in sciopero di ultimare l'inserimento dei voti del primo trimestre entro il 12 gennaio."
+    "Lo sciopero a tempo indeterminato degli insegnanti delle scuole pubbliche è iniziato a Madrid a seguito di rivendicazioni irrisolte.",
+    "Le università pubbliche si sono unite all'azione di sciopero con due giorni di astensione dal lavoro.",
+    "Le elezioni sindacali hanno mostrato uno spostamento a sinistra, con la CGT emersa come importante forza sindacale.",
+    "Decine di migliaia di manifestanti hanno sfilato a Madrid per difendere l'istruzione pubblica nel contesto dello sciopero in corso.",
+    "Il dipartimento dell'istruzione regionale ha aperto circa 50 fascicoli disciplinari contro gli insegnanti in base alle norme di neutralità istituzionale.",
+    "La ministra dell'Istruzione Mercedes Zarzalejo ha presentato una piattaforma educativa basata sull'intelligenza artificiale rifiutandosi al contempo di incontrare il comitato di sciopero.",
+    "Il governo regionale ha emesso una richiesta formale imponendo agli insegnanti di presentare le valutazioni degli studenti in sospeso entro il 12 gennaio."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "Il governo regionale ha affermato che la partecipazione allo sciopero è scesa al 6,4% e al di sotto del 3%, mentre gli organizzatori e i sindacati hanno sostenuto un coinvolgimento molto più elevato e hanno indicato una grande affluenza alle manifestazioni."
+   ],
    "numbers": {
-    "crowd": "più di 30.000 partecipanti",
+    "crowd": "Il governo ha dichiarato che circa 30 000 persone hanno preso parte, mentre gli organizzatori hanno stimato l'affluenza a 70 000.",
     "arrests": "tre docenti arrestati"
    }
   },
   "pt": {
-   "title": "Professores de Madrid continuam greve por tempo indeterminado devido às condições de trabalho",
+   "title": "Professores de Madrid continuam greve por tempo indeterminado devido a condições de trabalho",
    "seoTitle": "Professores de Madrid continuam greve por tempo indeterminado",
    "tea": {
-    "why": "Os professores do ensino público em Madrid estão em greve devido à degradação das condições de trabalho, à falta de recursos e às novas regras governamentais de neutralidade.",
-    "want": "Exigem turmas mais pequenas, redução das horas letivas, aumentos salariais e negociações diretas com o governo regional.",
-    "changed": "25 de dez.: O governo regional ordenou aos professores em greve que entreguem as avaliações pendentes do primeiro período até 12 de janeiro."
+    "why": "Os professores em Madrid estão em greve devido à degradação das condições de trabalho, pesadas cargas de trabalho e à falta de diálogo por parte das autoridades regionais.",
+    "want": "Exigem a redução das horas letivas, rácios aluno-professor mais baixos, aumentos salariais e melhores recursos educativos.",
+    "changed": "25 dez.: O departamento de educação regional exigiu que os professores submetessem as avaliações de alunos pendentes até 12 de janeiro."
    },
-   "summary": "Os professores do ensino público em Madrid mantêm uma greve por tempo indeterminado desde 14 de outubro de 2026, exigindo melhores condições de trabalho, maior financiamento para a educação pública e turmas mais pequenas. Organizado por vários sindicatos de professores, incluindo CC OO, UGT, STEM e CGT, o movimento tem contado com repetidas manifestações de rua, comícios e paralisações escolares. Os manifestantes criticaram duramente as autoridades educativas regionais, lideradas por Mercedes Zarzalejo, por se recusarem a negociar com o comité de greve e por emitirem diretrizes de neutralidade controversas que restringem discussões políticas e de protesto nas escolas. O governo regional defendeu as suas políticas como necessárias para manter a neutralidade educativa, enquanto rejeitava as reivindicações sindicais e ordenava aos educadores que entregassem as avaliações pendentes dos alunos.",
+   "summary": "Os professores do ensino público em Madrid mantêm uma greve por tempo indeterminado desde 14 de outubro de 2026, protestando contra as condições de trabalho, os elevados rácios de alunos por professor e as pesadas horas letivas. Organizado por vários sindicatos e plataformas, incluindo CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde e CSIF, o movimento envolveu protestos diários, concentrações nas ruas e eleições sindicais. Os organizadores estimaram que dezenas de milhares participaram nas manifestações recentes, enquanto as autoridades regionais alegaram taxas de adesão à greve mais baixas. O governo regional, liderado por Isabel Díaz Ayuso, e a ministra da Educação Mercedes Zarzalejo defenderam a sua posição, mantiveram serviços mínimos estritos, abriram processos disciplinares ao abrigo das regras de neutralidade e introduziram medidas tecnológicas, como plataformas de inteligência artificial para apoiar os alunos durante a prolongada paralisação, recusando simultaneamente negociações diretas com o comité de greve.",
    "demands": [
-    "Reduzir as horas letivas semanais para 17 no Secundário e no Ensino Profissional e para 22 no Primeiro Ciclo",
-    "Diminuir o rácio de alunos por professor",
-    "Aumentar os salários em 600 euros por mês",
-    "Reforçar o apoio à diversidade e os recursos de educação especial",
-    "Retirar as instruções de neutralidade e abrir negociações diretas"
+    "Reduzir as horas letivas semanais",
+    "Baixar os rácios aluno-professor",
+    "Aumentar os salários e a equiparação retributiva",
+    "Melhorar os recursos e o apoio para diversas necessidades educativas",
+    "Revogação das regras de neutralidade pedagógica"
    ],
-   "response": "Segundo as fontes, as autoridades educativas regionais recusaram-se a reunir com o comité de greve, classificando as exigências como incomportáveis e sustentando que as conversações devem decorrer através da mesa setorial oficial. O governo também emitiu instruções a fazer cumprir a neutralidade institucional e ordenou aos professores que concluíssem as...",
+   "response": "Segundo as fontes, o governo regional liderado por Isabel Díaz Ayuso e a ministra da Educação Mercedes Zarzalejo defendeu as suas políticas, recusou negociar com o comité de greve, aplicou serviços mínimos, emitiu instruções de neutralidade que resultaram em processos disciplinares e lançou ferramentas de aprendizagem assistidas por IA.",
    "updates": [
-    "Milhares de professores e apoiantes marcharam pela Gran Vía, em Madrid, para protestar contra as diretrizes regionais de neutralidade.",
-    "Os sindicatos que apoiam a greve por tempo indeterminado conquistaram uma forte maioria nas eleições de docentes, garantindo 162 de 227 delegados.",
-    "Mais de 30 000 pessoas marcharam pelo centro de Madrid na véspera do aniversário de dois meses da greve.",
-    "Os manifestantes concentraram-se junto à Direção de Recursos Humanos enquanto os sindicatos rejeitavam as conversações setoriais sem negociações com o comité.",
-    "O governo regional ordenou aos educadores em greve que terminassem de introduzir as notas dos alunos do primeiro período até 12 de janeiro."
+    "A greve por tempo indeterminado dos professores do ensino público teve início em Madrid na sequência de reivindicações por resolver.",
+    "As universidades públicas juntaram-se à ação de greve com dois dias de paralisação.",
+    "As eleições sindicais mostraram uma viragem à esquerda, surgindo a CGT como uma força sindical importante.",
+    "Dezenas de milhares de manifestantes marcharam em Madrid para defender a educação pública no âmbito da greve em curso.",
+    "O departamento de educação regional abriu cerca de 50 processos disciplinares contra professores ao abrigo das regras de neutralidade institucional.",
+    "A ministra da Educação Mercedes Zarzalejo apresentou uma plataforma educativa de IA enquanto recusava reunir-se com o comité de greve.",
+    "O governo regional emitiu uma exigência formal exigindo que os professores submetam as avaliações de alunos pendentes até 12 de janeiro."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "O governo regional afirmou que a participação na greve caiu para 6,4% e abaixo de 3%, enquanto os organizadores e sindicatos asseguraram um envolvimento muito superior e apontaram para grande afluência nas manifestações."
+   ],
    "numbers": {
-    "crowd": "mais de 30 000 participantes",
+    "crowd": "O governo declarou que cerca de 30 000 pessoas participaram, enquanto os organizadores estimaram a afluência em 70 000.",
     "arrests": "três docentes detidos"
    }
   },
@@ -363,30 +402,34 @@
    "title": "Leraren in Madrid zetten onbepaalde staking voort om arbeidsomstandigheden",
    "seoTitle": "Leraren in Madrid zetten onbepaalde staking voort",
    "tea": {
-    "why": "Openbare schoolleraren in Madrid staken vanwege verslechterende arbeidsomstandigheden, gebrek aan middelen en nieuwe neutraliteitsregels van de overheid.",
-    "want": "Zij eisen kleinere klassen, minder onderwijsuren, loonsverhogingen en directe onderhandelingen met de regionale overheid.",
-    "changed": "25 dec.: De regionale overheid heeft stakende leraren opgedragen om openstaande cijfers van de eerste termijn in te dienen voor 12 januari."
+    "why": "Leraren in Madrid staken vanwege verslechterende arbeidsomstandigheden, zware werkdruk en een gebrek aan dialoog door regionale autoriteiten.",
+    "want": "Ze eisen minder lesuren, lagere leerling-leraar-ratio's, salarisverhogingen en betere onderwijsmiddelen.",
+    "changed": "25 dec.: Het regionale onderwijsdepartement verplichte leraren om openstaande leerlingbeoordelingen uiterlijk 12 januari in te leveren."
    },
-   "summary": "Openbare schoolleraren in Madrid handhaven sinds 14 oktober 2026 een onbepaalde staking waarin zij betere arbeidsomstandigheden, meer financiering voor het openbaar onderwijs en kleinere klassen eisen. De beweging, georganiseerd door verschillende lerarenvakbonden waaronder CC OO, UGT, STEM en CGT, is gepaard gegaan met herhaalde straatdemonstraties, bijeenkomsten en schoolstakkingen. Demonstranten hebben de regionale onderwijsautoriteiten, onder leiding van Mercedes Zarzalejo, scherp bekritiseerd omdat zij weigeren te onderhandelen met het stakingscomité en omdat zij omstreden neutraliteitsrichtlijnen hebben uitgevaardigd die politieke en protestgerelateerde discussies op scholen beperken. De regionale overheid heeft haar beleid verdedigd als noodzakelijk om educatieve neutraliteit te handhaven, terwijl zij de eisen van de vakbonden van de hand wees en docenten opdrong om openstaande leerlingbeoordelingen in te dienen.",
+   "summary": "Openbare schoolleraren in Madrid handhaven al sinds 14 oktober 2026 een onbepaalde staking, uit protest tegen de arbeidsomstandigheden, hoge leerling-leraar-ratio's en zware lesuren. De beweging is georganiseerd door diverse vakbonden en platformen waaronder CC OO, UGT, CNT, CGT, Menos Lectivas, Marea Verde en CSIF, en omvatte dagelijkse protesten, straatdemonstraties en vakbondsverkiezingen. Organisatoren schatten dat tienduizenden mensen deelnamen aan recente demonstraties, terwijl regionale autoriteiten lagere stakingspercentages opgaven. De regionale regering, geleid door Isabel Díaz Ayuso, en minister van Onderwijs Mercedes Zarzalejo hebben hun standpunt verdedigd, strikte minimumdiensten gehandhaafd, tuchtprocedures geopend onder neutraliteitsregels en technologische maatregelen zoals kunstmatige-intelligentieplatforms geïntroduceerd om leerlingen te ondersteunen tijdens de langdurige werkonderbreking, terwijl ze directe onderhandelingen met het stakingscomité weigeren.",
    "demands": [
-    "Het verlagen van de wekelijkse onderwijsuren naar 17 in het voortgezet onderwijs en mbo en 22 in het primair onderwijs",
-    "Het verlagen van de leerling-docentratio",
-    "Het verhogen van de lonen met 600 euro per maand",
-    "Het versterken van diversiteitsondersteuning en middelen voor speciaal onderwijs",
-    "Het intrekken van de neutraliteitsinstructies en het openen van directe onderhandelingen"
+    "Wekelijkse lesuren verminderen",
+    "Leerling-leraar-ratio's verlagen",
+    "Salarissen en bezoldigingsgelijkstelling verhogen",
+    "Middelen en ondersteuning voor diverse onderwijsbehoeften verbeteren",
+    "Intrekking van de onderwijskundige neutraliteitsregels"
    ],
-   "response": "Volgens de bronnen hebben de regionale onderwijsautoriteiten geweigerd om met het stakingscomité samen te komen, waarbij zij de eisen onbetaalbaar noemden en volhielden dat gesprekken via de officiële sectorale tafel moeten plaatsvinden. De regering vaardigde tevens instructies uit om institutionele neutraliteit af te dwingen en droeg leraren op om de leerlingen...",
+   "response": "Volgens bronnen verdedigde de regionale regering onder leiding van Isabel Díaz Ayuso en minister van Onderwijs Mercedes Zarzalejo haar beleid, weigerde te onderhandelen met het stakingscomité, handhaafde minimumdiensten, vaardigde neutraliteitsinstructies uit die leidden tot tuchtprocedures en lanceerde AI-ondersteunde leermiddelen.",
    "updates": [
-    "Duizenden leraren en sympathisanten marcheerden door de Gran Vía in Madrid om te protesteren tegen regionale neutraliteitsrichtlijnen.",
-    "Vakbonden die de onbepaalde staking steunen, hebben een sterke meerderheid behaald bij lerarenverkiezingen en veroverden 162 van de 227 afgevaardigden.",
-    "Ruim 30.000 mensen marcheerden door het centrum van Madrid aan de eve van de tweemaandelijkse stakingsverjaardag.",
-    "Demonstranten verzamelden zich buiten het directoraat voor personeelszaken terwijl vakbonden sectorale gesprekken zonder comité-onderhandelingen afwezen.",
-    "De regionale overheid heeft stakende docenten opgedragen om het invoeren van de rapportcijfers van de eerste termijn voor 12 januari af te ronden."
+    "De onbepaalde staking van openbare schoolleraren ging van start in Madrid na onopgeloste eisen.",
+    "Openbare universiteiten sloten zich bij de stakingsactie aan met tweedaagse werkneerleggingen.",
+    "Vakbondsverkiezingen lieten een verschuiving naar links zien, waarbij CGT naar voren trad als een belangrijke vakbondsmacht.",
+    "Tienduizenden demonstranten marcheerden in Madrid om het openbaar onderwijs te verdedigen te midden van de aanhoudende staking.",
+    "Het regionale onderwijsdepartement opende ruwweg 50 tuchtdossiers tegen leraren op grond van institutionele neutraliteitsregels.",
+    "Minister van Onderwijs Mercedes Zarzalejo presenteerde een AI-onderwijplatform terwijl ze weigerde het stakingscomité te ontmoeten.",
+    "De regionale regering vaardigde een formeel bevel uit waarin werd geëist dat leraren openstaande leerlingbeoordelingen uiterlijk 12 januari inleveren."
    ],
-   "conflicts": [],
+   "conflicts": [
+    "De regionale regering verklaarde dat de stakingsdeelname was gedaald tot 6,4% en onder 3%, terwijl organisatoren en vakbonden een veel grotere betrokkenheid beweerden en wezen op grote demonstratieopkomsten."
+   ],
    "numbers": {
-    "crowd": "ruim 30.000 deelnemers",
-    "arrests": "drie gearresteerde docenten"
+    "crowd": "De regering verklaarde dat ongeveer 30 000 mensen deelnamen, terwijl organisatoren de opkomst schatten op 70 000.",
+    "arrests": "drie docenten gearresteerd"
    }
   }
  },
@@ -410,5 +453,5 @@
   "efb838142ef",
   "e99b642ce03"
  ],
- "summaryOf": "b0772c35694d"
+ "summaryOf": "14cd0f2e452a"
 }
