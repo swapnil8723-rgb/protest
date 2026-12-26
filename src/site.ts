@@ -9,3 +9,6 @@ export const INDEXNOW_KEY = '7f3c9b1e5a2d4c8e9b0a6f1d3e5c7a9b';
 export const CONTACT = 'support@protesttracker.online';
 /** Who publishes the site: named on /about and /privacy and in the organisation markup. */
 export const PUBLISHER = { name: 'FinTrack AI Solutions', url: 'https://fintrackaisolution.com' };
+/** The KryVault bar (Promo.astro). Off since 26 Dec 2026, owner's choice "for now". `true` brings back the bar
+ *  and its lines on /about and /privacy; bump INFO_UPDATED (src/i18n/pages.ts) when switching. */
+export const SHOW_PROMO: boolean = false;

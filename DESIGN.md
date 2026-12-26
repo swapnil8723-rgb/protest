@@ -105,7 +105,7 @@ topic chip; never a vibe sticker or volume meter, which measure protests. A stor
 Serious Mode exactly like a protest card: grey, red border and label, no tilt, no "Still loud" line.
 Story page: the same Receipts panel; What happened · Who's saying what · What's next, each line with source chips.
 
-**KryVault ad** (owner decision 5 Nov 2026) — `Promo.astro`, one slim bar fixed to the bottom, under 56px on most phones: black (`--surface-2` in
+**KryVault ad** (owner decision 5 Nov 2026; off since 26 Dec 2026, `SHOW_PROMO` in `src/site.ts`) — `Promo.astro`, one slim bar fixed to the bottom, under 56px on most phones: black (`--surface-2` in
 dark mode), white text, KryVault's shield and two-tone wordmark (no visible "Ad" word, owner's choice; `aria-label` and `rel="sponsored"` still say it), a single white "Try free" pill, a 44px close button that hides it for 30 days. No motion, no sticker, no tilt.
 Never on a Serious page or `/add`. The link is plain (`rel="sponsored"`, no tracking in the URL).
 

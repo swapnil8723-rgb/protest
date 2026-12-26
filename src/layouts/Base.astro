@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { BRAND, SITE } from '../site';
+import { BRAND, SHOW_PROMO, SITE } from '../site';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Promo from '../components/Promo.astro';
@@ -81,7 +81,7 @@ const onVercel = !!process.env.VERCEL;
       <slot />
     </main>
     <Footer path={path} langs={langs} />
-    {promo && <Promo />}
+    {SHOW_PROMO && promo && <Promo />}
     <script type="application/json" id="i18n" set:html={JSON.stringify(clientStrings(lang))} />
     <script>
       import '../scripts/live.ts';

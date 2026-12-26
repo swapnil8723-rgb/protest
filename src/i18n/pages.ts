@@ -3,6 +3,7 @@
 // worker/promo.ts, src/scripts/live.ts or the analytics setup, and bump INFO_UPDATED.
 // Placeholders: {email} {publisher} {how} {privacy} {add} {kryvault} are links,
 // {countries} = countries tracked, {min} = RULES.minPublishers.
+import { SHOW_PROMO } from '../site.ts';
 import type { Lang } from './index.ts';
 
 export type InfoKey = 'about' | 'privacy';
@@ -24,7 +25,7 @@ export interface InfoContent {
 }
 
 /** The day a person last checked each page against what the site does. */
-export const INFO_UPDATED: Record<InfoKey, string> = { about: '2026-11-11', privacy: '2026-11-11' };
+export const INFO_UPDATED: Record<InfoKey, string> = { about: '2026-12-26', privacy: '2026-12-26' };
 
 const en: Record<InfoKey, InfoContent> = {
   about: {
@@ -917,4 +918,31 @@ const nl: Record<InfoKey, InfoContent> = {
 
 const ALL: Record<Lang, Record<InfoKey, InfoContent>> = { en, es, fr, de, it, pt, nl };
 
-export const infoContent = (page: InfoKey, lang: Lang): InfoContent => ALL[lang][page];
+/** The one browser setting left while the KryVault bar is off. */
+const THEME_ONLY: Record<Lang, string> = {
+  en: '<strong>One setting saved in your browser.</strong> Light or dark theme. It stays on your device and is not sent to us.',
+  es: '<strong>Un ajuste guardado en tu navegador.</strong> El tema claro u oscuro. Se queda en tu dispositivo y no se nos envía.',
+  fr: '<strong>Un réglage gardé dans ton navigateur.</strong> Le thème clair ou sombre. Il reste sur ton appareil et ne nous est pas envoyé.',
+  de: '<strong>Eine Einstellung in deinem Browser.</strong> Helles oder dunkles Design. Sie bleibt auf deinem Gerät und wird nicht an uns gesendet.',
+  it: '<strong>Un’impostazione salvata nel tuo browser.</strong> Tema chiaro o scuro. Resta sul tuo dispositivo e non ci viene inviata.',
+  pt: '<strong>Uma definição guardada no teu browser.</strong> Tema claro ou escuro. Fica no teu dispositivo e não nos é enviada.',
+  nl: '<strong>Eén instelling in je browser.</strong> Licht of donker thema. Die blijft op je apparaat en wordt niet naar ons gestuurd.',
+};
+
+/** While SHOW_PROMO is off, the pages don't describe a bar nobody sees: the sentence on /about goes, and
+ *  on /privacy the settings line shrinks to the theme and the bar's own line goes. */
+function withoutPromo(c: InfoContent, lang: Lang): InfoContent {
+  return {
+    ...c,
+    sections: c.sections.map((s) => {
+      const [settings, bar] = s.list?.filter((x) => x.includes('KryVault')) ?? [];
+      return {
+        ...s,
+        p: s.p?.map((x) => x.replace(/ [^.]*\{kryvault\}[^.]*\./, '')),
+        list: s.list?.filter((x) => x !== bar).map((x) => (x === settings ? THEME_ONLY[lang] : x)),
+      };
+    }),
+  };
+}
+
+export const infoContent = (page: InfoKey, lang: Lang): InfoContent => (SHOW_PROMO ? ALL[lang][page] : withoutPromo(ALL[lang][page], lang));
