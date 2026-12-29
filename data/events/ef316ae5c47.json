@@ -15,7 +15,8 @@
  },
  "scope": "local",
  "causes": [
-  "labour"
+  "labour",
+  "transport"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-31",
@@ -27,21 +28,21 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Workers are protesting over work schedules, staffing levels, management roles, and alleged workplace harassment.",
-  "want": "Compliance with an April 2026 agreement and resolution of workplace grievances.",
-  "changed": "Dec 29: The Arbitral Tribunal set minimum service levels, requiring the metro to close between 06:30 and 19:00 on December 31."
+  "why": "Workers are protesting over work schedules, staffing levels, management roles, previous agreement compliance, and alleged workplace harassment.",
+  "want": "Resolution of grievances regarding working conditions, staffing, and adherence to an April 2026 agreement.",
+  "changed": "Dec 29: The Arbitral Tribunal set minimum services, with the metro closed until 19:00 and limited service until 02:00 on Jan 1."
  },
- "summary": "Workers at the Lisbon Metro have announced a 24-hour strike scheduled for December 31, 2026. The action, organised by several trade unions, aims to address long-standing grievances regarding work schedules, staffing at central command and traction posts, management functions, and reports of workplace harassment. The company, Metropolitano de Lisboa, has expressed regret over the impact on passengers during the New Year's Eve celebrations and stated that previous efforts to reach an agreement were unsuccessful. On December 29, the Arbitral Tribunal mandated minimum service levels, resulting in the closure of the metro network between 06:30 and 19:00 on the day of the strike, with limited service operating from 19:00 until 02:00 on January 1.",
+ "summary": "Workers at the Metropolitano de Lisboa have called for a 24-hour strike on December 31, 2026. The strike, organised by several unions, aims to address long-standing grievances including work schedules, staffing at central command and traction posts, management functions, and allegations of workplace harassment. The company, Metropolitano de Lisboa, expressed regret over the impact on passengers during the busy New Year's Eve period and stated that it had attempted to negotiate with unions without success. Following a decision by the Arbitral Tribunal, minimum services were established, requiring the metro to remain closed from 06:30 to 19:00, with limited service operating on all four lines between 19:00 and 02:00 on January 1. The company continues to appeal for dialogue to resolve the dispute.",
  "organizers": [
-  "trade unions"
+  "Metropolitano de Lisboa unions"
  ],
  "demands": [
+  "Improved work schedules and scales",
+  "Adequate staffing for traction and command posts",
   "Compliance with April 2026 agreement",
-  "Resolution of workplace harassment claims",
-  "Adjustment of work schedules",
-  "Adequate staffing of command posts"
+  "Addressing workplace harassment"
  ],
- "response": "Metropolitano de Lisboa stated the strike is disproportionate given the date and impact on mobility. The company requested minimum services and continues to seek dialogue with unions to reach an agreement.",
+ "response": "The Metropolitano de Lisboa administration called the strike disproportionate given the date and duration. They requested minimum services to mitigate passenger impact and stated they remain open to dialogue with unions to reach an agreement.",
  "numbers": {},
  "updates": [
   {
@@ -54,9 +55,10 @@
   },
   {
    "at": "2026-12-29",
-   "text": "The Arbitral Tribunal decreed minimum services, closing the metro from 06:30 to 19:00 on December 31.",
+   "text": "The Arbitral Tribunal decreed minimum services, closing the metro until 19:00 with limited service thereafter.",
    "sources": [
-    3
+    3,
+    4
    ]
   }
  ],
@@ -77,6 +79,13 @@
   },
   {
    "n": 3,
+   "url": "https://www.publico.pt/2026/12/29/local/noticia/greve-metro-lisboa-31-dezembro-servicos-minimos-estacoes-seleccionadas-19h-2h-2199674",
+   "publisher": "publico.pt",
+   "title": "Greve no Metro de Lisboa a 31 de Dezembro: serviços mínimos com estações seleccionadas entre as 19h e as 2h",
+   "publishedAt": "2026-12-29T10:35:43.000Z"
+  },
+  {
+   "n": 4,
    "url": "https://www.metrolisboa.pt/2026/12/29/servico-minimos-greve-31-de-dezembro/",
    "publisher": "metrolisboa.pt",
    "title": "Serviço mínimos | Greve | 31 de dezembro - Metropolitano de Lisboa, E.P.E.",
@@ -84,100 +93,101 @@
   }
  ],
  "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 1,
+ "confidence": 0.86,
+ "publishers": 4,
+ "reports24h": 3,
  "reportsPrev24h": 0,
- "reports48h": 1,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-17T23:52:50.368Z",
- "lastReportAt": "2026-12-29T11:44:05.000Z",
- "lastCheckedAt": "2026-12-29T13:56:50.535Z",
- "updatedAt": "2026-12-29T13:55:57.449Z",
+ "lastReportAt": "2026-12-29T17:02:31.000Z",
+ "lastCheckedAt": "2026-12-29T17:57:36.518Z",
+ "updatedAt": "2026-12-29T17:54:52.175Z",
  "distinctFrom": [
   "e345102bf51",
-  "e7ca94c9b3e"
+  "e7ca94c9b3e",
+  "edfea469da6"
  ],
  "searchedAt": "2026-12-18T03:50:42.397Z",
  "endedOn": "2026-12-31",
  "responseSources": [
   1,
   2,
-  3
+  4
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-29T13:55:57.449Z",
- "summaryOf": "bf23da1e57e7",
+ "summarizedAt": "2026-12-29T17:54:52.175Z",
+ "summaryOf": "fe9569a1fb96",
  "publishedAt": "2026-12-18T03:54:35.881Z",
  "i18n": {
-  "of": "81ecb763f8a52840",
-  "at": "2026-12-29T13:57:34.636Z",
+  "of": "2180b6668566fe56",
+  "at": "2026-12-29T17:58:05.223Z",
   "tries": 1,
   "es": {
    "title": "Los trabajadores del metro de Lisboa anuncian una huelga de 24 horas para Nochevieja",
    "seoTitle": "Huelga del metro de Lisboa en Nochevieja",
    "tea": {
-    "why": "Los trabajadores protestan por los horarios laborales, los niveles de personal, las funciones de gestión y presuntos casos de acoso laboral.",
-    "want": "El cumplimiento de un acuerdo de abril de 2026 y la resolución de las quejas laborales.",
-    "changed": "29 de diciembre: El Tribunal Arbitral estableció servicios mínimos, exigiendo que el metro cierre entre las 06:30 y las 19:00 del 31 de diciembre."
+    "why": "Los trabajadores protestan por los horarios laborales, los niveles de personal, las funciones de gestión, el cumplimiento de acuerdos previos y presuntos casos de acoso laboral.",
+    "want": "Resolución de las quejas relativas a las condiciones laborales, la dotación de personal y el cumplimiento de un acuerdo de abril de 2026.",
+    "changed": "29 de dic: El Tribunal Arbitral estableció servicios mínimos, con el metro cerrado hasta las 19:00 y servicio limitado hasta las 02:00 del 1 de enero."
    },
-   "summary": "Los trabajadores del Metro de Lisboa han anunciado una huelga de 24 horas programada para el 31 de diciembre de 2026. La acción, organizada por varios sindicatos, busca abordar quejas de larga duración sobre horarios laborales, personal en los puestos de mando central y tracción, funciones de gestión e informes de acoso laboral. La empresa, Metropolitano de Lisboa, ha expresado su pesar por el impacto en los pasajeros durante las celebraciones de Nochevieja y declaró que los esfuerzos previos para llegar a un acuerdo no tuvieron éxito. El 29 de diciembre, el Tribunal Arbitral dictó servicios mínimos, lo que resultó en el cierre de la red de metro entre las 06:30 y las 19:00 el día de la huelga, con un servicio limitado operando desde las 19:00 hasta las 02:00 del 1 de enero.",
+   "summary": "Los trabajadores del Metropolitano de Lisboa han convocado una huelga de 24 horas para el 31 de diciembre de 2026. La huelga, organizada por varios sindicatos, busca abordar quejas de larga duración que incluyen los horarios laborales, la dotación de personal en los puestos de mando central y tracción, las funciones de gestión y denuncias de acoso laboral. La empresa, Metropolitano de Lisboa, expresó su pesar por el impacto en los pasajeros durante el concurrido periodo de Nochevieja y declaró que había intentado negociar con los sindicatos sin éxito. Tras una decisión del Tribunal Arbitral, se establecieron servicios mínimos, requiriendo que el metro permanezca cerrado de 06:30 a 19:00, con servicio limitado operando en las cuatro líneas entre las 19:00 y las 02:00 del 1 de enero. La empresa continúa apelando al diálogo para resolver la disputa.",
    "demands": [
+    "Mejora de los horarios y escalas laborales",
+    "Dotación de personal adecuada para los puestos de tracción y mando",
     "Cumplimiento del acuerdo de abril de 2026",
-    "Resolución de las denuncias por acoso laboral",
-    "Ajuste de los horarios laborales",
-    "Dotación de personal adecuada en los puestos de mando"
+    "Abordar el acoso laboral"
    ],
-   "response": "Metropolitano de Lisboa declaró que la huelga es desproporcionada dada la fecha y el impacto en la movilidad. La empresa solicitó servicios mínimos y continúa buscando el diálogo con los sindicatos para llegar a un acuerdo.",
+   "response": "La administración del Metropolitano de Lisboa calificó la huelga de desproporcionada dada la fecha y la duración. Solicitaron servicios mínimos para mitigar el impacto en los pasajeros y declararon que permanecen abiertos al diálogo con los sindicatos para alcanzar un acuerdo.",
    "updates": [
     "Metropolitano de Lisboa anunció que recibió un aviso de huelga de 24 horas para el 31 de diciembre.",
-    "El Tribunal Arbitral decretó servicios mínimos, cerrando el metro de 06:30 a 19:00 el 31 de diciembre."
+    "El Tribunal Arbitral decretó servicios mínimos, cerrando el metro hasta las 19:00 con servicio limitado a partir de entonces."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "fr": {
    "title": "Les travailleurs du métro de Lisbonne annoncent une grève de 24 heures pour le réveillon du Nouvel An",
-   "seoTitle": "Grève du métro de Lisbonne le réveillon du Nouvel An",
+   "seoTitle": "Grève du métro de Lisbonne pour le Nouvel An",
    "tea": {
-    "why": "Les travailleurs manifestent contre les horaires de travail, les niveaux d'effectifs, les rôles de gestion et des allégations de harcèlement au travail.",
-    "want": "Le respect d'un accord d'avril 2026 et la résolution des griefs liés au travail.",
-    "changed": "29 décembre : Le Tribunal arbitral a fixé des niveaux de service minimum, exigeant la fermeture du métro entre 06:30 et 19:00 le 31 décembre."
+    "why": "Les travailleurs protestent contre les horaires de travail, les niveaux d'effectifs, les rôles de gestion, le respect des accords précédents et des allégations de harcèlement au travail.",
+    "want": "Résolution des griefs concernant les conditions de travail, les effectifs et le respect d'un accord d'avril 2026.",
+    "changed": "29 déc. : Le Tribunal arbitral a fixé des services minimums, avec une fermeture du métro jusqu'à 19h00 et un service limité jusqu'à 02h00 le 1er janvier."
    },
-   "summary": "Les travailleurs du métro de Lisbonne ont annoncé une grève de 24 heures prévue pour le 31 décembre 2026. L'action, organisée par plusieurs syndicats, vise à répondre à des griefs de longue date concernant les horaires de travail, les effectifs aux postes de commandement central et de traction, les fonctions de gestion et des signalements de harcèlement au travail. L'entreprise, Metropolitano de Lisboa, a exprimé ses regrets quant à l'impact sur les passagers pendant les célébrations du réveillon du Nouvel An et a déclaré que les efforts précédents pour parvenir à un accord avaient échoué. Le 29 décembre, le Tribunal arbitral a imposé des niveaux de service minimum, entraînant la fermeture du réseau de métro entre 06:30 et 19:00 le jour de la grève, avec un service limité fonctionnant de 19:00 jusqu'à 02:00 le 1er janvier.",
+   "summary": "Les travailleurs du Metropolitano de Lisboa ont appelé à une grève de 24 heures le 31 décembre 2026. La grève, organisée par plusieurs syndicats, vise à répondre à des griefs de longue date, notamment les horaires de travail, les effectifs aux postes de commande centrale et de traction, les fonctions de gestion et des allégations de harcèlement au travail. L'entreprise, Metropolitano de Lisboa, a exprimé ses regrets quant à l'impact sur les passagers pendant la période chargée du réveillon du Nouvel An et a déclaré avoir tenté de négocier avec les syndicats sans succès. Suite à une décision du Tribunal arbitral, des services minimums ont été établis, exigeant que le métro reste fermé de 06h30 à 19h00, avec un service limité fonctionnant sur les quatre lignes entre 19h00 et 02h00 le 1er janvier. L'entreprise continue d'appeler au dialogue pour résoudre le conflit.",
    "demands": [
+    "Amélioration des horaires et des échelles de travail",
+    "Effectifs adéquats pour les postes de traction et de commande",
     "Respect de l'accord d'avril 2026",
-    "Résolution des plaintes pour harcèlement au travail",
-    "Ajustement des horaires de travail",
-    "Effectifs adéquats aux postes de commandement"
+    "Lutte contre le harcèlement au travail"
    ],
-   "response": "Metropolitano de Lisboa a déclaré que la grève est disproportionnée compte tenu de la date et de l'impact sur la mobilité. L'entreprise a demandé des services minimums et continue de rechercher le dialogue avec les syndicats pour parvenir à un accord.",
+   "response": "L'administration du Metropolitano de Lisboa a qualifié la grève de disproportionnée compte tenu de la date et de la durée. Elle a demandé des services minimums pour atténuer l'impact sur les passagers et a déclaré rester ouverte au dialogue avec les syndicats pour parvenir à un accord.",
    "updates": [
     "Metropolitano de Lisboa a annoncé avoir reçu un préavis de grève de 24 heures pour le 31 décembre.",
-    "Le Tribunal arbitral a décrété des services minimums, fermant le métro de 06:30 à 19:00 le 31 décembre."
+    "Le Tribunal arbitral a décrété des services minimums, fermant le métro jusqu'à 19h00 avec un service limité par la suite."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Lissaboner U-Bahn-Beschäftigte kündigen 24-Stunden-Streik für Silvester an",
+   "title": "Lissaboner U-Bahn-Mitarbeiter kündigen 24-Stunden-Streik für Silvester an",
    "seoTitle": "Lissaboner U-Bahn-Streik an Silvester",
    "tea": {
-    "why": "Die Beschäftigten protestieren gegen Arbeitszeiten, Personalbestände, Managementfunktionen und angebliche Belästigung am Arbeitsplatz.",
-    "want": "Einhaltung einer Vereinbarung vom April 2026 und die Lösung von arbeitsplatzbezogenen Beschwerden.",
-    "changed": "29. Dezember: Das Schiedsgericht legte Mindestdienstleistungen fest, die eine Schließung der U-Bahn zwischen 06:30 und 19:00 Uhr am 31. Dezember erfordern."
+    "why": "Die Mitarbeiter protestieren gegen Arbeitspläne, Personalbestände, Managementfunktionen, die Einhaltung früherer Vereinbarungen und angebliche Belästigung am Arbeitsplatz.",
+    "want": "Lösung der Beschwerden bezüglich Arbeitsbedingungen, Personalbesetzung und der Einhaltung einer Vereinbarung vom April 2026.",
+    "changed": "29. Dez.: Das Schiedsgericht legte Mindestdienste fest, wobei die U-Bahn bis 19:00 Uhr geschlossen bleibt und bis 02:00 Uhr am 1. Jan. ein eingeschränkter Betrieb stattfindet."
    },
-   "summary": "Die Beschäftigten der Lissaboner U-Bahn haben einen 24-Stunden-Streik für den 31. Dezember 2026 angekündigt. Die von mehreren Gewerkschaften organisierte Aktion zielt darauf ab, langjährige Beschwerden bezüglich Arbeitszeiten, Personalbesetzung an den zentralen Leitstellen und Traktionsposten, Managementfunktionen sowie Berichte über Belästigung am Arbeitsplatz anzugehen. Das Unternehmen Metropolitano de Lisboa drückte sein Bedauern über die Auswirkungen auf die Fahrgäste während der Silvesterfeierlichkeiten aus und erklärte, dass frühere Bemühungen, eine Einigung zu erzielen, erfolglos waren. Am 29. Dezember ordnete das Schiedsgericht Mindestdienstleistungen an, was zur Schließung des U-Bahn-Netzes zwischen 06:30 und 19:00 Uhr am Streiktag führte, wobei von 19:00 Uhr bis 02:00 Uhr am 1. Januar ein eingeschränkter Betrieb stattfindet.",
+   "summary": "Die Mitarbeiter der Metropolitano de Lisboa haben für den 31. Dezember 2026 zu einem 24-Stunden-Streik aufgerufen. Der von mehreren Gewerkschaften organisierte Streik zielt darauf ab, langjährige Beschwerden anzugehen, darunter Arbeitspläne, die Personalbesetzung an zentralen Leit- und Traktionsposten, Managementfunktionen und Vorwürfe der Belästigung am Arbeitsplatz. Das Unternehmen Metropolitano de Lisboa drückte sein Bedauern über die Auswirkungen auf die Fahrgäste während der geschäftigen Silvesterzeit aus und erklärte, es habe versucht, ohne Erfolg mit den Gewerkschaften zu verhandeln. Nach einer Entscheidung des Schiedsgerichts wurden Mindestdienste festgelegt, die erfordern, dass die U-Bahn von 06:30 bis 19:00 Uhr geschlossen bleibt, mit eingeschränktem Betrieb auf allen vier Linien zwischen 19:00 und 02:00 Uhr am 1. Januar. Das Unternehmen appelliert weiterhin an den Dialog, um den Streit beizulegen.",
    "demands": [
+    "Verbesserte Arbeitspläne und Skalen",
+    "Angemessene Personalbesetzung für Traktions- und Leitposten",
     "Einhaltung der Vereinbarung vom April 2026",
-    "Lösung von Beschwerden über Belästigung am Arbeitsplatz",
-    "Anpassung der Arbeitszeiten",
-    "Angemessene Personalbesetzung der Leitstellen"
+    "Bekämpfung von Belästigung am Arbeitsplatz"
    ],
-   "response": "Metropolitano de Lisboa erklärte, der Streik sei angesichts des Datums und der Auswirkungen auf die Mobilität unverhältnismäßig. Das Unternehmen beantragte Mindestdienste und sucht weiterhin den Dialog mit den Gewerkschaften, um eine Einigung zu erzielen.",
+   "response": "Die Verwaltung der Metropolitano de Lisboa bezeichnete den Streik angesichts des Datums und der Dauer als unverhältnismäßig. Sie beantragte Mindestdienste, um die Auswirkungen auf die Fahrgäste zu mildern, und erklärte, sie bleibe offen für einen Dialog mit den Gewerkschaften, um eine Einigung zu erzielen.",
    "updates": [
-    "Metropolitano de Lisboa gab bekannt, dass es eine 24-Stunden-Streikankündigung für den 31. Dezember erhalten hat.",
-    "Das Schiedsgericht ordnete Mindestdienste an, wodurch die U-Bahn am 31. Dezember von 06:30 bis 19:00 Uhr geschlossen bleibt."
+    "Metropolitano de Lisboa gab bekannt, dass eine 24-Stunden-Streikankündigung für den 31. Dezember eingegangen ist.",
+    "Das Schiedsgericht ordnete Mindestdienste an, wodurch die U-Bahn bis 19:00 Uhr geschlossen bleibt und danach ein eingeschränkter Betrieb stattfindet."
    ],
    "conflicts": [],
    "numbers": {}
@@ -186,21 +196,21 @@
    "title": "I lavoratori della metropolitana di Lisbona annunciano uno sciopero di 24 ore per Capodanno",
    "seoTitle": "Sciopero metro Lisbona a Capodanno",
    "tea": {
-    "why": "I lavoratori protestano per gli orari di lavoro, i livelli di personale, le funzioni gestionali e presunti casi di molestie sul posto di lavoro.",
-    "want": "Il rispetto di un accordo dell'aprile 2026 e la risoluzione delle controversie lavorative.",
-    "changed": "29 dicembre: Il Tribunale Arbitrale ha stabilito livelli minimi di servizio, richiedendo la chiusura della metropolitana tra le 06:30 e le 19:00 del 31 dicembre."
+    "why": "I lavoratori protestano per gli orari di lavoro, i livelli di personale, le funzioni di gestione, il rispetto degli accordi precedenti e presunte molestie sul posto di lavoro.",
+    "want": "Risoluzione delle rimostranze riguardanti le condizioni di lavoro, l'organico e l'adesione a un accordo dell'aprile 2026.",
+    "changed": "29 dic: Il Tribunale Arbitrale ha stabilito i servizi minimi, con la metropolitana chiusa fino alle 19:00 e servizio limitato fino alle 02:00 del 1° gen."
    },
-   "summary": "I lavoratori della metropolitana di Lisbona hanno annunciato uno sciopero di 24 ore previsto per il 31 dicembre 2026. L'azione, organizzata da diversi sindacati, mira ad affrontare le controversie di lunga data riguardanti gli orari di lavoro, il personale presso i posti di comando centrale e di trazione, le funzioni gestionali e le segnalazioni di molestie sul posto di lavoro. L'azienda, Metropolitano de Lisboa, ha espresso rammarico per l'impatto sui passeggeri durante i festeggiamenti di Capodanno e ha dichiarato che i precedenti tentativi di raggiungere un accordo non hanno avuto successo. Il 29 dicembre, il Tribunale Arbitrale ha imposto livelli minimi di servizio, portando alla chiusura della rete metropolitana tra le 06:30 e le 19:00 nel giorno dello sciopero, con un servizio limitato operativo dalle 19:00 fino alle 02:00 del 1° gennaio.",
+   "summary": "I lavoratori della Metropolitano de Lisboa hanno indetto uno sciopero di 24 ore per il 31 dicembre 2026. Lo sciopero, organizzato da diversi sindacati, mira ad affrontare rimostranze di lunga data, tra cui gli orari di lavoro, l'organico presso i posti di comando centrale e di trazione, le funzioni di gestione e le accuse di molestie sul posto di lavoro. L'azienda, Metropolitano de Lisboa, ha espresso rammarico per l'impatto sui passeggeri durante l'intenso periodo di Capodanno e ha dichiarato di aver tentato di negoziare con i sindacati senza successo. A seguito di una decisione del Tribunale Arbitrale, sono stati stabiliti servizi minimi, richiedendo che la metropolitana rimanga chiusa dalle 06:30 alle 19:00, con un servizio limitato operativo su tutte e quattro le linee tra le 19:00 e le 02:00 del 1° gennaio. L'azienda continua a fare appello al dialogo per risolvere la controversia.",
    "demands": [
+    "Miglioramento degli orari e delle scale di lavoro",
+    "Organico adeguato per i posti di trazione e comando",
     "Rispetto dell'accordo dell'aprile 2026",
-    "Risoluzione delle denunce per molestie sul posto di lavoro",
-    "Adeguamento degli orari di lavoro",
-    "Adeguata dotazione di personale nei posti di comando"
+    "Affrontare le molestie sul posto di lavoro"
    ],
-   "response": "Metropolitano de Lisboa ha dichiarato che lo sciopero è sproporzionato data la data e l'impatto sulla mobilità. L'azienda ha richiesto servizi minimi e continua a cercare il dialogo con i sindacati per raggiungere un accordo.",
+   "response": "L'amministrazione della Metropolitano de Lisboa ha definito lo sciopero sproporzionato data la data e la durata. Hanno richiesto servizi minimi per mitigare l'impatto sui passeggeri e hanno dichiarato di rimanere aperti al dialogo con i sindacati per raggiungere un accordo.",
    "updates": [
     "Metropolitano de Lisboa ha annunciato di aver ricevuto un preavviso di sciopero di 24 ore per il 31 dicembre.",
-    "Il Tribunale Arbitrale ha decretato servizi minimi, chiudendo la metropolitana dalle 06:30 alle 19:00 del 31 dicembre."
+    "Il Tribunale Arbitrale ha decretato i servizi minimi, chiudendo la metropolitana fino alle 19:00 con servizio limitato successivamente."
    ],
    "conflicts": [],
    "numbers": {}
@@ -209,44 +219,44 @@
    "title": "Trabalhadores do metro de Lisboa anunciam greve de 24 horas para a passagem de ano",
    "seoTitle": "Greve do metro de Lisboa na passagem de ano",
    "tea": {
-    "why": "Os trabalhadores protestam contra os horários de trabalho, os níveis de pessoal, as funções de gestão e alegados casos de assédio no local de trabalho.",
-    "want": "O cumprimento de um acordo de abril de 2026 e a resolução de queixas laborais.",
-    "changed": "29 de dezembro: O Tribunal Arbitral estabeleceu níveis mínimos de serviço, exigindo que o metro encerre entre as 06:30 e as 19:00 do dia 31 de dezembro."
+    "why": "Os trabalhadores protestam contra os horários de trabalho, níveis de pessoal, funções de gestão, cumprimento de acordos anteriores e alegado assédio no local de trabalho.",
+    "want": "Resolução de queixas relativas às condições de trabalho, dotação de pessoal e cumprimento de um acordo de abril de 2026.",
+    "changed": "29 de dez: O Tribunal Arbitral definiu serviços mínimos, com o metro encerrado até às 19:00 e serviço limitado até às 02:00 do dia 1 de jan."
    },
-   "summary": "Os trabalhadores do Metro de Lisboa anunciaram uma greve de 24 horas agendada para 31 de dezembro de 2026. A ação, organizada por vários sindicatos, visa resolver queixas de longa data relativas aos horários de trabalho, ao pessoal nos postos de comando central e de tração, às funções de gestão e a relatos de assédio no local de trabalho. A empresa, Metropolitano de Lisboa, expressou o seu pesar pelo impacto nos passageiros durante as celebrações da passagem de ano e declarou que os esforços anteriores para chegar a um acordo não foram bem-sucedidos. A 29 de dezembro, o Tribunal Arbitral decretou níveis mínimos de serviço, resultando no encerramento da rede de metro entre as 06:30 e as 19:00 no dia da greve, com um serviço limitado a operar das 19:00 até às 02:00 do dia 1 de janeiro.",
+   "summary": "Os trabalhadores do Metropolitano de Lisboa convocaram uma greve de 24 horas para 31 de dezembro de 2026. A greve, organizada por vários sindicatos, visa abordar queixas de longa data, incluindo horários de trabalho, dotação de pessoal nos postos de comando central e tração, funções de gestão e alegações de assédio no local de trabalho. A empresa, Metropolitano de Lisboa, expressou pesar pelo impacto nos passageiros durante o movimentado período da passagem de ano e afirmou que tentou negociar com os sindicatos sem sucesso. Após uma decisão do Tribunal Arbitral, foram estabelecidos serviços mínimos, exigindo que o metro permaneça encerrado das 06:30 às 19:00, com serviço limitado a operar nas quatro linhas entre as 19:00 e as 02:00 do dia 1 de janeiro. A empresa continua a apelar ao diálogo para resolver o diferendo.",
    "demands": [
+    "Melhoria dos horários e escalas de trabalho",
+    "Dotação de pessoal adequada para os postos de tração e comando",
     "Cumprimento do acordo de abril de 2026",
-    "Resolução de queixas de assédio no local de trabalho",
-    "Ajuste dos horários de trabalho",
-    "Dotacão adequada de pessoal nos postos de comando"
+    "Combate ao assédio no local de trabalho"
    ],
-   "response": "O Metropolitano de Lisboa declarou que a greve é desproporcional dada a data e o impacto na mobilidade. A empresa solicitou serviços mínimos e continua a procurar o diálogo com os sindicatos para chegar a um acordo.",
+   "response": "A administração do Metropolitano de Lisboa classificou a greve como desproporcional dada a data e a duração. Solicitaram serviços mínimos para mitigar o impacto nos passageiros e declararam que permanecem abertos ao diálogo com os sindicatos para chegar a um acordo.",
    "updates": [
-    "O Metropolitano de Lisboa anunciou que recebeu um pré-aviso de greve de 24 horas para o dia 31 de dezembro.",
-    "O Tribunal Arbitral decretou serviços mínimos, encerrando o metro das 06:30 às 19:00 do dia 31 de dezembro."
+    "O Metropolitano de Lisboa anunciou que recebeu um aviso de greve de 24 horas para 31 de dezembro.",
+    "O Tribunal Arbitral decretou serviços mínimos, encerrando o metro até às 19:00 com serviço limitado posteriormente."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Medewerkers van de metro van Lissabon kondigen 24-uursstaking aan voor oudejaarsavond",
-   "seoTitle": "Metro van Lissabon staakt op oudejaarsavond",
+   "title": "Medewerkers metro Lissabon kondigen 24-uursstaking aan voor oudejaarsavond",
+   "seoTitle": "Metro-staking Lissabon op oudejaarsavond",
    "tea": {
-    "why": "De medewerkers protesteren tegen werktijden, personeelsbezetting, managementfuncties en vermeende intimidatie op de werkvloer.",
-    "want": "Naleving van een akkoord uit april 2026 en de oplossing van werkgerelateerde grieven.",
-    "changed": "29 december: Het Arbitragetribunaal stelde minimale dienstverlening vast, waardoor de metro op 31 december tussen 06:30 en 19:00 uur gesloten moet zijn."
+    "why": "Werknemers protesteren tegen werkroosters, personeelsbezetting, managementfuncties, naleving van eerdere afspraken en vermeende intimidatie op de werkvloer.",
+    "want": "Oplossing van grieven met betrekking tot arbeidsomstandigheden, personeelsbezetting en naleving van een overeenkomst uit april 2026.",
+    "changed": "29 dec.: Het Arbitragetribunaal stelde minimale diensten vast, waarbij de metro tot 19:00 uur gesloten blijft en er beperkte dienstverlening is tot 02:00 uur op 1 jan."
    },
-   "summary": "Medewerkers van de metro van Lissabon hebben een 24-uursstaking aangekondigd voor 31 december 2026. De actie, georganiseerd door verschillende vakbonden, is bedoeld om langlopende grieven aan te pakken met betrekking tot werktijden, personeelsbezetting bij de centrale commando- en tractieposten, managementfuncties en meldingen van intimidatie op de werkvloer. Het bedrijf, Metropolitano de Lisboa, heeft zijn spijt betuigd over de impact op passagiers tijdens de vieringen van oudejaarsavond en verklaarde dat eerdere pogingen om tot een akkoord te komen niet succesvol waren. Op 29 december legde het Arbitragetribunaal minimale dienstverlening op, wat resulteerde in de sluiting van het metronetwerk tussen 06:30 en 19:00 uur op de dag van de staking, met een beperkte dienstregeling van 19:00 uur tot 02:00 uur op 1 januari.",
+   "summary": "Werknemers van de Metropolitano de Lisboa hebben opgeroepen tot een 24-uursstaking op 31 december 2026. De staking, georganiseerd door verschillende vakbonden, is bedoeld om langlopende grieven aan te pakken, waaronder werkroosters, personeelsbezetting bij centrale commando- en tractieposten, managementfuncties en beschuldigingen van intimidatie op de werkvloer. Het bedrijf, Metropolitano de Lisboa, sprak zijn spijt uit over de impact op passagiers tijdens de drukke oudejaarsperiode en verklaarde dat het zonder succes had geprobeerd met de vakbonden te onderhandelen. Na een besluit van het Arbitragetribunaal werden minimale diensten vastgesteld, waarbij de metro van 06:30 tot 19:00 uur gesloten moet blijven, met beperkte dienstverlening op alle vier de lijnen tussen 19:00 en 02:00 uur op 1 januari. Het bedrijf blijft oproepen tot dialoog om het geschil op te lossen.",
    "demands": [
-    "Naleving van het akkoord van april 2026",
-    "Oplossing van klachten over intimidatie op de werkvloer",
-    "Aanpassing van werktijden",
-    "Adequate personeelsbezetting van commandoposten"
+    "Verbeterde werkroosters en schalen",
+    "Adequate personeelsbezetting voor tractie- en commandoposten",
+    "Naleving van de overeenkomst van april 2026",
+    "Aanpakken van intimidatie op de werkvloer"
    ],
-   "response": "Metropolitano de Lisboa verklaarde dat de staking buitenproportioneel is gezien de datum en de impact op de mobiliteit. Het bedrijf vroeg om minimale diensten en blijft de dialoog met de vakbonden zoeken om tot een akkoord te komen.",
+   "response": "De directie van de Metropolitano de Lisboa noemde de staking buitenproportioneel gezien de datum en de duur. Zij vroegen om minimale diensten om de impact op passagiers te beperken en verklaarden open te blijven staan voor dialoog met de vakbonden om tot een akkoord te komen.",
    "updates": [
-    "Metropolitano de Lisboa kondigde aan dat het een 24-uursstakingsmelding heeft ontvangen voor 31 december.",
-    "Het Arbitragetribunaal verordonneerde minimale diensten, waardoor de metro op 31 december van 06:30 tot 19:00 uur gesloten blijft."
+    "Metropolitano de Lisboa kondigde aan dat het een 24-uursstakingsbericht had ontvangen voor 31 december.",
+    "Het Arbitragetribunaal verordende minimale diensten, waardoor de metro tot 19:00 uur gesloten blijft met daarna beperkte dienstverlening."
    ],
    "conflicts": [],
    "numbers": {}
