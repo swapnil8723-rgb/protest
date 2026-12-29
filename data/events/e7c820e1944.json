@@ -13,25 +13,29 @@
   "citySlug": "madrid",
   "regionSlug": "madrid"
  },
- "scope": "multi-city",
+ "scope": "local",
  "causes": [
-  "war-peace"
+  "war-peace",
+  "anti-government"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-28",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence",
+  "sources-disagree"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters gathered to condemn US military strikes on Cuba, which targeted the port of Havana following allegations of drone manufacturing.",
-  "want": "The demonstrators demanded an immediate end to the US embargo on Cuba and urged the Spanish government to push for the removal of sanctions.",
-  "changed": "Dec 28: Protesters gathered at the Plaza de la Provincia in Madrid to voice opposition to the US military action."
+  "why": "Protesters gathered to condemn the U.S. military strike on Havana, Cuba, which they described as an illegal act of imperialist aggression.",
+  "want": "They demanded an end to the U.S. embargo, the lifting of sanctions, and the prosecution of Donald Trump at the International Criminal Court.",
+  "changed": "Dec 28: Protesters gathered at Plaza de la Provincia in Madrid to denounce the U.S. military action against Cuba."
  },
- "summary": "On December 28, 2026, demonstrators gathered at the Plaza de la Provincia in Madrid to protest US military strikes on Cuba. The rally, organised by the Asamblea Internacionalista de Madrid, included various groups such as CGT Madrid, BDS Madrid, and the CRT. Participants condemned the bombing of Havana, which the US government claimed targeted offensive weapon programs. Protesters expressed solidarity with Cuba, denouncing the action as a violation of international law and national sovereignty. The event concluded with the reading of a statement demanding the end of the US economic embargo and calling on the Spanish government to advocate for the lifting of sanctions within the European Union. According to the organisers, approximately 2,500 people attended the demonstration in Madrid.",
+ "summary": "On December 28, 2026, hundreds of people gathered at the Plaza de la Provincia in Madrid to protest against U.S. military strikes on Cuba. The demonstration was organised by the Asamblea Internacionalista de Madrid, a coalition including groups such as CGT Madrid, BDS Madrid, and Anticapitalistas. Participants condemned the U.S. action as a violation of international law and national sovereignty. Protesters called for the immediate lifting of economic sanctions and demanded that the U.S. government be held accountable for alleged crimes against humanity. The rally featured chants against the U.S. blockade and expressions of solidarity with the Cuban people. While organisers estimated the attendance at 2,500, the Spanish government's delegation reported 400 participants. The event concluded with the reading of a statement condemning the military aggression.",
  "organizers": [
   "Asamblea Internacionalista de Madrid",
   "CGT Madrid",
@@ -41,27 +45,28 @@
   "CJS"
  ],
  "demands": [
-  "End the US economic embargo on Cuba",
-  "Spanish government to demand the end of all sanctions in the EU",
-  "Condemnation of US military aggression"
+  "End the U.S. embargo on Cuba",
+  "Lift all international sanctions",
+  "Prosecute Donald Trump at the International Criminal Court",
+  "Provide humanitarian aid to Cuba"
  ],
  "response": "No official response reported in the sources.",
  "numbers": {
   "crowd": {
    "value": 2500,
-   "text": "According to the organisers, about 2,500 people participated.",
+   "text": "Organisers claimed 2,500 people attended, while the government delegation reported 400.",
    "sources": [
-    1
+    1,
+    3
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-28",
-   "text": "Protesters gathered at the Plaza de la Provincia in Madrid to condemn US military strikes on Cuba.",
+   "text": "Protesters gathered at Plaza de la Provincia in Madrid to condemn the U.S. military strike on Cuba.",
    "sources": [
     1,
-    2,
     3
    ]
   }
@@ -83,22 +88,31 @@
   },
   {
    "n": 3,
+   "url": "https://www.eldiario.es/madrid/cientos-personas-denuncian-madrid-ataque-estados-unidos-cuba-acto-agresion-imperialista_1_13763157.html",
+   "publisher": "eldiario.es",
+   "title": "Cientos de personas denuncian desde Madrid el ataque de Estados Unidos a Cuba: “Es un acto de agresión imperialista”",
+   "publishedAt": "2026-12-28T19:55:45.000Z"
+  },
+  {
+   "n": 4,
    "url": "https://www.bastillepost.com/global/article/6492540-hundreds-rally-in-madrid-against-us-military-strike-on-cuba",
    "publisher": "bastillepost.com",
    "title": "Hundreds rally in Madrid against US military strike on Cuba",
    "publishedAt": "2026-12-29T07:48:00.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 3,
- "reportsPrev24h": 0,
- "reports48h": 3,
- "firstSeenAt": "2026-12-29T13:54:41.587Z",
+ "conflicts": [
+  "Organisers claimed 2,500 people attended; the government delegation reported 400."
+ ],
+ "confidence": 0.71,
+ "publishers": 4,
+ "reports24h": 1,
+ "reportsPrev24h": 3,
+ "reports48h": 4,
+ "firstSeenAt": "2026-12-28T21:54:43.440Z",
  "lastReportAt": "2026-12-29T07:48:00.000Z",
- "lastCheckedAt": "2026-12-29T17:57:36.518Z",
- "updatedAt": "2026-12-29T17:55:52.059Z",
+ "lastCheckedAt": "2026-12-29T21:57:49.479Z",
+ "updatedAt": "2026-12-29T21:57:35.301Z",
  "distinctFrom": [
   "eb114b3175c"
  ],
@@ -107,7 +121,38 @@
  "responseSources": [],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-29T17:55:52.059Z",
- "summaryOf": "fb11f7ea96a5",
- "publishedAt": "2026-12-29T17:57:36.518Z"
+ "summarizedAt": "2026-12-29T21:57:35.301Z",
+ "summaryOf": "4a00da6aa349",
+ "publishedAt": "2026-12-29T17:57:36.518Z",
+ "i18n": {
+  "of": "ad481e2c5ae937a7",
+  "at": "2026-12-29T21:58:46.080Z",
+  "tries": 1,
+  "es": {
+   "title": "Manifestantes se reúnen en Madrid contra los ataques militares de EE. UU. en Cuba",
+   "seoTitle": "Protesta en Madrid contra ataques de EE. UU. en Cuba",
+   "tea": {
+    "why": "Los manifestantes se reunieron para condenar el ataque militar de EE. UU. en La Habana, Cuba, al que describieron como un acto ilegal de agresión imperialista.",
+    "want": "Exigieron el fin del embargo estadounidense, el levantamiento de las sanciones y el procesamiento de Donald Trump ante la Corte Penal Internacional.",
+    "changed": "28 de diciembre: Los manifestantes se reunieron en la Plaza de la Provincia en Madrid para denunciar la acción militar de EE. UU. contra Cuba."
+   },
+   "summary": "El 28 de diciembre de 2026, cientos de personas se reunieron en la Plaza de la Provincia en Madrid para protestar contra los ataques militares de EE. UU. en Cuba. La manifestación fue organizada por la Asamblea Internacionalista de Madrid, una coalición que incluye grupos como CGT Madrid, BDS Madrid y Anticapitalistas. Los participantes condenaron la acción de EE. UU. como una violación del derecho internacional y la soberanía nacional. Los manifestantes pidieron el levantamiento inmediato de las sanciones económicas y exigieron que el gobierno de EE. UU. rinda cuentas por presuntos crímenes de lesa humanidad. La manifestación incluyó cánticos contra el bloqueo estadounidense y expresiones de solidaridad con el pueblo cubano. Mientras que los organizadores estimaron la asistencia en 2.500 personas, la delegación del gobierno español informó de 400 participantes. El evento concluyó con la lectura de un comunicado condenando la agresión militar.",
+   "demands": [
+    "Terminar con el embargo de EE. UU. a Cuba",
+    "Levantar todas las sanciones internacionales",
+    "Procesar a Donald Trump ante la Corte Penal Internacional",
+    "Proporcionar ayuda humanitaria a Cuba"
+   ],
+   "response": "No se informó de ninguna respuesta oficial en las fuentes.",
+   "updates": [
+    "Los manifestantes se reunieron en la Plaza de la Provincia en Madrid para condenar el ataque militar de EE. UU. en Cuba."
+   ],
+   "conflicts": [
+    "Los organizadores afirmaron que asistieron 2.500 personas; la delegación del gobierno informó de 400."
+   ],
+   "numbers": {
+    "crowd": "Los organizadores afirmaron que asistieron 2.500 personas, mientras que la delegación del gobierno informó de 400."
+   }
+  }
+ }
 }
