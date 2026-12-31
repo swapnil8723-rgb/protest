@@ -3,7 +3,7 @@
  "slug": "tel-aviv-anti-government-protests-israel-dec-2026",
  "stage": "live",
  "title": "Right-wing demonstrators protest against Prime Minister Gadi Eisenkot in Tel Aviv",
- "seoTitle": "Tel Aviv protest against Gadi Eisenkot",
+ "seoTitle": "Tel Aviv rally against Gadi Eisenkot",
  "place": {
   "city": "Tel Aviv",
   "region": "Tel Aviv",
@@ -13,15 +13,16 @@
   "citySlug": "tel-aviv",
   "regionSlug": "tel-aviv"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "anti-government",
-  "governance"
+  "governance",
+  "elections"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-26",
- "status": "ended",
- "vibe": "wrapped-up",
+ "kind": "multi-day",
+ "startedOn": "2026-12-10",
+ "status": "ongoing",
+ "vibe": "tense",
  "severity": "serious",
  "review": "pending",
  "reviewReasons": [
@@ -29,69 +30,87 @@
   "low-confidence",
   "sources-disagree"
  ],
- "isOngoing": false,
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters oppose the government of Prime Minister Gadi Eisenkot, citing its reliance on Arab-Israeli parties for parliamentary support.",
-  "want": "The resignation of Prime Minister Gadi Eisenkot and the fall of his government.",
-  "changed": "Dec 27: Prime Minister Gadi Eisenkot announced the formation of an inter-ministerial task force to address violence and incitement."
+  "why": "Protesters oppose Prime Minister Gadi Eisenkot's coalition government and its reliance on Arab parliamentary support.",
+  "want": "Demonstrators are demanding the collapse of Prime Minister Gadi Eisenkot's government.",
+  "changed": "Dec 27: Prime Minister Eisenkot ordered the creation of an interministerial task force to address protest violence."
  },
- "summary": "On December 26, 2026, thousands of right-wing demonstrators gathered in Tel Aviv to protest against the government of Prime Minister Gadi Eisenkot. Organised following calls from former Prime Minister Benjamin Netanyahu, the protest saw participants break through police barricades and block the Ayalon Highway for several hours. According to reports, protesters engaged in clashes with security forces, set fires, and threw objects at police. Authorities deployed approximately 2,000 officers, utilising water cannons and stun grenades to disperse the crowd. The event resulted in numerous injuries among both police and civilians, and over 100 arrests were reported. Prime Minister Eisenkot condemned the violence and announced the creation of a task force to address the unrest, while calling for political leaders to act responsibly.",
+ "summary": "Thousands of right-wing demonstrators gathered in Tel Aviv to protest against Prime Minister Gadi Eisenkot's newly formed coalition government, following calls by opposition leader Benjamin Netanyahu. Protesters blocked the Ayalon Highway, lit bonfires, set off fireworks, and clashed with security forces. Demonstrators voiced anger over Eisenkot's reliance on parliamentary support from Arab political parties. Police deployed around 2,000 officers alongside water cannons, mounted units, and stun grenades to clear the crowd. According to emergency services and police reports, over 100 people were treated for injuries, including dozens of police officers, and around 100 individuals were arrested. In response, Eisenkot condemned the violence and incitement, announcing the creation of an interministerial task force to address unrest while affirming the right to lawful demonstration.",
  "organizers": [
   "Benjamin Netanyahu"
  ],
  "demands": [
-  "Overthrow of the Eisenkot government",
-  "Challenge the legitimacy of the current coalition"
+  "Resignation of Prime Minister Gadi Eisenkot and his government",
+  "End to government reliance on Arab political parties"
  ],
- "response": "Prime Minister Gadi Eisenkot stated he would respond with a \"firm hand\" to violence and ordered the creation of an inter-ministerial task force to address incitement and unrest.",
+ "response": "Prime Minister Gadi Eisenkot condemned the violence and incitement while affirming the right to protest, ordering an interministerial task force to tackle unrest. Police deployed thousands of officers, water cannons, mounted units, and stun grenades to disperse crowds.",
  "numbers": {
   "crowd": {
-   "value": 8000,
-   "text": "Thousands of people participated in the protest.",
+   "value": 80000,
+   "text": "an estimated 80,000 protesters according to Israeli reports",
    "sources": [
-    2,
-    8
+    4
    ]
   },
   "arrests": {
    "value": 190,
    "text": "190 people arrested nationwide according to Haaretz",
    "sources": [
-    10
+    11
    ]
   },
   "injuries": {
-   "value": 123,
-   "text": "The Magen David Adom ambulance service reported treating 123 people, including 37 police officers.",
+   "value": 342,
+   "text": "149 police officers and 193 civilians injured during three weeks of demonstrations according to police figures",
    "sources": [
-    4,
-    5,
-    6
+    8
    ]
   }
  },
  "updates": [
   {
-   "at": "2026-12-26",
-   "text": "Thousands gather in Tel Aviv to protest against Prime Minister Gadi Eisenkot following calls by Benjamin Netanyahu.",
+   "at": "2026-12-10",
+   "text": "Prime Minister Gadi Eisenkot's coalition government is confirmed in a Knesset confidence vote.",
    "sources": [
-    2,
-    8
+    1,
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "at": "2026-12-24",
+   "text": "Right-wing demonstrators hold rallies across Israel, blocking roads and clashing with police.",
+   "sources": [
+    1
    ]
   },
   {
    "at": "2026-12-26",
-   "text": "Protesters block the Ayalon Highway, leading to clashes with police and the use of water cannons.",
+   "text": "Thousands of demonstrators gather in Tel Aviv, blocking the Ayalon Highway and clashing with police.",
    "sources": [
     3,
-    6,
-    8
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "at": "2026-12-27",
-   "text": "Prime Minister Gadi Eisenkot announces an inter-ministerial task force to address violence and incitement.",
+   "text": "Prime Minister Eisenkot establishes an interministerial team to address violence and incitement.",
+   "sources": [
+    7,
+    9
+   ]
+  },
+  {
+   "at": "2026-12-28",
+   "text": "Police present data to the Knesset showing 342 total injuries over three weeks of demonstrations.",
    "sources": [
     8
    ]
@@ -100,67 +119,73 @@
  "sources": [
   {
    "n": 1,
-   "url": "https://www.tagesspiegel.de/internationales/dpa-demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel-16453760.html",
-   "publisher": "tagesspiegel.de",
-   "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
-   "publishedAt": "2026-12-26T22:14:13.000Z"
+   "url": "https://en.yenisafak.com/world/right-wing-protesters-rally-across-israel-against-eisenkot-government-3727160",
+   "publisher": "en.yenisafak.com",
+   "title": "Right-wing protesters rally across Israel against Eisenkot government | Middle East News",
+   "publishedAt": "2026-12-25T08:16:10.000Z"
   },
   {
    "n": 2,
+   "url": "https://www.israelnationalnews.com/news/439596",
+   "publisher": "israelnationalnews.com",
+   "title": "Record police force deployed for anti-Eisenkot rally",
+   "publishedAt": "2026-12-26T18:33:00.000Z"
+  },
+  {
+   "n": 3,
    "url": "https://www.in.gr/2026/12/26/world/megali-antikyvernitiki-diadilosi-sto-tel-aviv-ksana-tous-dromous-oi-akrodeksioi-ypostiriktes-tou-netaniaxou/",
    "publisher": "in.gr",
    "title": "Μεγάλη αντικυβερνητική διαδήλωση στο Τελ Αβίβ - Ξανά τους δρόμους οι υποστηρικτές του Νετανιάχου | in.gr",
    "publishedAt": "2026-12-26T21:15:36.000Z"
   },
   {
-   "n": 3,
-   "url": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetini-protesto-eden-asiri-sagcilar-israil-polisiyle-catisti/4172094",
-   "publisher": "aa.com.tr",
-   "title": "Eisenkot hükümetini protesto eden aşırı sağcılar İsrail polisiyle çatıştı",
-   "publishedAt": "2026-12-26T23:49:16.250Z"
+   "n": 4,
+   "url": "https://nypost.com/2026/12/26/world-news/nearly-70-people-including-a-dozen-cops-injured-during-anti-government-demonstration-in-tel-aviv/",
+   "publisher": "nypost.com",
+   "title": "Nearly 70 people, including a dozen cops, injured during anti-government protests in Tel Aviv",
+   "publishedAt": "2026-12-26T23:55:17.000Z"
   },
   {
-   "n": 4,
+   "n": 5,
    "url": "https://www.the-star.co.ke/news/world/2026-12-27-scores-injured-as-pro-netanyahu-protesters-clash-with-israeli-police",
    "publisher": "the-star.co.ke",
    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
    "publishedAt": "2026-12-27T05:07:00.000Z"
   },
   {
-   "n": 5,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/27/scontri-tel-aviv-manifestazioni-antigovernative-notizie/8613574/",
-   "publisher": "ilfattoquotidiano.it",
-   "title": "Tel Aviv, scontri alle manifestazioni: 123 feriti e cori anti-arabi",
-   "publishedAt": "2026-12-27T10:24:44.000Z"
+   "n": 6,
+   "url": "https://www.africanews.com/2026/12/27/netanyahu-vows-to-topple-new-israeli-government-in-address-to-protesters/",
+   "publisher": "africanews.com",
+   "title": "Netanyahu vows to topple new Israeli government in address to protesters | Africanews"
   },
   {
-   "n": 6,
+   "n": 7,
    "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
    "publisher": "pbs.org",
    "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
    "publishedAt": "2026-12-27T19:29:30.000Z"
   },
   {
-   "n": 7,
+   "n": 8,
    "url": "https://www.worthynews.com/120067-tel-aviv-protests-netanyahu-eisenkot-police-injured",
    "publisher": "worthynews.com",
    "title": "Tel Aviv Protests Turn Violent As 149 Officers Are Hurt",
    "publishedAt": "2026-12-29T00:56:30.000Z"
   },
   {
-   "n": 8,
+   "n": 9,
    "url": "https://www.ghanamma.com/2026/12/29/israels-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots-6/",
    "publisher": "ghanamma.com",
    "title": "Israel’s Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots – Ghanamma.com"
   },
   {
-   "n": 9,
+   "n": 10,
    "url": "https://internationalviewpoint.org/On-the-streets-of-Tel-Aviv-a-far-right-insurrection-is-brewing",
    "publisher": "internationalviewpoint.org",
    "title": "On the streets of Tel Aviv, a far-right insurrection is brewing"
   },
   {
-   "n": 10,
+   "n": 11,
    "url": "https://aa.com.tr/en/middle-east/right-wing-israeli-protesters-stage-rallies-against-eisenkot-government/4170514",
    "publisher": "aa.com.tr",
    "title": "Right-wing Israeli protesters stage rallies against Eisenkot government",
@@ -168,203 +193,217 @@
   }
  ],
  "conflicts": [
-  "Police reported 31 officers injured, while other reports citing Magen David Adom stated 37 police officers were treated."
+  "Police stated 31 officers were injured on Saturday night, whereas ambulance services reported treating 37 police officers."
  ],
  "confidence": 0.75,
- "publishers": 9,
- "reports24h": 1,
+ "publishers": 11,
+ "reports24h": 2,
  "reportsPrev24h": 0,
- "reports48h": 1,
+ "reports48h": 2,
  "firstSeenAt": "2026-12-24T22:51:53.514Z",
- "lastReportAt": "2026-12-31T06:15:00.000Z",
- "lastCheckedAt": "2026-12-31T09:55:05.508Z",
- "updatedAt": "2026-12-31T09:53:10.162Z",
+ "lastReportAt": "2026-12-31T12:53:00.000Z",
+ "lastCheckedAt": "2026-12-31T13:56:30.774Z",
+ "updatedAt": "2026-12-31T13:52:27.736Z",
  "distinctFrom": [
   "eceb8d1dd88",
-  "ec6aee9ae38"
+  "ec6aee9ae38",
+  "ec13728d1b1"
  ],
  "searchedAt": "2026-12-25T02:51:03.280Z",
  "responseSources": [
-  6,
-  8
+  4,
+  5,
+  7,
+  8,
+  9
  ],
  "seriousInjuries": true,
  "sensitive": false,
- "summarizedAt": "2026-12-31T09:53:10.162Z",
- "summaryOf": "377e618b82d8",
+ "summarizedAt": "2026-12-31T13:52:27.736Z",
  "publishedAt": "2026-12-25T02:52:31.351Z",
  "i18n": {
-  "of": "921f51b99279c8f7",
-  "at": "2026-12-31T09:55:36.485Z",
+  "of": "3218520ac077eb40",
+  "at": "2026-12-31T13:56:49.978Z",
   "tries": 1,
   "es": {
    "title": "Manifestantes de derecha protestan contra el primer ministro Gadi Eisenkot en Tel Aviv",
    "seoTitle": "Protesta en Tel Aviv contra Gadi Eisenkot",
    "tea": {
-    "why": "Los manifestantes se oponen al gobierno del primer ministro Gadi Eisenkot, citando su dependencia de partidos árabe-israelíes para obtener apoyo parlamentario.",
-    "want": "La dimisión del primer ministro Gadi Eisenkot y la caída de su gobierno.",
-    "changed": "27 de diciembre: El primer ministro Gadi Eisenkot anunció la formación de un grupo de trabajo interministerial para abordar la violencia y la incitación."
+    "why": "Los manifestantes se oponen al gobierno de coalición del primer ministro Gadi Eisenkot y a su dependencia del apoyo parlamentario árabe.",
+    "want": "Los manifestantes exigen la caída del gobierno del primer ministro Gadi Eisenkot.",
+    "changed": "27 de dic.: El primer ministro Eisenkot ordenó la creación de un grupo de trabajo interministerial para abordar la violencia en las protestas."
    },
-   "summary": "El 26 de diciembre de 2026, miles de manifestantes de derecha se reunieron en Tel Aviv para protestar contra el gobierno del primer ministro Gadi Eisenkot. Organizada tras los llamamientos del ex primer ministro Benjamin Netanyahu, la protesta vio a los participantes romper las barricadas policiales y bloquear la autopista Ayalon durante varias horas. Según los informes, los manifestantes se enfrentaron a las fuerzas de seguridad, provocaron incendios y lanzaron objetos a la policía. Las autoridades desplegaron aproximadamente 2.000 agentes, utilizando cañones de agua y granadas aturdidoras para dispersar a la multitud. El evento resultó en numerosas lesiones tanto entre la policía como entre los civiles, y se informaron más de 100 detenciones. El primer ministro Eisenkot condenó la violencia y anunció la creación de un grupo de trabajo para abordar los disturbios, al tiempo que pidió a los líderes políticos que actúen de manera responsable.",
+   "summary": "Miles de manifestantes de derecha se congregaron en Tel Aviv para protestar contra el gobierno de coalición recién formado del primer ministro Gadi Eisenkot, tras los llamamientos del líder de la oposición Benjamin Netanyahu. Los manifestantes bloquearon la autopista Ayalon, encendieron hogueras, lanzaron fuegos artificiales y se enfrentaron con las fuerzas de seguridad. Los manifestantes expresaron su enojo por la dependencia de Eisenkot del apoyo parlamentario de los partidos políticos árabes. La policía desplegó alrededor de 2.000 agentes junto con cañones de agua, unidades montadas y granadas aturdidoras para despejar a la multitud. Según los servicios de emergencia y los informes policiales, más de 100 personas recibieron tratamiento por lesiones, incluidos decenas de agentes de policía, y alrededor de 100 personas fueron arrestadas. En respuesta, Eisenkot condenó la violencia y la incitación, y anunció la creación de un grupo de trabajo interministerial para abordar los disturbios, al tiempo que reafirmó el derecho a la manifestación pacífica.",
    "demands": [
-    "Derrocamiento del gobierno de Eisenkot",
-    "Cuestionar la legitimidad de la coalición actual"
+    "Dimisión del primer ministro Gadi Eisenkot y su gobierno",
+    "Fin de la dependencia del gobierno de los partidos políticos árabes"
    ],
-   "response": "El primer ministro Gadi Eisenkot declaró que respondería con \"mano firme\" a la violencia y ordenó la creación de un grupo de trabajo interministerial para abordar la incitación y los disturbios.",
+   "response": "El primer ministro Gadi Eisenkot condenó la violencia y la incitación a la vez que afirmó el derecho a la protesta, y ordenó un grupo de trabajo interministerial para hacer frente a los disturbios. La policía desplegó a miles de agentes, cañones de agua, unidades montadas y granadas aturdidoras para dispersar a las multitudes.",
    "updates": [
-    "Miles de personas se reúnen en Tel Aviv para protestar contra el primer ministro Gadi Eisenkot tras los llamamientos de Benjamin Netanyahu.",
-    "Los manifestantes bloquean la autopista Ayalon, lo que provoca enfrentamientos con la policía y el uso de cañones de agua.",
-    "El primer ministro Gadi Eisenkot anuncia un grupo de trabajo interministerial para abordar la violencia y la incitación."
+    "El gobierno de coalición del primer ministro Gadi Eisenkot es confirmado en una votación de confianza en la Knéset.",
+    "Manifestantes de derecha realizan concentraciones en todo Israel, bloqueando carreteras y enfrentándose con la policía.",
+    "Miles de manifestantes se reúnen en Tel Aviv, bloqueando la autopista Ayalon y enfrentándose con la policía.",
+    "El primer ministro Eisenkot establece un equipo interministerial para abordar la violencia y la incitación.",
+    "La policía presenta datos a la Knéset que muestran 342 lesiones en total durante tres semanas de manifestaciones."
    ],
    "conflicts": [
-    "La policía informó de 31 agentes heridos, mientras que otros informes que citan a Magen David Adom indicaron que 37 agentes de policía fueron tratados."
+    "La policía declaró que 31 agentes resultaron heridos el sábado por la noche, mientras que los servicios de ambulancia informaron que atendieron a 37 agentes de policía."
    ],
    "numbers": {
-    "crowd": "Miles de personas participaron en la protesta.",
+    "crowd": "un estimado de 80.000 manifestantes según informes israelíes",
     "arrests": "190 personas arrestadas a nivel nacional según Haaretz",
-    "injuries": "El servicio de ambulancias Magen David Adom informó haber tratado a 123 personas, incluidos 37 agentes de policía."
+    "injuries": "149 policías y 193 civiles heridos durante tres semanas de manifestaciones según cifras de la policía"
    }
   },
   "fr": {
    "title": "Des manifestants de droite protestent contre le Premier ministre Gadi Eisenkot à Tel-Aviv",
-   "seoTitle": "Manifestation à Tel-Aviv contre Gadi Eisenkot",
+   "seoTitle": "Rassemblement à Tel-Aviv contre Gadi Eisenkot",
    "tea": {
-    "why": "Les manifestants s'opposent au gouvernement du Premier ministre Gadi Eisenkot, citant sa dépendance envers les partis arabes israéliens pour obtenir un soutien parlementaire.",
-    "want": "La démission du Premier ministre Gadi Eisenkot et la chute de son gouvernement.",
-    "changed": "27 décembre : Le Premier ministre Gadi Eisenkot a annoncé la formation d'un groupe de travail interministériel pour lutter contre la violence et l'incitation."
+    "why": "Les manifestants s'opposent au gouvernement de coalition du Premier ministre Gadi Eisenkot et à sa dépendance à l'égard du soutien parlementaire arabe.",
+    "want": "Les manifestants exigent la chute du gouvernement du Premier ministre Gadi Eisenkot.",
+    "changed": "27 déc. : Le Premier ministre Eisenkot a ordonné la création d'un groupe de travail interministériel pour faire face à la violence des manifestations."
    },
-   "summary": "Le 26 décembre 2026, des milliers de manifestants de droite se sont rassemblés à Tel-Aviv pour protester contre le gouvernement du Premier ministre Gadi Eisenkot. Organisée suite aux appels de l'ancien Premier ministre Benjamin Netanyahu, la manifestation a vu les participants franchir les barricades de la police et bloquer l'autoroute Ayalon pendant plusieurs heures. Selon les rapports, les manifestants se sont heurtés aux forces de sécurité, ont allumé des incendies et ont jeté des objets sur la police. Les autorités ont déployé environ 2 000 agents, utilisant des canons à eau et des grenades assourdissantes pour disperser la foule. L'événement a entraîné de nombreuses blessures parmi la police et les civils, et plus de 100 arrestations ont été signalées. Le Premier ministre Eisenkot a condamné la violence et a annoncé la création d'un groupe de travail pour traiter les troubles, tout en appelant les dirigeants politiques à agir de manière responsable.",
+   "summary": "Des milliers de manifestants de droite se sont rassemés à Tel-Aviv pour protester contre le gouvernement de coalition nouvellement formé du Premier ministre Gadi Eisenkot, à l'appel du chef de l'opposition Benjamin Netanyahu. Les manifestants ont bloqué l'autoroute Ayalon, allumé des feux de joie, tiré des feux d'artifice et se sont heurtés aux forces de sécurité. Les manifestants ont exprimé leur colère face à la dépendance d'Eisenkot à l'égard du soutien parlementaire des partis politiques arabes. La police a déployé environ 2 000 agents ainsi que des canons à eau, des unités montée et des grenades assourdissantes pour disperser la foule. Selon les services d'urgence et les rapports de police, plus de 100 personnes ont été traitées pour des blessures, dont des dizaines de policiers, et environ 100 individus ont été arrêtés. En réponse, Eisenkot a condamné la violence et l'incitation, annonçant la création d'un groupe de travail interministériel pour faire face aux troubles tout en réaffirmant le droit à la manifestation légale.",
    "demands": [
-    "Renversement du gouvernement Eisenkot",
-    "Contester la légitimité de la coalition actuelle"
+    "Démission du Premier ministre Gadi Eisenkot et de son gouvernement",
+    "Fin de la dépendance du gouvernement à l'égard des partis politiques arabes"
    ],
-   "response": "Le Premier ministre Gadi Eisenkot a déclaré qu'il répondrait avec une « main ferme » à la violence et a ordonné la création d'un groupe de travail interministériel pour lutter contre l'incitation et les troubles.",
+   "response": "Le Premier ministre Gadi Eisenkot a condamné la violence et l'incitation tout en affirmant le droit de manifester, ordonnant la création d'une équipe de travail interministérielle pour contrer les troubles. La police a déployé des milliers d'agents, des canons à eau, des unités montées et des grenades assourdissantes pour disperser les foules.",
    "updates": [
-    "Des milliers de personnes se rassemblent à Tel-Aviv pour protester contre le Premier ministre Gadi Eisenkot suite aux appels de Benjamin Netanyahu.",
-    "Les manifestants bloquent l'autoroute Ayalon, menant à des affrontements avec la police et à l'utilisation de canons à eau.",
-    "Le Premier ministre Gadi Eisenkot annonce un groupe de travail interministériel pour lutter contre la violence et l'incitation."
+    "Le gouvernement de coalition du Premier ministre Gadi Eisenkot est confirmé lors d'un vote de confiance à la Knesset.",
+    "Des manifestants de droite organisent des rassemblements à travers Israël, bloquant des routes et s'affrontant avec la police.",
+    "Des milliers de manifestants se rassemblent à Tel-Aviv, bloquant l'autoroute Ayalon et s'affrontant avec la police.",
+    "Le Premier ministre Eisenkot établit une équipe interministérielle pour traiter la violence et l'incitation.",
+    "La police présente des données à la Knesset montrant un total de 342 blessures sur trois semaines de manifestations."
    ],
    "conflicts": [
-    "La police a signalé 31 agents blessés, tandis que d'autres rapports citant le Magen David Adom ont indiqué que 37 policiers ont été soignés."
+    "La police a déclaré que 31 agents ont été blessés samedi soir, tandis que les services d'ambulance ont signalé avoir soigné 37 agents de police."
    ],
    "numbers": {
-    "crowd": "Des milliers de personnes ont participé à la manifestation.",
-    "arrests": "190 personnes arrêtées à l'échelle nationale selon Haaretz",
-    "injuries": "Le service d'ambulance Magen David Adom a rapporté avoir soigné 123 personnes, dont 37 policiers."
+    "crowd": "environ 80 000 manifestants selon des rapports israéliens",
+    "arrests": "190 personnes arrêtées à travers le pays selon Haaretz",
+    "injuries": "149 policiers et 193 civils blessés au cours de trois semaines de manifestations selon les chiffres de la police"
    }
   },
   "de": {
-   "title": "Rechte Demonstranten protestieren gegen Premierminister Gadi Eisenkot in Tel Aviv",
-   "seoTitle": "Tel Aviv Protest gegen Gadi Eisenkot",
+   "title": "Rechtsgerichtete Demonstranten protestieren in Tel Aviv gegen Premierminister Gadi Eisenkot",
+   "seoTitle": "Tel-Aviv-Kundgebung gegen Gadi Eisenkot",
    "tea": {
-    "why": "Die Demonstranten lehnen die Regierung von Premierminister Gadi Eisenkot ab und führen deren Abhängigkeit von arabisch-israelischen Parteien für parlamentarische Unterstützung an.",
-    "want": "Der Rücktritt von Premierminister Gadi Eisenkot und der Sturz seiner Regierung.",
-    "changed": "27. Dezember: Premierminister Gadi Eisenkot kündigte die Bildung einer interministeriellen Arbeitsgruppe an, um Gewalt und Aufwiegelung zu bekämpfen."
+    "why": "Demonstranten lehnen die Koalitionsregierung von Premierminister Gadi Eisenkot und deren Abhängigkeit von arabischer parlamentarischer Unterstützung ab.",
+    "want": "Demonstranten fordern den Sturz der Regierung von Premierminister Gadi Eisenkot.",
+    "changed": "27. Dez.: Premierminister Eisenkot ordnete die Schaffung einer interministeriellen Taskforce zur Bekämpfung von Protestgewalt an."
    },
-   "summary": "Am 26. Dezember 2026 versammelten sich Tausende rechte Demonstranten in Tel Aviv, um gegen die Regierung von Premierminister Gadi Eisenkot zu protestieren. Die Proteste, die nach Aufrufen des ehemaligen Premierministers Benjamin Netanyahu organisiert wurden, führten dazu, dass Teilnehmer Polizeibarrikaden durchbrachen und den Ayalon Highway für mehrere Stunden blockierten. Berichten zufolge kam es zu Zusammenstößen zwischen Demonstranten und Sicherheitskräften, es wurden Feuer gelegt und Gegenstände auf die Polizei geworfen. Die Behörden setzten etwa 2.000 Beamte ein und nutzten Wasserwerfer sowie Blendgranaten, um die Menge aufzulösen. Das Ereignis führte zu zahlreichen Verletzungen bei Polizei und Zivilisten, und es wurden über 100 Festnahmen gemeldet. Premierminister Eisenkot verurteilte die Gewalt und kündigte die Schaffung einer Arbeitsgruppe zur Bewältigung der Unruhen an, während er politische Führer zu verantwortungsbewusstem Handeln aufrief.",
+   "summary": "Tausende rechtsgerichtete Demonstranten versammelten sich in Tel Aviv, um nach Aufrufen des Oppositionsführers Benjamin Netanyahu gegen die neu gebildete Koalitionsregierung von Premierminister Gadi Eisenkot zu protestieren. Demonstranten blockierten die Ayalon-Autobahn, zündeten Lagerfeuer an, zündeten Feuerwerkskörper und lieferten sich Zusammenstöße mit den Sicherheitskräften. Demonstranten brachten ihren Ärger über Eisenkots Abhängigkeit von der parlamentarischen Unterstützung durch arabische politische Parteien zum Ausdruck. Die Polizei setzte rund 2.000 Beamte sowie Wasserwerfer, berittene Einheiten und Blendgranaten ein, um die Menge zu räumen. Laut Rettungsdiensten und Polizeiberichten wurden über 100 Personen wegen Verletzungen behandelt, darunter Dutzende Polizeibeamte, und etwa 100 Personen wurden festgenommen. Als Reaktion darauf verurteilte Eisenkot die Gewalt und Aufhetzung und kündigte die Schaffung einer interministeriellen Taskforce zur Bewältigung der Unruhen an, während er das Recht auf rechtmäßige Demonstration bekräftigte.",
    "demands": [
-    "Sturz der Regierung Eisenkot",
-    "Infragestellung der Legitimität der aktuellen Koalition"
+    "Rücktritt von Premierminister Gadi Eisenkot und seiner Regierung",
+    "Ende der Regierungsabhängigkeit von arabischen politischen Parteien"
    ],
-   "response": "Premierminister Gadi Eisenkot erklärte, er werde auf die Gewalt mit „harter Hand“ reagieren und ordnete die Bildung einer interministeriellen Arbeitsgruppe zur Bekämpfung von Aufwiegelung und Unruhen an.",
+   "response": "Premierminister Gadi Eisenkot verurteilte die Gewalt und Aufhetzung, bekräftigte jedoch das Recht zu protestieren und ordnete eine interministerielle Taskforce an, um gegen die Unruhen vorzugehen. Die Polizei setzte Tausende Beamte, Wasserwerfer, berittene Einheiten und Blendgranaten ein, um Menschenmengen aufzulösen.",
    "updates": [
-    "Tausende versammeln sich in Tel Aviv, um nach Aufrufen von Benjamin Netanyahu gegen Premierminister Gadi Eisenkot zu protestieren.",
-    "Demonstranten blockieren den Ayalon Highway, was zu Zusammenstößen mit der Polizei und dem Einsatz von Wasserwerfern führt.",
-    "Premierminister Gadi Eisenkot kündigt eine interministerielle Arbeitsgruppe zur Bekämpfung von Gewalt und Aufwiegelung an."
+    "Die Koalitionsregierung von Premierminister Gadi Eisenkot wird in einer Vertrauensabstimmung der Knesset bestätigt.",
+    "Rechtsgerichtete Demonstranten halten Kundgebungen in ganz Israel ab, blockieren Straßen und liefern sich Zusammenstöße mit der Polizei.",
+    "Tausende Demonstranten versammeln sich in Tel Aviv, blockieren die Ayalon-Autobahn und liefern sich Zusammenstöße mit der Polizei.",
+    "Premierminister Eisenkot setzt ein interministerielles Team zur Bekämpfung von Gewalt und Aufhetzung ein.",
+    "Die Polizei legt der Knesset Daten vor, die insgesamt 342 Verletzte während dreiwöchiger Demonstrationen zeigen."
    ],
    "conflicts": [
-    "Die Polizei meldete 31 verletzte Beamte, während andere Berichte unter Berufung auf Magen David Adom angaben, dass 37 Polizeibeamte behandelt wurden."
+    "Die Polizei gab an, dass am Samstagabend 31 Beamte verletzt wurden, während Rettungsdienste angaben, 37 Polizeibeamte behandelt zu haben."
    ],
    "numbers": {
-    "crowd": "Tausende Menschen nahmen an dem Protest teil.",
+    "crowd": "schätzungsweise 80.000 Demonstranten israelischen Berichten zufolge",
     "arrests": "190 Personen landesweit festgenommen laut Haaretz",
-    "injuries": "Der Rettungsdienst Magen David Adom berichtete von der Behandlung von 123 Personen, darunter 37 Polizeibeamte."
+    "injuries": "149 Polizeibeamte und 193 Zivilisten während dreiwöchiger Demonstrationen nach Polizeizahlen verletzt"
    }
   },
   "it": {
-   "title": "Manifestanti di destra protestano contro il Primo Ministro Gadi Eisenkot a Tel Aviv",
-   "seoTitle": "Protesta a Tel Aviv contro Gadi Eisenkot",
+   "title": "Manifestanti di destra protestano contro il primo ministro Gadi Eisenkot a Tel Aviv",
+   "seoTitle": "Raduno a Tel Aviv contro Gadi Eisenkot",
    "tea": {
-    "why": "I manifestanti si oppongono al governo del Primo Ministro Gadi Eisenkot, citando la sua dipendenza dai partiti arabo-israeliani per il sostegno parlamentare.",
-    "want": "Le dimissioni del Primo Ministro Gadi Eisenkot e la caduta del suo governo.",
-    "changed": "27 dicembre: Il Primo Ministro Gadi Eisenkot ha annunciato la formazione di una task force interministeriale per affrontare la violenza e l'incitamento."
+    "why": "I manifestanti si oppongono al governo di coalizione del primo ministro Gadi Eisenkot e alla sua dipendenza dal sostegno parlamentare arabo.",
+    "want": "I manifestanti chiedono la caduta del governo del primo ministro Gadi Eisenkot.",
+    "changed": "27 dic: Il primo ministro Eisenkot ha ordinato la creazione di una task force interministeriale per affrontare la violenza delle proteste."
    },
-   "summary": "Il 26 dicembre 2026, migliaia di manifestanti di destra si sono riuniti a Tel Aviv per protestare contro il governo del Primo Ministro Gadi Eisenkot. Organizzata in seguito agli appelli dell'ex Primo Ministro Benjamin Netanyahu, la protesta ha visto i partecipanti superare le barricate della polizia e bloccare l'autostrada Ayalon per diverse ore. Secondo i rapporti, i manifestanti si sono scontrati con le forze di sicurezza, hanno appiccato incendi e lanciato oggetti contro la polizia. Le autorità hanno schierato circa 2.000 agenti, utilizzando idranti e granate stordenti per disperdere la folla. L'evento ha provocato numerosi feriti sia tra la polizia che tra i civili, e sono stati segnalati oltre 100 arresti. Il Primo Ministro Eisenkot ha condannato la violenza e ha annunciato la creazione di una task force per affrontare i disordini, invitando al contempo i leader politici ad agire in modo responsabile.",
+   "summary": "Migliaia di manifestanti di destra si sono radunati a Tel Aviv per protestare contro il governo di coalizione neozelandese (sic) formato dal primo ministro Gadi Eisenkot, a seguito degli appelli del leader dell'opposizione Benjamin Netanyahu. I manifestanti hanno bloccato l'autostrada Ayalon, acceso falò, fatto esplodere fuochi d'artificio e si sono scontrati con le forze di sicurezza. I manifestanti hanno espresso rabbia per la dipendenza di Eisenkot dal sostegno parlamentare dei partiti politici arabi. La polizia ha schierato circa 2.000 agenti insieme a cannoni ad acqua, unità a cavallo e granate stordenti per sgomberare la folla. Secondo i servizi di emergenza e i rapporti della polizia, oltre 100 persone sono state curate per ferite, tra cui decine di agenti di polizia, e circa 100 individui sono stati arrestati. In risposta, Eisenkot ha condannato la violenza e l'istigazione, annunciando la creazione di una task force interministeriale per affrontare i disordini, pur ribadendo il diritto alla manifestazione legale.",
    "demands": [
-    "Rovesciamento del governo Eisenkot",
-    "Contestare la legittimità dell'attuale coalizione"
+    "Dimissioni del primo ministro Gadi Eisenkot e del suo governo",
+    "Fine della dipendenza del governo dai partiti politici arabi"
    ],
-   "response": "Il Primo Ministro Gadi Eisenkot ha dichiarato che avrebbe risposto con \"mano ferma\" alla violenza e ha ordinato la creazione di una task force interministeriale per affrontare l'incitamento e i disordini.",
+   "response": "Il primo ministro Gadi Eisenkot ha condannato la violenza e l'istigazione, affermando al contempo il diritto a protestare e ordinando una task force interministeriale per affrontare i disordini. La polizia ha schierato migliaia di agenti, cannoni ad acqua, unità a cavallo e granate stordenti per disperdere le folle.",
    "updates": [
-    "Migliaia di persone si riuniscono a Tel Aviv per protestare contro il Primo Ministro Gadi Eisenkot in seguito agli appelli di Benjamin Netanyahu.",
-    "I manifestanti bloccano l'autostrada Ayalon, portando a scontri con la polizia e all'uso di idranti.",
-    "Il Primo Ministro Gadi Eisenkot annuncia una task force interministeriale per affrontare la violenza e l'incitamento."
+    "Il governo di coalizione del primo ministro Gadi Eisenkot è confermato in un voto di fiducia della Knesset.",
+    "Manifestanti di destra tengono raduni in tutto Israele, bloccando strade e scontrandosi con la polizia.",
+    "Migliaia di manifestanti si radunano a Tel Aviv, bloccando l'autostrada Ayalon e scontrandosi con la polizia.",
+    "Il primo ministro Eisenkot istituisce una squadra interministeriale per affrontare la violenza e l'istigazione.",
+    "La polizia presenta dati alla Knesset che mostrano un totale di 342 feriti nel corso di tre settimane di manifestazioni."
    ],
    "conflicts": [
-    "La polizia ha riferito di 31 agenti feriti, mentre altri rapporti che citano il Magen David Adom hanno dichiarato che 37 agenti di polizia sono stati curati."
+    "La polizia ha dichiarato che 31 agenti sono rimasti feriti sabato sera, mentre i servizi di ambulanza hanno riferito di aver curato 37 agenti di polizia."
    ],
    "numbers": {
-    "crowd": "Migliaia di persone hanno partecipato alla protesta.",
+    "crowd": "circa 80.000 manifestanti secondo i rapporti israeliani",
     "arrests": "190 persone arrestate a livello nazionale secondo Haaretz",
-    "injuries": "Il servizio di ambulanza Magen David Adom ha riferito di aver curato 123 persone, inclusi 37 agenti di polizia."
+    "injuries": "149 agenti di polizia e 193 civili feriti durante tre settimane di manifestazioni secondo i dati della polizia"
    }
   },
   "pt": {
-   "title": "Manifestantes de direita protestam contra o Primeiro-Ministro Gadi Eisenkot em Telavive",
-   "seoTitle": "Protesto em Telavive contra Gadi Eisenkot",
+   "title": "Manifestantes de direita protestam contra o primeiro-ministro Gadi Eisenkot em Telavive",
+   "seoTitle": "Comício em Telavive contra Gadi Eisenkot",
    "tea": {
-    "why": "Os manifestantes opõem-se ao governo do Primeiro-Ministro Gadi Eisenkot, citando a sua dependência de partidos árabe-israelitas para apoio parlamentar.",
-    "want": "A demissão do Primeiro-Ministro Gadi Eisenkot e a queda do seu governo.",
-    "changed": "27 de dezembro: O Primeiro-Ministro Gadi Eisenkot anunciou a formação de uma força-tarefa interministerial para combater a violência e a incitação."
+    "why": "Os manifestantes opõem-se ao governo de coligação do primeiro-ministro Gadi Eisenkot e à sua dependência do apoio parlamentar árabe.",
+    "want": "Os manifestantes exigem a queda do governo do primeiro-ministro Gadi Eisenkot.",
+    "changed": "27 de dez.: O primeiro-ministro Eisenkot ordenou a criação de uma força-tarefa interministerial para combater a violência nos protestos."
    },
-   "summary": "No dia 26 de dezembro de 2026, milhares de manifestantes de direita reuniram-se em Telavive para protestar contra o governo do Primeiro-Ministro Gadi Eisenkot. Organizado após apelos do ex-Primeiro-Ministro Benjamin Netanyahu, o protesto viu os participantes romperem as barricadas policiais e bloquearem a autoestrada Ayalon durante várias horas. Segundo relatos, os manifestantes envolveram-se em confrontos com as forças de segurança, atearam fogos e atiraram objetos contra a polícia. As autoridades destacaram aproximadamente 2.000 agentes, utilizando canhões de água e granadas de atordoamento para dispersar a multidão. O evento resultou em numerosos feridos tanto entre a polícia como entre civis, e foram reportadas mais de 100 detenções. O Primeiro-Ministro Eisenkot condenou a violência e anunciou a criação de uma força-tarefa para lidar com a agitação, apelando aos líderes políticos para que ajam de forma responsável.",
+   "summary": "Milhares de manifestantes de direita reuniram-se em Telavive para protestar contra o governo de coligação recém-formado do primeiro-ministro Gadi Eisenkot, na sequência de apelos do líder da oposição Benjamin Netanyahu. Os manifestantes bloquearam a autoestrada Ayalon, acenderam fogueiras, lançaram fogo de artifício e entraram em confrontos com as forças de segurança. Os manifestantes manifestaram revolta com a dependência de Eisenkot face ao apoio parlamentar dos partidos políticos árabes. A polícia mobilizou cerca de 2.000 agentes, além de canhões de água, unidades a cavalo e granadas de atordoamento para dispersar a multidão. De acordo com os serviços de emergência e relatórios policiais, mais de 100 pessoas receberam tratamento devido a ferimentos, incluindo dezenas de agentes da polícia, e cerca de 100 indivíduos foram detidos. Em resposta, Eisenkot condenou a violência e a incitação, anunciando a criação de uma força-tarefa interministerial para lidar com a agitação, ao mesmo tempo que reafirmou o direito à manifestação legal.",
    "demands": [
-    "Derrube do governo Eisenkot",
-    "Desafiar a legitimidade da atual coligação"
+    "Demissão do primeiro-ministro Gadi Eisenkot e do seu governo",
+    "Fim da dependência do governo face aos partidos políticos árabes"
    ],
-   "response": "O Primeiro-Ministro Gadi Eisenkot declarou que responderia com \"mão firme\" à violência e ordenou a criação de uma força-tarefa interministerial para combater a incitação e a agitação.",
+   "response": "O primeiro-ministro Gadi Eisenkot condenou a violência e a incitação, afirmando simultaneamente o direito de protestar e ordenando uma força-tarefa interministerial para combater a agitação. A polícia mobilizou milhares de agentes, canhões de água, unidades a cavalo e granadas de atordoamento para dispersar as multidões.",
    "updates": [
-    "Milhares reúnem-se em Telavive para protestar contra o Primeiro-Ministro Gadi Eisenkot após apelos de Benjamin Netanyahu.",
-    "Manifestantes bloqueiam a autoestrada Ayalon, levando a confrontos com a polícia e ao uso de canhões de água.",
-    "O Primeiro-Ministro Gadi Eisenkot anuncia uma força-tarefa interministerial para combater a violência e a incitação."
+    "O governo de coligação do primeiro-ministro Gadi Eisenkot é confirmado numa votação de confiança na Knesset.",
+    "Manifestantes de direita realizam comícios em todo o Israel, bloqueando estradas e entrando em confrontos com a polícia.",
+    "Milhares de manifestantes reúnem-se em Telavive, bloqueando a autoestrada Ayalon e entrando em confrontos com a polícia.",
+    "O primeiro-ministro Eisenkot estabelece uma equipa interministerial para combater a violência e a incitação.",
+    "A polícia apresenta dados à Knesset que mostram um total de 342 feridos ao longo de três semanas de manifestações."
    ],
    "conflicts": [
-    "A polícia reportou 31 agentes feridos, enquanto outros relatos citando o Magen David Adom afirmaram que 37 agentes da polícia foram tratados."
+    "A polícia afirmou que 31 agentes ficaram feridos na noite de sábado, enquanto os serviços de ambulância relataram ter tratado 37 agentes da polícia."
    ],
    "numbers": {
-    "crowd": "Milhares de pessoas participaram no protesto.",
+    "crowd": "um estimado de 80.000 manifestantes segundo relatórios israelitas",
     "arrests": "190 pessoas detidas a nível nacional segundo o Haaretz",
-    "injuries": "O serviço de ambulâncias Magen David Adom reportou ter tratado 123 pessoas, incluindo 37 agentes da polícia."
+    "injuries": "149 agentes da polícia e 193 civis feridos durante três semanas de manifestaciones (sic) de acordo com dados policiais"
    }
   },
   "nl": {
    "title": "Rechtse demonstranten protesteren tegen premier Gadi Eisenkot in Tel Aviv",
-   "seoTitle": "Tel Aviv protest tegen Gadi Eisenkot",
+   "seoTitle": "Tel Aviv-bijeenkomst tegen Gadi Eisenkot",
    "tea": {
-    "why": "Demonstranten verzetten zich tegen de regering van premier Gadi Eisenkot en wijzen op de afhankelijkheid van Arabisch-Israëlische partijen voor parlementaire steun.",
-    "want": "Het aftreden van premier Gadi Eisenkot en de val van zijn regering.",
-    "changed": "27 december: Premier Gadi Eisenkot kondigde de vorming van een interministeriële taskforce aan om geweld en opruiing aan te pakken."
+    "why": "Demonstranten verzetten zich tegen de coalitieregering van premier Gadi Eisenkot en de afhankelijkheid daarvan van Arabische parlementaire steun.",
+    "want": "Demonstranten eisen de val van de regering van premier Gadi Eisenkot.",
+    "changed": "27 dec.: Premier Eisenkot gelastte de oprichting van een interministeriële taakgroep om protestgeweld aan te pakken."
    },
-   "summary": "Op 26 december 2026 verzamelden duizenden rechtse demonstranten zich in Tel Aviv om te protesteren tegen de regering van premier Gadi Eisenkot. Het protest, georganiseerd na oproepen van voormalig premier Benjamin Netanyahu, leidde ertoe dat deelnemers politieversperringen doorbraken en de Ayalon-snelweg gedurende enkele uren blokkeerden. Volgens berichten raakten demonstranten slaags met veiligheidstroepen, werden er branden gesticht en werden er voorwerpen naar de politie gegooid. De autoriteiten zetten ongeveer 2.000 agenten in en gebruikten waterkanonnen en flitsgranaten om de menigte uiteen te drijven. Het evenement resulteerde in talloze gewonden onder zowel politie als burgers, en er werden meer dan 100 arrestaties gemeld. Premier Eisenkot veroordeelde het geweld en kondigde de oprichting van een taskforce aan om de onrust aan te pakken, terwijl hij politieke leiders opriep om verantwoordelijk te handelen.",
+   "summary": "Duizenden rechtse demonstranten verzamelden zich in Tel Aviv om te protesteren tegen de pas gevormde coalitieregering van premier Gadi Eisenkot, na oproepen van oppositieleider Benjamin Netanyahu. Demonstranten blokkeerden de Ayalon-snelweg, staken vreugdevuren aan, staken vuurwerk af en raakten slaags met de veiligheidsdiensten. Demonstranten uitten hun woede over Eisenkots afhankelijkheid van parlementaire steun door Arabische politieke partijen. De politie zette zo'n 2.000 agenten in, samen met waterkanonnen, te paard gemonteerde eenheden en stungranaten om de menigte uiteen te slaan. Volgens hulpdiensten en politierapporten werden meer dan 100 mensen behandeld voor verwondingen, waaronder tientallen politieagenten, en werden ongeveer 100 personen gearresteerd. Als reactie hierop veroordeelde Eisenkot het geweld en de opruiing en kondigde de oprichting aan van een interministeriële taakgroep om de onrust aan te pakken, terwijl hij het recht op een legitieme demonstratie bevestigde.",
    "demands": [
-    "Omverwerping van de regering-Eisenkot",
-    "De legitimiteit van de huidige coalitie uitdagen"
+    "Ontslag van premier Gadi Eisenkot en zijn regering",
+    "Einde aan de regeringsafhankelijkheid van Arabische politieke partijen"
    ],
-   "response": "Premier Gadi Eisenkot verklaarde dat hij met een \"harde hand\" op het geweld zou reageren en beval de oprichting van een interministeriële taskforce om opruiing en onrust aan te pakken.",
+   "response": "Premier Gadi Eisenkot veroordeelde het geweld en de opruiing en bevestigde tegelijkertijd het recht om te protesteren, waarbij hij opdracht gaf tot een interministeriële taakgroep om de onrust aan te pakken. De politie zette duizenden agenten, waterkanonnen, bereden eenheden en stungranaten in om menigten te verspreiden.",
    "updates": [
-    "Duizenden verzamelen zich in Tel Aviv om te protesteren tegen premier Gadi Eisenkot na oproepen van Benjamin Netanyahu.",
-    "Demonstranten blokkeren de Ayalon-snelweg, wat leidt tot confrontaties met de politie en het gebruik van waterkanonnen.",
-    "Premier Gadi Eisenkot kondigt een interministeriële taskforce aan om geweld en opruiing aan te pakken."
+    "De coalitieregering van premier Gadi Eisenkot wordt bevestigd in een vertrouwensstemming in de Knesset.",
+    "Rechtse demonstranten houden bijeenkomsten door heel Israël, waarbij ze wegen blokkeren en botsen met de politie.",
+    "Duizenden demonstranten verzamelen zich in Tel Aviv, blokkeren de Ayalon-snelweg en botsen met de politie.",
+    "Premier Eisenkot stelt een interministerieel team samen om geweld en opruiing aan te pakken.",
+    "De politie presenteert gegevens aan de Knesset waaruit blijkt dat er in totaal 342 gewonden zijn gevallen gedurende drie weken van demonstraties."
    ],
    "conflicts": [
-    "De politie meldde 31 gewonde agenten, terwijl andere rapporten onder verwijzing naar Magen David Adom stelden dat 37 politieagenten werden behandeld."
+    "De politie verklaarde dat er op zaterdagavond 31 agenten gewond raakten, terwijl ambulancediensten meldden dat ze 37 politieagenten hadden behandeld."
    ],
    "numbers": {
-    "crowd": "Duizenden mensen namen deel aan het protest.",
+    "crowd": "naar schatting 80.000 demonstranten volgens Israëlische berichten",
     "arrests": "190 mensen landelijk gearresteerd volgens Haaretz",
-    "injuries": "De ambulancedienst Magen David Adom meldde dat 123 mensen werden behandeld, waaronder 37 politieagenten."
+    "injuries": "149 politieagenten en 193 burgers gewond geraakt tijdens drie weken van demonstraties volgens politiecijfers"
    }
   }
- },
- "endedOn": "2026-12-27"
+ }
 }
