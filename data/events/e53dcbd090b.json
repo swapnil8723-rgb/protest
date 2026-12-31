@@ -16,6 +16,7 @@
  "scope": "multi-city",
  "causes": [
   "labour",
+  "jobs",
   "prices"
  ],
  "kind": "multi-day",
@@ -28,51 +29,61 @@
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Workers are protesting against a 2% salary increase offer, which they argue results in a loss of purchasing power amid 3.2% inflation.",
-  "want": "Higher wages, automatic salary updates, improved work schedules, and new clauses for transport, health, and weather-related allowances.",
-  "changed": "Dec 28: The 48-hour strike concluded, with the union reporting participation exceeding 90% across mainland airports."
+  "why": "Workers are protesting against Ryanair's refusal to increase wages by more than 2% amid 3.2% inflation and poor working conditions.",
+  "want": "Higher wages, automatic annual salary updates, improved schedules, and better benefits including transport and health insurance.",
+  "changed": "Dec 28: The 48-hour strike concluded, with union representatives reporting participation exceeding 90% across mainland Portugal."
  },
- "summary": "Ground handling staff for Ryanair in Portugal, represented by the SITAVA union, held a 48-hour strike on December 27 and 28, 2026. The action, which affected airports in Lisbon, Porto, Faro, and Funchal, was called to protest the airline's refusal to increase wages by more than 2%. According to the union, this offer fails to account for 3.2% inflation and the national minimum wage increase. The strike led to the cancellation of over 40 flights, with only government-mandated minimum services operating. While the full strike ended on December 28, a separate strike against overtime work continues until January 31, 2027. Ryanair stated it notified affected passengers of cancellations. The government established minimum service requirements for 86 flights during the two-day period.",
+ "summary": "Ground handling staff for Ryanair in Portugal, represented by the SITAVA union, held a 48-hour strike on December 27 and 28, 2026. The industrial action, which affected airports in Lisbon, Porto, and Faro, was organized to demand better wages and working conditions. The union stated that the airline's offer of a 2% salary increase was insufficient given the 3.2% inflation rate. Additionally, workers initiated a strike against overtime work starting December 25, which is scheduled to continue until January 31, 2027. The government mandated minimum services for 86 flights during the two-day strike. According to SITAVA, participation in the strike exceeded 90%. Ryanair cancelled dozens of flights, and passengers were advised to check their flight status. No agreement was reached between the airline and the union regarding the proposed salary adjustments and benefits.",
  "organizers": [
   "SITAVA"
  ],
  "demands": [
-  "Salary increases above 2%",
+  "Salary increase above 2%",
   "Automatic annual salary updates",
-  "Improved work schedules",
-  "New allowances for transport and weather",
-  "Better health insurance"
+  "Improved working schedules",
+  "Better transport and health benefits",
+  "Compensation for adverse weather conditions"
  ],
- "response": "The government mandated minimum services for 86 flights across the affected airports during the strike period. Ryanair stated it informed passengers of cancellations and provided options for refunds or alternative travel.",
+ "response": "The Portuguese government mandated minimum services for 86 flights across the affected airports during the strike period.",
  "numbers": {},
  "updates": [
   {
    "at": "2026-12-15",
-   "text": "SITAVA announced a 48-hour strike for December 27 and 28, alongside an overtime strike from December 25 to January 31.",
+   "text": "SITAVA announces a 48-hour strike for December 27 and 28 and an overtime strike from December 25 to January 31.",
    "sources": [
     1
    ]
   },
   {
    "at": "2026-12-25",
-   "text": "The overtime strike began as scheduled.",
+   "text": "The overtime strike begins as planned.",
    "sources": [
+    4,
     5
    ]
   },
   {
    "at": "2026-12-27",
-   "text": "The 48-hour full strike commenced, with the union reporting over 90% participation.",
+   "text": "The 48-hour full strike begins, causing dozens of flight cancellations.",
    "sources": [
+    7,
+    9
+   ]
+  },
+  {
+   "at": "2026-12-27",
+   "text": "Union representatives report strike participation exceeding 90%.",
+   "sources": [
+    6,
     8,
     9
    ]
   },
   {
    "at": "2026-12-28",
-   "text": "The 48-hour strike concluded, with disruptions continuing across major Portuguese airports.",
+   "text": "The 48-hour strike concludes, though the overtime strike continues.",
    "sources": [
-    10
+    9
    ]
   }
  ],
@@ -100,64 +111,64 @@
   },
   {
    "n": 4,
-   "url": "https://www.romania-actualitati.ro/stiri/portugalia-greva-la-ryanair-intre-craciun-si-anul-nou-id239363.html",
-   "publisher": "romania-actualitati.ro",
-   "title": "Portugalia: Grevă la Ryanair, între Crăciun și Anul Nou",
-   "publishedAt": "2026-12-19T15:15:00.000Z"
-  },
-  {
-   "n": 5,
    "url": "https://www.lusa.pt/economia/article/2026-12-25/48344272/trabalhadores-do-handling-da-ryanair-come%C3%A7am-hoje-greve-at%C3%A9-final-do-ano",
    "publisher": "lusa.pt",
    "title": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano",
    "publishedAt": "2026-12-25T09:04:00.000Z"
   },
   {
-   "n": 6,
+   "n": 5,
    "url": "https://kurs.com.ua/novost/1494043-straiki-ryanair-ta-easyjet-u-portugaliyi-chastinu-reisiv-uzhe-skasovano-mozhlivi-zboyi-na-novii-rik",
    "publisher": "kurs.com.ua",
    "title": "Страйки Ryanair та easyJet у Португалії: частину рейсів уже скасовано, можливі збої на Новий рік",
    "publishedAt": "2026-12-26T15:36:10.000Z"
   },
   {
-   "n": 7,
+   "n": 6,
    "url": "https://www.publico.pt/2026/12/27/economia/noticia/greve-ryanair-adesao-acima-90-2199528",
    "publisher": "publico.pt",
    "title": "Greve na Ryanair com adesão acima dos 90%",
    "publishedAt": "2026-12-27T12:25:26.000Z"
   },
   {
-   "n": 8,
-   "url": "https://de.euronews.com/2026/12/27/fluege-ryanair-streik-portugal-ferienzeit",
-   "publisher": "de.euronews.com",
-   "title": "Mehr als 40 Flüge gestrichen: Ryanair-Streik trifft Portugal in Ferien",
-   "publishedAt": "2026-12-27T18:13:55.000Z"
+   "n": 7,
+   "url": "https://pt.euronews.com/2026/12/27/portugal-mais-de-40-voos-cancelados-devido-a-greve-da-ryanair",
+   "publisher": "pt.euronews.com",
+   "title": "Portugal: Mais de 40 voos cancelados devido a greve da Ryanair",
+   "publishedAt": "2026-12-27T16:58:26.000Z"
   },
   {
-   "n": 9,
+   "n": 8,
    "url": "https://www.rtp.pt/noticias/economia/greve-na-ryanair-paralisacao-regista-adesao-superior-a-90_v1787941",
    "publisher": "rtp.pt",
    "title": "Greve na Ryanair. Paralisação regista adesão superior a 90%",
    "publishedAt": "2026-12-27T20:33:57.000Z"
   },
   {
-   "n": 10,
+   "n": 9,
    "url": "https://www.theportugalnews.com/news/2026-12-28/ryanair-strike-causes-flight-cancellations-across-portugal/1136909",
    "publisher": "theportugalnews.com",
    "title": "Ryanair strike causes flight cancellations across Portugal",
    "publishedAt": "2026-12-28T12:03:00.000Z"
+  },
+  {
+   "n": 10,
+   "url": "https://www.preferente.com/noticias-de-transportes/noticias-de-aerolineas/ola-de-cancelaciones-de-ryanair-en-portugal-por-una-huelga-353818.html",
+   "publisher": "preferente.com",
+   "title": "Ola de cancelaciones de Ryanair en Portugal por una huelga",
+   "publishedAt": "2026-12-30T17:37:51.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.9,
  "publishers": 10,
- "reports24h": 0,
+ "reports24h": 1,
  "reportsPrev24h": 0,
- "reports48h": 0,
+ "reports48h": 1,
  "firstSeenAt": "2026-12-15T19:45:39.166Z",
- "lastReportAt": "2026-12-28T12:03:00.000Z",
- "lastCheckedAt": "2026-12-31T01:53:18.317Z",
- "updatedAt": "2026-12-28T17:53:40.440Z",
+ "lastReportAt": "2026-12-30T17:37:51.000Z",
+ "lastCheckedAt": "2026-12-31T05:53:00.904Z",
+ "updatedAt": "2026-12-31T05:52:14.237Z",
  "searchedAt": "2026-12-16T07:50:44.064Z",
  "distinctFrom": [
   "e345102bf51",
@@ -166,41 +177,41 @@
   "e858a2379a7"
  ],
  "responseSources": [
-  6,
-  8,
-  10
+  5,
+  9
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-28T17:53:40.440Z",
- "summaryOf": "fd178c70a2af",
+ "summarizedAt": "2026-12-31T05:52:14.237Z",
+ "summaryOf": "ecfa01d61eb1",
  "publishedAt": "2026-12-16T19:58:17.598Z",
  "i18n": {
-  "of": "53d92ea3b0cc0108",
-  "at": "2026-12-28T17:56:27.515Z",
+  "of": "825a58cfde472ea4",
+  "at": "2026-12-31T05:53:25.488Z",
   "tries": 1,
   "es": {
-   "title": "El personal de tierra de Ryanair en Portugal se declara en huelga por los salarios y las condiciones laborales",
+   "title": "Huelga del personal de tierra de Ryanair en Portugal por salarios y condiciones laborales",
    "seoTitle": "Huelga del personal de tierra de Ryanair en Lisboa",
    "tea": {
-    "why": "Los trabajadores protestan contra una oferta de aumento salarial del 2%, que según ellos resulta en una pérdida de poder adquisitivo en un contexto de inflación del 3,2%.",
-    "want": "Salarios más altos, actualizaciones salariales automáticas, mejores horarios de trabajo y nuevas cláusulas para subsidios de transporte, salud y relacionados con el clima.",
-    "changed": "28 de diciembre: La huelga de 48 horas concluyó, y el sindicato informó de una participación superior al 90% en los aeropuertos del territorio continental."
+    "why": "Los trabajadores protestan contra la negativa de Ryanair a aumentar los salarios más de un 2% en un contexto de inflación del 3,2% y por las malas condiciones laborales.",
+    "want": "Salarios más altos, actualizaciones salariales anuales automáticas, mejores horarios y mejores beneficios, incluyendo transporte y seguro médico.",
+    "changed": "28 de dic: La huelga de 48 horas concluyó, y los representantes sindicales informaron de una participación superior al 90% en Portugal continental."
    },
-   "summary": "El personal de asistencia en tierra de Ryanair en Portugal, representado por el sindicato SITAVA, llevó a cabo una huelga de 48 horas los días 27 y 28 de diciembre de 2026. La medida, que afectó a los aeropuertos de Lisboa, Oporto, Faro y Funchal, fue convocada para protestar contra la negativa de la aerolínea a aumentar los salarios más de un 2%. Según el sindicato, esta oferta no tiene en cuenta la inflación del 3,2% ni el aumento del salario mínimo nacional. La huelga provocó la cancelación de más de 40 vuelos, operando únicamente los servicios mínimos exigidos por el gobierno. Aunque la huelga total finalizó el 28 de diciembre, una huelga independiente contra las horas extras continúa hasta el 31 de enero de 2027. Ryanair declaró que notificó a los pasajeros afectados sobre las cancelaciones. El gobierno estableció requisitos de servicios mínimos para 86 vuelos durante el período de dos días.",
+   "summary": "El personal de asistencia en tierra de Ryanair en Portugal, representado por el sindicato SITAVA, llevó a cabo una huelga de 48 horas los días 27 y 28 de diciembre de 2026. La acción industrial, que afectó a los aeropuertos de Lisboa, Oporto y Faro, se organizó para exigir mejores salarios y condiciones laborales. El sindicato declaró que la oferta de la aerolínea de un aumento salarial del 2% era insuficiente dada la tasa de inflación del 3,2%. Además, los trabajadores iniciaron una huelga contra las horas extras a partir del 25 de diciembre, que está programada para continuar hasta el 31 de enero de 2027. El gobierno impuso servicios mínimos para 86 vuelos durante la huelga de dos días. Según SITAVA, la participación en la huelga superó el 90%. Ryanair canceló decenas de vuelos y se aconsejó a los pasajeros que comprobaran el estado de sus vuelos. No se llegó a ningún acuerdo entre la aerolínea y el sindicato respecto a los ajustes salariales y beneficios propuestos.",
    "demands": [
-    "Aumentos salariales superiores al 2%",
+    "Aumento salarial superior al 2%",
     "Actualizaciones salariales anuales automáticas",
-    "Mejores horarios de trabajo",
-    "Nuevos subsidios para transporte y clima",
-    "Mejor seguro médico"
+    "Mejora de los horarios laborales",
+    "Mejores beneficios de transporte y salud",
+    "Compensación por condiciones meteorológicas adversas"
    ],
-   "response": "El gobierno exigió servicios mínimos para 86 vuelos en los aeropuertos afectados durante el período de huelga. Ryanair declaró que informó a los pasajeros de las cancelaciones y ofreció opciones de reembolso o viajes alternativos.",
+   "response": "El gobierno portugués impuso servicios mínimos para 86 vuelos en los aeropuertos afectados durante el periodo de huelga.",
    "updates": [
-    "SITAVA anunció una huelga de 48 horas para los días 27 y 28 de diciembre, junto con una huelga de horas extras del 25 de diciembre al 31 de enero.",
-    "La huelga de horas extras comenzó según lo programado.",
-    "Comenzó la huelga total de 48 horas, y el sindicato informó de una participación superior al 90%.",
-    "La huelga de 48 horas concluyó, con interrupciones continuas en los principales aeropuertos portugueses."
+    "SITAVA anuncia una huelga de 48 horas para el 27 y 28 de diciembre y una huelga de horas extras del 25 de diciembre al 31 de enero.",
+    "La huelga de horas extras comienza según lo previsto.",
+    "Comienza la huelga total de 48 horas, provocando decenas de cancelaciones de vuelos.",
+    "Los representantes sindicales informan de una participación en la huelga superior al 90%.",
+    "La huelga de 48 horas concluye, aunque la huelga de horas extras continúa."
    ],
    "conflicts": [],
    "numbers": {}
@@ -209,50 +220,52 @@
    "title": "Grève du personnel au sol de Ryanair au Portugal concernant les salaires et les conditions de travail",
    "seoTitle": "Grève du personnel au sol de Ryanair à Lisbonne",
    "tea": {
-    "why": "Les travailleurs protestent contre une offre d'augmentation salariale de 2 %, qui, selon eux, entraîne une perte de pouvoir d'achat dans un contexte d'inflation de 3,2 %.",
-    "want": "Des salaires plus élevés, des mises à jour salariales automatiques, de meilleurs horaires de travail et de nouvelles clauses pour les indemnités de transport, de santé et liées aux conditions météorologiques.",
-    "changed": "28 décembre : La grève de 48 heures a pris fin, le syndicat faisant état d'une participation supérieure à 90 % dans les aéroports du continent."
+    "why": "Les travailleurs protestent contre le refus de Ryanair d'augmenter les salaires de plus de 2 % dans un contexte d'inflation de 3,2 % et contre les mauvaises conditions de travail.",
+    "want": "Des salaires plus élevés, des mises à jour salariales annuelles automatiques, des horaires améliorés et de meilleurs avantages, y compris le transport et l'assurance maladie.",
+    "changed": "28 déc. : La grève de 48 heures a pris fin, les représentants syndicaux faisant état d'une participation supérieure à 90 % dans le Portugal continental."
    },
-   "summary": "Le personnel d'assistance au sol de Ryanair au Portugal, représenté par le syndicat SITAVA, a mené une grève de 48 heures les 27 et 28 décembre 2026. L'action, qui a touché les aéroports de Lisbonne, Porto, Faro et Funchal, a été lancée pour protester contre le refus de la compagnie aérienne d'augmenter les salaires de plus de 2 %. Selon le syndicat, cette offre ne tient pas compte de l'inflation de 3,2 % et de l'augmentation du salaire minimum national. La grève a entraîné l'annulation de plus de 40 vols, seuls les services minimums imposés par le gouvernement étant assurés. Bien que la grève totale ait pris fin le 28 décembre, une grève distincte contre les heures supplémentaires se poursuit jusqu'au 31 janvier 2027. Ryanair a déclaré avoir informé les passagers concernés des annulations. Le gouvernement a établi des exigences de service minimum pour 86 vols au cours de la période de deux jours.",
+   "summary": "Le personnel d'assistance au sol de Ryanair au Portugal, représenté par le syndicat SITAVA, a mené une grève de 48 heures les 27 et 28 décembre 2026. L'action syndicale, qui a touché les aéroports de Lisbonne, Porto et Faro, a été organisée pour exiger de meilleurs salaires et de meilleures conditions de travail. Le syndicat a déclaré que l'offre de la compagnie aérienne d'une augmentation de salaire de 2 % était insuffisante compte tenu du taux d'inflation de 3,2 %. De plus, les travailleurs ont entamé une grève contre les heures supplémentaires à partir du 25 décembre, qui doit se poursuivre jusqu'au 31 janvier 2027. Le gouvernement a imposé des services minimums pour 86 vols pendant la grève de deux jours. Selon le SITAVA, la participation à la grève a dépassé 90 %. Ryanair a annulé des dizaines de vols et les passagers ont été invités à vérifier le statut de leur vol. Aucun accord n'a été trouvé entre la compagnie aérienne et le syndicat concernant les ajustements salariaux et les avantages proposés.",
    "demands": [
-    "Augmentations salariales supérieures à 2 %",
+    "Augmentation de salaire supérieure à 2 %",
     "Mises à jour salariales annuelles automatiques",
     "Amélioration des horaires de travail",
-    "Nouvelles indemnités pour le transport et la météo",
-    "Meilleure assurance santé"
+    "Meilleurs avantages en matière de transport et de santé",
+    "Indemnisation pour conditions météorologiques défavorables"
    ],
-   "response": "Le gouvernement a imposé des services minimums pour 86 vols dans les aéroports concernés pendant la période de grève. Ryanair a déclaré avoir informé les passagers des annulations et avoir fourni des options de remboursement ou de voyage alternatif.",
+   "response": "Le gouvernement portugais a imposé des services minimums pour 86 vols dans les aéroports concernés pendant la période de grève.",
    "updates": [
-    "Le SITAVA a annoncé une grève de 48 heures pour les 27 et 28 décembre, ainsi qu'une grève des heures supplémentaires du 25 décembre au 31 janvier.",
-    "La grève des heures supplémentaires a commencé comme prévu.",
-    "La grève totale de 48 heures a débuté, le syndicat faisant état d'une participation supérieure à 90 %.",
-    "La grève de 48 heures a pris fin, avec des perturbations persistantes dans les principaux aéroports portugais."
+    "Le SITAVA annonce une grève de 48 heures pour les 27 et 28 décembre et une grève des heures supplémentaires du 25 décembre au 31 janvier.",
+    "La grève des heures supplémentaires commence comme prévu.",
+    "La grève totale de 48 heures commence, provoquant des dizaines d'annulations de vols.",
+    "Les représentants syndicaux font état d'une participation à la grève supérieure à 90 %.",
+    "La grève de 48 heures prend fin, bien que la grève des heures supplémentaires se poursuive."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "de": {
-   "title": "Ryanair-Bodenpersonal in Portugal streikt wegen Löhnen und Arbeitsbedingungen",
+   "title": "Streik des Ryanair-Bodenpersonals in Portugal wegen Löhnen und Arbeitsbedingungen",
    "seoTitle": "Streik des Ryanair-Bodenpersonals in Lissabon",
    "tea": {
-    "why": "Die Beschäftigten protestieren gegen ein Angebot zur Lohnerhöhung von 2 %, was ihrer Meinung nach angesichts einer Inflation von 3,2 % zu einem Kaufkraftverlust führt.",
-    "want": "Höhere Löhne, automatische Lohnanpassungen, verbesserte Arbeitspläne sowie neue Klauseln für Transport-, Gesundheits- und wetterbedingte Zulagen.",
-    "changed": "28. Dezember: Der 48-stündige Streik endete, wobei die Gewerkschaft eine Beteiligung von über 90 % an den Flughäfen auf dem Festland meldete."
+    "why": "Die Beschäftigten protestieren gegen die Weigerung von Ryanair, die Löhne angesichts einer Inflation von 3,2 % um mehr als 2 % zu erhöhen, sowie gegen schlechte Arbeitsbedingungen.",
+    "want": "Höhere Löhne, automatische jährliche Gehaltsanpassungen, verbesserte Dienstpläne und bessere Leistungen, einschließlich Transport und Krankenversicherung.",
+    "changed": "28. Dez.: Der 48-stündige Streik endete, wobei Gewerkschaftsvertreter eine Beteiligung von über 90 % auf dem portugiesischen Festland meldeten."
    },
-   "summary": "Das Bodenpersonal von Ryanair in Portugal, vertreten durch die Gewerkschaft SITAVA, führte am 27. und 28. Dezember 2026 einen 48-stündigen Streik durch. Die Aktion, die die Flughäfen in Lissabon, Porto, Faro und Funchal betraf, wurde aus Protest gegen die Weigerung der Fluggesellschaft ausgerufen, die Löhne um mehr als 2 % zu erhöhen. Laut der Gewerkschaft berücksichtigt dieses Angebot nicht die Inflation von 3,2 % und die Erhöhung des nationalen Mindestlohns. Der Streik führte zur Annullierung von über 40 Flügen, wobei nur die von der Regierung vorgeschriebenen Mindestdienste aufrechterhalten wurden. Während der vollständige Streik am 28. Dezember endete, dauert ein separater Streik gegen Überstunden bis zum 31. Januar 2027 an. Ryanair gab an, betroffene Passagiere über die Annullierungen informiert zu haben. Die Regierung legte für den zweitägigen Zeitraum Mindestdienstleistungen für 86 Flüge fest.",
+   "summary": "Das Bodenpersonal von Ryanair in Portugal, vertreten durch die Gewerkschaft SITAVA, führte am 27. und 28. Dezember 2026 einen 48-stündigen Streik durch. Die Arbeitskampfmaßnahme, die die Flughäfen in Lissabon, Porto und Faro betraf, wurde organisiert, um bessere Löhne und Arbeitsbedingungen zu fordern. Die Gewerkschaft erklärte, dass das Angebot der Fluggesellschaft einer Gehaltserhöhung von 2 % angesichts der Inflationsrate von 3,2 % unzureichend sei. Zudem begannen die Beschäftigten am 25. Dezember einen Streik gegen Überstunden, der bis zum 31. Januar 2027 andauern soll. Die Regierung ordnete für den zweitägigen Streik Mindestdienste für 86 Flüge an. Laut SITAVA lag die Streikbeteiligung bei über 90 %. Ryanair strich Dutzende von Flügen, und Passagiere wurden aufgefordert, ihren Flugstatus zu überprüfen. Zwischen der Fluggesellschaft und der Gewerkschaft wurde keine Einigung über die vorgeschlagenen Gehaltsanpassungen und Leistungen erzielt.",
    "demands": [
-    "Lohnerhöhungen über 2 %",
-    "Automatische jährliche Lohnanpassungen",
+    "Gehaltserhöhung über 2 %",
+    "Automatische jährliche Gehaltsanpassungen",
     "Verbesserte Arbeitspläne",
-    "Neue Zulagen für Transport und Wetter",
-    "Bessere Krankenversicherung"
+    "Bessere Transport- und Gesundheitsleistungen",
+    "Entschädigung bei widrigen Wetterbedingungen"
    ],
-   "response": "Die Regierung ordnete während des Streikzeitraums Mindestdienste für 86 Flüge an den betroffenen Flughäfen an. Ryanair gab an, Passagiere über Annullierungen informiert und Optionen für Rückerstattungen oder alternative Reisen angeboten zu haben.",
+   "response": "Die portugiesische Regierung ordnete während des Streikzeitraums Mindestdienste für 86 Flüge an den betroffenen Flughäfen an.",
    "updates": [
-    "SITAVA kündigte einen 48-stündigen Streik für den 27. und 28. Dezember sowie einen Überstundenstreik vom 25. Dezember bis zum 31. Januar an.",
-    "Der Überstundenstreik begann wie geplant.",
-    "Der 48-stündige vollständige Streik begann, wobei die Gewerkschaft eine Beteiligung von über 90 % meldete.",
-    "Der 48-stündige Streik endete, wobei die Störungen an den großen portugiesischen Flughäfen anhielten."
+    "SITAVA kündigt einen 48-stündigen Streik für den 27. und 28. Dezember sowie einen Überstundenstreik vom 25. Dezember bis zum 31. Januar an.",
+    "Der Überstundenstreik beginnt wie geplant.",
+    "Der 48-stündige Vollstreik beginnt und führt zu Dutzenden von Flugausfällen.",
+    "Gewerkschaftsvertreter melden eine Streikbeteiligung von über 90 %.",
+    "Der 48-stündige Streik endet, während der Überstundenstreik fortgesetzt wird."
    ],
    "conflicts": [],
    "numbers": {}
@@ -261,24 +274,25 @@
    "title": "Sciopero del personale di terra Ryanair in Portogallo per salari e condizioni di lavoro",
    "seoTitle": "Sciopero del personale di terra Ryanair a Lisbona",
    "tea": {
-    "why": "I lavoratori protestano contro un'offerta di aumento salariale del 2%, che sostengono porti a una perdita di potere d'acquisto a fronte di un'inflazione del 3,2%.",
-    "want": "Salari più alti, aggiornamenti salariali automatici, migliori orari di lavoro e nuove clausole per indennità di trasporto, salute e legate al meteo.",
-    "changed": "28 dicembre: Lo sciopero di 48 ore si è concluso, con il sindacato che ha segnalato una partecipazione superiore al 90% negli aeroporti della terraferma."
+    "why": "I lavoratori protestano contro il rifiuto di Ryanair di aumentare i salari di oltre il 2% a fronte di un'inflazione del 3,2% e per le scarse condizioni di lavoro.",
+    "want": "Salari più alti, aggiornamenti salariali annuali automatici, orari migliorati e migliori benefit, inclusi trasporti e assicurazione sanitaria.",
+    "changed": "28 dic: Lo sciopero di 48 ore si è concluso, con i rappresentanti sindacali che hanno segnalato una partecipazione superiore al 90% nel Portogallo continentale."
    },
-   "summary": "Il personale di assistenza a terra di Ryanair in Portogallo, rappresentato dal sindacato SITAVA, ha tenuto uno sciopero di 48 ore il 27 e 28 dicembre 2026. L'azione, che ha interessato gli aeroporti di Lisbona, Porto, Faro e Funchal, è stata indetta per protestare contro il rifiuto della compagnia aerea di aumentare i salari di oltre il 2%. Secondo il sindacato, questa offerta non tiene conto dell'inflazione del 3,2% e dell'aumento del salario minimo nazionale. Lo sciopero ha portato alla cancellazione di oltre 40 voli, con l'operatività dei soli servizi minimi imposti dal governo. Sebbene lo sciopero completo sia terminato il 28 dicembre, uno sciopero separato contro il lavoro straordinario prosegue fino al 31 gennaio 2027. Ryanair ha dichiarato di aver notificato ai passeggeri interessati le cancellazioni. Il governo ha stabilito requisiti di servizio minimo per 86 voli durante il periodo di due giorni.",
+   "summary": "Il personale di assistenza a terra di Ryanair in Portogallo, rappresentato dal sindacato SITAVA, ha tenuto uno sciopero di 48 ore il 27 e 28 dicembre 2026. L'azione sindacale, che ha interessato gli aeroporti di Lisbona, Porto e Faro, è stata organizzata per chiedere salari e condizioni di lavoro migliori. Il sindacato ha dichiarato che l'offerta della compagnia aerea di un aumento salariale del 2% era insufficiente dato il tasso di inflazione del 3,2%. Inoltre, i lavoratori hanno avviato uno sciopero contro il lavoro straordinario a partire dal 25 dicembre, che dovrebbe proseguire fino al 31 gennaio 2027. Il governo ha imposto servizi minimi per 86 voli durante lo sciopero di due giorni. Secondo SITAVA, la partecipazione allo sciopero ha superato il 90%. Ryanair ha cancellato decine di voli e ai passeggeri è stato consigliato di controllare lo stato del proprio volo. Non è stato raggiunto alcun accordo tra la compagnia aerea e il sindacato riguardo agli adeguamenti salariali e ai benefit proposti.",
    "demands": [
-    "Aumenti salariali superiori al 2%",
+    "Aumento salariale superiore al 2%",
     "Aggiornamenti salariali annuali automatici",
-    "Migliori orari di lavoro",
-    "Nuove indennità per trasporto e meteo",
-    "Migliore assicurazione sanitaria"
+    "Miglioramento degli orari di lavoro",
+    "Migliori benefit per trasporti e salute",
+    "Compensazione per condizioni meteorologiche avverse"
    ],
-   "response": "Il governo ha imposto servizi minimi per 86 voli negli aeroporti interessati durante il periodo di sciopero. Ryanair ha dichiarato di aver informato i passeggeri delle cancellazioni e di aver fornito opzioni per rimborsi o viaggi alternativi.",
+   "response": "Il governo portoghese ha imposto servizi minimi per 86 voli negli aeroporti interessati durante il periodo di sciopero.",
    "updates": [
-    "SITAVA ha annunciato uno sciopero di 48 ore per il 27 e 28 dicembre, insieme a uno sciopero degli straordinari dal 25 dicembre al 31 gennaio.",
-    "Lo sciopero degli straordinari è iniziato come previsto.",
-    "È iniziato lo sciopero completo di 48 ore, con il sindacato che ha segnalato una partecipazione superiore al 90%.",
-    "Lo sciopero di 48 ore si è concluso, con disagi che continuano negli aeroporti portoghesi principali."
+    "SITAVA annuncia uno sciopero di 48 ore per il 27 e 28 dicembre e uno sciopero degli straordinari dal 25 dicembre al 31 gennaio.",
+    "Lo sciopero degli straordinari inizia come previsto.",
+    "Inizia lo sciopero totale di 48 ore, causando decine di cancellazioni di voli.",
+    "I rappresentanti sindacali segnalano una partecipazione allo sciopero superiore al 90%.",
+    "Lo sciopero di 48 ore si conclude, sebbene lo sciopero degli straordinari continui."
    ],
    "conflicts": [],
    "numbers": {}
@@ -287,50 +301,52 @@
    "title": "Greve do pessoal de terra da Ryanair em Portugal por salários e condições de trabalho",
    "seoTitle": "Greve do pessoal de terra da Ryanair em Lisboa",
    "tea": {
-    "why": "Os trabalhadores protestam contra uma oferta de aumento salarial de 2%, que argumentam resultar numa perda de poder de compra perante uma inflação de 3,2%.",
-    "want": "Salários mais altos, atualizações salariais automáticas, melhores horários de trabalho e novas cláusulas para subsídios de transporte, saúde e relacionados com o clima.",
-    "changed": "28 de dezembro: A greve de 48 horas terminou, com o sindicato a reportar uma participação superior a 90% nos aeroportos do continente."
+    "why": "Os trabalhadores protestam contra a recusa da Ryanair em aumentar os salários em mais de 2% face a uma inflação de 3,2% e pelas más condições de trabalho.",
+    "want": "Salários mais altos, atualizações salariais anuais automáticas, horários melhorados e melhores benefícios, incluindo transporte e seguro de saúde.",
+    "changed": "28 de dez: A greve de 48 horas terminou, com os representantes sindicais a reportarem uma participação superior a 90% em Portugal continental."
    },
-   "summary": "O pessoal de assistência em terra da Ryanair em Portugal, representado pelo sindicato SITAVA, realizou uma greve de 48 horas nos dias 27 e 28 de dezembro de 2026. A ação, que afetou os aeroportos de Lisboa, Porto, Faro e Funchal, foi convocada para protestar contra a recusa da companhia aérea em aumentar os salários em mais de 2%. Segundo o sindicato, esta oferta não tem em conta a inflação de 3,2% e o aumento do salário mínimo nacional. A greve levou ao cancelamento de mais de 40 voos, operando apenas os serviços mínimos exigidos pelo governo. Embora a greve total tenha terminado a 28 de dezembro, uma greve separada contra o trabalho extraordinário continua até 31 de janeiro de 2027. A Ryanair declarou que notificou os passageiros afetados dos cancelamentos. O governo estabeleceu requisitos de serviços mínimos para 86 voos durante o período de dois dias.",
+   "summary": "O pessoal de assistência em terra da Ryanair em Portugal, representado pelo sindicato SITAVA, realizou uma greve de 48 horas nos dias 27 e 28 de dezembro de 2026. A ação industrial, que afetou os aeroportos de Lisboa, Porto e Faro, foi organizada para exigir melhores salários e condições de trabalho. O sindicato declarou que a oferta da companhia aérea de um aumento salarial de 2% era insuficiente face à taxa de inflação de 3,2%. Além disso, os trabalhadores iniciaram uma greve contra o trabalho extraordinário a partir de 25 de dezembro, que está prevista continuar até 31 de janeiro de 2027. O governo decretou serviços mínimos para 86 voos durante a greve de dois dias. Segundo o SITAVA, a participação na greve ultrapassou os 90%. A Ryanair cancelou dezenas de voos e os passageiros foram aconselhados a verificar o estado do seu voo. Não foi alcançado qualquer acordo entre a companhia aérea e o sindicato relativamente aos ajustes salariais e benefícios propostos.",
    "demands": [
-    "Aumentos salariais superiores a 2%",
+    "Aumento salarial superior a 2%",
     "Atualizações salariais anuais automáticas",
-    "Melhores horários de trabalho",
-    "Novos subsídios para transporte e clima",
-    "Melhor seguro de saúde"
+    "Melhoria dos horários de trabalho",
+    "Melhores benefícios de transporte e saúde",
+    "Compensação por condições meteorológicas adversas"
    ],
-   "response": "O governo impôs serviços mínimos para 86 voos nos aeroportos afetados durante o período de greve. A Ryanair declarou que informou os passageiros dos cancelamentos e forneceu opções de reembolso ou viagens alternativas.",
+   "response": "O governo português decretou serviços mínimos para 86 voos nos aeroportos afetados durante o período de greve.",
    "updates": [
-    "O SITAVA anunciou uma greve de 48 horas para os dias 27 e 28 de dezembro, juntamente com uma greve de horas extraordinárias de 25 de dezembro a 31 de janeiro.",
-    "A greve de horas extraordinárias começou conforme programado.",
-    "A greve total de 48 horas começou, com o sindicato a reportar uma participação superior a 90%.",
-    "A greve de 48 horas terminou, com perturbações a continuar nos principais aeroportos portugueses."
+    "O SITAVA anuncia uma greve de 48 horas para os dias 27 e 28 de dezembro e uma greve ao trabalho extraordinário de 25 de dezembro a 31 de janeiro.",
+    "A greve ao trabalho extraordinário começa conforme planeado.",
+    "A greve total de 48 horas começa, causando dezenas de cancelamentos de voos.",
+    "Os representantes sindicais reportam uma participação na greve superior a 90%.",
+    "A greve de 48 horas termina, embora a greve ao trabalho extraordinário continue."
    ],
    "conflicts": [],
    "numbers": {}
   },
   "nl": {
-   "title": "Grondpersoneel van Ryanair in Portugal staakt voor lonen en arbeidsomstandigheden",
-   "seoTitle": "Staking grondpersoneel Ryanair in Lissabon",
+   "title": "Staking van Ryanair-grondpersoneel in Portugal om lonen en arbeidsomstandigheden",
+   "seoTitle": "Staking van Ryanair-grondpersoneel in Lissabon",
    "tea": {
-    "why": "De werknemers protesteren tegen een loonsverhogingsaanbod van 2%, wat volgens hen leidt tot koopkrachtverlies bij een inflatie van 3,2%.",
-    "want": "Hogere lonen, automatische loonaanpassingen, verbeterde werkroosters en nieuwe clausules voor transport-, gezondheids- en weersgerelateerde vergoedingen.",
-    "changed": "28 december: De 48-uursstaking is beëindigd, waarbij de vakbond een deelname van meer dan 90% op de luchthavens op het vasteland meldde."
+    "why": "Werknemers protesteren tegen de weigering van Ryanair om de lonen met meer dan 2% te verhogen bij een inflatie van 3,2% en tegen slechte arbeidsomstandigheden.",
+    "want": "Hogere lonen, automatische jaarlijkse salarisupdates, verbeterde roosters en betere secundaire arbeidsvoorwaarden, inclusief vervoer en ziektekostenverzekering.",
+    "changed": "28 dec.: De 48-uursstaking is beëindigd, waarbij vakbondsvertegenwoordigers een deelname van meer dan 90% op het Portugese vasteland meldden."
    },
-   "summary": "Het grondpersoneel van Ryanair in Portugal, vertegenwoordigd door de vakbond SITAVA, hield op 27 en 28 december 2026 een 48-uursstaking. De actie, die de luchthavens van Lissabon, Porto, Faro en Funchal trof, werd uitgeroepen uit protest tegen de weigering van de luchtvaartmaatschappij om de lonen met meer dan 2% te verhogen. Volgens de vakbond houdt dit aanbod geen rekening met de inflatie van 3,2% en de verhoging van het nationale minimumloon. De staking leidde tot de annulering van meer dan 40 vluchten, waarbij alleen de door de overheid verplichte minimale diensten werden uitgevoerd. Hoewel de volledige staking op 28 december eindigde, duurt een afzonderlijke staking tegen overwerk voort tot 31 januari 2027. Ryanair verklaarde dat het de getroffen passagiers op de hoogte had gesteld van de annuleringen. De overheid stelde voor de tweedaagse periode minimale dienstvereisten vast voor 86 vluchten.",
+   "summary": "Het grondpersoneel van Ryanair in Portugal, vertegenwoordigd door de vakbond SITAVA, hield op 27 en 28 december 2026 een 48-uursstaking. De actie, die de luchthavens van Lissabon, Porto en Faro trof, werd georganiseerd om betere lonen en arbeidsomstandigheden te eisen. De vakbond verklaarde dat het aanbod van de luchtvaartmaatschappij voor een salarisverhoging van 2% onvoldoende was gezien het inflatiecijfer van 3,2%. Daarnaast zijn de werknemers op 25 december begonnen met een staking tegen overwerk, die gepland staat tot 31 januari 2027. De regering stelde voor de tweedaagse staking minimumdiensten in voor 86 vluchten. Volgens SITAVA was de deelname aan de staking meer dan 90%. Ryanair annuleerde tientallen vluchten en passagiers werd geadviseerd hun vluchtstatus te controleren. Er is geen overeenstemming bereikt tussen de luchtvaartmaatschappij en de vakbond over de voorgestelde salarisaanpassingen en secundaire arbeidsvoorwaarden.",
    "demands": [
-    "Loonsverhogingen van meer dan 2%",
-    "Automatische jaarlijkse loonaanpassingen",
+    "Salarisverhoging van meer dan 2%",
+    "Automatische jaarlijkse salarisupdates",
     "Verbeterde werkroosters",
-    "Nieuwe vergoedingen voor transport en weer",
-    "Betere zorgverzekering"
+    "Betere vervoers- en gezondheidsvoordelen",
+    "Compensatie voor ongunstige weersomstandigheden"
    ],
-   "response": "De overheid stelde tijdens de stakingsperiode minimale diensten in voor 86 vluchten op de getroffen luchthavens. Ryanair verklaarde dat het passagiers had geïnformeerd over annuleringen en opties had geboden voor terugbetalingen of alternatieve reizen.",
+   "response": "De Portugese regering stelde tijdens de stakingsperiode minimumdiensten in voor 86 vluchten op de getroffen luchthavens.",
    "updates": [
-    "SITAVA kondigde een 48-uursstaking aan voor 27 en 28 december, naast een overwerkstaking van 25 december tot 31 januari.",
-    "De overwerkstaking begon zoals gepland.",
-    "De volledige 48-uursstaking begon, waarbij de vakbond een deelname van meer dan 90% meldde.",
-    "De 48-uursstaking is beëindigd, waarbij de verstoringen op de grote Portugese luchthavens aanhielden."
+    "SITAVA kondigt een 48-uursstaking aan voor 27 en 28 december en een staking tegen overwerk van 25 december tot 31 januari.",
+    "De staking tegen overwerk begint zoals gepland.",
+    "De volledige 48-uursstaking begint, wat leidt tot tientallen vluchtannuleringen.",
+    "Vakbondsvertegenwoordigers melden een stakingsdeelname van meer dan 90%.",
+    "De 48-uursstaking eindigt, hoewel de staking tegen overwerk voortduurt."
    ],
    "conflicts": [],
    "numbers": {}

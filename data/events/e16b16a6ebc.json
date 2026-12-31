@@ -13,55 +13,60 @@
   "citySlug": "seattle",
   "regionSlug": "washington"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
   "war-peace",
   "anti-government"
  ],
- "kind": "one-day",
+ "kind": "multi-day",
  "startedOn": "2026-12-28",
- "status": "ended",
- "vibe": "wrapped-up",
+ "status": "ongoing",
+ "vibe": "cooling-down",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
- "isOngoing": false,
+ "review": "pending",
+ "reviewReasons": [
+  "top-10"
+ ],
+ "isOngoing": true,
  "published": true,
  "tea": {
-  "why": "Protesters gathered to oppose U.S. military airstrikes conducted against a naval shipyard in Havana, Cuba, on Monday.",
-  "want": "They demanded an end to U.S. military intervention, the cessation of the U.S. embargo, and a focus on domestic spending.",
-  "changed": "Dec 28: Hundreds of demonstrators gathered at Pike Place Market to protest the U.S. military action."
+  "why": "Protesters oppose U.S. military airstrikes against Cuba, citing concerns over foreign intervention and the legality of the attacks.",
+  "want": "They demand an end to U.S. military involvement in Cuba and the cessation of the U.S. embargo.",
+  "changed": "Dec 30: Dozens held a rally in the Capitol Hill neighborhood as part of a national day of action organized by the Party for Socialism and Liberation."
  },
- "summary": "On Monday, December 28, 2026, hundreds of protesters gathered at Pike Place Market in Seattle to demonstrate against U.S. military airstrikes on a naval shipyard in Havana, Cuba. Organised by groups including Veterans for Peace, the Seattle Cuba Friendship Committee, the Seattle Democratic Socialists of America, and Radical Women, participants carried signs and chanted slogans such as \"Hands off Cuba.\" Speakers at the rally questioned the legality of the strikes and expressed concern over the impact of U.S. blockades on the Cuban population. Washington State Representative Shaun Scott also attended and criticised the military action as illegal. While the protest remained peaceful, it highlighted local opposition to the Trump administration's foreign policy, contrasting with celebrations reported in other U.S. cities like Miami.",
+ "summary": "Following U.S. military strikes on a naval shipyard in Havana, protesters have held multiple rallies in Seattle. On Monday, hundreds gathered near Pike Place Market, organized by local groups including the Seattle Cuba Friendship Committee and Veterans for Peace. Participants denounced the strikes, questioning their legality and the administration's claims regarding a military threat. A second rally occurred on Wednesday in the Capitol Hill neighborhood, part of a national day of action coordinated by the Party for Socialism and Liberation. Protesters expressed concerns over U.S. foreign policy and the ongoing embargo against Cuba. President Donald Trump defended the strikes as necessary to neutralize drone and missile programs. Organizers have announced plans for further demonstrations, including a planned event outside the Seattle Federal building on Sunday.",
  "organizers": [
-  "Veterans for Peace",
   "Seattle Cuba Friendship Committee",
-  "Seattle Democratic Socialists of America",
-  "Radical Women"
+  "Veterans for Peace",
+  "Party for Socialism and Liberation"
  ],
  "demands": [
-  "End U.S. military strikes on Cuba",
-  "End the U.S. embargo on Cuba",
-  "Prioritize domestic spending over foreign wars"
+  "End U.S. military intervention in Cuba",
+  "End the U.S. embargo on Cuba"
  ],
- "response": "President Donald Trump described the military action as a \"precision strike\" against a Cuban drone and missile program that he claimed could threaten the U.S. No specific response to the Seattle protest was reported.",
+ "response": "President Donald Trump described the military action as a precision strike targeting Cuba's drone and missile program, which he stated posed a threat to the United States.",
  "numbers": {
   "crowd": {
    "value": 200,
    "text": "a few hundred",
    "sources": [
-    1,
-    2
+    1
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-28",
-   "text": "Hundreds of protesters gathered at Pike Place Market to denounce U.S. airstrikes on Cuba.",
+   "text": "Hundreds gathered near Pike Place Market to protest the U.S. airstrikes on Cuba.",
    "sources": [
-    1,
-    2
+    1
+   ]
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Dozens of protesters held a rally in the Capitol Hill neighborhood as part of a national day of action.",
+   "sources": [
+    3
    ]
   }
  ],
@@ -75,38 +80,38 @@
   },
   {
    "n": 2,
-   "url": "https://www.fox13seattle.com/news/seattle-protesters-cuba",
-   "publisher": "fox13seattle.com",
-   "title": "Seattle protesters at Pike Place Market demand end to US strikes on Cuba",
-   "publishedAt": "2026-12-29T05:53:25.000Z"
-  },
-  {
-   "n": 3,
    "url": "https://www.kuow.org/topics/politics/2026-12-29/why-this-cuban-american-seattle-poet-has-mixed-feelings-after-the-u-s-attack-in-havana",
    "publisher": "kuow.org",
    "title": "Why this Cuban-American Seattle poet has ‘mixed feelings’ after the U.S. attack in Havana",
    "publishedAt": "2026-12-30T01:10:43.806Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.fox13seattle.com/news/protest-seattle-against-cuba-airstrike-part-national-movement",
+   "publisher": "fox13seattle.com",
+   "title": "Protest in Seattle against Cuba airstrike as part of national movement",
+   "publishedAt": "2026-12-31T03:45:28.000Z"
   }
  ],
  "conflicts": [],
  "confidence": 0.8,
  "publishers": 3,
- "reports24h": 0,
- "reportsPrev24h": 4,
- "reports48h": 4,
+ "reports24h": 1,
+ "reportsPrev24h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-29T09:53:25.025Z",
- "lastReportAt": "2026-12-30T01:10:43.806Z",
- "lastCheckedAt": "2026-12-31T01:53:18.317Z",
- "updatedAt": "2026-12-30T09:55:36.495Z",
+ "lastReportAt": "2026-12-31T03:45:28.000Z",
+ "lastCheckedAt": "2026-12-31T05:53:00.904Z",
+ "updatedAt": "2026-12-31T05:52:33.311Z",
  "searchedAt": "2026-12-29T17:50:51.369Z",
- "endedOn": "2026-12-28",
  "responseSources": [
   1,
+  2,
   3
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-30T09:55:36.495Z",
- "summaryOf": "befc68ac2d0c",
+ "summarizedAt": "2026-12-31T05:52:33.311Z",
+ "summaryOf": "e4066cd9f3b3",
  "publishedAt": "2026-12-29T17:57:36.518Z"
 }
