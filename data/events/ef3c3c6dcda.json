@@ -1,9 +1,9 @@
 {
  "id": "ef3c3c6dcda",
- "slug": "",
- "stage": "candidate",
- "title": "Farmers protest in Chisinau against grain imports",
- "seoTitle": "",
+ "slug": "chisinau-farmers-grain-protest-dec-2026",
+ "stage": "live",
+ "title": "Moldovan farmers protest in Chisinau against grain imports from Ukraine",
+ "seoTitle": "Chisinau farmers protest grain imports",
  "place": {
   "city": "Chisinau",
   "region": "Chișinău Municipality",
@@ -13,40 +13,91 @@
   "citySlug": "chisinau",
   "regionSlug": "chisinau-municipality"
  },
- "scope": "local",
+ "scope": "multi-city",
  "causes": [
-  "farmers"
+  "farmers",
+  "ukraine-war"
  ],
- "kind": "one-day",
- "startedOn": "2026-12-29",
+ "kind": "multi-day",
+ "startedOn": "2026-12-28",
  "status": "ongoing",
  "vibe": "heating-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence"
+ ],
  "isOngoing": true,
- "published": false,
+ "published": true,
  "tea": {
-  "why": "",
-  "want": "",
-  "changed": ""
+  "why": "Farmers oppose the planned end of licensing requirements for grain and oilseed imports from Ukraine, fearing a collapse in local prices.",
+  "want": "Maintain existing import restrictions on Ukrainian agricultural products to protect local market prices and farm financial stability.",
+  "changed": "Dec 29: Approximately 30 farmers held a protest with agricultural machinery in the city of Criuleni."
  },
- "summary": "",
+ "summary": "Farmers in Moldova have been protesting against the government's decision to end licensing for grain and oilseed imports from Ukraine. On December 28, 2026, over 100 farmers gathered at the government building in Chisinau to express their opposition to Minister of Agriculture Eugen Osmokescu. Protesters argued that an influx of cheaper Ukrainian grain would cause local purchase prices to plummet, threatening the financial viability of their farms. Parliamentary committee chair Serghei Ivanov supported the farmers, noting that Ukrainian corn and wheat are significantly cheaper than domestic alternatives. Conversely, the food processing industry advocates for the imports to reduce production costs. Further demonstrations occurred on December 29 in Criuleni, where farmers used agricultural machinery to demand the continuation of import licensing.",
  "organizers": [],
- "demands": [],
- "response": "",
- "numbers": {},
- "updates": [],
- "sources": [],
+ "demands": [
+  "Maintain licensing for grain imports",
+  "Restrict Ukrainian grain imports"
+ ],
+ "response": "Minister of Agriculture Eugen Osmokescu met with protesters to explain the government's rationale for ending the licensing system, though his arguments were rejected by the farmers.",
+ "numbers": {
+  "crowd": {
+   "value": 100,
+   "text": "Over 100 farmers gathered at the government building in Chisinau on December 28, according to Reuters.",
+   "sources": [
+    2
+   ]
+  }
+ },
+ "updates": [
+  {
+   "at": "2026-12-28",
+   "text": "Over 100 farmers protested at the government building in Chisinau.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Approximately 30 farmers protested with agricultural machinery in Criuleni.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "url": "https://agro-tv.ro/protest-la-chisinau-fermierii-cer-limitarea-importurilor-de-cereale-din-ucraina-ce-spun-autoritatile/",
+   "publisher": "agro-tv.ro",
+   "title": "Protest la Chișinău: Fermierii cer limitarea importurilor de cereale din Ucraina. Ce spun autoritățile - AGRO TV",
+   "publishedAt": "2026-12-29T09:10:54.000Z"
+  },
+  {
+   "n": 2,
+   "url": "https://33kanal.com/news/373817.html",
+   "publisher": "33kanal.com",
+   "title": "Молдовські фермери протестують проти українського зерна - 33 Канал",
+   "publishedAt": "2027-01-01T08:03:25.000Z"
+  }
+ ],
  "conflicts": [],
- "confidence": 0,
- "publishers": 0,
- "reports24h": 0,
+ "confidence": 0.7,
+ "publishers": 2,
+ "reports24h": 1,
  "reportsPrev24h": 0,
- "reports48h": 0,
+ "reports48h": 1,
  "firstSeenAt": "2026-12-29T13:54:48.953Z",
- "lastReportAt": "2026-12-29T13:54:48.953Z",
- "lastCheckedAt": "2026-12-29T13:54:48.953Z",
- "updatedAt": "2026-12-29T13:54:48.953Z",
- "summaryOf": "e02df921ab9b"
+ "lastReportAt": "2027-01-01T08:03:25.000Z",
+ "lastCheckedAt": "2027-01-01T13:00:41.760Z",
+ "updatedAt": "2027-01-01T13:00:28.132Z",
+ "summaryOf": "e0fe3884ee77",
+ "responseSources": [
+  2
+ ],
+ "seriousInjuries": false,
+ "sensitive": false,
+ "summarizedAt": "2027-01-01T13:00:28.132Z",
+ "publishedAt": "2027-01-01T13:00:41.760Z"
 }
