@@ -3,7 +3,7 @@
  "slug": "leipzig-gen-z-regelt-protest-dec-2026",
  "stage": "live",
  "title": "Gen-Z Regelt Phase 3 protest held in Leipzig",
- "seoTitle": "Leipzig Gen-Z Regelt Phase 3 demonstration",
+ "seoTitle": "Leipzig Gen-Z protest against conscription",
  "place": {
   "city": "Leipzig",
   "region": "Saxony",
@@ -15,47 +15,53 @@
  },
  "scope": "local",
  "causes": [
+  "labour",
   "climate",
-  "governance",
-  "anti-government"
+  "governance"
  ],
  "kind": "one-day",
  "startedOn": "2026-12-31",
  "status": "ended",
  "vibe": "wrapped-up",
  "severity": "normal",
- "review": "auto",
- "reviewReasons": [],
+ "review": "pending",
+ "reviewReasons": [
+  "low-confidence",
+  "sources-disagree"
+ ],
  "isOngoing": false,
  "published": true,
  "tea": {
-  "why": "Protesters gathered in Leipzig for a Gen-Z demonstration on New Year's Eve.",
-  "want": "Organisers stated the protest targeted Chancellor Friedrich Merz, military conscription, social cuts, racism, and climate policies.",
-  "changed": "Dec 31: According to MDR, police and assembly authorities counted nearly 1,000 participants and reported the protest was mostly peaceful."
+  "why": "Protesters demonstrated against potential conscription, social cuts, racism, and federal climate policy on New Year's Eve.",
+  "want": "Demonstrators demanded the government halt a return to conscription, stop social welfare cuts, and change climate and racial policies.",
+  "changed": "Dec 31: About 1,000 participants marched through eastern Leipzig, with police reporting isolated use of firecrackers and smoke canisters."
  },
- "summary": "On December 31, 2026, a demonstration under the motto \"Gen-Z Regelt Phase 3\" took place in Leipzig, running from late afternoon into the evening. The route spanned from Augustusplatz through various streets including Grimmaischer Steinweg and Eisenbahnstraße, ending at Stadtteilpark Rabet. Ahead of the event, the City of Leipzig issued an administrative order regarding public safety, and public transport faced diversions and restrictions. According to MDR, police and the assembly authority counted nearly 1,000 participants. Organisers stated that the protest targeted federal policies including Chancellor Friedrich Merz, a potential return of military conscription, social welfare cuts, racism, and climate policies. Police deployed more than 800 officers. Authorities reported that the protest remained mostly peaceful, though firecrackers and smoke pots were detonated sporadically.",
- "organizers": [],
- "demands": [
-  "Opposition to Chancellor Friedrich Merz",
-  "Opposition to a return of military conscription",
-  "Opposition to social cuts",
-  "Action against racism",
-  "Changes to federal climate policy"
+ "summary": "On New Year's Eve, a demonstration titled \"Gen-Z Regelt Phase 3\" took place in Leipzig, organized by a local group. The march started at Augustusplatz and moved through the eastern part of the city toward Rabet Park. According to police and assembly authorities, roughly 1,000 people participated in the protest, falling short of the organizers' expectations of 2,500. The demonstration targeted federal policies, including a potential return to military conscription, social cuts, racism, and federal climate policy, with organizers also directing criticism at Chancellor Friedrich Merz. Authorities issued a general decree restricting certain items like face coverings and fireworks, and the police deployed over 800 officers. The event remained mostly peaceful, though authorities noted isolated incidents involving firecrackers and smoke canisters.",
+ "organizers": [
+  "A local group"
  ],
- "response": "According to MDR, police and the assembly authority counted nearly 1,000 participants and stated the protest was mostly peaceful despite sporadic firecrackers and smoke pots. The police deployed over 800 officers. The city administration issued a special administrative order for public safety.",
+ "demands": [
+  "Against a potential return to the military draft",
+  "Against social welfare cuts",
+  "Against racism",
+  "Against the federal government's climate policy",
+  "Against Chancellor Friedrich Merz"
+ ],
+ "response": "The City of Leipzig issued a general decree to maintain public safety, prohibiting tubular scarves, balaclavas, and dangerous items. Police deployed over 800 officers, reporting that the protest was mostly peaceful aside from isolated firecrackers and smoke canisters.",
  "numbers": {
   "crowd": {
    "value": 1000,
-   "text": "Police and assembly authority counted nearly 1,000 participants according to MDR.",
+   "text": "Knapp 1000 Menschen haben sich nach Angaben der Polizei... beteiligt",
    "sources": [
-    3
+    3,
+    4
    ]
   }
  },
  "updates": [
   {
    "at": "2026-12-29",
-   "text": "The City of Leipzig and local transit issued warnings regarding traffic restrictions and an administrative order for the upcoming demonstration.",
+   "text": "The City of Leipzig issued a general decree and traffic warnings ahead of the planned New Year's Eve demonstration.",
    "sources": [
     1,
     2
@@ -63,9 +69,10 @@
   },
   {
    "at": "2026-12-31",
-   "text": "The demonstration took place along the announced route with over 800 police officers deployed, remaining mostly peaceful.",
+   "text": "About 1,000 protesters gathered for the Gen-Z Regelt Phase 3 march in Leipzig, accompanied by a heavy police deployment.",
    "sources": [
-    3
+    3,
+    4
    ]
   }
  ],
@@ -86,32 +93,42 @@
   },
   {
    "n": 3,
+   "url": "https://ostdeutscheallgemeine.com/article/gen-z-demo-in-leipzig-knapp-1000-statt-2500-teilnehmer-10749001",
+   "publisher": "ostdeutscheallgemeine.com",
+   "title": "Gen-Z-Demo in Leipzig an Silvester: Nur knapp 1000 statt 2500 Teilnehmer",
+   "publishedAt": "2026-12-31T19:23:30.589Z"
+  },
+  {
+   "n": 4,
    "url": "https://www.mdr.de/nachrichten/nachrichten-mdr-104.html",
    "publisher": "mdr.de",
    "title": "MDR AKTUELL - Meldungen um 22:30 Uhr",
    "publishedAt": "2026-12-31T21:36:09.600Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.8,
- "publishers": 3,
- "reports24h": 1,
+ "conflicts": [
+  "Organizers expected around 2,500 participants, while police and assembly authorities counted nearly 1,000."
+ ],
+ "confidence": 0.71,
+ "publishers": 4,
+ "reports24h": 2,
  "reportsPrev24h": 1,
- "reports48h": 2,
+ "reports48h": 3,
  "firstSeenAt": "2026-12-30T05:52:11.243Z",
  "lastReportAt": "2026-12-31T21:36:09.600Z",
- "lastCheckedAt": "2026-12-31T21:54:12.774Z",
- "updatedAt": "2026-12-31T21:53:40.583Z",
+ "lastCheckedAt": "2027-01-01T01:38:30.803Z",
+ "updatedAt": "2027-01-01T01:37:02.214Z",
  "searchedAt": "2026-12-30T09:50:53.079Z",
  "responseSources": [
   1,
   2,
-  3
+  3,
+  4
  ],
  "seriousInjuries": false,
  "sensitive": false,
- "summarizedAt": "2026-12-31T21:53:40.583Z",
- "summaryOf": "02a9dd6465c8",
+ "summarizedAt": "2027-01-01T01:37:02.214Z",
+ "summaryOf": "d9e25e95cb6f",
  "publishedAt": "2026-12-30T10:00:29.748Z",
  "i18n": {
   "of": "43e566b0f0fa40ce",
