@@ -16,64 +16,84 @@
  "scope": "local",
  "causes": [
   "war-peace",
-  "ukraine-war",
-  "palestine"
+  "palestine",
+  "ukraine-war"
  ],
  "kind": "one-day",
  "startedOn": "2027-01-01",
  "status": "ended",
  "vibe": "wrapped-up",
- "severity": "serious",
+ "severity": "normal",
  "review": "pending",
  "reviewReasons": [
-  "serious",
-  "low-confidence"
+  "low-confidence",
+  "sources-disagree"
  ],
  "isOngoing": false,
  "published": false,
  "tea": {
-  "why": "People marched for the World Day of Peace to oppose wars and call for the elimination of armed conflict.",
-  "want": "Protesters demanded the enforcement of Article 11 of the Italian Constitution, strict adherence to the UN Charter, and peace in Ukraine and Palestine.",
-  "changed": "Jan 1, 2027: About 1,500 people marched from Novi Sad park to Piazza Roma carrying the Sudario for Gaza."
+  "why": "Citizens gathered for the third annual New Year's Day peace march to protest against ongoing global conflicts and violence.",
+  "want": "Protesters demanded an end to wars, condemned the use of new technologies and AI in warfare, and called for human rights protection.",
+  "changed": "Jan 1, 2027: Around 1,500 to 2,200 people marched through Modena's historic center from Parco Novi Sad to Piazza Roma."
  },
- "summary": "On January 1, 2027, the Tam Tam di Pace network organized the third edition of the 'Modena cammina per la Pace' march in Modena, Italy, coinciding with the World Day of Peace. Approximately 1,500 people gathered at Novi Sad park, where speeches were delivered by Modena Mayor Massimo Mezzetti, Archbishop Erio Castellucci, and religious representatives. The march featured the 'Sudario for Gaza', a long cloth displaying the names of young conflict victims. Participants walked through the city center to Piazza Roma, where public readings and testimonies were shared by human rights and humanitarian workers. Organizers emphasized the implementation of Article 11 of the Italian Constitution and compliance with the UN Charter.",
+ "summary": "On January 1, 2027, the Tam Tam di Pace network organised its third annual New Year's Day peace march in Modena, Italy. A crowd marched from Parco Novi Sad through the historic center to Piazza Roma, carrying a 25-meter-long white shroud bearing the names of children killed in the Gaza conflict. The event featured speeches from local officials including Modena Mayor Massimo Mezzetti, Bishop Erio Castellucci, trade unions, and representatives from the Christian, Muslim, and Buddhist communities. Participants called for an end to global wars, denounced the militarization of new technologies, and urged adherence to international diplomacy and human rights. No official counter-measures or negative interventions by authorities were reported, with institutional leaders participating alongside citizens.",
  "organizers": [
-  "Tam Tam di Pace",
-  "Pnv-Er Pace e Non violenza Emilia Romagna"
+  "Nuovo Tavolo Associazioni Tam Tam di Pace",
+  "Cgil",
+  "collettivo Carnia per la Pace"
  ],
  "demands": [
-  "Implement Article 11 of the Italian Constitution",
-  "Strictly respect the Charter of the United Nations",
-  "Build non-violent infrastructures for conflict resolution",
-  "End conflicts in Ukraine and Palestine"
+  "End to global conflicts and violence",
+  "Protection of human rights and civilian lives",
+  "Cease the use of new technologies and algorithms as instruments of death",
+  "Avoid double standards in international diplomacy"
  ],
- "response": "No official police or government counter-response reported in the sources; local authorities including the mayor and archbishop participated in and spoke at the event.",
+ "response": "Local authorities and religious leaders participated in the march, including Modena Mayor Massimo Mezzetti and Bishop Erio Castellucci, who both delivered speeches supporting peace and diplomacy.",
  "numbers": {
   "crowd": {
-   "value": 1500,
-   "text": "Poco meno di 1.500 persone",
+   "value": 2200,
+   "text": "A crowd of over 2,000 people (2,200 circa for the police)",
    "sources": [
-    2
+    3
    ]
   }
  },
  "updates": [
   {
    "at": "2027-01-01",
-   "text": "The peace march took place in Modena, drawing about 1,500 participants walking from Novi Sad park to Piazza Roma.",
+   "text": "The third annual peace march began at Parco Novi Sad with speeches from local religious and civic leaders.",
    "sources": [
     1,
-    2
+    2,
+    3
+   ]
+  },
+  {
+   "at": "2027-01-01",
+   "text": "Participants carried a 25-meter shroud featuring the names of child victims of the conflict in Gaza along Via Emilia Centro.",
+   "sources": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": "2027-01-01",
+   "text": "The march concluded in Piazza Roma with public readings of names and testimonies from human rights field workers.",
+   "sources": [
+    1,
+    2,
+    3
    ]
   }
  ],
  "sources": [
   {
    "n": 1,
-   "url": "https://www.modenatoday.it/eventi/modena-1-gennaio-2027-marcia-pace-capodanno.html",
+   "url": "https://www.modenatoday.it/cronaca/marcia-pace-modena-1-gennaio-2027.html",
    "publisher": "modenatoday.it",
-   "title": "Capodanno per la pace: a Modena corteo contro la guerra",
-   "publishedAt": "2027-01-01T05:24:13.000Z"
+   "title": "Terza marcia per la pace, a Modena quasi 1.500 in corteo contro le guerre",
+   "publishedAt": "2027-01-01T15:12:41.000Z"
   },
   {
    "n": 2,
@@ -81,26 +101,36 @@
    "publisher": "lapressa.it",
    "title": "Modena, in 1500 in marcia per la pace",
    "publishedAt": "2027-01-01T18:01:00.000Z"
+  },
+  {
+   "n": 3,
+   "url": "https://www.ilrestodelcarlino.it/modena/cronaca/uniti-per-la-pace-in-5fe32129",
+   "publisher": "ilrestodelcarlino.it",
+   "title": "Uniti per la pace. In duemila in marcia contro tutte le guerre",
+   "publishedAt": "2027-01-02T05:40:41.000Z"
   }
  ],
- "conflicts": [],
- "confidence": 0.7,
- "publishers": 2,
- "reports24h": 2,
- "reportsPrev24h": 0,
- "reports48h": 2,
+ "conflicts": [
+  "Police estimated the crowd size at around 2,200, while other reports cited figures of nearly 1,500 people."
+ ],
+ "confidence": 0.65,
+ "publishers": 3,
+ "reports24h": 3,
+ "reportsPrev24h": 1,
+ "reports48h": 4,
  "firstSeenAt": "2027-01-01T05:53:55.247Z",
- "lastReportAt": "2027-01-01T18:01:00.000Z",
- "lastCheckedAt": "2027-01-02T04:53:26.315Z",
- "updatedAt": "2027-01-02T00:54:38.062Z",
- "searchedAt": "2027-01-02T00:50:44.108Z",
+ "lastReportAt": "2027-01-02T05:40:41.000Z",
+ "lastCheckedAt": "2027-01-02T08:59:09.837Z",
+ "updatedAt": "2027-01-02T08:57:38.618Z",
+ "searchedAt": "2027-01-02T08:50:42.089Z",
  "endedOn": "2027-01-01",
  "responseSources": [
   1,
-  2
+  2,
+  3
  ],
  "seriousInjuries": false,
- "sensitive": true,
- "summarizedAt": "2027-01-02T00:54:38.062Z",
- "summaryOf": "50bc4db74d2f"
+ "sensitive": false,
+ "summarizedAt": "2027-01-02T08:57:38.618Z",
+ "summaryOf": "510373209735"
 }
